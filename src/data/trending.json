@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:17:59.967Z",
+  "updatedAt": "2026-11-28T19:01:37.446Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,51 +8,51 @@
       "name": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
       "description": "An attempt at running GTA VI on PC",
-      "stars": 13901,
+      "stars": 14106,
       "language": "Rust",
-      "purpose": "Dự án thử nghiệm chạy GTA VI trên máy tính PC"
+      "purpose": "Dự án thử nghiệm hỗ trợ chạy game GTA VI trên máy tính PC"
     },
     {
       "name": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "stars": 4493,
+      "stars": 6311,
       "language": "Rust",
-      "purpose": "Lớp tương thích Xbox Series tối ưu cho card NVIDIA RTX để chơi game trên PC"
+      "purpose": "Lớp tương thích Xbox Series được tối ưu riêng cho card đồ họa NVIDIA RTX"
     },
     {
       "name": "fxceless/victory-fork",
       "url": "https://github.com/fxceless/victory-fork",
       "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "stars": 3368,
+      "stars": 3380,
       "language": "Rust",
-      "purpose": "Bản fork thử nghiệm hỗ trợ chạy game Xbox Series trên máy tính Windows"
+      "purpose": "Bản fork hỗ trợ render và chạy game Xbox Series trên máy tính Windows"
     },
     {
       "name": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
       "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "stars": 3028,
+      "stars": 3209,
       "language": "Python",
-      "purpose": "Công cụ giao diện hỗ trợ port GTA VI từ Xbox sang máy tính PC"
+      "purpose": "Giao diện hỗ trợ port game GTA VI từ Xbox sang máy tính PC"
     },
     {
       "name": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": 2512,
+      "stars": 2876,
       "language": "TypeScript",
-      "purpose": "Nền tảng tạo và phát hành game 3D, mini-game bằng các agent AI"
+      "purpose": "Nền tảng hỗ trợ các AI agent lập trình, tạo và phát hành game đa nền tảng"
     },
     {
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 2388,
+      "stars": 2755,
       "language": "Assembly",
-      "purpose": "Chương trình chạy suy luận và huấn luyện LLM bằng 100% ngôn ngữ Assembly"
+      "purpose": "Chạy suy luận LLM và hệ điều hành khởi động trực tiếp bằng Assembly x86-64"
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "gemini-3.8-flash"
 }

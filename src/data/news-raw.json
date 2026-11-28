@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:18:01.226Z",
+  "updatedAt": "2026-11-28T19:01:38.862Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,22 @@
   ],
   "items": [
     {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    },
+    {
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "source": "TechCrunch",
@@ -97,22 +113,6 @@
       "description": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
     },
     {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "description": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Wed, 25 Nov 2026 17:35:58 +0000",
-      "description": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
-    },
-    {
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
       "source": "MIT Tech Review",
@@ -137,28 +137,36 @@
       "description": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…"
     },
     {
-      "title": "Walmart Promo Codes: 20% Off for November 2026",
-      "link": "https://www.wired.com/story/top-walmart-promo-codes/",
+      "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
+      "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:00 +0000",
-      "description": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today."
+      "publishedAt": "Sat, 28 Nov 2026 18:30:00 +0000",
+      "description": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit."
     },
     {
-      "title": "Govee Discount Codes and Deals: 30% Off",
-      "link": "https://www.wired.com/story/govee-discount-code/",
+      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+      "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:00 +0000",
-      "description": "New to Govee? Get a $5 coupon on your first purchase just for signing up."
+      "publishedAt": "Sat, 28 Nov 2026 18:15:00 +0000",
+      "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend."
     },
     {
-      "title": "Motley Fool Promo Code: $200 Off on Stock Advisor November 2026",
-      "link": "https://www.wired.com/story/the-motley-fool-promo-code/",
+      "title": "The Best Hatch Black Friday Deals (2026)",
+      "link": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
       "source": "Wired",
-      "group": "chung-khoan",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:00 +0000",
-      "description": "Scale your portfolio for less with these verified The Motley Fool membership discounts, stock advisor promo codes, and Epic Bundle deals."
+      "group": "thoi-su",
+      "publishedAt": "Sat, 28 Nov 2026 17:46:22 +0000",
+      "description": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30."
+    },
+    {
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 28 Nov 2026 14:34:51 GMT",
+      "description": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began."
     },
     {
       "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -169,12 +177,28 @@
       "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond."
     },
     {
-      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+      "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Fri, 27 Nov 2026 16:43:14 GMT",
+      "description": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers."
+    },
+    {
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:01 GMT",
+      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways."
+    },
+    {
+      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+      "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Fri, 27 Nov 2026 15:52:00 GMT",
-      "description": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\""
+      "publishedAt": "Sat, 28 Nov 2026 13:46:46 GMT",
+      "description": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020."
     },
     {
       "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
@@ -185,124 +209,100 @@
       "description": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession."
     },
     {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:01 GMT",
-      "description": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC."
-    },
-    {
-      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-      "link": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:01 GMT",
-      "description": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing."
-    },
-    {
-      "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-      "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Wed, 25 Nov 2026 21:56:43 GMT",
-      "description": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?"
-    },
-    {
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+      "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 00:00:00 GMT",
-      "description": "“Given my age, I never make a major new purchase without thinking about the future.”"
+      "publishedAt": "Sat, 28 Nov 2026 18:15:00 GMT",
+      "description": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”"
     },
     {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Fri, 27 Nov 2026 23:30:00 GMT",
-      "description": "Doing nothing and maintaining an even temperament is often the work of gods."
+      "publishedAt": "Sat, 28 Nov 2026 18:03:00 GMT",
+      "description": "“Retirement is a financial status, not an age.”"
     },
     {
-      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Fri, 27 Nov 2026 23:15:00 GMT",
-      "description": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing."
+      "publishedAt": "Sat, 28 Nov 2026 16:00:00 GMT",
+      "description": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?"
     },
     {
-      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Fri, 27 Nov 2026 20:16:00 GMT",
-      "description": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026."
-    },
-    {
-      "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
-      "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 07:43:00 +0000",
-      "description": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025."
+      "group": "thoi-su",
+      "publishedAt": "Sat, 28 Nov 2026 15:30:00 GMT",
+      "description": "“My wife stopped working outside the home in 1970.”"
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 27 Nov 2026 22:12:51 +0000",
+      "publishedAt": "Sat, 28 Nov 2026 13:55:00 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 27 Nov 2026 21:15:29 +0000",
-      "description": "The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management."
+      "publishedAt": "Sat, 28 Nov 2026 13:28:00 +0000",
+      "description": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone."
     },
     {
-      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-      "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-      "source": "CoinDesk",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 27 Nov 2026 13:19:10 +0000",
-      "description": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers."
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+      "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Sat, 28 Nov 2026 10:31:00 +0000",
+      "description": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment."
     },
     {
-      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-      "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Fri, 27 Nov 2026 11:45:47 +0000",
-      "description": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses."
+      "publishedAt": "Sat, 28 Nov 2026 16:01:54 +0000",
+      "description": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution."
     },
     {
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Fri, 27 Nov 2026 11:34:37 +0000",
-      "description": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance."
+      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "description": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance."
     },
     {
-      "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
-      "link": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Sat, 28 Nov 2026 13:02:18 +0000",
+      "description": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now."
+    },
+    {
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
       "source": "Decrypt",
-      "group": "ai",
-      "publishedAt": "Fri, 27 Nov 2026 21:46:03 +0000",
-      "description": "The ChatGPT maker’s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race."
+      "group": "crypto",
+      "publishedAt": "Sat, 28 Nov 2026 18:01:02 +0000",
+      "description": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom."
     },
     {
-      "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-      "link": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Fri, 27 Nov 2026 20:46:02 +0000",
-      "description": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated."
+      "publishedAt": "Sat, 28 Nov 2026 17:01:02 +0000",
+      "description": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks."
     }
   ]
 }
