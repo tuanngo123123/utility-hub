@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:51:12.045Z",
+  "updatedAt": "2026-11-29T19:27:25.890Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -48,6 +48,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+    },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -105,14 +113,6 @@
       "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
     },
     {
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 25 Nov 2026 19:54:57 +0000",
-      "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
-    },
-    {
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
       "source": "MIT Tech Review",
@@ -137,44 +137,52 @@
       "description": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…"
     },
     {
-      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
-      "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+      "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sun, 29 Nov 2026 02:00:38 +0000",
-      "description": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades."
+      "publishedAt": "Sun, 29 Nov 2026 18:40:00 +0000",
+      "description": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever."
     },
     {
-      "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
-      "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+      "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "link": "https://www.wired.com/live/cyber-monday-live-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sun, 29 Nov 2026 01:59:08 +0000",
-      "description": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now."
+      "publishedAt": "Sun, 29 Nov 2026 16:41:29 +0000",
+      "description": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes."
     },
     {
-      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-      "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 23:47:11 +0000",
-      "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend."
+      "publishedAt": "Sun, 29 Nov 2026 16:12:57 +0000",
+      "description": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30."
     },
     {
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Sat, 28 Nov 2026 14:00:01 GMT",
-      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways."
-    },
-    {
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 14:34:51 GMT",
-      "description": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began."
+      "publishedAt": "Sun, 29 Nov 2026 18:46:46 GMT",
+      "description": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+    },
+    {
+      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 29 Nov 2026 09:49:53 GMT",
+      "description": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end."
+    },
+    {
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 29 Nov 2026 13:00:01 GMT",
+      "description": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games."
     },
     {
       "title": "K-beauty’s global boom draws investors — but can the growth last?",
@@ -185,12 +193,12 @@
       "description": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on."
     },
     {
-      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Sun, 29 Nov 2026 06:00:02 GMT",
-      "description": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork."
+      "publishedAt": "Sat, 28 Nov 2026 14:00:01 GMT",
+      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways."
     },
     {
       "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -201,43 +209,35 @@
       "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond."
     },
     {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:01 GMT",
-      "description": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC."
-    },
-    {
-      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 22:30:00 GMT",
-      "description": "“Our financial and healthcare situation has become increasingly concerning.”"
+      "publishedAt": "Sun, 29 Nov 2026 19:15:00 GMT",
+      "description": "“My wife stopped working outside the home in 1970.”"
     },
     {
-      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-      "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Sat, 28 Nov 2026 22:15:00 GMT",
-      "description": "“We have a house worth $450,000. Our combined annual income is $125,000.”"
-    },
-    {
-      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-      "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 18:15:00 GMT",
-      "description": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”"
+      "publishedAt": "Sun, 29 Nov 2026 19:00:00 GMT",
+      "description": "Doing nothing and maintaining an even temperament is often the work of gods."
+    },
+    {
+      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 29 Nov 2026 16:01:00 GMT",
+      "description": "“Given my age, I never make a major new purchase without thinking about the future.”"
     },
     {
       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
       "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 18:03:00 GMT",
+      "publishedAt": "Sun, 29 Nov 2026 15:45:00 GMT",
       "description": "“Retirement is a financial status, not an age.”"
     },
     {
@@ -245,24 +245,40 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 13:55:00 +0000",
+      "publishedAt": "Sun, 29 Nov 2026 13:22:00 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 13:28:00 +0000",
-      "description": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone."
+      "publishedAt": "Sun, 29 Nov 2026 13:18:00 +0000",
+      "description": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers."
     },
     {
-      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
+      "group": "ai",
+      "publishedAt": "Sun, 29 Nov 2026 11:30:00 +0000",
+      "description": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create."
+    },
+    {
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 10:31:00 +0000",
-      "description": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment."
+      "publishedAt": "Sun, 29 Nov 2026 18:27:05 +0000",
+      "description": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security."
+    },
+    {
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Sun, 29 Nov 2026 12:43:57 +0000",
+      "description": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X."
     },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -273,36 +289,20 @@
       "description": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
     },
     {
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 16:01:54 +0000",
-      "description": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution."
-    },
-    {
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "description": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance."
-    },
-    {
-      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-      "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 18:01:02 +0000",
-      "description": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom."
+      "publishedAt": "Sun, 29 Nov 2026 17:01:02 +0000",
+      "description": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday."
     },
     {
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
       "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 17:01:02 +0000",
-      "description": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks."
+      "group": "ai",
+      "publishedAt": "Sun, 29 Nov 2026 16:01:02 +0000",
+      "description": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now."
     }
   ]
 }

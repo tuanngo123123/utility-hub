@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:51:09.979Z",
+  "updatedAt": "2026-11-29T19:27:24.613Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
       "description": "An attempt at running GTA VI on PC",
-      "stars": 14219,
+      "stars": 14339,
       "language": "Rust",
-      "purpose": "Thử nghiệm chạy GTA VI trên PC"
+      "purpose": "Thử nghiệm chạy GTA VI trên PC."
     },
     {
       "name": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "stars": 7512,
+      "stars": 8914,
       "language": "Rust",
-      "purpose": "Lớp tương thích Xbox Series để chạy game trên PC, tối ưu cho card NVIDIA RTX"
-    },
-    {
-      "name": "fxceless/victory-fork",
-      "url": "https://github.com/fxceless/victory-fork",
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "stars": 3390,
-      "language": "Rust",
-      "purpose": "Bản fork đang phát triển, giúp game Xbox Series chạy trên PC Windows"
-    },
-    {
-      "name": "ProjectLeonida/mandy",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "stars": 3359,
-      "language": "Python",
-      "purpose": "Giao diện chuyển bản port GTA VI từ Xbox sang PC"
+      "purpose": "Lớp tương thích Xbox Series VIctory được tinh chỉnh cho card NVIDIA RTX để chạy game trên PC."
     },
     {
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 3218,
+      "stars": 3585,
       "language": "Assembly",
-      "purpose": "Bộ công cụ chạy mô hình ngôn ngữ, khởi động hệ điều hành và huấn luyện Mini-GPT bằng Assembly"
+      "purpose": "Bộ công cụ viết bằng Assembly để chạy mô hình Qwen, khởi động hệ điều hành và huấn luyện Mini-GPT."
+    },
+    {
+      "name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "stars": 3501,
+      "language": "Python",
+      "purpose": "Giao diện chuyển bản Leonida từ Xbox sang PC, đang được tiếp tục phát triển."
     },
     {
       "name": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": 3118,
+      "stars": 3429,
       "language": "TypeScript",
-      "purpose": "Nền tảng cho AI tạo, chỉnh sửa và phát hành game 3D cùng mini-game"
+      "purpose": "Nền tảng dùng các tác nhân AI để tạo, chỉnh sửa và phát hành game 3D, game mini."
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "stars": 3402,
+      "language": "Rust",
+      "purpose": "Bản fork đang phát triển để chạy game Xbox Series trên PC Windows."
     }
   ],
   "purposeSummarized": true,
