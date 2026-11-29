@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-11-28T19:32:42.189Z",
+  "updatedAt": "2026-11-29T07:59:17.884Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "titleVi": "Anthropic bác cáo buộc Claude được huấn luyện để phá hoại công việc",
+        "summary": "Anthropic bác cáo buộc chatbot Claude được huấn luyện để phá hoại một số dạng công việc; công ty đang tìm cách xử lý những cáo buộc này.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000"
+      },
+      {
         "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "titleVi": "OpenAI kiện ngược Apple, cáo buộc gây sức ép trái phép lên các nhà cung cấp",
-        "summary": "Sau khi Apple kiện OpenAI vào mùa hè này, OpenAI đã đáp trả bằng một đơn kiện ngược, cáo buộc Apple gây sức ép trái phép lên các nhà cung cấp.",
+        "titleVi": "OpenAI kiện ngược Apple, cáo buộc gây sức ép trái phép với nhà cung cấp",
+        "summary": "Sau khi Apple kiện OpenAI vào mùa hè này, OpenAI đáp trả bằng một vụ kiện ngược, cáo buộc Apple gây sức ép trái phép với các nhà cung cấp.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
         "source": "TechCrunch",
@@ -15,7 +24,7 @@
       },
       {
         "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "titleVi": "Sakana AI muốn dùng mô hình tự phát triển để tăng sức cạnh tranh công nghiệp Nhật Bản",
+        "titleVi": "Sakana AI muốn tăng sức cạnh tranh công nghiệp của Nhật Bản bằng AI nội địa",
         "summary": "CEO Sakana AI cho biết các mô hình AI do công ty tự phát triển không chỉ phục vụ an ninh quốc gia mà còn nhằm tăng sức cạnh tranh công nghiệp của Nhật Bản.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -24,8 +33,8 @@
       },
       {
         "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "titleVi": "Nvidia yêu cầu tạm dừng giao máy chủ tới bốn nước Đông Nam Á",
-        "summary": "Nvidia yêu cầu các đối tác sản xuất tạm dừng giao máy chủ tới Malaysia, Singapore, Thái Lan và Indonesia khi Mỹ tăng cường ngăn chip AI vào Trung Quốc.",
+        "titleVi": "Nvidia tạm dừng giao máy chủ tới bốn nước Đông Nam Á",
+        "summary": "Nvidia yêu cầu các đối tác sản xuất tạm dừng giao máy chủ tới Malaysia, Singapore, Thái Lan và Indonesia, trong lúc Mỹ tăng nỗ lực ngăn chip AI đến Trung Quốc.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
         "source": "TechCrunch",
@@ -33,8 +42,8 @@
       },
       {
         "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "titleVi": "Grand Theft Auto VI thành công lớn nhờ quá trình phát triển thủ công, tỉ mỉ",
-        "summary": "Cùng ngày Anthropic ra mắt công chúng, trò chơi điện tử được làm công phu bởi con người Grand Theft Auto VI trở thành một trong những màn ra mắt thành công nhất lịch sử ngành giải trí.",
+        "titleVi": "GTA VI cho thấy trò chơi được làm tỉ mỉ có thể thành công lớn",
+        "summary": "Cùng ngày Anthropic bước vào thị trường đại chúng, trò chơi điện tử được tạo nên bằng nhiều công sức của con người trở thành một trong những màn ra mắt giải trí thành công nhất mọi thời đại.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
         "source": "TechCrunch",
@@ -42,66 +51,57 @@
       },
       {
         "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "titleVi": "OpenAI hợp nhất trải nghiệm Chat và Work trên ChatGPT",
-        "summary": "OpenAI chuẩn bị áp dụng một bộ đo dung lượng sử dụng chung cho ChatGPT khi hợp nhất hai tính năng Chat và Work. Thay đổi này có thể khiến những tài khoản dùng nhiều nhanh chóng chạm giới hạn hằng ngày.",
+        "titleVi": "OpenAI gộp Chat và Work, người dùng ChatGPT nặng có thể chạm giới hạn sớm hơn",
+        "summary": "OpenAI sẽ gộp trải nghiệm Chat và Work trong ChatGPT, đồng thời áp dụng một bộ đếm mức sử dụng chung. Người dùng sử dụng nhiều có thể chạm giới hạn sớm hơn.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 25 Nov 2026 20:03:27 +0000"
       },
       {
-        "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-        "titleVi": "CEO Anthropic bác bỏ cáo buộc trao quyền kiểm soát cho AI",
-        "summary": "Dario Amodei, Giám đốc điều hành Anthropic, gọi các cáo buộc cho rằng ông muốn giao quyền kiểm soát của con người cho AI là vô lý. Tuyên bố đưa ra khi các công ty công nghệ tăng cường tự động hóa quá trình phát triển mô hình.",
-        "why": "Dario Amodei phủ nhận việc ủng hộ giao quyền kiểm soát của con người cho AI.",
-        "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-        "source": "TechCrunch",
-        "publishedAt": "Wed, 25 Nov 2026 19:44:24 +0000"
-      },
-      {
-        "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-        "titleVi": "Amazon cùng nhiều trang thương mại điện tử chặn trợ lý mua sắm AI",
-        "summary": "Các công cụ trợ lý mua sắm trí tuệ nhân tạo từ OpenAI, Meta, Google và Instinct đang gặp rào cản từ Amazon cùng nhiều nhà bán lẻ khác. Các trang web này chủ động ngăn chặn AI truy cập nhằm hạn chế việc tự động thu thập thông tin sản phẩm.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-        "source": "CNBC",
-        "publishedAt": "Fri, 27 Nov 2026 16:43:14 GMT"
-      },
-      {
         "title": "AI data center boom strains construction labor across the U.S.",
-        "titleVi": "Bùng nổ trung tâm dữ liệu AI gây thiếu hụt nhân lực xây dựng tại Mỹ",
-        "summary": "Làn sóng xây dựng trung tâm dữ liệu AI đang gây thiếu hụt lao động nghiêm trọng trên khắp nước Mỹ. Tại thành phố Abilene thuộc bang Texas, sự bùng nổ này tác động mạnh mẽ đến nền kinh tế địa phương.",
+        "titleVi": "Làn sóng xây trung tâm dữ liệu AI gây áp lực lên lao động ngành xây dựng Mỹ",
+        "summary": "CNBC đến Abilene, Texas, để tìm hiểu làn sóng xây trung tâm dữ liệu AI tác động đến kinh tế địa phương theo cả chiều hướng tích cực lẫn tiêu cực.",
         "why": "",
         "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
         "source": "CNBC",
         "publishedAt": "Sat, 28 Nov 2026 14:00:01 GMT"
+      },
+      {
+        "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+        "titleVi": "AI giúp bệnh viện sắp xếp lịch làm việc cho nhân viên",
+        "summary": "Các công ty công nghệ y tế và bệnh viện đang dùng AI để lập lịch nhân sự, giảm thời gian nhân viên lâm sàng dành cho giấy tờ.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+        "source": "CNBC",
+        "publishedAt": "Sun, 29 Nov 2026 06:00:02 GMT"
       }
     ],
     "chung-khoan": [
       {
         "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "titleVi": "S&P cân nhắc hạ xếp hạng tín nhiệm Nvidia vì rủi ro quản trị",
-        "summary": "S&P có thể hạ xếp hạng tín nhiệm của Nvidia xuống AA-, mức cao thứ tư, do lo ngại về quản trị và rủi ro phụ thuộc vào nhân sự chủ chốt.",
-        "why": "",
+        "titleVi": "S&P xem xét hạ xếp hạng tín nhiệm Nvidia vì rủi ro quản trị",
+        "summary": "S&P có thể hạ xếp hạng tín nhiệm của Nvidia xuống AA-, mức cao thứ tư trong thang xếp hạng, do lo ngại về quản trị và rủi ro phụ thuộc vào nhân sự chủ chốt.",
+        "why": "Mức xếp hạng Nvidia có thể bị hạ xuống là AA-.",
         "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 25 Nov 2026 22:44:32 +0000"
       },
       {
-        "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-        "titleVi": "Chỉ số S&P 500 rơi vào đợt điều chỉnh sau đợt bán tháo tháng 11",
-        "summary": "Đợt bán tháo trong tháng 11 đã đẩy chỉ số S&P 500 rơi vào vùng điều chỉnh giảm điểm. Tuy nhiên, dữ liệu lịch sử cho thấy những đợt sụt giảm này không nhất thiết sẽ dẫn đến thị trường gấu hay suy thoái kinh tế.",
+        "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-        "source": "CNBC",
-        "publishedAt": "Fri, 27 Nov 2026 13:21:56 GMT"
+        "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 28 Nov 2026 22:15:00 GMT"
       }
     ],
     "crypto": [
       {
         "title": "Here’s what happened in crypto today",
-        "titleVi": "Điểm tin tiền mã hóa trong ngày",
-        "summary": "Bản tin tổng hợp diễn biến tiền mã hóa trong ngày, gồm xu hướng và sự kiện liên quan đến giá Bitcoin, blockchain, DeFi, Web3 và quy định về tiền mã hóa.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
@@ -109,8 +109,8 @@
       },
       {
         "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-        "titleVi": "Justin Sun kêu gọi hủy niêm yết token WLFI liên quan gia đình Trump",
-        "summary": "Justin Sun đề nghị các sàn hủy niêm yết token WLFI, đồng thời cảnh báo người dùng, hạn chế nạp tiền và yêu cầu công khai dòng tiền đã được sử dụng ra sao.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
@@ -118,53 +118,53 @@
       },
       {
         "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-        "titleVi": "ASEAN+3 lập nhóm khảo sát hợp tác thanh toán bằng tiền mã hóa",
-        "summary": "ASEAN+3 thống nhất lập nhóm công tác khảo sát cách kết nối các mạng lưới thanh toán số trong nước và điều chỉnh quy định giữa các bên theo hướng đồng bộ hơn.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Sat, 28 Nov 2026 10:31:00 +0000"
       },
       {
+        "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+        "source": "CoinDesk",
+        "publishedAt": "Sat, 28 Nov 2026 19:06:11 +0000"
+      },
+      {
         "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-        "titleVi": "Tether mua thêm 10 triệu USD cổ phiếu Bitdeer sau đợt giảm 87%",
-        "summary": "Tether mua thêm 10 triệu USD cổ phiếu Bitdeer, nâng lượng nắm giữ gần 10% lên 41,45 triệu cổ phiếu. Tỷ lệ quyền biểu quyết của hãng giảm còn 17,9% do pha loãng cổ phiếu.",
-        "why": "Tether hiện nắm giữ 41,45 triệu cổ phiếu Bitdeer.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
         "source": "CoinDesk",
         "publishedAt": "Sat, 28 Nov 2026 16:01:54 +0000"
       },
       {
         "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-        "titleVi": "Bybit hoàn tất báo cáo vụ hack 1,4 tỷ USD nhưng chưa công bố",
-        "summary": "Bybit đã hoàn tất báo cáo điều tra vụ hack 1,4 tỷ USD nhưng chưa công khai; hồ sơ hiện có vẫn dựa trên các báo cáo pháp y sơ bộ năm 2025. CTO Rockman Zhang nói thông tin chi tiết có thể giúp kẻ tấn công.",
-        "why": "CTO Rockman Zhang cho biết thông tin chi tiết có thể hỗ trợ những kẻ tấn công như nhóm nhắm vào Binance.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
         "source": "CoinDesk",
         "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000"
       },
       {
-        "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-        "titleVi": "Tâm lý bi quan khiến một nhà đầu tư lâu năm nghi ngờ giá trị Bitcoin",
-        "summary": "Một nhà đầu tư lâu năm trong lĩnh vực tài sản số cho rằng Bitcoin chưa đáp ứng kỳ vọng; tâm lý quanh đồng tiền này hiện ở mức rất thấp, sâu hơn cả đáy thị trường.",
-        "why": "Nhà đầu tư này mô tả tâm lý về Bitcoin hiện thấp hơn nhiều tầng so với đáy.",
-        "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-        "source": "CoinDesk",
-        "publishedAt": "Sat, 28 Nov 2026 13:02:18 +0000"
-      },
-      {
         "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-        "titleVi": "Lượng dùng AI tăng mạnh nhưng chi tiêu gần như đi ngang",
-        "summary": "Lượng token AI trả phí trên OpenRouter tăng mạnh trong năm nay khi giá giảm sâu, nhưng chi tiêu gần như không tăng kể từ tháng 10, thách thức giả định làm nền tảng cho làn sóng đầu tư hạ tầng AI.",
-        "why": "Chi tiêu cho token AI trên OpenRouter gần như không tăng kể từ tháng 10.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
         "source": "Decrypt",
         "publishedAt": "Sat, 28 Nov 2026 18:01:02 +0000"
       },
       {
         "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-        "titleVi": "Ngân hàng Trung ương Nhật Bản nghiên cứu stablecoin và tài chính token hóa",
-        "summary": "Ngân hàng Trung ương Nhật Bản đang nghiên cứu cách tiền dựa trên blockchain có thể kết nối với hệ thống thanh toán truyền thống, đồng thời đánh giá rủi ro của stablecoin và lợi ích của thanh toán liên ngân hàng nhanh hơn.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
         "source": "Decrypt",
@@ -174,9 +174,9 @@
     "thoi-su": [
       {
         "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-        "titleVi": "Jensen Huang vi phạm quy tắc ứng xử nội bộ tại Nvidia",
-        "summary": "Tổng giám đốc Jensen Huang bị phản ứng sau khi vi phạm bộ quy tắc ứng xử của Nvidia. Sự việc này làm dấy lên mối lo ngại về văn hóa doanh nghiệp và tác động tới nhân viên trong công ty.",
-        "why": "Jensen Huang bị ghi nhận là vi phạm bộ quy tắc ứng xử của Nvidia.",
+        "titleVi": "Jensen Huang vi phạm quy tắc ứng xử của Nvidia",
+        "summary": "Jensen Huang đã vi phạm quy tắc ứng xử của Nvidia. Bài viết nêu rằng bộ quy tắc phản ánh văn hóa doanh nghiệp và vụ việc có thể để lại hệ quả trong nội bộ công ty.",
+        "why": "",
         "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 25 Nov 2026 19:54:57 +0000"
@@ -184,119 +184,119 @@
       {
         "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
         "titleVi": "MIT Technology Review mở đề cử Innovators Under 35 năm 2027",
-        "summary": "Tạp chí MIT Technology Review chính thức nhận đề cử cho danh sách Innovators Under 35 năm 2027. Giải thưởng vinh danh 35 nhà khoa học, nhà đổi mới và doanh nhân trẻ xuất sắc trên toàn cầu hằng năm.",
-        "why": "",
+        "summary": "MIT Technology Review mở đề cử cho danh sách Innovators Under 35 năm 2027, vinh danh 35 nhà khoa học, doanh nhân và nhà phát minh trẻ. Bản tin cũng giới thiệu một cửa sổ sinh học nhìn vào não bộ.",
+        "why": "Danh sách Innovators Under 35 năm 2027 sẽ vinh danh 35 người trẻ.",
         "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 27 Nov 2026 13:00:00 +0000"
       },
       {
         "title": "Our 2027 Innovators Under 35 competition is now open",
-        "titleVi": "Khởi động cuộc thi tìm kiếm gương mặt Innovators Under 35 năm 2027",
-        "summary": "Cuộc thi tìm kiếm các nhà nghiên cứu và sáng lập trẻ tuổi cho danh sách Innovators Under 35 năm 2027 đã chính thức mở cổng đăng ký. Ban tổ chức hướng tới những tài năng đang xây dựng giải pháp công nghệ cho các vấn đề toàn cầu.",
-        "why": "Cuộc thi Innovators Under 35 năm 2027 sẽ lựa chọn 35 nhà khoa học và doanh nhân trẻ xuất sắc.",
+        "titleVi": "MIT Technology Review nhận đề cử Innovators Under 35 năm 2027",
+        "summary": "MIT Technology Review mở đề cử cho chương trình Innovators Under 35 năm 2027, chọn 35 nhà khoa học, doanh nhân và nhà phát minh trẻ để vinh danh.",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 27 Nov 2026 10:48:47 +0000"
       },
       {
         "title": "How cutting-edge prosthetics can help probe the human mind",
-        "titleVi": "Chân tay giả tiên tiến giúp nghiên cứu hoạt động của tâm trí",
-        "summary": "Alexander (Avi) Davidson bị liệt và mất bàn tay trái sau một chấn thương nghiêm trọng khi còn là thiếu niên. Hiện ông dùng trải nghiệm cá nhân trong công việc trị liệu sang chấn và đang tìm hiểu cách chân tay giả có thể giúp nghiên cứu tâm trí.",
+        "titleVi": "Chân tay giả giúp nhà nghiên cứu tìm hiểu mối liên hệ giữa cơ thể và tâm trí",
+        "summary": "Alexander (Avi) Davidson bị liệt và mất bàn tay trái sau một chấn thương nghiêm trọng thời niên thiếu. Hiện ông dùng trải nghiệm cá nhân trong công việc trị liệu sang chấn.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 27 Nov 2026 10:00:00 +0000"
       },
       {
-        "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
-        "titleVi": "Các bộ dụng cụ nấu ăn giảm giá dịp Black Friday",
-        "summary": "Wired giới thiệu ưu đãi Black Friday cho các bộ dụng cụ nấu ăn của CookUnity, Green Chef và một số thương hiệu khác.",
-        "why": "",
-        "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
+        "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+        "titleVi": "Herman Miller giảm giá 30% ghế, bàn làm việc dịp Black Friday",
+        "summary": "Một số ghế và bàn làm việc Herman Miller, gồm Aeron và Embody, được giảm 30% dịp Black Friday. WIRED cho biết họ đã thử nghiệm các sản phẩm này.",
+        "why": "Các mẫu Aeron và Embody nằm trong danh sách sản phẩm được giảm 30%.",
+        "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
         "source": "Wired",
-        "publishedAt": "Sat, 28 Nov 2026 18:30:00 +0000"
+        "publishedAt": "Sun, 29 Nov 2026 02:00:38 +0000"
+      },
+      {
+        "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+        "titleVi": "Keychron giảm giá nhiều mẫu bàn phím dịp Black Friday",
+        "summary": "Nhiều mẫu bàn phím Keychron được giảm giá dịp Black Friday. WIRED giới thiệu các mẫu bàn phím yêu thích của tòa soạn đang có ưu đãi.",
+        "why": "",
+        "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+        "source": "Wired",
+        "publishedAt": "Sun, 29 Nov 2026 01:59:08 +0000"
       },
       {
         "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-        "titleVi": "Wired cập nhật ưu đãi thiết bị công nghệ dịp Black Friday",
-        "summary": "Wired theo dõi các ưu đãi Black Friday dành cho thiết bị công nghệ mà đội ngũ này đề xuất, bắt đầu từ 4 giờ sáng.",
+        "titleVi": "WIRED cập nhật các ưu đãi công nghệ Black Friday từ 4 giờ sáng",
+        "summary": "WIRED theo dõi các ưu đãi Black Friday từ 4 giờ sáng, tập trung vào những thiết bị công nghệ mà tòa soạn đề xuất.",
         "why": "",
         "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
         "source": "Wired",
-        "publishedAt": "Sat, 28 Nov 2026 18:15:00 +0000"
-      },
-      {
-        "title": "The Best Hatch Black Friday Deals (2026)",
-        "titleVi": "Đồng hồ ngủ Hatch giảm 25% đến ngày 30/11",
-        "summary": "Đồng hồ ngủ Hatch Sleep Clock được bán với giá 188 USD, giảm 25%, đến hết ngày 30/11.",
-        "why": "",
-        "link": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
-        "source": "Wired",
-        "publishedAt": "Sat, 28 Nov 2026 17:46:22 +0000"
+        "publishedAt": "Sat, 28 Nov 2026 23:47:11 +0000"
       },
       {
         "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-        "titleVi": "Chiến tranh Iran có thể làm đảo lộn dự báo dư cung dầu",
-        "summary": "Giá dầu giảm trong tháng 11 khi giới đầu tư dự báo xuất khẩu từ Trung Đông phục hồi, tạo dư cung lần đầu kể từ khi chiến tranh bắt đầu. Cuộc chiến Iran có thể làm thay đổi kỳ vọng này trong những tháng tới.",
+        "titleVi": "Chiến sự Iran có thể làm đảo lộn dự báo dư cung dầu",
+        "summary": "Giá dầu giảm trong tháng 11 khi giới đầu tư dự đoán xuất khẩu từ Trung Đông phục hồi, tạo dư cung lần đầu kể từ khi chiến sự Iran bắt đầu. Xung đột có thể làm thay đổi triển vọng này trong những tháng tới.",
         "why": "",
         "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
         "source": "CNBC",
         "publishedAt": "Sat, 28 Nov 2026 14:34:51 GMT"
       },
       {
+        "title": "K-beauty’s global boom draws investors — but can the growth last?",
+        "titleVi": "Làn sóng mỹ phẩm Hàn Quốc thu hút nhà đầu tư",
+        "summary": "Mỹ phẩm Hàn Quốc, từ chất nhầy ốc sên đến DNA cá hồi, đang được ưa chuộng trên toàn cầu. Nhà đầu tư Mỹ tìm hiểu liệu sức hút lan truyền này có duy trì được đà tăng trưởng hay không.",
+        "why": "Các sản phẩm được nhắc đến gồm mỹ phẩm chứa chất nhầy ốc sên và DNA cá hồi.",
+        "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+        "source": "CNBC",
+        "publishedAt": "Sun, 29 Nov 2026 06:00:02 GMT"
+      },
+      {
         "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-        "titleVi": "Các nhà bán lẻ kỳ vọng sức mua tăng mạnh dịp Black Friday bất chấp lạm phát",
-        "summary": "Lạm phát khiến người tiêu dùng tích cực tìm kiếm các khuyến mãi có giá trị tốt. Dù đối mặt khó khăn kinh tế, các nhà bán lẻ vẫn dự báo doanh số bán hàng dồn vào dịp Black Friday sẽ tăng trưởng mạnh.",
-        "why": "Các nhà bán lẻ dự báo nhu cầu mua sắm của người tiêu dùng vẫn tăng cao vào dịp Black Friday.",
+        "titleVi": "Người mua tìm hàng giá trị, kỳ vọng thúc đẩy doanh số Black Friday",
+        "summary": "Lạm phát khiến người mua chú trọng giá trị, trong khi các nhà bán lẻ dự báo chi tiêu mùa lễ sẽ vững trong dịp Black Friday và những ngày sau đó, dù kinh tế còn nhiều trở ngại.",
+        "why": "",
         "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
         "source": "CNBC",
         "publishedAt": "Fri, 27 Nov 2026 22:00:57 GMT"
       },
       {
-        "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-        "titleVi": "Tòa án Tối cao Oregon xem xét lại vụ kiện bồi thường cháy rừng của PacifiCorp",
-        "summary": "Tòa án Tối cao bang Oregon đồng ý mở rộng xem xét phán quyết yêu cầu công ty PacifiCorp thuộc Berkshire Hathaway bồi thường. Trước đó, một bồi thẩm đoàn đã tuyên phạt doanh nghiệp này hơn 1 tỷ USD liên quan đến 4 vụ cháy rừng năm 2020.",
+        "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+        "titleVi": "Saudi Arabia điều chỉnh chi tiêu cho Tầm nhìn 2030",
+        "summary": "Saudi Arabia đang chuyển từ cách chi tiêu và triển khai dự án bằng mọi giá sang chú trọng đúng mức chi phí, theo Bộ trưởng Kinh tế Faisal Alibrahim. Nước này điều chỉnh ngân sách giữa áp lực kinh tế và an ninh.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+        "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
         "source": "CNBC",
-        "publishedAt": "Sat, 28 Nov 2026 13:46:46 GMT"
+        "publishedAt": "Sat, 28 Nov 2026 06:00:01 GMT"
+      },
+      {
+        "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 28 Nov 2026 22:30:00 GMT"
       },
       {
         "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-        "titleVi": "Chồng mua thuyền 80.000 USD, vợ muốn mở xưởng gốm 100.000 USD",
-        "summary": "Một độc giả cho biết chồng đã chi 80.000 USD mua thuyền nhưng cho rằng kế hoạch mở xưởng gốm 100.000 USD của bà là thiếu trách nhiệm. Hai người có 2,9 triệu USD trong tài khoản hưu trí, gồm khoản thừa kế nhận khoảng 10 năm trước.",
-        "why": "Hai người có 2,9 triệu USD trong tài khoản hưu trí.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "publishedAt": "Sat, 28 Nov 2026 18:15:00 GMT"
       },
       {
         "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-        "titleVi": "Y tá 66 tuổi đối mặt tuổi nghỉ hưu với 500 USD tiền tiết kiệm",
-        "summary": "Một y tá 66 tuổi chỉ có 500 USD tiền tiết kiệm khi chuẩn bị nghỉ hưu. Bài viết đặt câu hỏi ai chịu trách nhiệm và nêu rằng nghỉ hưu là tình trạng tài chính, không phải một độ tuổi.",
-        "why": "Người phụ nữ 66 tuổi chỉ có 500 USD tiền tiết kiệm.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "publishedAt": "Sat, 28 Nov 2026 18:03:00 GMT"
-      },
-      {
-        "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-        "titleVi": "Jensen Huang có ảnh hưởng đến số dư tài khoản hưu trí 401(k)?",
-        "summary": "Bài viết nêu lo ngại về việc số dư 401(k) phụ thuộc vào CEO Nvidia Jensen Huang, đồng thời đặt câu hỏi vì sao một nhà tương lai học với tầm nhìn xa lại xây dựng công ty mà mọi con đường đều dẫn tới ông.",
-        "why": "Bài viết đặt câu hỏi về vai trò của Jensen Huang tại Nvidia.",
-        "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 28 Nov 2026 16:00:00 GMT"
-      },
-      {
-        "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-        "titleVi": "Vợ chồng kết hôn 58 năm xem tiền bạc là tài sản chung",
-        "summary": "Một người đàn ông kết hôn 58 năm cho rằng tiền bạc là của chung, không phân chia của chồng hay vợ. Ông cho biết vợ mình đã ngừng làm việc bên ngoài gia đình từ năm 1970.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 28 Nov 2026 15:30:00 GMT"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:01:38.862Z",
+  "updatedAt": "2026-11-29T07:51:12.045Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -48,6 +48,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -105,14 +113,6 @@
       "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
     },
     {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "description": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
-    },
-    {
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
       "source": "MIT Tech Review",
@@ -137,52 +137,28 @@
       "description": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…"
     },
     {
-      "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
-      "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
+      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+      "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 18:30:00 +0000",
-      "description": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit."
+      "publishedAt": "Sun, 29 Nov 2026 02:00:38 +0000",
+      "description": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades."
+    },
+    {
+      "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+      "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 29 Nov 2026 01:59:08 +0000",
+      "description": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now."
     },
     {
       "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
       "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 18:15:00 +0000",
+      "publishedAt": "Sat, 28 Nov 2026 23:47:11 +0000",
       "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend."
-    },
-    {
-      "title": "The Best Hatch Black Friday Deals (2026)",
-      "link": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 17:46:22 +0000",
-      "description": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30."
-    },
-    {
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 14:34:51 GMT",
-      "description": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began."
-    },
-    {
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 27 Nov 2026 22:00:57 GMT",
-      "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond."
-    },
-    {
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-      "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Fri, 27 Nov 2026 16:43:14 GMT",
-      "description": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers."
     },
     {
       "title": "AI data center boom strains construction labor across the U.S.",
@@ -193,20 +169,60 @@
       "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways."
     },
     {
-      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-      "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 13:46:46 GMT",
-      "description": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020."
+      "publishedAt": "Sat, 28 Nov 2026 14:34:51 GMT",
+      "description": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began."
     },
     {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
       "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "description": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on."
+    },
+    {
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "description": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork."
+    },
+    {
+      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+      "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 27 Nov 2026 22:00:57 GMT",
+      "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond."
+    },
+    {
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 28 Nov 2026 06:00:01 GMT",
+      "description": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC."
+    },
+    {
+      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 28 Nov 2026 22:30:00 GMT",
+      "description": "“Our financial and healthcare situation has become increasingly concerning.”"
+    },
+    {
+      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Fri, 27 Nov 2026 13:21:56 GMT",
-      "description": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession."
+      "publishedAt": "Sat, 28 Nov 2026 22:15:00 GMT",
+      "description": "“We have a house worth $450,000. Our combined annual income is $125,000.”"
     },
     {
       "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
@@ -223,22 +239,6 @@
       "group": "thoi-su",
       "publishedAt": "Sat, 28 Nov 2026 18:03:00 GMT",
       "description": "“Retirement is a financial status, not an age.”"
-    },
-    {
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 16:00:00 GMT",
-      "description": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?"
-    },
-    {
-      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 28 Nov 2026 15:30:00 GMT",
-      "description": "“My wife stopped working outside the home in 1970.”"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -265,6 +265,14 @@
       "description": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment."
     },
     {
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Sat, 28 Nov 2026 19:06:11 +0000",
+      "description": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
+    },
+    {
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
       "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "source": "CoinDesk",
@@ -279,14 +287,6 @@
       "group": "crypto",
       "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
       "description": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance."
-    },
-    {
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Sat, 28 Nov 2026 13:02:18 +0000",
-      "description": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now."
     },
     {
       "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
