@@ -13,19 +13,30 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="field">
-    <label for="gctc-input">Dán ghi chép (mỗi dòng một khoản)</label>
-    <textarea id="gctc-input" rows="6" placeholder="12/11 ăn trưa -50k&#10;12/11 lương +15tr&#10;13/11 cà phê -25k&#10;14/11 bán đồ cũ thu 300k"></textarea>
-    <p class="muted">Hiểu "k" = nghìn, "tr" = triệu. Dấu "-" hoặc từ "chi" là khoản chi; dấu "+" hoặc từ "thu" là khoản thu. Không ghi dấu thì tính là chi.</p>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="field">
+        <label for="gctc-input">Dán ghi chép (mỗi dòng một khoản)</label>
+        <textarea id="gctc-input" rows="6" placeholder="12/11 ăn trưa -50k&#10;12/11 lương +15tr&#10;13/11 cà phê -25k&#10;14/11 bán đồ cũ thu 300k"></textarea>
+        <p class="muted">Hiểu "k" = nghìn, "tr" = triệu. Dấu "-" hoặc từ "chi" là khoản chi; dấu "+" hoặc từ "thu" là khoản thu. Không ghi dấu thì tính là chi.</p>
+      </div>
+      <div class="grid-3">
+        <button type="button" class="btn btn-primary" id="gctc-parse">Tổng hợp</button>
+        <button type="button" class="btn btn-ghost" id="gctc-csv">Tải CSV</button>
+        <button type="button" class="btn btn-ghost" id="gctc-json">Tải JSON</button>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <div id="gctc-summary"></div>
+      <div id="gctc-out"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
   </div>
-  <div class="grid-3">
-    <button type="button" class="btn btn-primary" id="gctc-parse">Tổng hợp</button>
-    <button type="button" class="btn btn-ghost" id="gctc-csv">Tải CSV</button>
-    <button type="button" class="btn btn-ghost" id="gctc-json">Tải JSON</button>
-  </div>
-  <div id="gctc-summary"></div>
-  <div id="gctc-out"></div>
   <p class="note">Dữ liệu chỉ lưu trong trình duyệt của bạn, không gửi đi đâu. Nhấn "Sửa" để đổi nội dung một dòng, "Xóa" để bỏ khoản đó.</p>
 </div>`;
 }
@@ -94,6 +105,7 @@ export function init(root) {
 </div>`;
     if (!rows.length) { $('gctc-out').innerHTML = '<p class="muted">Chưa có khoản nào. Dán ghi chép rồi nhấn "Tổng hợp".</p>'; return; }
     $('gctc-out').innerHTML = `
+<p class="m2-schedule-hint">Bảng có 5 cột — vuốt ngang để xem đủ.</p>
 <table class="tbl">
   <thead><tr><th>Ngày</th><th>Nội dung</th><th>Loại</th><th>Số tiền</th><th></th></tr></thead>
   <tbody>${rows.map((r, i) => `

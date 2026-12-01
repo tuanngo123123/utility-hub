@@ -1,4 +1,8 @@
 // Đọc số thành chữ tiếng Việt — đúng quy tắc lẻ/linh, mươi/mười, mốt/lăm; tới hàng tỷ tỷ.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, đọc trực tiếp khi nhập, không nút "Đọc
+// thành chữ" / "Đặt lại" / "Điền ví dụ"; không cần bảng từng bước. Thẻ kết
+// quả, 3 nút, thanh dính đáy dùng chung qua UH.m2. Logic đọc số giữ nguyên
+// trong init().
 export const meta = {
   id: 'doc-so-thanh-chu',
   name: 'Đọc số thành chữ tiếng Việt',
@@ -13,31 +17,58 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🔢</span><div><h2>Đọc số thành chữ tiếng Việt</h2><p class="muted">Nhập số tiền, nhận ngay cách đọc đúng quy tắc tiếng Việt — để viết hóa đơn, hợp đồng, phiếu thu.</p></div></div>
-  <div class="field"><label for="dstc-num">Nhập số (tối đa 21 chữ số, phần thập phân sau dấu phẩy)</label><input id="dstc-num" type="text" inputmode="decimal" value="123456789" placeholder="Ví dụ: 123456789"></div>
-  <div class="field"><label><input type="checkbox" id="dstc-dong" checked> Thêm chữ "đồng" ở cuối (đọc số tiền)</label></div>
-  <div class="field"><label>Thử nhanh</label><div>
-    <button type="button" class="chip" data-dstc-ex="0">0</button>
-    <button type="button" class="chip" data-dstc-ex="5">5</button>
-    <button type="button" class="chip" data-dstc-ex="15">15</button>
-    <button type="button" class="chip" data-dstc-ex="105">105</button>
-    <button type="button" class="chip" data-dstc-ex="1005">1.005</button>
-    <button type="button" class="chip" data-dstc-ex="1000005">1.000.005</button>
-    <button type="button" class="chip" data-dstc-ex="123456789">123.456.789</button>
-    <button type="button" class="chip" data-dstc-ex="1000000000">1 tỉ</button>
-  </div></div>
-  <button type="button" class="btn btn-primary" id="dstc-go">Đọc thành chữ</button>
-  <div id="dstc-out"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <p class="muted">Nhập số tiền, nhận ngay cách đọc đúng quy tắc tiếng Việt — để viết hóa đơn, hợp đồng, phiếu thu.</p>
+        <div class="field m2-field">
+          <label for="dstc-num">Nhập số (tối đa 21 chữ số, phần thập phân sau dấu phẩy)</label>
+          <input id="dstc-num" class="m2-num" type="text" inputmode="decimal" value="123456789" placeholder="Ví dụ: 123456789">
+        </div>
+      </div>
+      <div class="m2-input-bottom">
+        <div class="field m2-field"><label><input type="checkbox" id="dstc-dong" checked> Thêm chữ "đồng" ở cuối (đọc số tiền)</label></div>
+        <div class="field m2-field"><label>Thử nhanh</label><div>
+          <button type="button" class="chip" data-dstc-ex="0">0</button>
+          <button type="button" class="chip" data-dstc-ex="5">5</button>
+          <button type="button" class="chip" data-dstc-ex="15">15</button>
+          <button type="button" class="chip" data-dstc-ex="105">105</button>
+          <button type="button" class="chip" data-dstc-ex="1005">1.005</button>
+          <button type="button" class="chip" data-dstc-ex="1000005">1.000.005</button>
+          <button type="button" class="chip" data-dstc-ex="123456789">123.456.789</button>
+          <button type="button" class="chip" data-dstc-ex="1000000000">1 tỉ</button>
+        </div></div>
+      </div>
+    </div>
+    <div class="m2-result-card" id="dstc-result-card">
+      <div id="dstc-out"></div>
+    </div>
+  </div>
   <p class="note">Quy tắc đọc: 21 đọc "hai mươi mốt", 15 đọc "mười lăm", 105 đọc "một trăm lẻ năm", 1.005 đọc "một nghìn không trăm lẻ năm". Phần thập phân đọc từng chữ số sau chữ "phẩy".</p>
 </div>`;
 }
 
 export function init(root) {
   const U = (typeof window !== 'undefined' && window.UH) || {};
-  const toast = U.toast || (() => {});
-  const copyText = U.copyText || (t => (navigator.clipboard && navigator.clipboard.writeText) ? navigator.clipboard.writeText(t) : Promise.reject(new Error('no clipboard')));
+  const M2 = U.m2 || null;
   const $ = id => root.querySelector('#' + id);
+  const markErr = U.markFieldError || function (el, msg) { $('dstc-out').innerHTML = '<p class="error">' + msg + '</p>'; };
+  const clearErrs = U.clearFieldErrors || function () {};
+  const focusEl = U.focusField || function (el) { if (el) el.focus(); };
+  if (!M2) {
+    $('dstc-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
+
+  let lastCopyText = '';
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('dstc-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép cách đọc',
+  });
 
   const DIG = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín'];
   const UNITS = ['', 'nghìn', 'triệu', 'tỷ', 'nghìn tỷ', 'triệu tỷ', 'tỷ tỷ'];
@@ -96,26 +127,53 @@ export function init(root) {
     return { text };
   }
 
-  function render() {
+  // Số đã nhập hiển thị lại với dấu chấm phân cách nghìn (xử lý bằng
+  // chuỗi để giữ nguyên tới 21 chữ số, không qua parseInt).
+  function fmtEntered(raw) {
+    const s = String(raw).replace(/[\s_]/g, '').replace(/\./g, '');
+    const parts = s.split(',');
+    let intPart = (parts[0] || '').replace(/^0+/, '') || '0';
+    intPart = intPart.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    return parts.length > 1 ? intPart + ',' + (parts[1] || '') : intPart;
+  }
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
     const res = readNumber($('dstc-num').value);
     if (res.error) {
-      $('dstc-out').innerHTML = '<p class="error">' + res.error + '</p>';
-      return;
+      if (showErrors) {
+        markErr($('dstc-num'), res.error);
+        focusEl($('dstc-num'));
+      }
+      M2.renderEmpty($('dstc-out'), 'Nhập một con số để xem cách đọc.');
+      return false;
     }
     let text = res.text;
     text = text.charAt(0).toUpperCase() + text.slice(1);
     if ($('dstc-dong').checked) text += ' đồng';
     text += '.';
-    $('dstc-out').innerHTML = '<div class="result"><div class="result-row"><span>Kết quả</span><strong>' + text + '</strong></div></div>' +
-      '<button type="button" class="btn btn-ghost" id="dstc-copy">Chép kết quả</button>';
-    $('dstc-copy').addEventListener('click', () => copyText(text).then(() => toast('Đã chép.')).catch(() => toast('Không chép được, hãy chọn và chép tay.')));
+    lastCopyText = text;
+    M2.renderResult($('dstc-out'), {
+      label: 'Cách đọc',
+      value: text,
+      rows: [
+        { label: 'Số đã nhập', value: fmtEntered($('dstc-num').value) },
+      ],
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép cách đọc',
+      shareTitle: 'Đọc số thành chữ tiếng Việt',
+    });
+    sticky.update('Cách đọc', text);
+    return true;
   }
 
-  $('dstc-go').addEventListener('click', render);
-  $('dstc-dong').addEventListener('change', render);
-  $('dstc-num').addEventListener('input', render);
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  $('dstc-num').addEventListener('input', liveCalc);
+  $('dstc-num').addEventListener('change', liveCalc);
+  $('dstc-dong').addEventListener('change', function () { tryRender(true); });
   root.querySelectorAll('[data-dstc-ex]').forEach(b => {
-    b.addEventListener('click', () => { $('dstc-num').value = b.getAttribute('data-dstc-ex'); render(); });
+    b.addEventListener('click', () => { $('dstc-num').value = b.getAttribute('data-dstc-ex'); tryRender(true); });
   });
-  render();
+  tryRender(true);
 }

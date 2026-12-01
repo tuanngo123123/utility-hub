@@ -344,6 +344,10 @@ const M2_SLUGS = new Set([
   // tiền/thuế; công thức giữ trong init() (không có trong M2_CALC).
   'phan-tram', 'thue-vat', 'thue-vang-lai', 'thue-truoc-ba-xe',
   'le-phi-mon-bai', 'lai-kep', 'lam-phat', 'quy-du-phong',
+  // Đợt 2 chuyển M2 (01/12) — Tài chính còn lại: 5A đầy đủ +
+  // ghi-chep-tai-chinh (B, chỉ-wrapper); công thức giữ trong init().
+  'luong-tang-ca', 'tien-boa', 'chia-tien-hoa-don', 'doc-so-thanh-chu',
+  'tra-cuu-ma-so-thue', 'ghi-chep-tai-chinh',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;
