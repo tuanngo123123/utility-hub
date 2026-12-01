@@ -377,6 +377,14 @@ const M2_SLUGS = new Set([
   'giai-ma-cccd', 'kiem-tra-so-dien-thoai', 'tra-cuu-bien-so-xe',
   'doi-dia-chi-cu-moi', 'tinh-ngay-ky-niem', 'tuoi-sinh-nhat',
   'tuoi-thu-cung', 'can-chi-menh',
+  // Đợt 8 chuyển M2 (01/12) — Du lịch + Đời sống còn lại loại A: 7 công
+  // cụ; công thức giữ trong init() (không có trong M2_CALC, không thêm
+  // vào money-formulas.js — file đó chỉ cho công cụ tiền). ngoai-te-ty-gia
+  // tỷ giá do người dùng tự nhập (không fetch, không hardcode); tien-xang
+  // ô giá xăng mặc định trống (trạng thái mặc định hợp lệ, không báo đỏ).
+  'doi-gio-quoc-te', 'ngan-sach-chuyen-di', 'ngoai-te-ty-gia',
+  'tien-xang-chuyen-di', 'doi-don-vi-nhanh', 'du-toan-dam-cuoi',
+  'nhom-mau-con',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;
