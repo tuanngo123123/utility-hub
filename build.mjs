@@ -340,6 +340,10 @@ const M2_SLUGS = new Set([
   'xem-sua-excel', 'nen-anh', 'tao-pdf-tu-chu',
   // Đọc chữ trong ảnh (26/11) — khung MẪU 2, cùng ghi chú như trên.
   'doc-chu-trong-anh',
+  // Đợt 1 chuyển M2 đầy đủ (01/12) — Tài chính loại A: 8 công cụ tính
+  // tiền/thuế; công thức giữ trong init() (không có trong M2_CALC).
+  'phan-tram', 'thue-vat', 'thue-vang-lai', 'thue-truoc-ba-xe',
+  'le-phi-mon-bai', 'lai-kep', 'lam-phat', 'quy-du-phong',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;
