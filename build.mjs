@@ -359,6 +359,11 @@ const M2_SLUGS = new Set([
   'chu-ky-ngu', 'du-sinh', 'rung-trung', 'calo-mon-an',
   'giam-gia-chong', 'size-giay-quan-ao', 'so-gia-100g', 'tien-vang',
   'tra-gop-the',
+  // Đợt 5 chuyển M2 (01/12) — Nhà bếp loại A: 8 công cụ; công thức
+  // giữ trong init() (không có trong M2_CALC, không thêm vào
+  // money-formulas.js — file đó chỉ cho công cụ tiền).
+  'dat-dai', 'dieu-hoa-btu', 'don-vi-nau-an', 'du-toan-xay-nha',
+  'gach-lat', 'nhan-chia-khau-phan', 'son-nha', 'tien-nuoc-bac-thang',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;
