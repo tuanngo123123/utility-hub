@@ -2987,6 +2987,43 @@ body.uh-netbar-on .aiw { bottom: 100px; }
   body.uh-netbar-on .aiw { bottom: 148px; }
 }
 
+/* Nút "Về đầu trang" (1/12): góc dưới TRÁI, tròn 48px, nền surface +
+   viền line (dạng nút phụ — không xanh như nút Chat AI góc phải).
+   Bottom 100px desktop / 152px mobile để không đè thanh kết quả MẪU 2
+   (dính đáy, cao ~60px: desktop bottom 24 → mép trên 84px; mobile
+   bottom 76 → mép trên ~136px). Chỉ hiện khi cuộn quá 600px (JS gắn
+   .show); mờ dần 200ms như nút Chat AI. */
+.uh-top {
+  position: fixed;
+  left: 24px;
+  bottom: 100px;
+  z-index: 80;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 200ms ease, visibility 0s linear 200ms;
+}
+.uh-top.show {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 200ms ease;
+}
+.uh-top:hover { border-color: var(--accent); color: var(--accent); }
+.uh-top:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+@media (max-width: 768px) {
+  .uh-top { left: 16px; bottom: 152px; }
+}
+
 /* ==========================================================================
    Bàn giáo viên (/giao-vien/lop-hoc/) — Giai đoạn 1
    Một trang ứng dụng gom 10 công cụ Giáo viên + quản lý lớp học, dùng

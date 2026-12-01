@@ -103,6 +103,14 @@ export function shell({ title, desc, keywords = '', canonical, body, extraHead =
       <p class="aiw-full"><a href="/cong-cu/tro-chuyen-ai/">Mở trang chat đầy đủ →</a></p>
     </section>
   </div>`;
+  // Nút "Về đầu trang": có ở mọi trang có khung site (trừ trang app
+  // toàn màn hình hideChrome — Bàn giáo viên tự có thanh trên riêng).
+  // Nằm góc dưới TRÁI để không đè nút Chat AI (góc phải) hay thanh
+  // kết quả MẪU 2 (dính đáy, cao ~60px): bottom 100px desktop /
+  // 152px mobile. JS (app.js initBackToTop) chỉ hiện khi cuộn quá
+  // 600px. Icon SVG mũi tên lên, không dùng emoji.
+  const topButton = hideChrome ? '' : `
+  <button type="button" class="uh-top" id="uh-top" aria-label="Về đầu trang"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg></button>`;
   // Khung Góp ý / Báo lỗi (MẪU 6, 20/11): có ở MỌI trang có khung site
   // (trừ Bàn giáo viên — trang app toàn màn hình, không có chân trang)
   // để dòng mời ở chân trang luôn mở được. Logic mở/đóng + gửi về
@@ -239,6 +247,7 @@ ${body}
 ${siteFooter}
 ${chatWidget}
 ${feedbackWidget}
+${topButton}
   <!-- Cloudflare Web Analytics: ĐÃ BẬT (18/11/2026, site tienichhub.io.vn).
        (Chính sách bảo mật mục 11 đã mô tả dịch vụ này: không cookie, không thu thập
        thông tin nhận dạng cá nhân.)

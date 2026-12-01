@@ -300,6 +300,7 @@ Một bộ thành phần duy nhất cho cả 157 công cụ: ô nhập, nút, kh
 - **Nút cộng điểm (Bàn giáo viên):** nền cam #F59E0B, chữ trắng, cao 56px.
 - **Focus:** viền 3px, khung site dùng #93B4FF (chế độ tối #A9BAFF), trang công cụ và Bàn giáo viên dùng #F59E0B.
 - **Icon:** SVG nét, không emoji. Số trong thẻ dùng icon 40px trên nền #E8EEFF.
+- **Nút về đầu trang:** tròn 48px, nền trắng viền #E2E8F0, icon mũi tên lên màu chữ chính; nằm góc dưới trái (cách lề 24px, cách đáy 100px; điện thoại 16px/152px để không đè thanh kết quả MẪU 2), chỉ hiện khi cuộn quá 600px, mờ dần 200ms.
 
 ```yaml
 components:
@@ -375,6 +376,11 @@ components:
     textColor: "#FFFFFF"
     rounded: "{rounded.control}"
     height: 56px
+  back-to-top:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.full}"
+    height: 48px
 ```
 
 ## Do's and Don'ts

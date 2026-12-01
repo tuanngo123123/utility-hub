@@ -839,6 +839,7 @@
     initHomeNews();
     initSupport();
     initAiChatWidget();
+    initBackToTop();
     initFeedback();
   });
 
@@ -897,6 +898,21 @@
      chat lưu sessionStorage (tối đa 20 tin) để chuyển trang không mất
      đoạn chat. Không hiện trên chính trang /cong-cu/tro-chuyen-ai/
      (template.js đã không render ở đó; đây là lớp phòng thủ thứ hai). */
+  // Nút "Về đầu trang" (1/12, template.js render #uh-top ở mọi trang
+  // có khung site): chỉ hiện khi cuộn quá 600px; bấm thì cuộn mượt về
+  // đầu (tôn trọng prefers-reduced-motion). Không có nút thì thôi.
+  function initBackToTop() {
+    var btn = document.getElementById('uh-top');
+    if (!btn) return;
+    var reduceMotion = false;
+    try { reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { /* bỏ qua */ }
+    function onScroll() { btn.classList.toggle('show', window.scrollY > 600); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  }
   function initAiChatWidget() {
     var wrap = document.getElementById('aiw');
     if (!wrap) return;

@@ -14,13 +14,12 @@ export function body() {
   return `
   <div class="tool-panel">
     <div class="tool-head">
-      <h2>🥇 Tính tiền vàng</h2>
       <p class="muted">Nhập giá vàng/lượng hiện tại để tính tiền mua vàng theo chỉ/phân/lượng, hoặc tính số vàng mua được với số tiền bạn có.</p>
     </div>
     <div class="grid-2">
       <div class="field">
         <label for="tv-gia">Giá vàng 1 lượng (₫) — tự nhập giá hiện tại</label>
-        <input id="tv-gia" type="number" min="0" step="1000" value="150000000" inputmode="numeric">
+        <input id="tv-gia" type="text" inputmode="numeric" value="150.000.000" autocomplete="off">
       </div>
     </div>
     <h3>Mua vàng: khối lượng → tiền</h3>
@@ -44,7 +43,7 @@ export function body() {
     <div class="grid-2">
       <div class="field">
         <label for="tv-tien">Số tiền bạn có (₫)</label>
-        <input id="tv-tien" type="number" min="0" step="1000" value="75000000" inputmode="numeric">
+        <input id="tv-tien" type="text" inputmode="numeric" value="75.000.000" autocomplete="off">
       </div>
     </div>
     <button class="btn btn-primary" id="tv-calc2">Tính số vàng mua được</button>
@@ -58,6 +57,27 @@ export function init(root) {
   var fmtVND = UH.fmtVND || function (n) { return new Intl.NumberFormat('vi-VN').format(Math.round(n)) + '₫'; };
   var fmtNum = UH.fmtNum || function (n, d) { return new Intl.NumberFormat('vi-VN', { maximumFractionDigits: (d == null ? 2 : d) }).format(n); };
   var parseNum = UH.parseNum || function (v) { var s = String(v == null ? '' : v).replace(/\s/g, '').replace(/\./g, '').replace(',', '.'); var n = parseFloat(s); return isNaN(n) ? NaN : n; };
+  // Ô tiền tự chấm ngăn nghìn khi gõ (150000000 → 150.000.000), giữ vị
+  // trí con trỏ — dùng chung UH.bindMoneyFormat (MẪU 2); bản dự phòng
+  // bên dưới chỉ chạy khi app.js chưa nạp (cùng cách viết như fmtNum).
+  var bindMoneyFormat = UH.bindMoneyFormat || function (el) {
+    if (!el) return;
+    function format() {
+      var digits = el.value.replace(/[^\d]/g, '');
+      el.value = digits ? fmtNum(parseInt(digits, 10)) : '';
+    }
+    el.addEventListener('blur', format);
+    el.addEventListener('input', function () {
+      var pos = el.selectionStart == null ? el.value.length : el.selectionStart;
+      var digitsBefore = el.value.slice(0, pos).replace(/[^\d]/g, '').length;
+      format();
+      var seen = 0, i = 0;
+      while (i < el.value.length && seen < digitsBefore) { if (/\d/.test(el.value[i])) seen++; i++; }
+      try { el.setSelectionRange(i, i); } catch (e) { /* bỏ qua */ }
+    });
+  };
+  bindMoneyFormat(root.querySelector('#tv-gia'));
+  bindMoneyFormat(root.querySelector('#tv-tien'));
   function pricePerLuong() {
     return parseNum(root.querySelector('#tv-gia').value);
   }
