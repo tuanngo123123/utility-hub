@@ -348,6 +348,11 @@ const M2_SLUGS = new Set([
   // ghi-chep-tai-chinh (B, chỉ-wrapper); công thức giữ trong init().
   'luong-tang-ca', 'tien-boa', 'chia-tien-hoa-don', 'doc-so-thanh-chu',
   'tra-cuu-ma-so-thue', 'ghi-chep-tai-chinh',
+  // Đợt 3 chuyển M2 (01/12) — Sức khỏe loại A: 8 công cụ; công thức
+  // giữ trong init() (không có trong M2_CALC, không thêm vào
+  // money-formulas.js — file đó chỉ cho công cụ tiền).
+  'bmi', 'tdee-calo', 'nuoc-uong', 'phan-tram-mo',
+  'vung-nhip-tim', 'pace-chay', 'buoc-chan', 'hba1c-duong-huyet',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;

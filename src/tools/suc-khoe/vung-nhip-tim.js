@@ -1,4 +1,9 @@
 // Tính vùng nhịp tim theo tuổi (nhịp tim tối đa = 220 − tuổi), có Karvonen nếu có nhịp tim nghỉ.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút Tính /
+// Đặt lại / Điền ví dụ; giá trị mặc định của các ô nhập chính là ví dụ.
+// Bảng 5 vùng đặt dưới bố cục 2 cột (rộng hết khung). Công thức giữ
+// trong init(); thẻ kết quả, bảng từng bước, 3 nút, thanh dính đáy dùng
+// chung qua UH.m2.
 export const meta = {
   id: 'vung-nhip-tim',
   name: 'Tính vùng nhịp tim',
@@ -13,29 +18,41 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head">
-    <p class="muted">Nhập tuổi để biết nhịp tim tối đa và 5 vùng nhịp tim khi tập luyện. Nhập thêm nhịp tim nghỉ (đo lúc mới ngủ dậy) để có vùng Karvonen chính xác hơn.</p>
-  </div>
-  <div class="grid-2">
-    <div class="field">
-      <label for="hr-age">Tuổi</label>
-      <input id="hr-age" type="number" min="5" max="120" step="1" value="30" placeholder="Ví dụ: 30">
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-row2">
+        <div class="field m2-field">
+          <label for="hr-age">Tuổi</label>
+          <input id="hr-age" class="m2-num" type="text" inputmode="decimal" value="30" placeholder="Ví dụ: 30">
+        </div>
+        <div class="field m2-field">
+          <label for="hr-rest">Nhịp tim nghỉ (bpm) — không bắt buộc</label>
+          <input id="hr-rest" class="m2-num" type="text" inputmode="decimal" placeholder="Ví dụ: 60">
+          <p class="hint">Đo vào buổi sáng ngay khi thức dậy, trước khi ra khỏi giường.</p>
+        </div>
+      </div>
     </div>
-    <div class="field">
-      <label for="hr-rest">Nhịp tim nghỉ (bpm) — không bắt buộc</label>
-      <input id="hr-rest" type="number" min="30" max="120" step="1" placeholder="Ví dụ: 60">
-      <p class="muted">Đo vào buổi sáng ngay khi thức dậy, trước khi ra khỏi giường.</p>
+    <div class="m2-result-card" id="hr-result-card">
+      <div id="hr-out"></div>
     </div>
   </div>
-  <button type="button" class="btn btn-primary" id="hr-calc">Tính vùng nhịp tim</button>
-  <div id="hr-out"></div>
+  <div id="hr-zones"></div>
   <p class="note">Nhịp tim tối đa (HRmax) = 220 − tuổi (công thức ước tính phổ biến). Vùng Karvonen = (HRmax − nhịp tim nghỉ) × % cường độ + nhịp tim nghỉ. Kết quả chỉ mang tính tham khảo, không thay thế tư vấn y tế — người có bệnh tim mạch nên hỏi bác sĩ trước khi tập ở cường độ cao.</p>
 </div>`;
 }
 
 export function init(root) {
+  const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const $ = id => root.querySelector('#' + id);
+  const markErr = U.markFieldError || function (el, msg) { $('hr-out').innerHTML = '<p class="error">' + msg + '</p>'; };
+  const clearErrs = U.clearFieldErrors || function () {};
+  const focusEl = U.focusField || function (el) { if (el) el.focus(); };
+  if (!M2) {
+    $('hr-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
 
   const ZONES = [
     { z: 'Z1', lo: 50, hi: 60, name: 'Khởi động / hồi phục', desc: 'Đi bộ nhẹ, khởi động, thả lỏng. Tăng tuần hoàn, giúp cơ thể hồi phục.' },
@@ -45,16 +62,44 @@ export function init(root) {
     { z: 'Z5', lo: 90, hi: 100, name: 'Tối đa', desc: 'Chạy nước rút, gắng sức tối đa. Chỉ giữ trong thời gian rất ngắn.' },
   ];
 
-  function calc() {
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('hr-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả vùng nhịp tim',
+  });
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
     const age = parseInt($('hr-age').value, 10);
     const restRaw = $('hr-rest').value.trim();
     const rest = restRaw === '' ? NaN : parseInt(restRaw, 10);
-    const out = $('hr-out');
-    if (!(age > 0)) { out.innerHTML = '<p class="error">Vui lòng nhập tuổi lớn hơn 0.</p>'; return; }
-    if (restRaw !== '' && !(rest >= 30 && rest <= 120)) { out.innerHTML = '<p class="error">Nhịp tim nghỉ thường từ 30 đến 120 bpm.</p>'; return; }
+    if (!(age > 0)) {
+      if (showErrors) {
+        markErr($('hr-age'), 'Ô Tuổi chưa đúng — nhập số lớn hơn 0, ví dụ 30.');
+        focusEl($('hr-age'));
+      }
+      M2.renderEmpty($('hr-out'), 'Nhập tuổi để xem các vùng nhịp tim.');
+      $('hr-zones').innerHTML = '';
+      return false;
+    }
+    if (restRaw !== '' && !(rest >= 30 && rest <= 120)) {
+      if (showErrors) {
+        markErr($('hr-rest'), 'Ô Nhịp tim nghỉ chưa đúng — nhập số từ 30 đến 120 bpm, ví dụ 60.');
+        focusEl($('hr-rest'));
+      }
+      M2.renderEmpty($('hr-out'), 'Nhập tuổi để xem các vùng nhịp tim.');
+      $('hr-zones').innerHTML = '';
+      return false;
+    }
     const max = 220 - age;
     const useKarvonen = !isNaN(rest) && rest < max;
-    const rows = ZONES.map(zone => {
+    const methodLabel = useKarvonen ? 'Karvonen (có nhịp tim nghỉ ' + rest + ' bpm)' : '% nhịp tim tối đa';
+    const zones = ZONES.map(zone => {
       let lo, hi;
       if (useKarvonen) {
         lo = Math.round((max - rest) * (zone.lo / 100) + rest);
@@ -63,19 +108,50 @@ export function init(root) {
         lo = Math.round(max * zone.lo / 100);
         hi = Math.round(max * zone.hi / 100);
       }
-      return '<tr><td><strong>' + zone.z + '</strong> (' + zone.lo + '–' + zone.hi + '%)</td><td>' + lo + '–' + hi + ' bpm</td><td><strong>' + zone.name + '</strong><br><span class="muted">' + zone.desc + '</span></td></tr>';
-    }).join('');
-    out.innerHTML = `
-<div class="result">
-  <div class="stat"><div class="stat-num">${max} bpm</div><div class="stat-label">Nhịp tim tối đa ước tính (220 − ${age})</div></div>
-  <div class="result-row"><span>Cách tính vùng</span><strong>${useKarvonen ? 'Karvonen (có nhịp tim nghỉ ' + rest + ' bpm)' : '% nhịp tim tối đa'}</strong></div>
-</div>
-<table class="tbl">
-  <thead><tr><th>Vùng</th><th>Nhịp tim</th><th>Mục đích</th></tr></thead>
-  <tbody>${rows}</tbody>
-</table>`;
+      return { z: zone.z, lo: zone.lo, hi: zone.hi, name: zone.name, desc: zone.desc, loBpm: lo, hiBpm: hi };
+    });
+    lastCopyText = 'Nhịp tim tối đa ' + max + ' bpm (220 − ' + age + ' tuổi) · Cách tính vùng: ' + methodLabel
+      + ' · ' + zones.map(z => z.z + ' ' + z.loBpm + '–' + z.hiBpm + ' bpm').join(' · ');
+    M2.renderResult($('hr-out'), {
+      label: 'Nhịp tim tối đa ước tính',
+      value: max + ' bpm',
+      pctLine: '220 − ' + age + ' tuổi · ' + methodLabel,
+      rows: [
+        { label: 'Tuổi', value: age + ' tuổi' },
+        { label: 'Cách tính vùng', value: methodLabel },
+      ],
+      steps: zones.map(z => ({ label: z.z + ' (' + z.lo + '–' + z.hi + '%)', sub: z.name, amount: z.loBpm + '–' + z.hiBpm + ' bpm' })),
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả vùng nhịp tim',
+      shareTitle: 'Tính vùng nhịp tim',
+      image: {
+        title: 'VÙNG NHỊP TIM Z1–Z5',
+        file: 'vung-nhip-tim.png',
+        heroLabel: 'Nhịp tim tối đa ước tính',
+        heroValue: max + ' bpm',
+        pctLine: '220 − ' + age + ' tuổi · ' + methodLabel,
+        rows: [['Tuổi', age + ' tuổi', false], ['Cách tính vùng', methodLabel, false]]
+          .concat(zones.map(z => [z.z + ' (' + z.lo + '–' + z.hi + '%)', z.loBpm + '–' + z.hiBpm + ' bpm', false]))
+          .concat([['Nhịp tim tối đa', max + ' bpm', true]]),
+      },
+    }, stepsState);
+    sticky.update('Nhịp tim tối đa', max + ' bpm');
+    const tableRows = zones.map(z =>
+      '<tr><td><strong>' + z.z + '</strong> (' + z.lo + '–' + z.hi + '%)</td><td>' + z.loBpm + '–' + z.hiBpm + ' bpm</td><td><strong>' + z.name + '</strong><br><span class="muted">' + z.desc + '</span></td></tr>'
+    ).join('');
+    $('hr-zones').innerHTML = '<h3 class="m2-schedule-title">5 vùng nhịp tim</h3>'
+      + '<table class="tbl"><thead><tr><th>Vùng</th><th>Nhịp tim</th><th>Mục đích</th></tr></thead><tbody>'
+      + tableRows + '</tbody></table>';
+    return true;
   }
 
-  $('hr-calc').addEventListener('click', calc);
-  ['hr-age', 'hr-rest'].forEach(id => $(id).addEventListener('keydown', e => { if (e.key === 'Enter') calc(); }));
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['hr-age', 'hr-rest'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
+  });
+
+  tryRender(true);
 }

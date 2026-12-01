@@ -1,4 +1,8 @@
 // Tính BMI & cân nặng lý tưởng.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút Tính /
+// Đặt lại / Điền ví dụ. Công thức giữ trong init() (không có trong
+// M2_CALC); thẻ kết quả, bảng từng bước, 3 nút, thanh dính đáy dùng chung
+// qua UH.m2.
 export const meta = {
   id: 'bmi',
   name: 'Tính BMI & cân nặng lý tưởng',
@@ -13,50 +17,136 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head">
-    <p class="muted">Nhập cân nặng và chiều cao để tính chỉ số khối cơ thể (BMI) và khoảng cân nặng lý tưởng.</p>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="m2-row2">
+          <div class="field m2-field">
+            <label for="bmi-w">Cân nặng (kg)</label>
+            <input id="bmi-w" class="m2-num" type="text" inputmode="decimal" value="70" placeholder="Ví dụ: 70">
+          </div>
+          <div class="field m2-field">
+            <label for="bmi-h">Chiều cao (cm)</label>
+            <input id="bmi-h" class="m2-num" type="text" inputmode="decimal" value="175" placeholder="Ví dụ: 175">
+          </div>
+        </div>
+      </div>
+      <div class="m2-input-bottom">
+        <div class="m2-row2">
+          <div class="field m2-field">
+            <label for="bmi-age">Tuổi</label>
+            <input id="bmi-age" class="m2-num" type="text" inputmode="decimal" value="30" placeholder="Ví dụ: 30">
+          </div>
+          <div class="field m2-field">
+            <label for="bmi-sex">Giới tính</label>
+            <select id="bmi-sex" class="m2-select">
+              <option value="nam">Nam</option>
+              <option value="nu">Nữ</option>
+            </select>
+            <p class="hint">Giới tính không ảnh hưởng công thức BMI — chỉ để tham khảo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="m2-result-card" id="bmi-result-card">
+      <div id="bmi-out"></div>
+    </div>
   </div>
-  <div class="grid-2">
-    <div class="field">
-      <label for="bmi-w">Cân nặng (kg)</label>
-      <input id="bmi-w" type="number" min="1" max="500" step="0.1" value="70" placeholder="Ví dụ: 70">
-    </div>
-    <div class="field">
-      <label for="bmi-h">Chiều cao (cm)</label>
-      <input id="bmi-h" type="number" min="50" max="250" step="0.1" value="175" placeholder="Ví dụ: 175">
-    </div>
-    <div class="field">
-      <label for="bmi-age">Tuổi</label>
-      <input id="bmi-age" type="number" min="1" max="120" step="1" value="30" placeholder="Ví dụ: 30">
-    </div>
-    <div class="field">
-      <label for="bmi-sex">Giới tính</label>
-      <select id="bmi-sex">
-        <option value="nam">Nam</option>
-        <option value="nu">Nữ</option>
-      </select>
-    </div>
-  </div>
-  <button type="button" class="btn btn-primary" id="bmi-calc">Tính BMI</button>
-  <div id="bmi-out"></div>
   <p class="note">BMI = cân nặng (kg) ÷ chiều cao (m)². Phân loại theo WHO: thiếu cân &lt; 18,5; bình thường 18,5–24,9; thừa cân 25–29,9; béo phì ≥ 30. Kết quả chỉ mang tính tham khảo, không thay thế tư vấn y tế. BMI chưa phản ánh tỷ lệ cơ/mỡ — người tập thể hình, vận động viên nên tham khảo thêm chỉ số khác.</p>
 </div>`;
 }
 
 export function init(root) {
+  const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
+  const fmtNum = U.fmtNum || (n => Math.round(n).toLocaleString('vi-VN'));
+  const parseNum = U.parseNum || (v => { const n = parseFloat(String(v).replace(/[\s.]/g, '').replace(',', '.')); return isNaN(n) ? NaN : n; });
   const $ = id => root.querySelector('#' + id);
-  const num = v => { const n = parseFloat(String(v).trim().replace(/\s/g, '').replace(',', '.')); return isNaN(n) ? NaN : n; };
-  const f1 = n => n.toFixed(1).replace('.', ',');
+  const markErr = U.markFieldError || function (el, msg) { $('bmi-out').innerHTML = '<p class="error">' + msg + '</p>'; };
+  const clearErrs = U.clearFieldErrors || function () {};
+  const focusEl = U.focusField || function (el) { if (el) el.focus(); };
+  if (!M2) {
+    $('bmi-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
 
-  function calc() {
-    const w = num($('bmi-w').value);
-    const hCm = num($('bmi-h').value);
+  const f1 = n => n.toFixed(1).replace('.', ',');
+  const fmtV = n => (Math.round(n * 10) / 10).toLocaleString('vi-VN');
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('bmi-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả BMI',
+  });
+
+  function render(bmi, cls, advice, minW, maxW, delta, ageNoteText, w, hCm, age) {
+    const pctLine = fmtV(w) + ' kg · ' + fmtV(hCm) + ' cm' + (age > 0 ? ' · ' + age + ' tuổi' : '');
+    const steps = [
+      { label: 'Cân nặng', sub: '', amount: fmtV(w) + ' kg' },
+      { label: 'Chiều cao', sub: fmtV(hCm) + ' cm = ' + f1(hCm / 100) + ' m', amount: f1(hCm / 100) + ' m' },
+      { label: 'Chỉ số BMI', sub: fmtV(w) + ' ÷ (' + f1(hCm / 100) + ' × ' + f1(hCm / 100) + ')', amount: f1(bmi) },
+      { label: 'Cân nặng lý tưởng', sub: '18,5 × h² – 24,9 × h²', amount: f1(minW) + ' – ' + f1(maxW) + ' kg' },
+    ];
+    lastCopyText = 'BMI ' + f1(bmi) + ' — ' + cls
+      + ' · Cân nặng ' + fmtV(w) + ' kg, chiều cao ' + fmtV(hCm) + ' cm'
+      + ' · Cân nặng lý tưởng: ' + f1(minW) + ' – ' + f1(maxW) + ' kg'
+      + ' · ' + delta;
+    M2.renderResult($('bmi-out'), {
+      label: 'Chỉ số BMI của bạn',
+      value: f1(bmi),
+      pctLine,
+      rows: [
+        { label: 'Phân loại', value: cls },
+        { label: 'Cân nặng lý tưởng', value: f1(minW) + ' – ' + f1(maxW) + ' kg' },
+        { label: 'Nhận xét', value: delta },
+      ],
+      steps,
+      note: advice + (ageNoteText ? ' ' + ageNoteText : ''),
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả BMI',
+      shareTitle: 'Tính BMI & cân nặng lý tưởng',
+      image: {
+        title: 'BMI & CÂN NẶNG LÝ TƯỞNG',
+        file: 'bmi.png',
+        heroLabel: 'Chỉ số BMI của bạn',
+        heroValue: f1(bmi),
+        pctLine,
+        rows: [
+          ['Cân nặng', fmtV(w) + ' kg', false],
+          ['Chiều cao', fmtV(hCm) + ' cm', false],
+          ['Phân loại', cls, false],
+          ['Cân nặng lý tưởng', f1(minW) + ' – ' + f1(maxW) + ' kg', true],
+        ],
+      },
+    }, stepsState);
+    sticky.update('BMI', f1(bmi));
+  }
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
+    const w = parseNum($('bmi-w').value);
+    const hCm = parseNum($('bmi-h').value);
     const age = parseInt($('bmi-age').value, 10);
-    const out = $('bmi-out');
-    if (!(w > 0) || !(hCm > 0)) {
-      out.innerHTML = '<p class="error">Vui lòng nhập cân nặng và chiều cao lớn hơn 0.</p>';
-      return;
+    if (!(w > 0)) {
+      if (showErrors) {
+        markErr($('bmi-w'), 'Ô Cân nặng chưa đúng — nhập số lớn hơn 0, ví dụ 70.');
+        focusEl($('bmi-w'));
+      }
+      M2.renderEmpty($('bmi-out'), 'Nhập cân nặng và chiều cao để xem chỉ số BMI.');
+      return false;
+    }
+    if (!(hCm > 0)) {
+      if (showErrors) {
+        markErr($('bmi-h'), 'Ô Chiều cao chưa đúng — nhập số lớn hơn 0, ví dụ 175.');
+        focusEl($('bmi-h'));
+      }
+      M2.renderEmpty($('bmi-out'), 'Nhập cân nặng và chiều cao để xem chỉ số BMI.');
+      return false;
     }
     const h = hCm / 100;
     const bmi = w / (h * h);
@@ -68,23 +158,23 @@ export function init(root) {
     const minW = 18.5 * h * h;
     const maxW = 24.9 * h * h;
     let delta;
-    if (w < minW) delta = 'Bạn cần tăng khoảng <strong>' + f1(minW - w) + ' kg</strong> để vào khoảng lý tưởng.';
-    else if (w > maxW) delta = 'Bạn cần giảm khoảng <strong>' + f1(w - maxW) + ' kg</strong> để vào khoảng lý tưởng.';
+    if (w < minW) delta = 'Bạn cần tăng khoảng ' + f1(minW - w) + ' kg để vào khoảng lý tưởng.';
+    else if (w > maxW) delta = 'Bạn cần giảm khoảng ' + f1(w - maxW) + ' kg để vào khoảng lý tưởng.';
     else delta = 'Cân nặng của bạn đang nằm trong khoảng lý tưởng.';
-    const ageNote = (age > 0 && age < 18)
-      ? '<p class="note">Lưu ý: với trẻ em và thanh thiếu niên dưới 18 tuổi, BMI được đánh giá theo biểu đồ tăng trưởng theo tuổi, không dùng ngưỡng người lớn ở trên.</p>'
+    const ageNoteText = (age > 0 && age < 18)
+      ? 'Lưu ý: với trẻ em và thanh thiếu niên dưới 18 tuổi, BMI được đánh giá theo biểu đồ tăng trưởng theo tuổi, không dùng ngưỡng người lớn ở trên.'
       : '';
-    out.innerHTML = `
-<div class="result">
-  <div class="stat"><div class="stat-num">${f1(bmi)}</div><div class="stat-label">Chỉ số BMI của bạn</div></div>
-  <div class="result-row"><span>Phân loại</span><strong><span class="chip">${cls}</span></strong></div>
-  <div class="result-row"><span>Cân nặng lý tưởng</span><strong>${f1(minW)} – ${f1(maxW)} kg</strong></div>
-  <div class="result-row"><span>Nhận xét</span><strong>${delta}</strong></div>
-</div>
-<p class="muted">${advice}</p>
-${ageNote}`;
+    render(bmi, cls, advice, minW, maxW, delta, ageNoteText, w, hCm, age);
+    return true;
   }
 
-  $('bmi-calc').addEventListener('click', calc);
-  ['bmi-w', 'bmi-h', 'bmi-age'].forEach(id => $(id).addEventListener('keydown', e => { if (e.key === 'Enter') calc(); }));
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['bmi-w', 'bmi-h', 'bmi-age', 'bmi-sex'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
+  });
+
+  tryRender(true);
 }
