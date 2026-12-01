@@ -2095,6 +2095,18 @@
     var box = $('#hero-search-results');
     if (!input || !box) return;
 
+    /* Placeholder ngắn trên điện thoại: ô nhập chỉ rộng ~227px (375px),
+       chữ gợi ý đầy đủ "Tìm công cụ… ví dụ: tính lương" dài 234px nên bị
+       cắt giữa chừng (soi 1/12). Dưới 480px dùng bản ngắn, trên thì giữ
+       bản đầy đủ trong HTML. */
+    var fullPh = input.getAttribute('placeholder') || '';
+    function syncPlaceholder() {
+      input.setAttribute('placeholder',
+        window.innerWidth < 480 ? 'Tìm công cụ…' : fullPh);
+    }
+    syncPlaceholder();
+    window.addEventListener('resize', syncPlaceholder);
+
     function close() {
       box.hidden = true;
       input.setAttribute('aria-expanded', 'false');

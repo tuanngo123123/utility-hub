@@ -198,7 +198,7 @@ ${NEWS_GROUPS.map((g) => `      <button type="button" class="hd-chip" data-home-
     <p class="hero-sub">Tính lương, tiền điện, VietQR, lịch âm… tất cả chạy ngay trên trình duyệt, không cần đăng ký.</p>
     <div class="hero-search-wrap">
       <svg class="hero-search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-      <input type="search" id="hero-search" class="hero-search" placeholder="Tìm công cụ… ví dụ: tính lương net" autocomplete="off" role="combobox" aria-label="Tìm công cụ" aria-expanded="false" aria-controls="hero-search-results">
+      <input type="search" id="hero-search" class="hero-search" placeholder="Tìm công cụ… ví dụ: tính lương" autocomplete="off" role="combobox" aria-label="Tìm công cụ" aria-expanded="false" aria-controls="hero-search-results">
       <div id="hero-search-results" class="hero-search-results" role="listbox" hidden></div>
     </div>
     <div class="hero-chips" aria-label="Từ khóa gợi ý">

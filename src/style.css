@@ -526,6 +526,8 @@ p.error {
   .today-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 .today-card {
+  display: flex;
+  flex-direction: column;
   padding: 14px 16px;
   background: #fff;
   border: 1px solid #DCE1EA;
@@ -535,7 +537,9 @@ p.error {
 .today-label { margin: 0 0 4px; font-size: 13px; color: #475569; }
 .today-value { font-size: 20px; font-weight: 800; color: #0F172A; overflow-wrap: break-word; }
 .today-source { margin: 6px 0 0; font-size: 12px; color: #64748B; }
-.today-link { margin: 6px 0 0; font-size: 13px; font-weight: 700; }
+/* Link dính đáy thẻ (margin-top auto) để 4 thẻ "Hôm nay" có nội dung cao
+   khác nhau vẫn thẳng hàng nhau — cùng cách .audience-card đã làm. */
+.today-link { margin: auto 0 0; padding-top: 6px; font-size: 13px; font-weight: 700; }
 .today-link a { color: #1747E6; text-decoration: none; }
 .today-link a:hover { text-decoration: underline; }
 
@@ -2962,9 +2966,14 @@ button.chip-cat[aria-pressed="true"]:hover,
 .aiw-full a:hover { text-decoration: underline; }
 
 /* Điện thoại: nav dưới cao tối thiểu 56px (body padding-bottom 64px) —
-   nút nổi ngồi trên nó + 12px khoảng hở, không đè lên mục nav nào. */
+   nút nổi ngồi trên nó + 12px khoảng hở, không đè lên mục nav nào.
+   Nút Chat AI thu gọn thành hình tròn chỉ có icon trên MỌI trang
+   (hướng B đợt 1 trước đây chỉ áp cho trang công cụ) — nút pill 119px
+   che chữ trong thẻ trên trang chủ và /cong-cu/ (soi 1/12). */
 @media (max-width: 768px) {
   .aiw { right: 16px; bottom: 68px; }
+  .aiw-fab { width: 48px; height: 48px; padding: 0; justify-content: center; }
+  .aiw-fab span { display: none; }
 }
 /* Khi thanh Net dính đang hiện (trang lương, JS gắn
    body.uh-netbar-on): đẩy nút Chat AI LÊN TRÊN thanh để không đè lên
