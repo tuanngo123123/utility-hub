@@ -1,4 +1,8 @@
 // Quy đổi điểm hệ 10 ↔ hệ 4 ↔ điểm chữ theo thang VN phổ biến.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút
+// Quy đổi / Đặt lại / Điền ví dụ; bảng tra cứu đặt dưới bố cục 2 cột.
+// Công thức + bảng SCALE giữ trong init() (không có trong M2_CALC);
+// thẻ kết quả, bảng từng bước, 3 nút, thanh dính đáy dùng chung qua UH.m2.
 export const meta = {
   id: 'quy-doi-diem',
   name: 'Quy đổi điểm số',
@@ -13,39 +17,40 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head">
-    <p class="muted">Chọn loại điểm bạn có rồi nhập điểm để quy đổi sang các hệ còn lại.</p>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <p class="muted">Chọn loại điểm bạn có rồi nhập điểm để quy đổi sang các hệ còn lại.</p>
+      <div class="field m2-field">
+        <label for="qd-type">Tôi muốn quy đổi từ</label>
+        <select id="qd-type" class="m2-select">
+          <option value="10">Điểm hệ 10</option>
+          <option value="4">Điểm hệ 4</option>
+          <option value="letter">Điểm chữ (A, B+, B…)</option>
+        </select>
+      </div>
+      <div class="field m2-field" id="qd-num-wrap">
+        <label for="qd-num">Điểm số</label>
+        <input id="qd-num" class="m2-num" type="number" min="0" max="10" step="0.1" value="8.5" placeholder="Ví dụ: 8.5">
+      </div>
+      <div class="field m2-field" id="qd-letter-wrap" hidden>
+        <label for="qd-letter">Điểm chữ</label>
+        <select id="qd-letter" class="m2-select">
+          <option value="A">A</option>
+          <option value="B+">B+</option>
+          <option value="B">B</option>
+          <option value="C+">C+</option>
+          <option value="C">C</option>
+          <option value="D+">D+</option>
+          <option value="D">D</option>
+          <option value="F">F</option>
+        </select>
+      </div>
+    </div>
+    <div class="m2-result-card" id="qd-result-card">
+      <div id="qd-out"></div>
+    </div>
   </div>
-  <div class="grid-2">
-    <div class="field">
-      <label for="qd-type">Tôi muốn quy đổi từ</label>
-      <select id="qd-type">
-        <option value="10">Điểm hệ 10</option>
-        <option value="4">Điểm hệ 4</option>
-        <option value="letter">Điểm chữ (A, B+, B…)</option>
-      </select>
-    </div>
-    <div class="field" id="qd-num-wrap">
-      <label for="qd-num">Điểm số</label>
-      <input id="qd-num" type="number" min="0" max="10" step="0.1" value="8.5" placeholder="Ví dụ: 8.5">
-    </div>
-    <div class="field" id="qd-letter-wrap" hidden>
-      <label for="qd-letter">Điểm chữ</label>
-      <select id="qd-letter">
-        <option value="A">A</option>
-        <option value="B+">B+</option>
-        <option value="B">B</option>
-        <option value="C+">C+</option>
-        <option value="C">C</option>
-        <option value="D+">D+</option>
-        <option value="D">D</option>
-        <option value="F">F</option>
-      </select>
-    </div>
-  </div>
-  <button type="button" class="btn btn-primary" id="qd-calc">Quy đổi</button>
-  <div id="qd-out"></div>
   <table class="tbl">
     <thead><tr><th>Điểm hệ 10</th><th>Điểm hệ 4</th><th>Điểm chữ</th><th>Xếp loại</th></tr></thead>
     <tbody>
@@ -64,7 +69,21 @@ export function body() {
 }
 
 export function init(root) {
+  const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const $ = id => root.querySelector('#' + id);
+  const markErr = U.markFieldError || function (el, msg) { $('qd-out').innerHTML = '<p class="error">' + msg + '</p>'; };
+  const clearErrs = U.clearFieldErrors || function () {};
+  const focusEl = U.focusField || function (el) { if (el) el.focus(); };
+  if (!M2) {
+    $('qd-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
+
+  // Điểm luôn hiện đúng 1 chữ số thập phân như code gốc (f1): 4,0 / 8,5 /
+  // 10,0 — khớp bảng tra dưới layout. Không dùng fmtDec tối đa 1 chữ
+  // số ở đây vì nó hiện "4" thay vì "4,0".
+  const fmtDec1 = n => n.toFixed(1).replace('.', ',');
 
   const SCALE = [
     { min10: 8.5, max10: 10, g4: 4.0, letter: 'A', rank: 'Giỏi' },
@@ -77,11 +96,13 @@ export function init(root) {
     { min10: 0, max10: 3.9, g4: 0, letter: 'F', rank: 'Kém (trượt)' },
   ];
 
-  const f1 = n => n.toFixed(1).replace('.', ',');
-
   function findBy10(v) { return SCALE.find(s => v >= s.min10 && v <= s.max10 + 0.049); }
   function findBy4(v) { return SCALE.find(s => Math.abs(s.g4 - v) < 0.01); }
   function findByLetter(l) { return SCALE.find(s => s.letter === l); }
+
+  function range10(s) {
+    return s.min10 === 0 ? 'Dưới 4,0' : fmtDec1(s.min10) + ' – ' + fmtDec1(s.max10);
+  }
 
   function toggleInputs() {
     const t = $('qd-type').value;
@@ -92,38 +113,119 @@ export function init(root) {
     if (t === '4') { numInput.max = '4'; numInput.value = '3.5'; }
   }
 
-  function renderRow(s, range10) {
-    return `
-<div class="result">
-  <div class="stat"><div class="stat-num">${s.letter}</div><div class="stat-label">Điểm chữ — xếp loại: ${s.rank}</div></div>
-  <div class="result-row"><span>Điểm hệ 10</span><strong>${range10}</strong></div>
-  <div class="result-row"><span>Điểm hệ 4</span><strong>${f1(s.g4)}</strong></div>
-  <div class="result-row"><span>Điểm chữ</span><strong>${s.letter}</strong></div>
-</div>`;
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('qd-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả quy đổi điểm',
+  });
+
+  function render(s, inputLabel, inputValue) {
+    const r10 = range10(s);
+    const g4 = fmtDec1(s.g4);
+    lastCopyText = 'Điểm hệ 10: ' + r10 + ' · Điểm hệ 4: ' + g4 + ' · Điểm chữ: ' + s.letter + ' · Xếp loại: ' + s.rank;
+    M2.renderResult($('qd-out'), {
+      label: 'Điểm chữ',
+      value: s.letter,
+      pctLine: 'Xếp loại: ' + s.rank,
+      rows: [
+        { label: 'Điểm hệ 10', value: r10 },
+        { label: 'Điểm hệ 4', value: g4 },
+        { label: 'Xếp loại', value: s.rank },
+      ],
+      steps: [
+        { label: 'Điểm bạn nhập', sub: inputLabel, amount: inputValue },
+        { label: 'Điểm hệ 10', sub: 'Theo bảng quy đổi', amount: r10 },
+        { label: 'Điểm hệ 4', sub: 'Theo bảng quy đổi', amount: g4 },
+        { label: 'Điểm chữ', sub: 'Xếp loại: ' + s.rank, amount: s.letter },
+      ],
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả quy đổi điểm',
+      shareTitle: 'Quy đổi điểm số',
+      image: {
+        title: 'QUY ĐỔI ĐIỂM SỐ',
+        file: 'quy-doi-diem.png',
+        heroLabel: 'Điểm chữ',
+        heroValue: s.letter,
+        pctLine: 'Xếp loại: ' + s.rank,
+        rows: [
+          ['Điểm hệ 10', r10, false],
+          ['Điểm hệ 4', g4, false],
+          ['Xếp loại', s.rank, true],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Điểm chữ', s.letter);
   }
 
-  function calc() {
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
     const t = $('qd-type').value;
-    const out = $('qd-out');
     if (t === '10') {
       const v = parseFloat(String($('qd-num').value).replace(',', '.'));
-      if (isNaN(v) || v < 0 || v > 10) { out.innerHTML = '<p class="error">Vui lòng nhập điểm hệ 10 từ 0 đến 10.</p>'; return; }
+      if (isNaN(v) || v < 0 || v > 10) {
+        if (showErrors) {
+          markErr($('qd-num'), 'Ô Điểm số chưa đúng — nhập điểm hệ 10 từ 0 đến 10, ví dụ 8.5.');
+          focusEl($('qd-num'));
+        }
+        M2.renderEmpty($('qd-out'), 'Nhập điểm hệ 10 từ 0 đến 10 để quy đổi.');
+        return false;
+      }
       const s = findBy10(v);
-      out.innerHTML = renderRow(s, f1(v));
-    } else if (t === '4') {
-      const v = parseFloat(String($('qd-num').value).replace(',', '.'));
-      if (isNaN(v) || v < 0 || v > 4) { out.innerHTML = '<p class="error">Vui lòng nhập điểm hệ 4 từ 0 đến 4.</p>'; return; }
-      const s = findBy4(v);
-      if (!s) { out.innerHTML = '<p class="error">Điểm hệ 4 hợp lệ là 0 — 1,0 — 1,5 — 2,0 — 2,5 — 3,0 — 3,5 — 4,0. Vui lòng nhập một trong các giá trị này.</p>'; return; }
-      out.innerHTML = renderRow(s, s.min10 === 0 ? 'Dưới 4,0' : f1(s.min10) + ' – ' + f1(s.max10));
-    } else {
-      const s = findByLetter($('qd-letter').value);
-      out.innerHTML = renderRow(s, s.min10 === 0 ? 'Dưới 4,0' : f1(s.min10) + ' – ' + f1(s.max10));
+      if (!s) {
+        if (showErrors) {
+          markErr($('qd-num'), 'Ô Điểm số chưa đúng — điểm hệ 10 này không nằm trong thang quy đổi, ví dụ 8.5.');
+          focusEl($('qd-num'));
+        }
+        M2.renderEmpty($('qd-out'), 'Nhập điểm hệ 10 từ 0 đến 10 để quy đổi.');
+        return false;
+      }
+      render(s, 'Điểm hệ 10', fmtDec1(v));
+      return true;
     }
+    if (t === '4') {
+      const v = parseFloat(String($('qd-num').value).replace(',', '.'));
+      if (isNaN(v) || v < 0 || v > 4) {
+        if (showErrors) {
+          markErr($('qd-num'), 'Ô Điểm số chưa đúng — nhập điểm hệ 4 từ 0 đến 4, ví dụ 3.5.');
+          focusEl($('qd-num'));
+        }
+        M2.renderEmpty($('qd-out'), 'Nhập điểm hệ 4 từ 0 đến 4 để quy đổi.');
+        return false;
+      }
+      const s = findBy4(v);
+      if (!s) {
+        if (showErrors) {
+          markErr($('qd-num'), 'Ô Điểm số chưa đúng — điểm hệ 4 hợp lệ là 0 — 1,0 — 1,5 — 2,0 — 2,5 — 3,0 — 3,5 — 4,0. Vui lòng nhập một trong các giá trị này.');
+          focusEl($('qd-num'));
+        }
+        M2.renderEmpty($('qd-out'), 'Nhập điểm hệ 4 từ 0 đến 4 để quy đổi.');
+        return false;
+      }
+      render(s, 'Điểm hệ 4', fmtDec1(v));
+      return true;
+    }
+    const s = findByLetter($('qd-letter').value);
+    render(s, 'Điểm chữ', s.letter);
+    return true;
   }
 
-  $('qd-type').addEventListener('change', toggleInputs);
-  $('qd-calc').addEventListener('click', calc);
-  $('qd-num').addEventListener('keydown', e => { if (e.key === 'Enter') calc(); });
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['qd-num', 'qd-type', 'qd-letter'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
+  });
+  $('qd-type').addEventListener('change', function () {
+    toggleInputs();
+    tryRender(true);
+  });
+
   toggleInputs();
+  tryRender(true);
 }

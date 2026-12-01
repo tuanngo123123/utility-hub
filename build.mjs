@@ -364,6 +364,12 @@ const M2_SLUGS = new Set([
   // money-formulas.js — file đó chỉ cho công cụ tiền).
   'dat-dai', 'dieu-hoa-btu', 'don-vi-nau-an', 'du-toan-xay-nha',
   'gach-lat', 'nhan-chia-khau-phan', 'son-nha', 'tien-nuoc-bac-thang',
+  // Đợt 6 chuyển M2 (01/12) — Học tập loại A: 9 công cụ; công thức
+  // giữ trong init() (không có trong M2_CALC, không thêm vào
+  // money-formulas.js — file đó chỉ cho công cụ tiền).
+  'dien-tich-the-tich', 'gpa-tin-chi', 'phan-so', 'phuong-trinh',
+  'quy-doi-diem', 'so-la-ma', 'so-nguyen-to', 'tinh-diem-ielts',
+  'tinh-diem-thi-thpt',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;
