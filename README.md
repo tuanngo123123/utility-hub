@@ -56,6 +56,7 @@ công cụ và trang công cụ.
 
 ```bash
 npm run build            # sinh dist/ (fail loudly nếu module công cụ sai hợp đồng)
+npm run lint:design      # kiểm DESIGN.md (exit 1 khi có lỗi; cảnh báo chỉ để xem)
 python3 -m http.server -d dist 8321   # chạy thử local
 # mở http://localhost:8321/
 ```
