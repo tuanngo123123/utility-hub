@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:12:11.508Z",
+  "updatedAt": "2026-12-01T16:30:04.256Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,46 @@
   ],
   "items": [
     {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 01 Dec 2026 16:01:24 +0000",
+      "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+    },
+    {
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 01 Dec 2026 15:10:22 +0000",
+      "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny."
+    },
+    {
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "source": "TechCrunch",
+      "group": "chung-khoan",
+      "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 +0000",
+      "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+    },
+    {
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
       "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "source": "TechCrunch",
@@ -73,236 +113,196 @@
       "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
     },
     {
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 16:44:41 +0000",
-      "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
-    },
-    {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 16:15:45 +0000",
-      "description": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 15:59:45 +0000",
-      "description": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
-    },
-    {
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 15:45:19 +0000",
-      "description": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
-    },
-    {
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 15:05:53 +0000",
-      "description": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 18:19:07 +0000",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…"
+      "publishedAt": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…"
     },
     {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…"
+      "publishedAt": "Tue, 01 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…"
     },
     {
-      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "title": "Securing the enterprise with AI detection and response",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…"
+      "publishedAt": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…"
     },
     {
-      "title": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
-      "link": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
       "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 22:36:23 +0000",
-      "description": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit."
-    },
-    {
-      "title": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off",
-      "link": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 22:04:09 +0000",
-      "description": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Cyber Monday."
-    },
-    {
-      "title": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
-      "link": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 21:38:56 +0000",
-      "description": "From Kindles and Echo speakers to smart-home gadgets and Fire TV devices, these are the Amazon deals worth grabbing before Cyber Monday ends."
-    },
-    {
-      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 22:34:10 GMT",
-      "description": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week."
-    },
-    {
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-      "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 22:02:52 GMT",
-      "description": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China."
+      "publishedAt": "Tue, 01 Dec 2026 16:08:37 +0000",
+      "description": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed."
     },
     {
-      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "source": "CNBC",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "source": "Wired",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 21:16:20 GMT",
-      "description": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation."
+      "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "description": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy."
     },
     {
-      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-      "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "title": "If You Only Read One Book About Shitty Men, Make It This",
+      "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 11:30:00 +0000",
+      "description": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless."
+    },
+    {
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 22:00:35 GMT",
-      "description": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC."
+      "publishedAt": "Tue, 01 Dec 2026 15:20:51 GMT",
+      "description": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees."
     },
     {
-      "title": "Netflix taps seasoned WBD execs for new film label",
-      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 20:58:36 GMT",
-      "description": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix."
+      "publishedAt": "Tue, 01 Dec 2026 16:04:12 GMT",
+      "description": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year."
     },
     {
-      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-      "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 19:55:38 GMT",
-      "description": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May."
+      "publishedAt": "Tue, 01 Dec 2026 16:17:44 GMT",
+      "description": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections."
     },
     {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Job openings rose in October to highest level in more than two years",
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 22:30:00 GMT",
-      "description": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
+      "publishedAt": "Tue, 01 Dec 2026 16:01:39 GMT",
+      "description": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
     },
     {
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Mon, 30 Nov 2026 22:29:00 GMT",
-      "description": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years."
+      "publishedAt": "Tue, 01 Dec 2026 13:19:09 GMT",
+      "description": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively."
     },
     {
-      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Mon, 30 Nov 2026 22:08:00 GMT",
-      "description": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing."
+      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 15:07:46 GMT",
+      "description": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford."
     },
     {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+      "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 22:00:00 GMT",
-      "description": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”"
+      "publishedAt": "Tue, 01 Dec 2026 16:13:00 GMT",
+      "description": "IRMAA sneaks up on a lot of people when notices come around the holidays."
     },
     {
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
-      "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+      "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 16:08:00 GMT",
+      "description": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027."
+    },
+    {
+      "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 16:03:00 GMT",
+      "description": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children."
+    },
+    {
+      "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+      "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 15:45:00 GMT",
+      "description": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years."
+    },
+    {
+      "title": "ECB digital euro initiative draws interest from 130 institutions",
+      "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Mon, 30 Nov 2026 23:54:05 +0000",
-      "description": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain."
+      "group": "ai",
+      "publishedAt": "Tue, 01 Dec 2026 13:53:35 +0000",
+      "description": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays."
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Mon, 30 Nov 2026 22:54:35 +0000",
+      "publishedAt": "Tue, 01 Dec 2026 13:33:56 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-      "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+      "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Mon, 30 Nov 2026 22:42:35 +0000",
-      "description": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
+      "publishedAt": "Tue, 01 Dec 2026 13:30:00 +0000",
+      "description": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?"
     },
     {
-      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
       "source": "CoinDesk",
-      "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 23:29:27 +0000",
-      "description": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today."
+      "group": "crypto",
+      "publishedAt": "Tue, 01 Dec 2026 16:17:59 +0000",
+      "description": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said."
     },
     {
-      "title": "U.S. Senate committee advances CFTC nominees to final vote",
-      "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+      "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
       "source": "CoinDesk",
       "group": "thoi-su",
-      "publishedAt": "Mon, 30 Nov 2026 23:14:31 +0000",
-      "description": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions."
+      "publishedAt": "Tue, 01 Dec 2026 15:38:03 +0000",
+      "description": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress."
     },
     {
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Mon, 30 Nov 2026 20:38:01 +0000",
-      "description": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
+      "publishedAt": "Tue, 01 Dec 2026 15:06:18 +0000",
+      "description": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
     },
     {
-      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "title": "Inside The Community Racing to Port GTA 6 to PC",
+      "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+      "source": "Decrypt",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 16:23:36 +0000",
+      "description": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop."
+    },
+    {
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Mon, 30 Nov 2026 23:26:02 +0000",
-      "description": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain."
-    },
-    {
-      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-      "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-      "source": "Decrypt",
-      "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 22:46:03 +0000",
-      "description": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information."
+      "publishedAt": "Tue, 01 Dec 2026 14:01:03 +0000",
+      "description": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules."
     }
   ]
 }

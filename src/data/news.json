@@ -1,13 +1,49 @@
 {
-  "updatedAt": "2026-12-01T00:15:29.861Z",
+  "updatedAt": "2026-12-01T16:42:04.964Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
+        "title": "Google expands its tools for publishers as search traffic dries up",
+        "titleVi": "Google mở rộng công cụ cho nhà xuất bản khi lưu lượng tìm kiếm giảm",
+        "summary": "Google mở rộng tính năng Favorites và hồ sơ nhà xuất bản, đồng thời bổ sung phân tích chi tiết hơn về lưu lượng truy cập từ AI Search.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 16:01:24 +0000"
+      },
+      {
+        "title": "Huang defends China chip strategy, denies national security violations",
+        "titleVi": "Jensen Huang bảo vệ việc Nvidia bán chip AI cho Trung Quốc",
+        "summary": "Trong phiên điều trần trước Quốc hội, CEO Nvidia Jensen Huang bác bỏ cáo buộc vi phạm quy định kiểm soát xuất khẩu chip AI sang Trung Quốc và trả lời về quan hệ với một người bị nghi là tình báo Trung Quốc.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 15:10:22 +0000"
+      },
+      {
+        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "titleVi": "Ấn Độ dẫn đầu vòng gọi vốn 27 triệu USD của Soket",
+        "summary": "Soket AI đang đàm phán huy động hơn 200 triệu USD để phát triển mô hình AI có một nghìn tỷ tham số vào năm 2027, sau khi các quỹ đầu tư mạo hiểm tỏ ra dè dặt với tham vọng này.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 08:30:00 +0000"
+      },
+      {
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "titleVi": "Aries Global nhận 500 triệu USD vốn không pha loãng từ General Catalyst",
+        "summary": "Aries Global, startup mua lại các công ty phần mềm lâu năm rồi tái cấu trúc bằng AI, nhận 500 triệu USD vốn không pha loãng từ General Catalyst và dự định dùng khoản tiền để theo đuổi các thương vụ lớn hơn.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 08:00:00 +0000"
+      },
+      {
         "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
         "titleVi": "OpenAI kêu gọi giới hạn siêu trí tuệ nhưng chưa nêu cách thực thi",
-        "summary": "Vài giờ sau khi Dario Amodei của Anthropic đề xuất luật để kiểm soát tốc độ phát triển AI, Sam Altman và Greg Brockman của OpenAI kêu gọi đặt giới hạn cho siêu trí tuệ nhưng không đề cập vai trò của chính phủ hay cơ chế thực thi.",
+        "summary": "Vài giờ sau đề xuất của Dario Amodei về luật kiểm soát tốc độ phát triển AI, Sam Altman và Greg Brockman kêu gọi giới hạn siêu trí tuệ nhưng không đề cập vai trò của chính phủ hay cơ chế thực thi.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
         "source": "TechCrunch",
@@ -15,8 +51,8 @@
       },
       {
         "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-        "titleVi": "Mô hình mới của OpenAI tìm ra tác giả bức phác họa ẩn danh năm 1808",
-        "summary": "Mô hình AI mới nhất của OpenAI xác định một quý tộc Pháp ít được biết đến là người đứng sau cuốn sổ phác họa ẩn danh từ năm 1808.",
+        "titleVi": "AI của OpenAI tìm ra tác giả bí ẩn của cuốn phác thảo năm 1808",
+        "summary": "Mô hình mới nhất của OpenAI xác định một quý tộc Pháp ít được biết đến là tác giả cuốn sổ phác thảo khuyết danh từ năm 1808.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
         "source": "TechCrunch",
@@ -24,279 +60,243 @@
       },
       {
         "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-        "titleVi": "AI giúp Google và Molecule.one phát hiện phản ứng hóa học có giá trị thương mại",
-        "summary": "Google và Molecule.one dùng AI phát hiện một phản ứng hóa học có giá trị thương mại. Nghiên cứu đề cập tiềm năng của phòng thí nghiệm tự động trong phát triển thuốc và vật liệu.",
+        "titleVi": "Google và Molecule.one dùng AI tìm ra phản ứng hóa học mới",
+        "summary": "Google và Molecule.one ứng dụng AI để phát hiện một phản ứng hóa học có giá trị thương mại, hướng tới khả năng tự động hóa phòng thí nghiệm trong nghiên cứu thuốc và vật liệu.",
         "why": "",
         "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000"
       },
       {
-        "title": "Google backtracks on controversial AI training policy",
-        "titleVi": "Google đảo ngược chính sách gây tranh cãi về huấn luyện AI",
-        "summary": "Google thay đổi quyết định về chính sách huấn luyện AI sau khi vấp phải chỉ trích từ các tổ chức bảo vệ người tiêu dùng và cuộc điều tra của một hãng luật về hoạt động này.",
+        "title": "Building the next cognitive network",
+        "titleVi": "Nhu cầu AI thúc đẩy hướng tiếp cận mới cho mạng điện toán",
+        "summary": "Điện toán nhị phân truyền thống phù hợp với các tác vụ chính xác, nhưng AI tác nhân, robot tiên tiến và mô phỏng phân tử đòi hỏi xử lý những vấn đề liên tục, gần đúng và khó dự đoán.",
         "why": "",
-        "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 16:44:41 +0000"
-      },
-      {
-        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-        "titleVi": "Anthropic hoãn sáu tuần quá trình huấn luyện mô hình AI mới",
-        "summary": "Anthropic quyết định lùi thời gian tiền huấn luyện mô hình AI tiếp theo thêm sáu tuần. Trong khi CEO Dario Amodei kêu gọi ban hành luật làm chậm tốc độ phát triển AI, giới phê bình lại hoài nghi về các hoạt động vận động chính sách của công ty.",
-        "why": "Anthropic quyết định tạm dừng tiền huấn luyện mô hình AI thế hệ mới trong khoảng thời gian sáu tuần.",
-        "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 15:59:45 +0000"
-      },
-      {
-        "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-        "titleVi": "Gigabyte giải thích về các máy chủ Nvidia xuất hiện tại Trung Quốc",
-        "summary": "Hãng Gigabyte cho biết các máy chủ AI chứa chip Nvidia từng bị phát hiện ở Trung Quốc thực chất ban đầu được giao cho một khách hàng tại Malaysia. Công ty khẳng định luôn tuân thủ các quy định kiểm soát xuất khẩu hiện hành.",
-        "why": "Gigabyte xác nhận lô máy chủ AI Nvidia bị nghi có mặt ở Trung Quốc vốn được xuất sang Malaysia.",
-        "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 15:45:19 +0000"
-      },
-      {
-        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-        "titleVi": "Apple hợp tác với các hãng tin để cải thiện Siri AI",
-        "summary": "Apple đang ký kết thỏa thuận bản quyền với nhiều thương hiệu truyền thông lớn và cơ quan báo chí địa phương nhằm cải thiện tính năng cho Siri AI. Động thái này giúp hãng tránh các vụ kiện bản quyền mà nhiều công ty AI khác đang gặp phải.",
-        "why": "Apple chọn ký hợp tác chính thức với các tòa báo thay vì tự ý thu thập dữ liệu huấn luyện AI.",
-        "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 15:05:53 +0000"
-      },
-      {
-        "title": "AI has helped crack the No. 1 problem in math. What now?",
-        "titleVi": "Trí tuệ nhân tạo hỗ trợ giải quyết bài toán lớn trong toán học",
-        "summary": "Nhà toán học từng đoạt giải Fields Timothy Gowers từ Đại học Cambridge đã chia sẻ về việc AI hỗ trợ xử lý một trong những bài toán hàng đầu hiện nay. Sự kiện được ông trình bày tại Nghị viện Anh vào tuần trước.",
-        "why": "Giáo sư Timothy Gowers từng đoạt giải Fields trình bày về thành tựu của AI tại Nghị viện Anh.",
-        "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
         "source": "MIT Tech Review",
-        "publishedAt": "Mon, 30 Nov 2026 18:19:07 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 15:00:00 +0000"
       },
       {
-        "title": "Here’s what you need to know about AI’s potential threat to encryption",
-        "titleVi": "Tin đồn đột phá toán học từ AI đe dọa công nghệ mã hóa",
-        "summary": "Một phòng thí nghiệm bị đồn đoán đã tìm ra phương pháp toán học giúp phân tích các số lớn dễ dàng hơn nhiều nhờ AI. Nếu thông tin này chính xác, hệ thống mã hóa bảo mật hiện nay sẽ đứng trước nguy cơ bị phá vỡ.",
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "titleVi": "Đột phá mật mã của Anthropic và tác động của AI tới y học",
+        "summary": "Bản tin công nghệ đề cập nghiên cứu mới của Anthropic về mật mã, có thể liên quan đến các thuật toán bảo vệ dữ liệu trước máy tính lượng tử, cùng những tác động của AI tới y học.",
         "why": "",
-        "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
         "source": "MIT Tech Review",
-        "publishedAt": "Mon, 30 Nov 2026 16:40:30 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 13:10:00 +0000"
       },
       {
-        "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-        "titleVi": "MIT bàn về AI dự đoán và tranh cãi Starlink tại Iran",
-        "summary": "Bản tin The Download của MIT Technology Review giới thiệu trích đoạn cuốn sách mới The Prediction Revolution: dự kiến phát hành ngày 3/12, cùng chủ đề Starlink tại Iran.",
-        "why": "",
-        "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+        "title": "Securing the enterprise with AI detection and response",
+        "titleVi": "Doanh nghiệp cần kiểm soát quyền truy cập của tác nhân AI",
+        "summary": "Một tác nhân AI có thể tìm thông tin trong tệp nội bộ, hệ thống CRM và email để soạn hồ sơ khách hàng, nhưng khó xác định nó đã dùng dữ liệu, ứng dụng và quyền nào.",
+        "why": "Tác nhân AI có thể truy cập tệp nội bộ, CRM và các chuỗi email.",
+        "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
         "source": "MIT Tech Review",
-        "publishedAt": "Mon, 30 Nov 2026 13:10:00 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 13:00:00 +0000"
       },
       {
-        "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-        "titleVi": "Mỹ cảnh báo rủi ro gia tăng từ các quy định mới của Trung Quốc",
-        "summary": "Chính phủ Mỹ đưa ra cảnh báo về rủi ro gia tăng cho doanh nghiệp từ các quy định mới của Trung Quốc. Động thái này diễn ra ngay trước buổi điều trần của Jensen Huang, CEO Nvidia, liên quan tới lo ngại chip AI Mỹ bị chuyển hướng sang quốc gia này.",
+        "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+        "titleVi": "David Fincher và Alanis Morissette bị người hâm mộ chỉ trích vì dùng AI",
+        "summary": "David Fincher và Alanis Morissette thừa nhận sử dụng AI, khiến một số người hâm mộ phản ứng gay gắt vì cảm thấy bị phản bội.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 30 Nov 2026 22:02:52 GMT"
+        "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+        "source": "Wired",
+        "publishedAt": "Tue, 01 Dec 2026 16:08:37 +0000"
       },
       {
-        "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-        "titleVi": "Giá Anthropic vượt mốc 100 USD khi CEO Dario Amodei đề xuất kiểm soát AI",
-        "summary": "Cổ phiếu Anthropic lần đầu tiên vượt mốc 100 USD kể từ khi ra mắt. Cùng thời điểm, CEO Dario Amodei đã xuất bản bài viết nêu 5 nguyên tắc làm nền tảng cho việc lập pháp quản lý AI trong tương lai.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 30 Nov 2026 21:16:20 GMT"
+        "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+        "titleVi": "YouTube dùng AI cá nhân hóa video tổng kết cuối năm",
+        "summary": "Các nhà phát triển YouTube dùng AI để tạo nội dung kể chuyện từ lượng dữ liệu lớn, trong đó có các mô hình trong lịch sử xem; họ cũng tìm cách tránh khiến trải nghiệm trở nên đáng ngại.",
+        "why": "AI phân tích lịch sử xem để tìm ra các mô hình trong dữ liệu người dùng.",
+        "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+        "source": "Wired",
+        "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000"
       },
       {
-        "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-        "titleVi": "Claude tìm ra cách tấn công mã hóa mới nhưng chưa đe dọa hệ thống hiện nay",
-        "summary": "Anthropic cho biết phát hiện của Claude có thể ảnh hưởng đến mã hóa trong tương lai, nhưng hiện chưa thể dùng cách này để phá các hệ thống đang hoạt động.",
+        "title": "ECB digital euro initiative draws interest from 130 institutions",
+        "titleVi": "Sáng kiến euro kỹ thuật số của ECB thu hút 130 tổ chức",
+        "summary": "Quan chức ECB Piero Cipollone nêu các ứng dụng tiềm năng của euro kỹ thuật số, trong đó có AI hỗ trợ xử lý yêu cầu bồi thường cho hành khách bị tàu trễ.",
         "why": "",
-        "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-        "source": "CoinDesk",
-        "publishedAt": "Mon, 30 Nov 2026 23:29:27 +0000"
-      },
-      {
-        "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-        "source": "Decrypt",
-        "publishedAt": "Mon, 30 Nov 2026 22:46:03 +0000"
+        "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Tue, 01 Dec 2026 13:53:35 +0000"
       }
     ],
     "chung-khoan": [
       {
-        "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-        "titleVi": "Tháng 12 thường thuận lợi với chứng khoán, nhưng S&P 500 đã giảm hai năm liền",
-        "summary": "Tháng 12 thường là tháng tích cực với chứng khoán, nhưng S&P 500 đã giảm trong hai năm gần nhất. Chỉ số này chưa từng giảm trong tháng 12 ba năm liên tiếp.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 30 Nov 2026 22:29:00 GMT"
+        "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+        "titleVi": "FoodMarble huy động 8,9 triệu USD cho thiết bị kiểm tra hơi thở bằng AI",
+        "summary": "FoodMarble huy động 8,9 triệu USD để phát triển thiết bị kết nối kiểm tra hơi thở và ứng dụng, giúp người dùng theo dõi phản ứng của đường ruột với thức ăn; công ty cũng cung cấp thiết bị lâm sàng cho giới chuyên môn tại Mỹ.",
+        "why": "Thiết bị lâm sàng của FoodMarble được chuyên gia y tế sử dụng trên khắp nước Mỹ.",
+        "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000"
       },
       {
-        "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-        "titleVi": "Cổ phiếu Summit Therapeutics tăng 92% sau kết quả thử thuốc ung thư phổi",
-        "summary": "Cổ phiếu Summit Therapeutics tăng 92% sau khi công ty cho biết thuốc thử nghiệm điều trị ung thư phổi giúp bệnh nhân sống lâu hơn mà bệnh chưa tiến triển so với Keytruda của Merck.",
+        "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+        "titleVi": "Đà phục hồi của Nasdaq có thể kéo lợi suất trái phiếu tăng",
+        "summary": "Nasdaq phục hồi mạnh hơn có thể đẩy lợi suất trái phiếu kho bạc tăng và khiến Cục Dự trữ Liên bang hành động quyết liệt hơn.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 30 Nov 2026 22:08:00 GMT"
+        "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 01 Dec 2026 13:19:09 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Cosmos Hub validators halt blockchain to patch security flaw",
-        "titleVi": "Các validator Cosmos Hub dừng blockchain để vá lỗ hổng bảo mật",
-        "summary": "Các validator Cosmos Hub tạm dừng blockchain để khắc phục lỗ hổng bảo mật. Việc dừng hoạt động diễn ra chưa đầy ba tháng sau lần ngừng tạo khối vì một vụ khai thác trên blockchain Neutron.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Mon, 30 Nov 2026 23:54:05 +0000"
-      },
-      {
         "title": "Here’s what happened in crypto today",
-        "titleVi": "Điểm tin tiền mã hóa hôm nay",
-        "summary": "Bản tin tổng hợp các diễn biến mới trong ngày liên quan đến giá Bitcoin, blockchain, tài chính phi tập trung, Web3 và quy định về tiền mã hóa.",
+        "titleVi": "Điểm tin tiền mã hóa trong ngày",
+        "summary": "Bài viết tổng hợp các tin tức và xu hướng trong ngày liên quan đến Bitcoin, blockchain, DeFi, Web3 và quy định về tiền mã hóa.",
         "why": "",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 30 Nov 2026 22:54:35 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 13:33:56 +0000"
       },
       {
-        "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-        "titleVi": "USD1 trở lại mức neo, nhưng khách Gate có thể phải chờ rút token",
-        "summary": "Gate cho biết khách hàng có thể nhận lại USD1 một ngày sau khi yêu cầu, nhưng quỹ cho vay đứng sau sản phẩm sinh lợi gần như không còn token để rút.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+        "titleVi": "Satoshi từng đề xuất cách ứng phó nếu SHA-256 bị phá vỡ",
+        "summary": "Năm 2010, người tạo ra Bitcoin nêu hai phương án khôi phục nếu hàm băm SHA-256 bị phá vỡ. Bài viết xem xét tính khả thi của các phương án này hiện nay.",
+        "why": "Satoshi đã nêu hai phương án ứng phó với nguy cơ SHA-256 bị phá vỡ.",
+        "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 30 Nov 2026 22:42:35 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 13:30:00 +0000"
       },
       {
-        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-        "titleVi": "Nghiên cứu của Claude tạo đột phá mật mã, Bitcoin và Ethereum vẫn an toàn",
-        "summary": "Bài nghiên cứu do Claude của Anthropic thực hiện tập trung vào mật mã dựa trên mạng lưới, hướng phòng vệ tiềm năng trước máy tính lượng tử. Các nhà nghiên cứu nói phát hiện không đe dọa Bitcoin hay Ethereum.",
-        "why": "",
-        "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+        "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+        "titleVi": "Báo cáo: Lãnh đạo Binance xử lý tiền liên quan đến đường dây buôn ma túy",
+        "summary": "Hồ sơ nội bộ cho thấy Binance biết các giao dịch đáng ngờ liên quan đến một lãnh đạo ở Mỹ Latinh hơn một năm trước khi sa thải người này. Vụ việc được đưa tin sau thỏa thuận 4,3 tỷ USD với Mỹ.",
+        "why": "Binance bị phạt 4,3 tỷ USD trong thỏa thuận với Mỹ.",
+        "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
         "source": "CoinDesk",
-        "publishedAt": "Mon, 30 Nov 2026 20:38:01 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 16:17:59 +0000"
       },
       {
-        "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-        "titleVi": "",
-        "summary": "",
+        "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+        "titleVi": "RLUSD vượt stablecoin của World Liberty Financial khoảng 280 triệu USD",
+        "summary": "Lượng RLUSD lưu hành cao hơn khoảng 12% so với stablecoin của World Liberty Financial. Chênh lệch đạt khoảng 280 triệu USD sau khi USD1 giảm gần 258 triệu token trong một ngày.",
         "why": "",
-        "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+        "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 01 Dec 2026 15:06:18 +0000"
+      },
+      {
+        "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+        "titleVi": "Fireblocks đề xuất cách bảo vệ giao dịch Bitcoin trước máy tính lượng tử",
+        "summary": "Kỹ thuật mã nguồn mở do nhà nghiên cứu Oren Yomtov phát triển giảm chi phí giao dịch Bitcoin an toàn trước máy tính lượng tử từ khoảng 60 USD xuống 3 USD, không cần thay đổi quy tắc đồng thuận của mạng.",
+        "why": "Kỹ thuật giảm chi phí giao dịch từ khoảng 60 USD xuống 3 USD.",
+        "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
         "source": "Decrypt",
-        "publishedAt": "Mon, 30 Nov 2026 23:26:02 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 14:01:03 +0000"
       }
     ],
     "thoi-su": [
       {
-        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-        "titleVi": "Nvidia tăng kiểm soát chip bằng cách tuyển nhân sự và yêu cầu theo dõi",
-        "summary": "Nvidia siết kiểm soát chip bằng cách tuyển thêm nhân sự và đặt yêu cầu theo dõi. Công ty cho biết sẽ phối hợp với Quốc hội và chính quyền để ngăn buôn lậu, chuyển hướng chip.",
+        "title": "If You Only Read One Book About Shitty Men, Make It This",
+        "titleVi": "Sách mới của Jon Ronson khám phá thế giới nội tâm của những người đàn ông mất phương hướng",
+        "summary": "Cuốn The Castle: Adventures in a World of Unraveling Men của Jon Ronson không bàn về phong trào manosphere mà tập trung vào thế giới nội tâm của những người đàn ông cảm thấy cuộc sống thiếu mục đích.",
         "why": "",
-        "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 16:15:45 +0000"
-      },
-      {
-        "title": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
-        "titleVi": "Các bộ nguyên liệu nấu ăn giảm giá dịp Cyber Monday",
-        "summary": "Wired tổng hợp ưu đãi Cyber Monday cho các bộ nguyên liệu nấu ăn của CookUnity, Green Chef và một số thương hiệu khác.",
-        "why": "Danh sách có ưu đãi của CookUnity và Green Chef.",
-        "link": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
+        "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
         "source": "Wired",
-        "publishedAt": "Mon, 30 Nov 2026 22:36:23 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 11:30:00 +0000"
       },
       {
-        "title": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off",
-        "titleVi": "Laptop được chuyên gia thử nghiệm giảm giá tới 800 USD dịp Cyber Monday",
-        "summary": "Wired giới thiệu ưu đãi Cyber Monday cho tám mẫu laptop được chuyên gia thử nghiệm và đề xuất, với mức giảm cao nhất 800 USD.",
-        "why": "Mức giảm cao nhất trong danh sách laptop là 800 USD.",
-        "link": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
-        "source": "Wired",
-        "publishedAt": "Mon, 30 Nov 2026 22:04:09 +0000"
-      },
-      {
-        "title": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
-        "titleVi": "Ưu đãi Kindle, loa Echo và thiết bị Amazon sắp kết thúc",
-        "summary": "Wired điểm lại các ưu đãi Amazon trước khi Cyber Monday kết thúc, gồm Kindle, loa Echo, thiết bị nhà thông minh và Fire TV.",
+        "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+        "titleVi": "Jensen Huang nói không tin Alice Huang là gián điệp Trung Quốc",
+        "summary": "Jensen Huang nói ông không tin Alice Huang là gián điệp Trung Quốc. Tuyên bố được đưa ra trước phiên điều trần kín với lãnh đạo hai ủy ban của Hạ viện Mỹ.",
         "why": "",
-        "link": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
-        "source": "Wired",
-        "publishedAt": "Mon, 30 Nov 2026 21:38:56 +0000"
-      },
-      {
-        "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-        "titleVi": "Đảng Dân chủ chỉ trích việc loại lãnh đạo ủy ban tình báo khỏi cuộc phỏng vấn Huang",
-        "summary": "Các nghị sĩ Đảng Dân chủ chỉ trích việc lãnh đạo ủy ban tình báo Hạ viện bị loại khỏi cuộc phỏng vấn Jensen Huang. CEO Nvidia và luật sư Tim Teter sẽ có các buổi phỏng vấn ghi biên bản trước các ủy ban trong tuần này.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+        "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 30 Nov 2026 22:34:10 GMT"
+        "publishedAt": "Tue, 01 Dec 2026 15:20:51 GMT"
       },
       {
-        "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-        "titleVi": "Hãng luật từng thắng thuế quan của Donald Trump xem xét khởi kiện chính sách mới",
-        "summary": "Tổ chức Liberty Justice Center đang xem xét khởi kiện kế hoạch thuế quan mới của Donald Trump. Giám đốc điều hành Sara Albrecht cho biết đơn vị này từng chiến thắng trong vụ kiện các mức thuế trước đây của ông.",
+        "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+        "titleVi": "Chi tiêu dịp Black Friday và Cyber Monday vẫn cao",
+        "summary": "Người tiêu dùng tiếp tục chi tiêu ở mức cao trong đợt khuyến mãi từ Black Friday đến Cyber Monday năm nay, bất chấp lo ngại về kinh tế.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+        "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 30 Nov 2026 22:00:35 GMT"
+        "publishedAt": "Tue, 01 Dec 2026 16:04:12 GMT"
       },
       {
-        "title": "Netflix taps seasoned WBD execs for new film label",
-        "titleVi": "Netflix chiêu mộ hai cựu lãnh đạo Warner Bros. Discovery cho nhãn phim mới",
-        "summary": "Netflix đã tuyển dụng Pam Abdy và Mike De Luca để điều hành thương hiệu điện ảnh mới của công ty. Hai nhân sự này vừa rời Warner Bros. Discovery một tháng sau thương vụ sáp nhập với Skydance.",
+        "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+        "titleVi": "Chuck Schumer được bầu làm lãnh đạo phe đa số tại Thượng viện",
+        "summary": "Chuck Schumer đánh bại Chris Van Hollen trong cuộc bầu chọn lãnh đạo phe đa số tại Thượng viện. Đảng Dân chủ dự kiến nắm 56 ghế vào tháng 1, sau các chiến thắng trong bầu cử giữa nhiệm kỳ.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+        "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 30 Nov 2026 20:58:36 GMT"
+        "publishedAt": "Tue, 01 Dec 2026 16:17:44 GMT"
       },
       {
-        "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-        "titleVi": "Bộ trưởng Năng lượng Ả Rập Xê Út bác tin OPEC tan rã sau thông tin về Iraq",
-        "summary": "Bộ trưởng Năng lượng Ả Rập Xê Út khẳng định tổ chức OPEC không tan rã trước các thông tin cho rằng Iraq muốn rời nhóm. Nghi vấn về sự ổn định của OPEC gia tăng kể từ khi Các Tiểu vương quốc Ả Rập Thống nhất rút lui vào tháng 5.",
-        "why": "Các Tiểu vương quốc Ả Rập Thống nhất đã rời tổ chức OPEC vào tháng 5 vừa qua.",
-        "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 30 Nov 2026 19:55:38 GMT"
-      },
-      {
-        "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-        "titleVi": "Chồng chi trả nhà cho cha, em gái sống miễn phí: Có thể đuổi cô ấy không?",
-        "summary": "Em gái 50 tuổi của người chồng vẫn sống tại nhà cha và chưa từng trả tiền thuê nhà, hóa đơn tiện ích hay tiền ăn. Người vợ hỏi liệu họ có thể đuổi cô khi cha chồng qua đời.",
+        "title": "Job openings rose in October to highest level in more than two years",
+        "titleVi": "Số vị trí tuyển dụng tháng 10 cao nhất trong hơn hai năm",
+        "summary": "Số vị trí tuyển dụng tăng 214.000 so với tháng 9, lên 7,74 triệu trong tháng 10, mức cao nhất kể từ tháng 5/2024.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+        "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 01 Dec 2026 16:01:39 GMT"
+      },
+      {
+        "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+        "titleVi": "Ford dừng sản xuất xe tại Đức, ghi nhận chi phí tới 2,2 tỷ USD",
+        "summary": "Ford sẽ chấm dứt sản xuất xe tại nhà máy Cologne Niehl ở Đức và ghi nhận chi phí tới 2,2 tỷ USD. Quyết định ảnh hưởng khoảng 2.300 việc làm; nhà máy hiện sản xuất hai mẫu xe điện của hãng.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 01 Dec 2026 15:07:46 GMT"
+      },
+      {
+        "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+        "titleVi": "Vượt ngưỡng thu nhập Medicare 1 USD có thể khiến phí tăng 1.000 USD",
+        "summary": "Người nhận Medicare có thể phải trả thêm 1.000 USD nếu thu nhập vượt ngưỡng quy định chỉ 1 USD. Thông báo về khoản phí IRMAA thường đến vào dịp lễ cuối năm.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Mon, 30 Nov 2026 22:30:00 GMT"
+        "publishedAt": "Tue, 01 Dec 2026 16:13:00 GMT"
       },
       {
-        "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-        "titleVi": "Chồng bí mật gửi vợ cũ 1.500 USD mỗi tháng dù hai người có 2,4 triệu USD tiết kiệm",
-        "summary": "Người chồng âm thầm gửi vợ cũ 1.500 USD mỗi tháng sau khi bà mất việc; hai vợ chồng có 2,4 triệu USD tiền tiết kiệm. Ông nói không cố tình giấu khoản tiền này.",
+        "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+        "titleVi": "Gần 7/10 người Mỹ kỳ vọng tài chính khởi sắc trong năm 2027",
+        "summary": "Hơn một nửa người Mỹ hiện cảm thấy quá tải vì lo lắng tiền bạc, nhưng gần 7/10 người tin tình hình tài chính sẽ cải thiện trong năm 2027.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Mon, 30 Nov 2026 22:00:00 GMT"
+        "publishedAt": "Tue, 01 Dec 2026 16:08:00 GMT"
       },
       {
-        "title": "U.S. Senate committee advances CFTC nominees to final vote",
-        "titleVi": "Ủy ban Thượng viện Mỹ thúc đẩy đề cử hai thành viên CFTC",
-        "summary": "Ủy ban Thượng viện Mỹ chuyển các đề cử vào CFTC tới vòng bỏ phiếu phê chuẩn cuối cùng. Nếu được thông qua, hai thành viên mới sẽ chấm dứt tình trạng cơ quan chỉ có một ủy viên.",
+        "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+        "titleVi": "Nhiều ông bố chia kỳ nghỉ chăm con để tiết kiệm chi phí",
+        "summary": "Nhiều ông bố chia nhỏ thời gian nghỉ thai sản để tiết kiệm hàng nghìn USD tiền chăm trẻ và tăng thời gian gắn bó với con, nhưng việc nghỉ vẫn phụ thuộc vào sự đồng thuận của sếp.",
         "why": "",
-        "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+        "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 01 Dec 2026 16:03:00 GMT"
+      },
+      {
+        "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+        "titleVi": "Số vị trí tuyển dụng tại Mỹ cao nhất trong 2,5 năm",
+        "summary": "Số vị trí tuyển dụng tại Mỹ lên mức cao nhất trong 2,5 năm; doanh nghiệp cũng đang tuyển thêm nhân viên với tốc độ nhanh nhất trong vài năm.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 01 Dec 2026 15:45:00 GMT"
+      },
+      {
+        "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+        "titleVi": "Jensen Huang bác bỏ lo ngại Nvidia làm gián điệp cho Trung Quốc",
+        "summary": "Trước cuộc họp kín với các nghị sĩ Quốc hội Mỹ vào thứ Ba, CEO Nvidia Jensen Huang bảo vệ công ty trong bản phát biểu chuẩn bị trước, đồng thời thừa nhận những thiếu sót cá nhân.",
+        "why": "",
+        "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
         "source": "CoinDesk",
-        "publishedAt": "Mon, 30 Nov 2026 23:14:31 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 15:38:03 +0000"
+      },
+      {
+        "title": "Inside The Community Racing to Port GTA 6 to PC",
+        "titleVi": "Cộng đồng 100.000 thành viên tìm cách chạy GTA 6 trên PC",
+        "summary": "Whiplash là máy chủ có 100.000 thành viên đang tìm cách chạy GTA 6 trên PC; các thành viên cũng liên tục chia sẻ meme.",
+        "why": "Whiplash có 100.000 thành viên.",
+        "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+        "source": "Decrypt",
+        "publishedAt": "Tue, 01 Dec 2026 16:23:36 +0000"
       }
     ]
   }

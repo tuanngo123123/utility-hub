@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:12:10.094Z",
+  "updatedAt": "2026-12-01T16:30:03.309Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,7 +8,7 @@
       "name": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "stars": 10872,
+      "stars": 11353,
       "language": "Rust",
       "purpose": "Lớp tương thích Xbox Series được tinh chỉnh cho card NVIDIA RTX."
     },
@@ -16,41 +16,41 @@
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 4201,
+      "stars": 4494,
       "language": "Assembly",
-      "purpose": "Chạy mô hình Qwen3, hệ điều hành khởi động trực tiếp và công cụ huấn luyện Mini-GPT bằng Assembly."
+      "purpose": "Bộ công cụ viết bằng Assembly để chạy mô hình Qwen, khởi động hệ điều hành và huấn luyện Mini-GPT."
     },
     {
       "name": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": 4107,
+      "stars": 4461,
       "language": "TypeScript",
-      "purpose": "Nền tảng dùng AI để tạo, chỉnh sửa và phát hành game cùng quảng cáo game."
+      "purpose": "Nền tảng AI giúp tạo, chỉnh sửa và phát hành game."
     },
     {
       "name": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "stars": 4039,
+      "stars": 4445,
       "language": "Swift",
-      "purpose": "Giả lập vị trí trên iOS qua phụ kiện."
+      "purpose": "Công cụ giả lập vị trí trên iOS qua phụ kiện iAP2, MFi-v3 và NMEA."
     },
     {
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 3300,
+      "stars": 3485,
       "language": "Python",
-      "purpose": "Gửi yêu cầu ngừng chia sẻ và xóa dữ liệu cá nhân khỏi các nhà môi giới dữ liệu."
+      "purpose": "Script gửi yêu cầu từ chối thu thập và xóa dữ liệu cá nhân khỏi các nhà môi giới dữ liệu."
     },
     {
-      "name": "Leaf82770/windows-mica-backdrop-customizer",
-      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-      "stars": 2143,
-      "language": "C#",
-      "purpose": "Tùy chỉnh hiệu ứng nền Mica, Acrylic và hiệu ứng hệ thống cho ứng dụng Win32 trên Windows 11."
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "description": "",
+      "stars": 3173,
+      "language": "Rust",
+      "purpose": ""
     }
   ],
   "purposeSummarized": true,
