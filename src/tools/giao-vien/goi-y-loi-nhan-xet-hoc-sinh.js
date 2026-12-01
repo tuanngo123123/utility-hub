@@ -19,8 +19,10 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel" data-uh-no-reset>
-  <div class="tool-head"><span><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span><div><h2>Gợi ý lời nhận xét học sinh</h2><p class="muted">Chọn học sinh, môn và mức kết quả — công cụ gợi ý lời nhận xét cụ thể theo Thông tư 22. Bấm vào lời gợi ý để thêm vào ô soạn, sửa lại cho đúng với từng em rồi chép.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
   <div class="field"><label for="nx-name">Học sinh</label>
     <div class="btn-row" style="margin-bottom:8px">
       <select id="nx-class-select" aria-label="Chọn lớp từ Bàn giáo viên" style="min-width:180px"></select>
@@ -68,7 +70,19 @@ export function body() {
     <button type="button" class="btn btn-primary" id="nx-suggest">Gợi ý lời nhận xét</button>
     <button type="button" class="btn" id="nx-reshuffle">Đổi gợi ý khác</button>
   </div>
-  <div id="nx-suggest-wrap"></div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="nx-suggest-wrap"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:24px">
   <div class="field"><label for="nx-compose">Lời nhận xét đã soạn</label>
     <textarea id="nx-compose" rows="5" placeholder="Bấm vào lời gợi ý ở trên để thêm vào đây, rồi sửa lại cho đúng với từng em."></textarea>
     <p class="hint">Sửa trực tiếp trong ô này trước khi chép — lời gợi ý chỉ là khung, giáo viên là người chốt câu chữ cuối cùng.</p>
@@ -85,6 +99,7 @@ export function body() {
       <button type="button" class="btn btn-ghost" id="nx-forget-used">Quên các câu đã dùng</button>
     </div>
     <p class="hint">Đánh dấu vào ô vuông để chọn lời cần chép. Công cụ tránh gợi ý lại câu đã dùng cho học sinh khác để cả lớp không bị trùng câu; bấm "Quên các câu đã dùng" để gợi ý lại từ đầu.</p>
+  </div>
   </div>
   <p class="note">Lời nhận xét theo Thông tư 22/2021/TT-BGDĐT: nêu sự tiến bộ, ưu điểm nổi bật và hạn chế chủ yếu của học sinh; lời mức Chưa đạt luôn kèm hướng khắc phục cụ thể. Mức kết quả Tốt/Khá/Đạt/Chưa đạt theo khoản 2 Điều 9 Thông tư 22.</p>
 </div>`;

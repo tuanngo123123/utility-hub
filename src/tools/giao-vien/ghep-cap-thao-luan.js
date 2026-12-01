@@ -17,24 +17,39 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel" data-uh-no-reset>
-  <div class="tool-head"><span><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><h2>Ghép cặp thảo luận</h2><p class="muted">Chia lớp thành cặp ngẫu nhiên để thảo luận theo đôi — cặp đã ghép ở 2 lần gần nhất sẽ không lặp lại (trừ khi lớp quá ít bạn, không còn cách ghép khác).</p></div></div>
-  <div class="field"><label for="gc-class-load">Nạp từ lớp đã lưu <span class="muted">(lưu lớp trong Bàn giáo viên)</span></label>
-    <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <select id="gc-class-load" style="flex:1;min-width:140px"><option value="">— Chọn lớp đã lưu —</option></select>
-      <button type="button" class="btn" id="gc-class-load-btn">Nạp lớp</button>
-      <button type="button" class="btn" id="gc-sample">Dùng lớp mẫu</button>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="gc-class-load">Nạp từ lớp đã lưu <span class="muted">(lưu lớp trong Bàn giáo viên)</span></label>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <select id="gc-class-load" style="flex:1 1 220px;min-width:140px"><option value="">— Chọn lớp đã lưu —</option></select>
+            <button type="button" class="btn" id="gc-class-load-btn">Nạp lớp</button>
+            <button type="button" class="btn" id="gc-sample">Dùng lớp mẫu</button>
+          </div>
+        </div>
+        <p class="note" id="gc-class-msg" style="display:none"></p>
+        <div class="field"><label for="gc-names">Danh sách lớp (mỗi bạn một dòng)</label><textarea id="gc-names" rows="4" placeholder="Nguyễn Minh Anh&#10;Trần Thị Mai&#10;Lê Văn Hùng"></textarea></div>
+        <p class="note" id="gc-msg" style="display:none"></p>
+      </div>
+      <div class="m2-input-bottom">
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary btn-lg" id="gc-pair">Ghép cặp</button>
+          <button type="button" class="btn" id="gc-copy" style="display:none">Chép danh sách cặp</button>
+          <button type="button" class="btn btn-ghost" id="gc-forget">Quên lịch sử ghép cặp</button>
+        </div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div class="result" id="gc-out" hidden></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
     </div>
   </div>
-  <p class="note" id="gc-class-msg" style="display:none"></p>
-  <div class="field"><label for="gc-names">Danh sách lớp (mỗi bạn một dòng)</label><textarea id="gc-names" rows="4" placeholder="Nguyễn Minh Anh&#10;Trần Thị Mai&#10;Lê Văn Hùng"></textarea></div>
-  <div class="btn-row">
-    <button type="button" class="btn btn-primary btn-lg" id="gc-pair">Ghép cặp</button>
-    <button type="button" class="btn" id="gc-copy" style="display:none">Chép danh sách cặp</button>
-    <button type="button" class="btn btn-ghost" id="gc-forget">Quên lịch sử ghép cặp</button>
-  </div>
-  <p class="note" id="gc-msg" style="display:none"></p>
-  <div class="result" id="gc-out" hidden></div>
 </div>`;
 }
 

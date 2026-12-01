@@ -435,6 +435,13 @@ const M2_SLUGS = new Set([
   'gia-vang-ty-gia', 'ket-qua-xo-so', 'tu-vi-12-con-giap',
   'y-nghia-ten', 'github-trending', 'repo-chon-loc',
   'tao-readme-badge', 'tra-cuu-github',
+  // Đợt 14 chuyển M2 (01/12) — Giáo viên B, đợt cuối:
+  // 5B chỉ-wrapper; logic/nút bấm/biến toàn cục riêng giữ nguyên.
+  // ma-tran: sửa quirk UH.m2 (không có toast/copyText) → dùng
+  // window.UH trực tiếp, UH.copyText (Promise) bọc lại dạng callback.
+  'bang-vinh-danh', 'ghep-cap-thao-luan',
+  'goi-y-loi-nhan-xet-hoc-sinh', 'ma-tran-va-ban-dac-ta-de-kiem-tra',
+  'tron-de-trac-nghiem',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;

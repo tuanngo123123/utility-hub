@@ -24,29 +24,50 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel gv-tool" data-uh-no-reset>
-    <div class="gv-intro">
-      <h2 class="tool-h2">Lập ma trận đề kiểm tra</h2>
-      <p class="gv-sub">Nhập số câu theo từng chủ đề và mức độ — điểm từng ô, tổng điểm, tỷ lệ % và bản đặc tả tự tính theo.</p>
-    </div>
-
-    <div class="mt-head">
-      <label class="mt-field mt-field-wide">
-        <span class="mt-label">Tên bài kiểm tra</span>
-        <input id="mt-title" type="text" class="mt-input" placeholder="Ví dụ: Kiểm tra giữa học kỳ I" autocomplete="off">
-      </label>
-      <label class="mt-field">
-        <span class="mt-label">Môn</span>
-        <input id="mt-subject" type="text" class="mt-input" placeholder="Ví dụ: Toán" autocomplete="off">
-      </label>
-      <label class="mt-field mt-field-narrow">
-        <span class="mt-label">Thời gian (phút)</span>
-        <input id="mt-minutes" type="number" min="0" max="300" step="5" inputmode="numeric" class="mt-input" placeholder="45">
-      </label>
-      <label class="mt-field mt-field-narrow">
-        <span class="mt-label">Điểm mỗi câu trắc nghiệm</span>
-        <input id="mt-pt-tn" type="text" inputmode="decimal" class="mt-input" value="0,25">
-      </label>
+  <div class="tool-panel m2-tool" data-uh-no-reset>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <h2 class="tool-h2">Lập ma trận đề kiểm tra</h2>
+          <p class="gv-sub">Nhập số câu theo từng chủ đề và mức độ — điểm từng ô, tổng điểm, tỷ lệ % và bản đặc tả tự tính theo.</p>
+          <div class="mt-head">
+            <label class="mt-field mt-field-wide">
+              <span class="mt-label">Tên bài kiểm tra</span>
+              <input id="mt-title" type="text" class="mt-input" placeholder="Ví dụ: Kiểm tra giữa học kỳ I" autocomplete="off">
+            </label>
+            <label class="mt-field">
+              <span class="mt-label">Môn</span>
+              <input id="mt-subject" type="text" class="mt-input" placeholder="Ví dụ: Toán" autocomplete="off">
+            </label>
+            <label class="mt-field mt-field-narrow">
+              <span class="mt-label">Thời gian (phút)</span>
+              <input id="mt-minutes" type="number" min="0" max="300" step="5" inputmode="numeric" class="mt-input" placeholder="45">
+            </label>
+            <label class="mt-field mt-field-narrow">
+              <span class="mt-label">Điểm mỗi câu trắc nghiệm</span>
+              <input id="mt-pt-tn" type="text" inputmode="decimal" class="mt-input" value="0,25">
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="mt-banner" class="mt-banner" role="status"></div>
+        <p id="mt-summary" class="mt-summary"></p>
+        <div class="mt-actions-row mt-actions-main">
+          <button type="button" class="btn btn-primary" id="mt-copy-matrix">Chép ma trận</button>
+          <button type="button" class="btn btn-secondary" id="mt-copy-spec">Chép bản đặc tả</button>
+          <button type="button" class="btn btn-secondary" id="mt-print">In ma trận + đặc tả</button>
+          <button type="button" class="btn btn-secondary" id="mt-excel">Tải Excel (.xlsx)</button>
+          <button type="button" class="btn btn-secondary" id="mt-sample">Dùng ma trận mẫu</button>
+          <button type="button" class="btn btn-secondary" id="mt-clear">Xóa hết</button>
+        </div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
     </div>
 
     <h3 class="mt-section-title">Ma trận đề</h3>
@@ -54,18 +75,6 @@ export function body() {
     <div class="mt-table-wrap" id="mt-matrix-wrap"></div>
     <div class="mt-actions-row">
       <button type="button" class="btn btn-secondary" id="mt-add-topic">+ Thêm chủ đề</button>
-    </div>
-
-    <div id="mt-banner" class="mt-banner" role="status"></div>
-    <p id="mt-summary" class="mt-summary"></p>
-
-    <div class="mt-actions-row mt-actions-main">
-      <button type="button" class="btn btn-primary" id="mt-copy-matrix">Chép ma trận</button>
-      <button type="button" class="btn btn-secondary" id="mt-copy-spec">Chép bản đặc tả</button>
-      <button type="button" class="btn btn-secondary" id="mt-print">In ma trận + đặc tả</button>
-      <button type="button" class="btn btn-secondary" id="mt-excel">Tải Excel (.xlsx)</button>
-      <button type="button" class="btn btn-secondary" id="mt-sample">Dùng ma trận mẫu</button>
-      <button type="button" class="btn btn-secondary" id="mt-clear">Xóa hết</button>
     </div>
 
     <h3 class="mt-section-title">Bản đặc tả đề</h3>
@@ -78,9 +87,18 @@ export function body() {
 
 export function init(root) {
   var M = window.UH_MATRAN;
-  var U = window.UH && window.UH.m2 ? window.UH.m2 : null;
+  // toast + copyText nằm ở cấp window.UH (không phải UH.m2 — m2 chỉ
+  // có debounce/bindMoneyFormat/bindStepper/renderResult/renderEmpty/
+  // downloadImage/setupSticky). UH.copyText trả Promise<boolean> nên
+  // bọc lại dạng callback (text, ok, fail) mà phần dưới đang dùng.
+  var U = window.UH || null;
   var toast = U && U.toast ? U.toast : function (msg) { window.alert(msg); };
-  var copyText = U && U.copyText ? U.copyText : function (text, ok, fail) {
+  var copyText = U && U.copyText ? function (text, ok, fail) {
+    var p = U.copyText(text);
+    if (p && p.then) {
+      p.then(function (copied) { if (copied) { if (ok) ok(); } else if (fail) fail(); });
+    } else if (ok) ok();
+  } : function (text, ok, fail) {
     var done = function () { if (ok) ok(); };
     var bad = function () { if (fail) fail(); };
     if (navigator.clipboard && navigator.clipboard.writeText) {

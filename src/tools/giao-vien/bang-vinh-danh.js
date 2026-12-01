@@ -19,25 +19,38 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel" data-uh-no-reset>
-  <div class="tool-head"><span><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></span><div><h2>Bảng vinh danh</h2><p class="muted">Xếp hạng học sinh theo điểm thi đua — top 3 lên bục vàng, bạc, đồng. Điểm lấy từ Bảng điểm lớp (chung với cột Điểm ở Bàn giáo viên).</p></div></div>
-  <div class="field"><label for="vd-class-load">Chọn lớp <span class="muted">(điểm lấy từ lớp đã lưu trong Bàn giáo viên)</span></label>
-    <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <select id="vd-class-load" style="flex:1;min-width:140px"><option value="">— Chọn lớp đã lưu —</option></select>
-      <button type="button" class="btn" id="vd-class-load-btn">Xem bảng</button>
-      <button type="button" class="btn" id="vd-sample">Dùng lớp mẫu</button>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="vd-class-load">Chọn lớp <span class="muted">(điểm lấy từ lớp đã lưu trong Bàn giáo viên)</span></label>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <select id="vd-class-load" style="flex:1 1 220px;min-width:140px"><option value="">— Chọn lớp đã lưu —</option></select>
+            <button type="button" class="btn" id="vd-class-load-btn">Xem bảng</button>
+            <button type="button" class="btn" id="vd-sample">Dùng lớp mẫu</button>
+          </div>
+        </div>
+        <p class="note" id="vd-class-msg" style="display:none"></p>
+        <p class="note" id="vd-scope">Bảng điểm lớp chưa lưu ngày cộng điểm, nên bảng này xếp theo tổng điểm hiện tại của từng bạn.</p>
+      </div>
     </div>
-  </div>
-  <p class="note" id="vd-class-msg" style="display:none"></p>
-  <p class="note" id="vd-scope">Bảng điểm lớp chưa lưu ngày cộng điểm, nên bảng này xếp theo tổng điểm hiện tại của từng bạn.</p>
-  <div class="btn-row" id="vd-actions" style="display:none">
-    <button type="button" class="btn" id="vd-print">In bảng vinh danh</button>
-  </div>
-  <div class="result" id="vd-out" hidden></div>
-  <div class="vd-empty" id="vd-empty">
-    <p><strong>Chưa có lớp nào để vinh danh.</strong></p>
-    <p>Chọn một lớp đã lưu ở trên, hoặc bấm "Dùng lớp mẫu" để xem thử bảng vinh danh với lớp mẫu 12 bạn.</p>
-    <p class="muted">Điểm thi đua ghi ở <a href="/cong-cu/bang-diem-lop/">Bảng điểm lớp</a> hoặc cộng trực tiếp trong <a href="/giao-vien/lop-hoc/">Bàn giáo viên</a> (tab Gọi tên, Bảng điểm) — bảng này đọc đúng điểm đó, không cần ghi lại.</p>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div class="result" id="vd-out" hidden></div>
+      <div class="vd-empty" id="vd-empty">
+        <p><strong>Chưa có lớp nào để vinh danh.</strong></p>
+        <p>Chọn một lớp đã lưu ở trên, hoặc bấm "Dùng lớp mẫu" để xem thử bảng vinh danh với lớp mẫu 12 bạn.</p>
+        <p class="muted">Điểm thi đua ghi ở <a href="/cong-cu/bang-diem-lop/">Bảng điểm lớp</a> hoặc cộng trực tiếp trong <a href="/giao-vien/lop-hoc/">Bàn giáo viên</a> (tab Gọi tên, Bảng điểm) — bảng này đọc đúng điểm đó, không cần ghi lại.</p>
+      </div>
+      <div class="btn-row" id="vd-actions" style="display:none">
+        <button type="button" class="btn" id="vd-print">In bảng vinh danh</button>
+      </div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
   </div>
 </div>`;
 }

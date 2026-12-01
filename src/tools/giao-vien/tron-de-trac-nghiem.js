@@ -23,8 +23,10 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel" data-uh-no-reset>
-  <div class="tool-head"><span><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></span><div><h2>Trộn đề trắc nghiệm</h2><p class="muted">Dán đề gốc vào ô dưới, bấm "Trộn đề" — nhận nhiều mã đề khác nhau kèm bảng đáp án để in và chấm.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
   <div class="field"><label for="td-input">Đề gốc</label>
     <textarea id="td-input" rows="12" placeholder="Câu 1. Thủ đô của Việt Nam là thành phố nào?&#10;A. Huế&#10;*B. Hà Nội&#10;C. Đà Nẵng&#10;D. Cần Thơ&#10;&#10;Câu 2. ..."></textarea>
     <p class="hint">Mỗi câu 1 khối: dòng câu hỏi, rồi 4 dòng đáp án A–D. Đáp án đúng đánh dấu * ở đầu dòng (ví dụ: *B. Hà Nội). Câu hỏi có thể bắt đầu bằng "Câu 1." hoặc "1." — tiền tố số tự bỏ.</p>
@@ -64,6 +66,18 @@ export function body() {
   </div>
   <div class="btn-row">
     <button type="button" class="btn btn-primary" id="td-shuffle">Trộn đề</button>
+  </div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <p class="muted">Bấm “Trộn đề” — các mã đề và bảng đáp án hiện ở bên dưới, rộng toàn trang để in và chấm.</p>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
   </div>
   <div id="td-result" style="display:none">
     <h3>Kết quả trộn</h3>
