@@ -16,12 +16,25 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🐙</span><div><h2>Tra cứu GitHub</h2><p class="muted">Xem hồ sơ tài khoản hoặc thông tin repo công khai — dữ liệu trực tiếp từ GitHub.</p></div></div>
-  <div class="field"><label for="tcg-mode">Tra cứu gì</label><select id="tcg-mode"><option value="user">Người dùng — hồ sơ tài khoản</option><option value="repo">Repo — thông tin owner/repo</option></select></div>
-  <div class="field"><label for="tcg-input" id="tcg-label">Tên tài khoản</label><input id="tcg-input" type="text" placeholder="Ví dụ: torvalds" value="torvalds" autocomplete="off" spellcheck="false"></div>
-  <button type="button" class="btn btn-primary" id="tcg-go">Tra cứu</button>
-  <div id="tcg-out"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="tcg-mode">Tra cứu gì</label><select id="tcg-mode"><option value="user">Người dùng — hồ sơ tài khoản</option><option value="repo">Repo — thông tin owner/repo</option></select></div>
+        <div class="field"><label for="tcg-input" id="tcg-label">Tên tài khoản</label><input id="tcg-input" type="text" placeholder="Ví dụ: torvalds" value="torvalds" autocomplete="off" spellcheck="false"></div>
+        <button type="button" class="btn btn-primary" id="tcg-go">Tra cứu</button>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="tcg-out"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
   <p class="note">Dữ liệu lấy trực tiếp từ api.github.com, không cần đăng nhập. Chỉ tra được tài khoản và repo công khai. GitHub giới hạn 60 lượt tra cứu/giờ cho mỗi địa chỉ IP khi không đăng nhập.</p>
 </div>`;
 }

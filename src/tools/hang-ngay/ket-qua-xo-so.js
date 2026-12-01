@@ -14,20 +14,34 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel">
-    <div class="tool-head"><h2>🎲 Kết quả xổ số 3 miền</h2><p class="muted">CHỈ tra kết quả — không dự đoán, không soi cầu. Dữ liệu làm mới 2 lần/ngày.</p></div>
-    <div class="tabs">
-      <button id="xs-tab-bac" class="tab tab-active" type="button">Miền Bắc</button>
-      <button id="xs-tab-trung" class="tab" type="button">Miền Trung</button>
-      <button id="xs-tab-nam" class="tab" type="button">Miền Nam</button>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="tabs">
+          <button id="xs-tab-bac" class="tab tab-active" type="button">Miền Bắc</button>
+          <button id="xs-tab-trung" class="tab" type="button">Miền Trung</button>
+          <button id="xs-tab-nam" class="tab" type="button">Miền Nam</button>
+        </div>
+        <div class="grid-2">
+          <div class="field"><label for="xs-two">Dò nhanh 2 số cuối</label><input id="xs-two" type="text" inputmode="numeric" maxlength="2" placeholder="Ví dụ: 47"></div>
+          <div class="field"><label>&nbsp;</label><button id="xs-clear" class="btn btn-ghost" type="button">Xóa dò số</button></div>
+        </div>
+        <p class="muted small">Nhập 2 số cuối — số trùng khớp được tô sáng trong các giải.</p>
+      </div>
     </div>
-    <div class="grid-2">
-      <div class="field"><label for="xs-two">Dò nhanh 2 số cuối</label><input id="xs-two" type="text" inputmode="numeric" maxlength="2" placeholder="Ví dụ: 47"></div>
-      <div class="field"><label>&nbsp;</label><button id="xs-clear" class="btn btn-ghost" type="button">Xóa dò số</button></div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="xs-out"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
     </div>
-    <div id="xs-out"></div>
-    <p class="note">Nguồn: xskt.com.vn. Kết quả chỉ để tham khảo — đối chiếu với vé số và đài phát hành khi lĩnh thưởng.</p>
-  </div>`;
+  </div>
+  <p class="note">CHỈ tra kết quả — không dự đoán, không soi cầu. Dữ liệu làm mới 2 lần/ngày. Nguồn: xskt.com.vn. Kết quả chỉ để tham khảo — đối chiếu với vé số và đài phát hành khi lĩnh thưởng.</p>
+</div>`;
 }
 
 export function init(root) {

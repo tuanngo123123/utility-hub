@@ -15,28 +15,42 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel">
-    <div class="tool-head"><h2>🐉 Tử vi hằng ngày 12 con giáp</h2><p class="muted">Chọn con giáp của bạn để xem vận trình hôm nay. Kết quả cố định trong ngày — mở lại lúc nào cũng như nhau.</p></div>
-    <div class="field"><label for="tv-zodiac">Con giáp của bạn</label><select id="tv-zodiac">
-      <option value="0">Tý — Chuột</option>
-      <option value="1">Sửu — Trâu</option>
-      <option value="2">Dần — Hổ</option>
-      <option value="3">Mão — Mèo</option>
-      <option value="4">Thìn — Rồng</option>
-      <option value="5">Tỵ — Rắn</option>
-      <option value="6">Ngọ — Ngựa</option>
-      <option value="7">Mùi — Dê</option>
-      <option value="8">Thân — Khỉ</option>
-      <option value="9">Dậu — Gà</option>
-      <option value="10">Tuất — Chó</option>
-      <option value="11">Hợi — Heo</option>
-    </select></div>
-    <button id="tv-go" class="btn btn-primary" type="button">Xem tử vi hôm nay</button>
-    <div id="tv-out" class="result"></div>
-    <h3>Bảng xếp hạng 12 tuổi hôm nay</h3>
-    <div id="tv-rank"></div>
-    <p class="note">Nội dung chỉ mang tính giải trí, không có cơ sở khoa học. Đừng dựa vào đây để quyết định tiền bạc hay sức khỏe.</p>
-  </div>`;
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="tv-zodiac">Con giáp của bạn</label><select id="tv-zodiac">
+          <option value="0">Tý — Chuột</option>
+          <option value="1">Sửu — Trâu</option>
+          <option value="2">Dần — Hổ</option>
+          <option value="3">Mão — Mèo</option>
+          <option value="4">Thìn — Rồng</option>
+          <option value="5">Tỵ — Rắn</option>
+          <option value="6">Ngọ — Ngựa</option>
+          <option value="7">Mùi — Dê</option>
+          <option value="8">Thân — Khỉ</option>
+          <option value="9">Dậu — Gà</option>
+          <option value="10">Tuất — Chó</option>
+          <option value="11">Hợi — Heo</option>
+        </select></div>
+        <button id="tv-go" class="btn btn-primary" type="button">Xem tử vi hôm nay</button>
+        <p class="muted small">Kết quả cố định trong ngày — mở lại lúc nào cũng như nhau.</p>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="tv-out" class="result"><p class="muted">Chọn con giáp rồi bấm "Xem tử vi hôm nay".</p></div>
+      <h3>Bảng xếp hạng 12 tuổi hôm nay</h3>
+      <div id="tv-rank"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
+  <p class="note">Nội dung chỉ mang tính giải trí, không có cơ sở khoa học. Đừng dựa vào đây để quyết định tiền bạc hay sức khỏe.</p>
+</div>`;
 }
 
 export function init(root) {

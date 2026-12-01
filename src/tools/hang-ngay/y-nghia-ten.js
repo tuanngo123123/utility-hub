@@ -15,13 +15,26 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel">
-    <div class="tool-head"><h2>📛 Ý nghĩa tên</h2><p class="muted">Nhập họ tên đầy đủ — công cụ phân tích ý nghĩa từng chữ và tổng kết nét tính cách chung của cái tên.</p></div>
-    <div class="field"><label for="yt-name">Họ và tên</label><input id="yt-name" type="text" maxlength="60" placeholder="Ví dụ: Nguyễn Minh Tuấn"></div>
-    <button id="yt-go" class="btn btn-primary" type="button">Xem ý nghĩa tên</button>
-    <div id="yt-out" class="result"></div>
-    <p class="note">Ý nghĩa mang tính tham khảo, giải trí. Chữ nào chưa có trong từ điển sẽ được ghi rõ, không tự suy diễn.</p>
-  </div>`;
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="yt-name">Họ và tên</label><input id="yt-name" type="text" maxlength="60" placeholder="Ví dụ: Nguyễn Minh Tuấn"></div>
+        <button id="yt-go" class="btn btn-primary" type="button">Xem ý nghĩa tên</button>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="yt-out" class="result"><p class="muted">Nhập họ tên rồi bấm "Xem ý nghĩa tên" để xem ý nghĩa từng chữ.</p></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
+  <p class="note">Ý nghĩa mang tính tham khảo, giải trí. Chữ nào chưa có trong từ điển sẽ được ghi rõ, không tự suy diễn.</p>
+</div>`;
 }
 
 export function init(root) {

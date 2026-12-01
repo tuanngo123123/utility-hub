@@ -13,8 +13,7 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>⭐</span><div><h2>Danh sách repo chọn lọc</h2><p class="muted">Những repo mã nguồn mở nổi tiếng, đáng đọc code và học hỏi — lọc theo chủ đề bạn quan tâm.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
   <div class="tabs" id="rcl-tabs">
     <button type="button" class="tab tab-active" data-rcl-topic="all">Tất cả</button>
     <button type="button" class="tab" data-rcl-topic="web">Web</button>
@@ -24,6 +23,11 @@ export function body() {
     <button type="button" class="tab" data-rcl-topic="mobile">Mobile</button>
   </div>
   <div id="rcl-list"></div>
+  <div class="m2-result-actions">
+    <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+    <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+    <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+  </div>
   <p class="note">Số sao là ước tính tại thời điểm viết (tháng 11/2026), có thể đã đổi. Bấm vào tên repo để mở trên GitHub.</p>
 </div>`;
 }

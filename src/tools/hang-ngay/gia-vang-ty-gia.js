@@ -15,34 +15,48 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel">
-    <div class="tool-head"><h2>💰 Giá vàng SJC &amp; tỷ giá trực tiếp</h2><p class="muted">Giá vàng và tỷ giá làm mới mỗi 30 phút.</p></div>
-    <div id="gv-status" class="note">Đang tải dữ liệu…</div>
-    <h3>Vàng trong nước (đồng/lượng)</h3>
-    <div id="gv-gold"></div>
-    <h3>Vàng thế giới</h3>
-    <div id="gv-world"></div>
-    <h3>Tỷ giá so với VND</h3>
-    <div id="gv-fx"></div>
-    <h3>Đổi ngoại tệ nhanh</h3>
-    <div class="grid-3">
-      <div class="field"><label for="gv-amount">Số tiền (ngoại tệ đã chọn)</label><input id="gv-amount" type="number" min="0" step="any" value="100" inputmode="decimal"></div>
-      <div class="field"><label for="gv-cur">Ngoại tệ</label><select id="gv-cur">
-        <option value="USD">USD — Đô la Mỹ</option>
-        <option value="EUR">EUR — Euro</option>
-        <option value="JPY">JPY — Yên Nhật</option>
-        <option value="KRW">KRW — Won Hàn Quốc</option>
-        <option value="CNY">CNY — Nhân dân tệ</option>
-        <option value="GBP">GBP — Bảng Anh</option>
-        <option value="AUD">AUD — Đô la Úc</option>
-        <option value="SGD">SGD — Đô la Singapore</option>
-        <option value="THB">THB — Baht Thái</option>
-      </select></div>
-      <div class="field"><label>&nbsp;</label><button id="gv-convert" class="btn btn-primary" type="button">Đổi sang VND</button></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <h3>Đổi ngoại tệ nhanh</h3>
+        <div class="grid-3">
+          <div class="field"><label for="gv-amount">Số tiền (ngoại tệ đã chọn)</label><input id="gv-amount" type="number" min="0" step="any" value="100" inputmode="decimal"></div>
+          <div class="field"><label for="gv-cur">Ngoại tệ</label><select id="gv-cur">
+            <option value="USD">USD — Đô la Mỹ</option>
+            <option value="EUR">EUR — Euro</option>
+            <option value="JPY">JPY — Yên Nhật</option>
+            <option value="KRW">KRW — Won Hàn Quốc</option>
+            <option value="CNY">CNY — Nhân dân tệ</option>
+            <option value="GBP">GBP — Bảng Anh</option>
+            <option value="AUD">AUD — Đô la Úc</option>
+            <option value="SGD">SGD — Đô la Singapore</option>
+            <option value="THB">THB — Baht Thái</option>
+          </select></div>
+          <div class="field"><label>&nbsp;</label><button id="gv-convert" class="btn btn-primary" type="button">Đổi sang VND</button></div>
+        </div>
+        <div id="gv-convert-out" class="result"></div>
+        <p class="muted small">Đổi theo tỷ giá vừa tải.</p>
+      </div>
     </div>
-    <div id="gv-convert-out" class="result"></div>
-    <p class="note">Nguồn: giá vàng vang.today; tỷ giá open.er-api.com. Số liệu chỉ để tham khảo, giá mua bán thực tế theo niêm yết tại cửa hàng/ngân hàng.</p>
-  </div>`;
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="gv-status" class="note">Đang tải dữ liệu…</div>
+      <h3>Vàng trong nước (đồng/lượng)</h3>
+      <div id="gv-gold"></div>
+      <h3>Vàng thế giới</h3>
+      <div id="gv-world"></div>
+      <h3>Tỷ giá so với VND</h3>
+      <div id="gv-fx"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
+  <p class="note">Giá vàng và tỷ giá làm mới mỗi 30 phút. Nguồn: giá vàng vang.today; tỷ giá open.er-api.com. Số liệu chỉ để tham khảo, giá mua bán thực tế theo niêm yết tại cửa hàng/ngân hàng.</p>
+</div>`;
 }
 
 export function init(root) {

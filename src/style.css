@@ -922,6 +922,14 @@ button.chip-cat[aria-pressed="true"]:hover,
 .result-row + .result-row { border-top: 1px dashed var(--line-soft); }
 .result-row span { min-width: 0; }
 .result-row strong { text-align: right; min-width: 0; overflow-wrap: anywhere; }
+/* Thẻ kết quả M2 hẹp (440px): ô đầu của hàng kết quả không được co
+   nhỏ hơn từ dài nhất — nếu không chữ gãy giữa từ (vd "Min/h" ở
+   y-nghia-ten). Ô sau vẫn co và gãy dòng bình thường. */
+/* `overflow-wrap: anywhere` trên strong (dòng .result-row) làm min-content
+   tính theo 1 ký tự — phải trả về `break-word` ở ô đầu thì min-content
+   mới bằng từ dài nhất (break-word vẫn gãy từ dài quá khổ khi cần). */
+.m2-result-card .result-row span:first-child { min-width: min-content; }
+.m2-result-card .result-row span:first-child strong { overflow-wrap: break-word; }
 @media (max-width: 480px) {
   /* Điện thoại: hàng kết quả xếp dọc (nhãn trên, giá trị dưới) để
      con số không bị ép hẹp tới mức gãy dòng giữa chừng. */

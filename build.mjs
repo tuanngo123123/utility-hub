@@ -425,6 +425,16 @@ const M2_SLUGS = new Set([
   'anh-the-3x4-4x6', 'tao-bieu-do',
   'chuyen-ma-tieng-viet-tcvn3-vni-unicode', 'chinh-sua-anh',
   'vietqr-wifi-qr', 'dev-tools', 'chon-mon-an',
+  // Đợt 13 chuyển M2 (01/12) — Hằng ngày B + GitHub B:
+  // 8B chỉ-wrapper; logic/nút bấm/thư viện vendor giữ nguyên.
+  // github-trending/repo-chon-loc: chỉ hiển thị, wrapper + đầu trang
+  // M2, không bố cục 2 cột. gia-vang-ty-gia/ket-qua-xo-so: dữ liệu
+  // Action fetch lúc chạy, giữ lazy-load + trạng thái tải/lỗi.
+  // tra-cuu-github: giữ trạng thái lỗi (giới hạn 60 lượt/giờ/IP).
+  // y-nghia-ten: kết quả văn bản dài, không ép dạng số.
+  'gia-vang-ty-gia', 'ket-qua-xo-so', 'tu-vi-12-con-giap',
+  'y-nghia-ten', 'github-trending', 'repo-chon-loc',
+  'tao-readme-badge', 'tra-cuu-github',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;

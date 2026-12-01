@@ -20,11 +20,15 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🔥</span><div><h2>GitHub Trending</h2><p class="muted">Top repo được tạo và được sao nhiều nhất trong 7 ngày gần nhất — chỉ hiện repo đã có mô tả tiếng Việt.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
   <div id="ght-out"><p class="note">Đang tải danh sách trending…</p></div>
   <div><button type="button" class="btn btn-ghost" id="ght-retry" style="display:none">Thử lại</button></div>
   <p class="note" id="ght-updated"></p>
+  <div class="m2-result-actions">
+    <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+    <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+    <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+  </div>
   <p class="note">Dữ liệu do Tiện Ích Hub tổng hợp từ GitHub, làm mới hằng ngày. Repo dạng crack, bypass, hack hoặc lách đăng ký/mã mời không hiện ở đây.</p>
 </div>`;
 }
