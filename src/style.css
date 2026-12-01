@@ -4429,6 +4429,33 @@ body.gv-teach .gv-app .gv-noise-stage { min-height: 150px; padding: 12px 12px 6p
 }
 /* Nền trang theo token (chỉ chế độ sáng; chế độ tối giữ nền tối). */
 html:not([data-theme="dark"]) body:has(.m2-page) { background: #F6F7FB; }
+
+/* M2 NHẸ (01/12, 15 công cụ loại C độc lập — xem M2_LIGHT_SLUGS
+   trong build.mjs): CHỈ phông + màu + nền trang + H1 + focus, cùng
+   token --m2-* với .m2-page (để .m2-head-desc/.m2-head-legal dùng
+   chung). CỐ TÌNH không có các luật .tool-try/.field/.result của
+   .m2-page — công cụ C dùng class .field/.result bên trong, lột
+   khung/viền của chúng là đụng bố cục, trái luật M2 nhẹ. Khung
+   .tool-try, nút bấm, ô nhập của công cụ giữ nguyên 100%. */
+.m2-light {
+  --m2-primary: #1747E6;
+  --m2-primary-dark: #0E2FA8;
+  --m2-accent: #F59E0B;
+  --m2-ink: #0F172A;
+  --m2-muted: #475569;
+  --m2-faint: #64748B;
+  --m2-bg: #F6F7FB;
+  --m2-surface: #FFFFFF;
+  --m2-line: #DCE1EA;
+  --m2-line-input: #C5CDDA;
+  max-width: 1120px;
+  margin: 0 auto;
+  font-family: 'Be Vietnam Pro', 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--m2-ink);
+}
+html:not([data-theme="dark"]) body:has(.m2-light) { background: #F6F7FB; }
+.m2-light :focus-visible { outline: 3px solid var(--m2-accent); outline-offset: 2px; }
+.m2-light .tool-page-head h1 { font-size: 34px; line-height: 1.2; }
 .m2-page :focus-visible { outline: 3px solid var(--m2-accent); outline-offset: 2px; }
 
 /* Đầu trang: H1 34px + 1 dòng mô tả ngắn + dòng căn cứ pháp lý.

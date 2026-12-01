@@ -443,6 +443,33 @@ const M2_SLUGS = new Set([
   'goi-y-loi-nhan-xet-hoc-sinh', 'ma-tran-va-ban-dac-ta-de-kiem-tra',
   'tron-de-trac-nghiem',
 ]);
+// M2 NHẸ (01/12, quyết định của Tuấn "tùy cậu" — tớ quyết): 15 công
+// cụ loại C độc lập — CHỈ đổi phông + đầu trang kiểu M2, KHÔNG đụng
+// bố cục/logic bên trong, KHÔNG sửa file công cụ nào. Trang trong
+// danh sách này được wrapper .m2-light (Be Vietnam Pro + #1747E6,
+// màu cố định — token --m2-* copy từ .m2-page, xem src/style.css)
+// + đầu trang kiểu M2 (breadcrumb → danh mục, chip hạng mục ẩn,
+// giới thiệu dài xuống dưới khung). KHÔNG chèn money-formulas.js
+// (chỉ M2_SLUGS mới chèn — xem toolPageHtml), KHÔNG bố cục
+// .m2-layout, KHÔNG live-calc, hàng Chia sẻ/Góp ý khung giữ nguyên
+// (công cụ nhẹ không có nút chia sẻ trong thẻ kết quả như M2).
+// KHÔNG BAO GỒM nhóm giáo viên (12 mục: 10 tab app Bàn giáo viên +
+// so-diem-lop-tt22 + so-do-cho-ngoi) — Bàn giáo viên đã dùng
+// Be Vietnam Pro + #1747E6 sẵn (.gv-app, MẪU 5 tự-contained);
+// đổi đầu trang/phông ở đó chỉ thêm rủi ro, không có lợi.
+// Cơ chế dùng .m2-light RIÊNG thay vì tái dùng .m2-page: các luật
+// .m2-page .field / .tool-try .result sẽ lột khung/viền ô kết quả
+// của công cụ C (cả 15 đều dùng class .field/.result bên trong) —
+// trái luật "không đụng bố cục". .m2-light chỉ có phông/màu/nền/H1.
+const M2_LIGHT_SLUGS = new Set([
+  'tro-chuyen-ai', 'may-tinh', 'doc-van-ban-thanh-tieng',
+  'test-go-phim', 'hoc-tu-vung-tieng-anh', 'luyen-cuu-chuong',
+  'luyen-tinh-nham', 'test-logic', 'quiz-tinh-cach',
+  'quay-so-boc-tham', 'bam-gio-dem-nguoc', 'pomodoro',
+  'dem-nguoc-su-kien', 'dong-ho-the-gioi', 'checklist-vali',
+]);
+// Bảo vệ: slug không được vừa M2 vừa M2 nhẹ.
+for (const s of M2_LIGHT_SLUGS) if (M2_SLUGS.has(s)) fail(`M2_LIGHT_SLUGS trùng M2_SLUGS: ${s}.`);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;
 function getM2FormulasSrc() {
@@ -709,6 +736,11 @@ function toolPageHtml(tool, index, noscriptLinks) {
   // Công cụ không có trong TOOL_CONTENT thì các chuỗi dưới rỗng, trang giữ nguyên.
   const content = TOOL_CONTENT[tool.slug] || null;
   const isM2 = M2_SLUGS.has(tool.slug);
+  // M2 nhẹ: cùng wrapper + đầu trang kiểu M2 (isM2Page) nhưng KHÔNG
+  // chèn money-formulas.js, KHÔNG đổi bố cục, hàng Chia sẻ khung giữ
+  // nguyên — xem chú thích M2_LIGHT_SLUGS ở trên.
+  const isM2Light = M2_LIGHT_SLUGS.has(tool.slug);
+  const isM2Page = isM2 || isM2Light;
   const isTronDe = TRONDE_SLUGS.has(tool.slug);
   const isSoDiem = SODIEM_SLUGS.has(tool.slug);
   const isNhanXet = NHANXET_SLUGS.has(tool.slug);
@@ -729,7 +761,7 @@ function toolPageHtml(tool, index, noscriptLinks) {
     : '';
   // Dòng căn cứ pháp lý (SEO lô 1): 1 dòng cho mỗi công cụ tài chính/luật.
   // MẪU 2: dòng này chuyển lên đầu trang (dưới H1) nên không lặp lại ở dưới.
-  const legalHtml = content && content.legalBasis && !isM2
+  const legalHtml = content && content.legalBasis && !isM2Page
     ? `<p class="note tool-legal">${esc(content.legalBasis)}</p>`
     : '';
   // Dòng tham khảo khi finance = true; công cụ có disclaimer riêng (điện,
@@ -851,7 +883,7 @@ function toolPageHtml(tool, index, noscriptLinks) {
   // ngày duy nhất trang ghi là 01/7/2026 của trần BHXH, nằm trong câu
   // đó đúng ngữ cảnh) + ngày cập nhật (content.updatedAt, ngày rà lại
   // số liệu của công cụ). Trang thường giữ luật cũ (có intro thì bỏ desc).
-  const headDescHtml = isM2
+  const headDescHtml = isM2Page
     ? `<p class="m2-head-desc">${esc(tool.desc)}</p>${content && content.legalBasis ? `<p class="m2-head-legal">${esc(content.legalBasis)}${content.updatedAt ? ` Cập nhật ${esc(content.updatedAt)}.` : ''}</p>` : ''}`
     : (content ? '' : `<p class="muted">${esc(tool.desc)}</p>`);
   // Ví dụ tính sẵn + nút "Thử với số này" (SEO lô 1): khối SSR để Google
@@ -928,13 +960,13 @@ function toolPageHtml(tool, index, noscriptLinks) {
   // (ngay sau khung công cụ) nên cả trang MẪU 2 cũng có.
   const donateHtml = `<p class="uh-donate-line">Công cụ này có ích? <a href="/ung-ho/">Ủng hộ một ly cà phê →</a></p>`;
   const bodyInner = `
-  <nav class="breadcrumb" aria-label="Đường dẫn">${isM2 ? `<a href="/cong-cu/?cat=${esc(tool.categorySlug)}">← ${esc(tool.categoryLabel)}</a>` : `<a href="/cong-cu/">← Tất cả công cụ</a>`}</nav>
+  <nav class="breadcrumb" aria-label="Đường dẫn">${isM2Page ? `<a href="/cong-cu/?cat=${esc(tool.categorySlug)}">← ${esc(tool.categoryLabel)}</a>` : `<a href="/cong-cu/">← Tất cả công cụ</a>`}</nav>
   <header class="tool-page-head">
     <h1>${esc(tool.name)}</h1>
     ${headDescHtml}
-    ${isM2 ? '' : `<span class="chip chip-cat" style="--cat-color: ${esc(catColor)}; --cat-color-dark: ${esc(catColorDark)}">${esc(tool.categoryLabel)}</span>`}
+    ${isM2Page ? '' : `<span class="chip chip-cat" style="--cat-color: ${esc(catColor)}; --cat-color-dark: ${esc(catColorDark)}">${esc(tool.categoryLabel)}</span>`}
   </header>
-  ${isM2 ? '' : introHtml}
+  ${isM2Page ? '' : introHtml}
   ${gvAppHtml}
   <div class="tool-try" style="--cat-color: ${esc(catColor)}; --cat-color-dark: ${esc(catColorDark)}">
     <div id="tool-root">${tool.bodyHtml}</div>
@@ -962,14 +994,14 @@ function toolPageHtml(tool, index, noscriptLinks) {
   });
   </script>
   <script src="/assets/tool-state.js" defer></script>
-  ${isM2 ? introHtml : ''}
+  ${isM2Page ? introHtml : ''}
   ${exampleHtml}
   ${legalHtml}
   ${faqHtml}
   ${disclaimerHtml}
   ${relatedHtml}
   ${guideHtml}`;
-  const body = isM2 ? `<div class="m2-page">${bodyInner}</div>` : bodyInner;
+  const body = isM2 ? `<div class="m2-page">${bodyInner}</div>` : isM2Light ? `<div class="m2-light">${bodyInner}</div>` : bodyInner;
   return shell({
     title: `${tool.seoTitle || tool.name} | ${SITE_NAME}`,
     desc: tool.seoDesc || tool.desc,
