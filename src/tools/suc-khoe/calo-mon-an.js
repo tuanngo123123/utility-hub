@@ -1,4 +1,10 @@
 // Calo món ăn Việt — tra calo từng món, cộng dồn cả bữa ăn.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau; nút "Thêm vào bữa" giữ lại trong thẻ nhập
+// (đây là hành động thêm món, không phải nút Tính); "Điền ví dụ (bữa trưa)"
+// và "Xóa bữa ăn" chuyển thành link chữ dưới thẻ nhập; bảng các món trong
+// bữa đặt dưới bố cục 2 cột (rộng hết khung 1120px). Công thức giữ trong
+// init() (không có trong M2_CALC); thẻ kết quả, 3 nút, thanh dính đáy dùng
+// chung qua UH.m2.
 export const meta = {
   id: 'calo-mon-an',
   name: 'Calo món ăn Việt: tra cứu & cộng bữa ăn',
@@ -13,44 +19,52 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head">
-    <p class="muted">Chọn món, nhập số khẩu phần rồi bấm "Thêm vào bữa" — bảng dưới sẽ cộng dồn tổng calo cả bữa của bạn.</p>
-  </div>
-  <div class="grid-3">
-    <div class="field">
-      <label for="cma-dish">Món ăn / đồ uống</label>
-      <select id="cma-dish"></select>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field m2-field">
+          <label for="cma-dish">Món ăn / đồ uống</label>
+          <select id="cma-dish" class="m2-select"></select>
+        </div>
+        <div class="field m2-field">
+          <label for="cma-portion">Số khẩu phần</label>
+          <input id="cma-portion" class="m2-num" type="text" inputmode="decimal" value="1" placeholder="Ví dụ: 1">
+        </div>
+      </div>
+      <div class="m2-input-bottom">
+        <button type="button" class="btn btn-primary" id="cma-add">Thêm vào bữa</button>
+        <div>
+          <button type="button" class="m2-example-link" id="cma-example">Điền ví dụ (bữa trưa)</button>
+          <span class="muted"> · </span>
+          <button type="button" class="m2-example-link" id="cma-clear">Xóa bữa ăn</button>
+        </div>
+      </div>
     </div>
-    <div class="field">
-      <label for="cma-portion">Số khẩu phần</label>
-      <input id="cma-portion" type="text" inputmode="decimal" value="1" placeholder="Ví dụ: 1">
-    </div>
-    <div class="field">
-      <label>&nbsp;</label>
-      <button type="button" class="btn btn-primary" id="cma-add">Thêm vào bữa</button>
+    <div class="m2-result-card" id="cma-result-card">
+      <div id="cma-out"></div>
     </div>
   </div>
-  <div class="btn-row">
-    <button type="button" class="btn btn-ghost" id="cma-example">Điền ví dụ (bữa trưa)</button>
-    <button type="button" class="btn btn-ghost" id="cma-clear">Xóa bữa ăn</button>
-  </div>
-  <div id="cma-out"></div>
+  <div id="cma-extra"></div>
   <p class="note">Số liệu là calo ước tính theo khẩu phần chuẩn (1 tô, 1 đĩa, 1 ổ…), tham khảo Bảng thành phần dinh dưỡng thực phẩm Việt Nam và các bảng calo phổ biến. Calo thực tế dao động tùy quán, tùy lượng dầu mỡ và gia vị — dùng để ước lượng khẩu phần, không thay thế tư vấn dinh dưỡng. Nhu cầu tham khảo: người trưởng thành khoảng 1.800–2.200 kcal/ngày tùy giới tính và mức vận động.</p>
 </div>`;
 }
 
 export function init(root) {
   const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const fmtNum = U.fmtNum || (n => n.toLocaleString('vi-VN'));
   const parseNum = U.parseNum || (v => { const n = parseFloat(String(v).replace(/[\s.]/g, '').replace(',', '.')); return isNaN(n) ? 0 : n; });
   const $ = id => root.querySelector('#' + id);
   const markErr = U.markFieldError || function (el, msg) { $('cma-out').innerHTML = '<p class="error">' + msg + '</p>'; };
   const clearErrs = U.clearFieldErrors || function () {};
   const focusEl = U.focusField || function (el) { if (el) el.focus(); };
-  const bindCopy = U.bindCopyButtons || function () {};
   const escAttr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
   const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  if (!M2) {
+    $('cma-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
 
   // Tên món, khẩu phần chuẩn, kcal ước tính. Nhóm: Món nước / Cơm & xôi /
   // Bánh & ăn vặt / Đồ uống & tráng miệng / Trái cây & khác.
@@ -90,6 +104,15 @@ export function init(root) {
   let meal = [];
   const FLAT = {};
   DISHES.forEach(g => g[1].forEach(d => { FLAT[d[0]] = d; }));
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('cma-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép tổng calo bữa ăn',
+  });
 
   // Đổ danh sách món vào select, nhóm theo optgroup.
   $('cma-dish').innerHTML = DISHES.map(g => '<optgroup label="' + escAttr(g[0]) + '">'
@@ -97,31 +120,50 @@ export function init(root) {
     + '</optgroup>').join('');
 
   function render() {
-    const out = $('cma-out');
     if (!meal.length) {
-      out.innerHTML = '<p class="muted">Bữa ăn đang trống — chọn món ở trên và bấm "Thêm vào bữa".</p>';
+      sticky.hide();
+      M2.renderEmpty($('cma-out'), 'Bữa ăn đang trống — chọn món ở trên và bấm "Thêm vào bữa".');
+      $('cma-extra').innerHTML = '';
       return;
     }
     const total = meal.reduce((s, m) => s + m.kcal, 0);
     const pct2000 = Math.round(total / 2000 * 100);
+    lastCopyText = 'Bữa ăn: ' + meal.map(m => m.name + ' × ' + m.portion + ' (' + m.kcal + ' kcal)').join('; ') + ' — Tổng: ' + total + ' kcal (khoảng ' + pct2000 + '% nhu cầu 2.000 kcal/ngày).';
+    M2.renderResult($('cma-out'), {
+      label: 'Tổng calo bữa ăn',
+      value: fmtNum(total) + ' kcal',
+      pctLine: 'Khoảng ' + pct2000 + '% nhu cầu tham khảo 2.000 kcal/ngày · ' + meal.length + ' món',
+      rows: [
+        { label: 'Nhu cầu tham khảo mỗi ngày', value: '2.000 kcal' },
+        { label: 'Số món trong bữa', value: String(meal.length) + ' món' },
+      ],
+      steps: null,
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép tổng calo bữa ăn',
+      shareTitle: 'Calo món ăn Việt — tra cứu & cộng bữa ăn',
+      image: {
+        title: 'CALO BỮA ĂN',
+        file: 'calo-mon-an.png',
+        heroLabel: 'Tổng calo bữa ăn',
+        heroValue: fmtNum(total) + ' kcal',
+        pctLine: 'Khoảng ' + pct2000 + '% nhu cầu tham khảo 2.000 kcal/ngày · ' + meal.length + ' món',
+        rows: [
+          ['Tổng calo bữa ăn', fmtNum(total) + ' kcal', true],
+          ['Nhu cầu tham khảo mỗi ngày', '2.000 kcal', false],
+          ['Số món trong bữa', String(meal.length) + ' món', false],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Tổng calo', fmtNum(total) + ' kcal');
+    // Bảng các món trong bữa: đặt dưới bố cục 2 cột như bảng lịch trả nợ
+    // của lai-vay, kèm nút Xóa từng món.
     const rows = meal.map((m, i) => '<tr><td>' + escHtml(m.name) + '</td><td>' + escHtml(m.portion) + '</td><td>' + fmtNum(m.kcal) + ' kcal</td>'
       + '<td><button type="button" class="btn btn-ghost" data-cma-del="' + i + '">Xóa</button></td></tr>').join('');
-    const copyText = 'Bữa ăn: ' + meal.map(m => m.name + ' × ' + m.portion + ' (' + m.kcal + ' kcal)').join('; ') + ' — Tổng: ' + total + ' kcal (khoảng ' + pct2000 + '% nhu cầu 2.000 kcal/ngày).';
-    out.innerHTML = `
-<div class="result">
-  <div class="result-hero">
-    <p class="result-hero-label">Tổng calo bữa ăn</p>
-    <div class="result-hero-value">${fmtNum(total)} kcal</div>
-    <p class="result-hero-sub">Khoảng ${pct2000}% nhu cầu tham khảo 2.000 kcal/ngày · ${meal.length} món</p>
-  </div>
-  <div class="result-actions"><button type="button" class="btn btn-ghost copy-btn" data-copy="${escAttr(copyText)}" data-copy-msg="Đã chép tổng calo bữa ăn">Chép kết quả</button></div>
-</div>
-<table class="tbl">
-  <thead><tr><th>Món</th><th>Khẩu phần</th><th>Calo</th><th></th></tr></thead>
-  <tbody>${rows}</tbody>
-</table>`;
-    bindCopy(out);
-    out.querySelectorAll('[data-cma-del]').forEach(btn => {
+    $('cma-extra').innerHTML = '<h3 class="m2-schedule-title">Các món trong bữa</h3>'
+      + '<p class="m2-schedule-hint">Bảng có 4 cột — vuốt ngang để xem đủ.</p>'
+      + '<table class="tbl"><thead><tr><th>Món</th><th>Khẩu phần</th><th>Calo</th><th></th></tr></thead><tbody>'
+      + rows + '</tbody></table>';
+    $('cma-extra').querySelectorAll('[data-cma-del]').forEach(btn => {
       btn.addEventListener('click', () => {
         meal.splice(parseInt(btn.getAttribute('data-cma-del'), 10), 1);
         render();
