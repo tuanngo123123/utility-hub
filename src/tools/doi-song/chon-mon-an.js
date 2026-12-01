@@ -13,17 +13,28 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🍜</span><div><h2>Chọn món ăn ngẫu nhiên</h2><p class="muted">Hôm nay ăn gì? Để công cụ chọn giúp bạn một món Việt ngon.</p></div></div>
-  <div class="grid-2">
-    <div class="field"><label for="cma-meal">Buổi ăn</label><select id="cma-meal"><option value="all">Cả ngày</option><option value="sang">Sáng</option><option value="trua">Trưa</option><option value="toi">Tối</option></select></div>
-    <div class="field"><label for="cma-veg">Kiểu món</label><select id="cma-veg"><option value="all">Tất cả</option><option value="chay">Chỉ món chay</option><option value="man">Chỉ món mặn</option></select></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="cma-meal">Buổi ăn</label><select id="cma-meal"><option value="all">Cả ngày</option><option value="sang">Sáng</option><option value="trua">Trưa</option><option value="toi">Tối</option></select></div>
+        <div class="field"><label for="cma-veg">Kiểu món</label><select id="cma-veg"><option value="all">Tất cả</option><option value="chay">Chỉ món chay</option><option value="man">Chỉ món mặn</option></select></div>
+        <p>
+          <button type="button" class="btn btn-primary" id="cma-pick">Hôm nay ăn gì?</button>
+          <button type="button" class="btn btn-ghost" id="cma-again">Món khác</button>
+        </p>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="cma-out"><p class="muted">Bấm "Hôm nay ăn gì?" để chọn một món.</p></div>
+      <div class="m2-result-actions" id="cma-share" hidden>
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
   </div>
-  <div>
-    <button type="button" class="btn btn-primary" id="cma-pick">Hôm nay ăn gì?</button>
-    <button type="button" class="btn btn-ghost" id="cma-again">Món khác</button>
-  </div>
-  <div id="cma-out"></div>
   <p class="note">Kho món có 60 món Việt quen thuộc. Bấm "Món khác" nếu chưa ưng món vừa chọn.</p>
 </div>`;
 }
@@ -101,7 +112,7 @@ export function init(root) {
     let pool = DISHES.filter(d => (meal === 'all' || d.m.indexOf(meal) !== -1));
     if (veg === 'chay') pool = pool.filter(d => d.c);
     if (veg === 'man') pool = pool.filter(d => !d.c);
-    if (!pool.length) { $('cma-out').innerHTML = '<p class="error">Không có món nào khớp bộ lọc. Thử nới bộ lọc nhé.</p>'; return; }
+    if (!pool.length) { $('cma-out').innerHTML = '<p class="error">Không có món nào khớp bộ lọc. Thử nới bộ lọc nhé.</p>'; $('cma-share').hidden = true; return; }
     let candidates = pool.filter(d => d.n !== lastPick);
     if (!candidates.length) candidates = pool;
     const dish = candidates[Math.floor(Math.random() * candidates.length)];
@@ -113,6 +124,7 @@ export function init(root) {
       <div class="result-row"><span>Kiểu món</span><strong>${dish.c ? 'Món chay 🥬' : 'Món mặn'}</strong></div>
       <div class="result-row"><span>Kho món</span><strong>${pool.length} món khớp bộ lọc (tổng ${DISHES.length} món)</strong></div>
     </div>`;
+    $('cma-share').hidden = false;
   }
 
   $('cma-pick').addEventListener('click', pick);

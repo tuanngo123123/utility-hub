@@ -13,44 +13,57 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🖼️</span><div><h2>Chỉnh sửa ảnh: đổi cỡ, nén, đổi định dạng</h2><p class="muted">Chọn ảnh, chọn việc cần làm, tải ảnh mới về — tất cả xử lý ngay trên trình duyệt của bạn.</p></div></div>
-  <p class="note">🔒 Ảnh chỉ được xử lý trên máy của bạn (FileReader + canvas), KHÔNG tải lên máy chủ nào. Giới hạn: file tối đa 20 MB, mỗi chiều tối đa 8.000 px.</p>
-  <div class="field"><label for="csa-file">Chọn ảnh (PNG, JPG, WebP, GIF…)</label><input id="csa-file" type="file" accept="image/*"></div>
-  <div id="csa-info"></div>
-  <div id="csa-preview-wrap" style="display:none"><img id="csa-preview" alt="Ảnh gốc"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <p class="note">🔒 Ảnh chỉ được xử lý trên máy của bạn (FileReader + canvas), KHÔNG tải lên máy chủ nào. Giới hạn: file tối đa 20 MB, mỗi chiều tối đa 8.000 px.</p>
+        <div class="field"><label for="csa-file">Chọn ảnh (PNG, JPG, WebP, GIF…)</label><input id="csa-file" type="file" accept="image/*"></div>
+        <div id="csa-info"></div>
+        <div id="csa-preview-wrap" style="display:none"><img id="csa-preview" alt="Ảnh gốc"></div>
 
-  <div class="tabs">
-    <button type="button" class="tab tab-active" id="csa-tab-resize">Đổi kích thước</button>
-    <button type="button" class="tab" id="csa-tab-compress">Nén ảnh</button>
-    <button type="button" class="tab" id="csa-tab-convert">Đổi định dạng</button>
-  </div>
+        <div class="tabs">
+          <button type="button" class="tab tab-active" id="csa-tab-resize">Đổi kích thước</button>
+          <button type="button" class="tab" id="csa-tab-compress">Nén ảnh</button>
+          <button type="button" class="tab" id="csa-tab-convert">Đổi định dạng</button>
+        </div>
 
-  <div id="csa-pane-resize">
-    <div class="grid-2">
-      <div class="field"><label for="csa-w">Chiều rộng mới (px)</label><input id="csa-w" type="number" min="1" max="8000" placeholder="Ví dụ: 1200"></div>
-      <div class="field"><label for="csa-h">Chiều cao mới (px)</label><input id="csa-h" type="number" min="1" max="8000" placeholder="Ví dụ: 800"></div>
+        <div id="csa-pane-resize">
+          <div class="grid-2">
+            <div class="field"><label for="csa-w">Chiều rộng mới (px)</label><input id="csa-w" type="number" min="1" max="8000" placeholder="Ví dụ: 1200"></div>
+            <div class="field"><label for="csa-h">Chiều cao mới (px)</label><input id="csa-h" type="number" min="1" max="8000" placeholder="Ví dụ: 800"></div>
+          </div>
+          <div class="field"><label><input type="checkbox" id="csa-ratio" checked> Giữ đúng tỷ lệ ảnh gốc</label></div>
+          <div class="field"><label for="csa-resize-fmt">Định dạng ảnh xuất</label><select id="csa-resize-fmt"><option value="">Giữ nguyên định dạng gốc</option><option value="image/jpeg">JPEG (.jpg)</option><option value="image/png">PNG (.png)</option><option value="image/webp">WebP (.webp)</option></select></div>
+          <button type="button" class="btn btn-primary" id="csa-resize-go">Đổi kích thước</button>
+        </div>
+
+        <div id="csa-pane-compress" style="display:none">
+          <div class="field"><label for="csa-quality">Chất lượng: <strong id="csa-quality-val">80%</strong> <span class="muted">(càng thấp càng nhẹ, càng mờ)</span></label><input id="csa-quality" type="range" min="10" max="100" value="80"></div>
+          <div class="field"><label for="csa-compress-fmt">Định dạng ảnh xuất</label><select id="csa-compress-fmt"><option value="image/jpeg">JPEG (.jpg) — nén tốt nhất cho ảnh chụp</option><option value="image/webp">WebP (.webp) — nhẹ hơn JPEG, trình duyệt mới hỗ trợ</option></select></div>
+          <button type="button" class="btn btn-primary" id="csa-compress-go">Nén ảnh</button>
+          <p class="note">PNG không nén được bằng chất lượng nên tab này chỉ xuất JPEG/WebP. Muốn giữ PNG, dùng tab "Đổi kích thước" và thu nhỏ ảnh.</p>
+        </div>
+
+        <div id="csa-pane-convert" style="display:none">
+          <div class="field"><label for="csa-convert-fmt">Đổi sang định dạng</label><select id="csa-convert-fmt"><option value="image/jpeg">JPEG (.jpg)</option><option value="image/png">PNG (.png)</option><option value="image/webp">WebP (.webp)</option></select></div>
+          <div class="field"><label for="csa-convert-quality">Chất lượng JPEG/WebP: <strong id="csa-convert-quality-val">90%</strong></label><input id="csa-convert-quality" type="range" min="10" max="100" value="90"></div>
+          <button type="button" class="btn btn-primary" id="csa-convert-go">Đổi định dạng</button>
+          <p class="note">Đổi sang JPEG sẽ mất nền trong suốt (phần trong suốt thành nền trắng). Đổi sang PNG giữ được nền trong suốt.</p>
+        </div>
+      </div>
     </div>
-    <div class="field"><label><input type="checkbox" id="csa-ratio" checked> Giữ đúng tỷ lệ ảnh gốc</label></div>
-    <div class="field"><label for="csa-resize-fmt">Định dạng ảnh xuất</label><select id="csa-resize-fmt"><option value="">Giữ nguyên định dạng gốc</option><option value="image/jpeg">JPEG (.jpg)</option><option value="image/png">PNG (.png)</option><option value="image/webp">WebP (.webp)</option></select></div>
-    <button type="button" class="btn btn-primary" id="csa-resize-go">Đổi kích thước</button>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <p class="muted" id="csa-empty">Chọn ảnh rồi chọn việc cần làm — ảnh mới sẽ hiện ở đây.</p>
+      <div id="csa-out"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
   </div>
-
-  <div id="csa-pane-compress" style="display:none">
-    <div class="field"><label for="csa-quality">Chất lượng: <strong id="csa-quality-val">80%</strong> <span class="muted">(càng thấp càng nhẹ, càng mờ)</span></label><input id="csa-quality" type="range" min="10" max="100" value="80"></div>
-    <div class="field"><label for="csa-compress-fmt">Định dạng ảnh xuất</label><select id="csa-compress-fmt"><option value="image/jpeg">JPEG (.jpg) — nén tốt nhất cho ảnh chụp</option><option value="image/webp">WebP (.webp) — nhẹ hơn JPEG, trình duyệt mới hỗ trợ</option></select></div>
-    <button type="button" class="btn btn-primary" id="csa-compress-go">Nén ảnh</button>
-    <p class="note">PNG không nén được bằng chất lượng nên tab này chỉ xuất JPEG/WebP. Muốn giữ PNG, dùng tab "Đổi kích thước" và thu nhỏ ảnh.</p>
-  </div>
-
-  <div id="csa-pane-convert" style="display:none">
-    <div class="field"><label for="csa-convert-fmt">Đổi sang định dạng</label><select id="csa-convert-fmt"><option value="image/jpeg">JPEG (.jpg)</option><option value="image/png">PNG (.png)</option><option value="image/webp">WebP (.webp)</option></select></div>
-    <div class="field"><label for="csa-convert-quality">Chất lượng JPEG/WebP: <strong id="csa-convert-quality-val">90%</strong></label><input id="csa-convert-quality" type="range" min="10" max="100" value="90"></div>
-    <button type="button" class="btn btn-primary" id="csa-convert-go">Đổi định dạng</button>
-    <p class="note">Đổi sang JPEG sẽ mất nền trong suốt (phần trong suốt thành nền trắng). Đổi sang PNG giữ được nền trong suốt.</p>
-  </div>
-
-  <div id="csa-out"></div>
 </div>`;
 }
 

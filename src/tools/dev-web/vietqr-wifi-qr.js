@@ -13,58 +13,85 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>📱</span><div><h2>Tạo VietQR & WiFi QR</h2><p class="muted">VietQR để nhận chuyển khoản, WiFi QR để chia sẻ mạng — quét là xong.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
   <div class="tabs">
     <button type="button" class="tab tab-active" id="vq-tab-viet">VietQR chuyển khoản</button>
     <button type="button" class="tab" id="vq-tab-wifi">WiFi QR</button>
   </div>
 
   <div id="vq-pane-viet">
-    <div class="grid-2">
-      <div class="field"><label for="vq-bank">Ngân hàng</label><select id="vq-bank">
-        <option value="970436">Vietcombank (970436)</option>
-        <option value="970415">VietinBank (970415)</option>
-        <option value="970418">BIDV (970418)</option>
-        <option value="970405">Agribank (970405)</option>
-        <option value="970422">MB Bank (970422)</option>
-        <option value="970407">Techcombank (970407)</option>
-        <option value="970432">VPBank (970432)</option>
-        <option value="970416">ACB (970416)</option>
-        <option value="970414">MBV (970414)</option>
-        <option value="970423">TPBank (970423)</option>
-        <option value="970403">Sacombank (970403)</option>
-        <option value="970443">SHB (970443)</option>
-        <option value="970437">HDBank (970437)</option>
-        <option value="970441">VIB (970441)</option>
-      </select></div>
-      <div class="field"><label for="vq-acct">Số tài khoản</label><input id="vq-acct" type="text" inputmode="numeric" placeholder="Ví dụ: 1234567890"><p class="hint">Chỉ nhập số, 4–20 chữ số, không khoảng trắng.</p></div>
-      <div class="field"><label for="vq-name">Tên chủ tài khoản (không dấu, tùy chọn)</label><input id="vq-name" type="text" placeholder="Ví dụ: NGUYEN VAN AN"></div>
-      <div class="field"><label for="vq-amount">Số tiền (để trống = người quét tự nhập)</label><span class="input-unit"><input id="vq-amount" type="text" inputmode="numeric" placeholder="Ví dụ: 50000"><span class="unit">₫</span></span></div>
-      <div class="field"><label for="vq-content">Nội dung chuyển khoản (tùy chọn)</label><input id="vq-content" type="text" placeholder="Ví dụ: Thanh toan don hang"></div>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="grid-2">
+            <div class="field"><label for="vq-bank">Ngân hàng</label><select id="vq-bank">
+              <option value="970436">Vietcombank (970436)</option>
+              <option value="970415">VietinBank (970415)</option>
+              <option value="970418">BIDV (970418)</option>
+              <option value="970405">Agribank (970405)</option>
+              <option value="970422">MB Bank (970422)</option>
+              <option value="970407">Techcombank (970407)</option>
+              <option value="970432">VPBank (970432)</option>
+              <option value="970416">ACB (970416)</option>
+              <option value="970414">MBV (970414)</option>
+              <option value="970423">TPBank (970423)</option>
+              <option value="970403">Sacombank (970403)</option>
+              <option value="970443">SHB (970443)</option>
+              <option value="970437">HDBank (970437)</option>
+              <option value="970441">VIB (970441)</option>
+            </select></div>
+            <div class="field"><label for="vq-acct">Số tài khoản</label><input id="vq-acct" type="text" inputmode="numeric" placeholder="Ví dụ: 1234567890"><p class="hint">Chỉ nhập số, 4–20 chữ số, không khoảng trắng.</p></div>
+            <div class="field"><label for="vq-name">Tên chủ tài khoản (không dấu, tùy chọn)</label><input id="vq-name" type="text" placeholder="Ví dụ: NGUYEN VAN AN"></div>
+            <div class="field"><label for="vq-amount">Số tiền (để trống = người quét tự nhập)</label><span class="input-unit"><input id="vq-amount" type="text" inputmode="numeric" placeholder="Ví dụ: 50000"><span class="unit">₫</span></span></div>
+            <div class="field"><label for="vq-content">Nội dung chuyển khoản (tùy chọn)</label><input id="vq-content" type="text" placeholder="Ví dụ: Thanh toan don hang"></div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="vq-go">Tạo mã VietQR</button>
+            <button type="button" class="btn btn-ghost" id="vq-example">Điền ví dụ</button>
+          </div>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="vq-out"></div>
+        <div class="qr-wrap"><canvas id="vq-canvas" width="280" height="280" style="display:none"></canvas></div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
     </div>
-    <div class="btn-row">
-      <button type="button" class="btn btn-primary" id="vq-go">Tạo mã VietQR</button>
-      <button type="button" class="btn btn-ghost" id="vq-example">Điền ví dụ</button>
-    </div>
-    <div id="vq-out"></div>
-    <div class="qr-wrap"><canvas id="vq-canvas" width="280" height="280" style="display:none"></canvas></div>
     <p class="note">Mã VietQR theo chuẩn NAPAS/EMVCo. Kiểm tra kỹ số tài khoản trước khi chia sẻ mã.</p>
   </div>
 
   <div id="vq-pane-wifi" style="display:none">
-    <div class="grid-2">
-      <div class="field"><label for="vq-ssid">Tên WiFi (SSID)</label><input id="vq-ssid" type="text" placeholder="Ví dụ: NhaAn_WiFi"></div>
-      <div class="field"><label for="vq-wpass">Mật khẩu WiFi</label><input id="vq-wpass" type="text" placeholder="Để trống nếu mạng mở"></div>
-      <div class="field"><label for="vq-sec">Loại bảo mật</label><select id="vq-sec"><option value="WPA">WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">Không mật khẩu</option></select></div>
-      <div class="field"><label><input type="checkbox" id="vq-hidden"> Mạng ẩn (không phát tên)</label></div>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="grid-2">
+            <div class="field"><label for="vq-ssid">Tên WiFi (SSID)</label><input id="vq-ssid" type="text" placeholder="Ví dụ: NhaAn_WiFi"></div>
+            <div class="field"><label for="vq-wpass">Mật khẩu WiFi</label><input id="vq-wpass" type="text" placeholder="Để trống nếu mạng mở"></div>
+            <div class="field"><label for="vq-sec">Loại bảo mật</label><select id="vq-sec"><option value="WPA">WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">Không mật khẩu</option></select></div>
+            <div class="field"><label><input type="checkbox" id="vq-hidden"> Mạng ẩn (không phát tên)</label></div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="vq-wgo">Tạo mã WiFi QR</button>
+            <button type="button" class="btn btn-ghost" id="vq-wexample">Điền ví dụ</button>
+          </div>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="vq-wout"></div>
+        <div class="qr-wrap"><canvas id="vq-wcanvas" width="280" height="280" style="display:none"></canvas></div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
     </div>
-    <div class="btn-row">
-      <button type="button" class="btn btn-primary" id="vq-wgo">Tạo mã WiFi QR</button>
-      <button type="button" class="btn btn-ghost" id="vq-wexample">Điền ví dụ</button>
-    </div>
-    <div id="vq-wout"></div>
-    <div class="qr-wrap"><canvas id="vq-wcanvas" width="280" height="280" style="display:none"></canvas></div>
     <p class="note">Quét mã bằng camera điện thoại là tự vào WiFi, không cần gõ mật khẩu.</p>
   </div>
 </div>`;
@@ -100,13 +127,16 @@ export function init(root) {
   });
 
   // Vẽ mã QR lên canvas bằng window.UH.renderQR (thử cả hai thứ tự tham số).
+  // Lan truyền false của renderQR (thư viện chưa tải / nội dung quá dài):
+  // bản gốc trả true ngay cả khi renderQR trả false nên giao diện báo
+  // thành công trên canvas trắng — cùng lỗi đã sửa ở tao-ma-qr đợt 11.
   function drawQR(canvas, text) {
     if (typeof U.renderQR !== 'function') return false;
-    try { U.renderQR(canvas, text); return true; }
-    catch (e1) {
-      try { U.renderQR(text, canvas); return true; }
-      catch (e2) { return false; }
-    }
+    try { if (U.renderQR(canvas, text)) return true; }
+    catch (e1) { /* thử dạng tham số ngược */ }
+    try { if (U.renderQR(text, canvas)) return true; }
+    catch (e2) { /* hết cách */ }
+    return false;
   }
   function downloadPNG(canvas, filename) {
     try {

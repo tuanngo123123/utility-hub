@@ -17,36 +17,67 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel" data-uh-no-reset="1">
-  <div class="tool-head"><span>🪪</span><div><h2>Ảnh thẻ 3×4 / 4×6 / 2×3</h2><p class="muted">Tải ảnh chân dung lên, kéo thả để căn khung, rồi tải ảnh thẻ hoặc tờ in 10×15.</p></div></div>
-  <p class="note">🔒 Ảnh chỉ được xử lý trên máy của bạn (trình duyệt cắt và xuất ảnh), KHÔNG tải lên máy chủ nào.</p>
-  <div class="field"><label for="at-file">Bước 1 — Chọn ảnh chân dung</label><input id="at-file" type="file" accept="image/jpeg,image/png,image/webp"><p class="hint">Ảnh JPG, PNG hoặc WebP, tối đa 20 MB, mỗi chiều tối đa 8.000 px. Chưa hỗ trợ ảnh HEIC của iPhone (xem câu hỏi bên dưới).</p></div>
-  <div id="at-status"></div>
-  <div class="grid-2">
-    <div class="field"><label for="at-size">Bước 2 — Cỡ ảnh thẻ</label><select id="at-size"><option value="3x4" selected>3×4 cm — hồ sơ, xin việc</option><option value="4x6">4×6 cm — hộ chiếu, visa</option><option value="2x3">2×3 cm — thẻ học sinh</option></select></div>
-    <div class="field"><label for="at-bg">Nền ảnh</label><select id="at-bg"><option value="#ffffff" selected>Trắng</option><option value="#4a90d9">Xanh dương</option></select><p class="hint">Chỉ tô nền khi ảnh PNG nền trong suốt — ảnh chụp thường đã có nền sẵn, công cụ không tách nền.</p></div>
-  </div>
-  <div class="field"><label>Bước 3 — Căn khung cắt (kéo ảnh để di chuyển, kéo thanh trượt để phóng to)</label>
-    <div class="at-frame-wrap"><div class="at-frame" id="at-frame"><img id="at-img" alt="" draggable="false"><div class="at-empty" id="at-empty">Chưa có ảnh — chọn ảnh ở bước 1 để căn khung tại đây.</div></div></div>
-    <div class="at-row"><label for="at-zoom">Phóng to</label><input id="at-zoom" class="at-zoom" type="range" min="100" max="300" value="100"><strong id="at-zoom-val">100%</strong><button type="button" class="btn btn-ghost" id="at-center">Căn giữa lại</button></div>
-  </div>
-  <p class="muted" id="at-info"></p>
-  <div class="btn-row"><button type="button" class="btn btn-primary" id="at-dl-photo" disabled>Tải ảnh thẻ (JPG)</button><button type="button" class="btn" id="at-dl-sheet" disabled>Tải tờ in 10×15 (JPG)</button><button type="button" class="btn btn-ghost" id="at-clear">Chọn ảnh khác</button></div>
-  <div id="at-out"></div>
-</div>
-<div class="tool-panel" data-uh-no-reset="1">
-  <div class="tool-head"><span>🗜️</span><div><h2>Nén ảnh</h2><p class="muted">Giảm dung lượng ảnh JPG để gửi Zalo, email hay tải lên hồ sơ — ảnh vẫn giữ nguyên kích thước.</p></div></div>
-  <div class="field"><label for="at2-file">Chọn ảnh cần nén</label><input id="at2-file" type="file" accept="image/jpeg,image/png,image/webp"><p class="hint">Ảnh JPG, PNG hoặc WebP, tối đa 20 MB. Ảnh nén ra lưu dạng JPG; ảnh PNG nền trong suốt thành nền trắng.</p></div>
-  <div id="at2-status"></div>
-  <div class="field"><label>Mức nén</label>
-    <div class="at-row" role="radiogroup" aria-label="Mức nén">
-      <label><input type="radio" name="at2-quality" value="0.9"> Nhẹ (90% — gần như không đổi)</label>
-      <label><input type="radio" name="at2-quality" value="0.7" checked> Vừa (70% — khuyên dùng)</label>
-      <label><input type="radio" name="at2-quality" value="0.5"> Mạnh (50% — nhỏ nhất)</label>
+<div class="tool-panel m2-tool" data-uh-no-reset="1">
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="at-file">Bước 1 — Chọn ảnh chân dung</label><input id="at-file" type="file" accept="image/jpeg,image/png,image/webp"><p class="hint">Ảnh JPG, PNG hoặc WebP, tối đa 20 MB, mỗi chiều tối đa 8.000 px. Chưa hỗ trợ ảnh HEIC của iPhone (xem câu hỏi bên dưới).</p></div>
+        <div id="at-status"></div>
+        <div class="grid-2">
+          <div class="field"><label for="at-size">Bước 2 — Cỡ ảnh thẻ</label><select id="at-size"><option value="3x4" selected>3×4 cm — hồ sơ, xin việc</option><option value="4x6">4×6 cm — hộ chiếu, visa</option><option value="2x3">2×3 cm — thẻ học sinh</option></select></div>
+          <div class="field"><label for="at-bg">Nền ảnh</label><select id="at-bg"><option value="#ffffff" selected>Trắng</option><option value="#4a90d9">Xanh dương</option></select><p class="hint">Chỉ tô nền khi ảnh PNG nền trong suốt — ảnh chụp thường đã có nền sẵn, công cụ không tách nền.</p></div>
+        </div>
+        <div class="field"><label>Bước 3 — Căn khung cắt (kéo ảnh để di chuyển, kéo thanh trượt để phóng to)</label>
+          <div class="at-frame-wrap"><div class="at-frame" id="at-frame"><img id="at-img" alt="" draggable="false"><div class="at-empty" id="at-empty">Chưa có ảnh — chọn ảnh ở bước 1 để căn khung tại đây.</div></div></div>
+          <div class="at-row"><label for="at-zoom">Phóng to</label><input id="at-zoom" class="at-zoom" type="range" min="100" max="300" value="100"><strong id="at-zoom-val">100%</strong><button type="button" class="btn btn-ghost" id="at-center">Căn giữa lại</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <p class="muted" id="at-info"></p>
+      <div id="at-out"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-primary" id="at-dl-photo" disabled>Tải ảnh thẻ (JPG)</button>
+        <button type="button" class="btn" id="at-dl-sheet" disabled>Tải tờ in 10×15 (JPG)</button>
+        <button type="button" class="btn btn-ghost" id="at-clear">Chọn ảnh khác</button>
+      </div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
     </div>
   </div>
-  <div class="btn-row"><button type="button" class="btn btn-primary" id="at2-go" disabled>Nén ảnh</button><button type="button" class="btn btn-ghost" id="at2-clear">Chọn ảnh khác</button></div>
-  <div id="at2-out"></div>
+  <p class="note">🔒 Ảnh chỉ được xử lý trên máy của bạn (trình duyệt cắt và xuất ảnh), KHÔNG tải lên máy chủ nào.</p>
+</div>
+<div class="tool-panel m2-tool" data-uh-no-reset="1">
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="at2-file">Chọn ảnh cần nén</label><input id="at2-file" type="file" accept="image/jpeg,image/png,image/webp"><p class="hint">Ảnh JPG, PNG hoặc WebP, tối đa 20 MB. Ảnh nén ra lưu dạng JPG; ảnh PNG nền trong suốt thành nền trắng.</p></div>
+        <div id="at2-status"></div>
+        <div class="field"><label>Mức nén</label>
+          <div class="at-row" role="radiogroup" aria-label="Mức nén">
+            <label><input type="radio" name="at2-quality" value="0.9"> Nhẹ (90% — gần như không đổi)</label>
+            <label><input type="radio" name="at2-quality" value="0.7" checked> Vừa (70% — khuyên dùng)</label>
+            <label><input type="radio" name="at2-quality" value="0.5"> Mạnh (50% — nhỏ nhất)</label>
+          </div>
+        </div>
+        <div class="btn-row"><button type="button" class="btn btn-primary" id="at2-go" disabled>Nén ảnh</button><button type="button" class="btn btn-ghost" id="at2-clear">Chọn ảnh khác</button></div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="at2-out"></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
+  <p class="note">Giảm dung lượng ảnh JPG để gửi Zalo, email hay tải lên hồ sơ — ảnh vẫn giữ nguyên kích thước.</p>
 </div>`;
 }
 

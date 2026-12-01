@@ -13,21 +13,32 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>📊</span><div><h2>Tạo biểu đồ cột, đường, tròn</h2><p class="muted">Nhập số liệu, chọn kiểu biểu đồ, tải ảnh PNG về dùng ngay cho báo cáo, thuyết trình.</p></div></div>
-  <div class="grid-2">
-    <div class="field"><label for="tbd-title">Tiêu đề biểu đồ</label><input id="tbd-title" type="text" value="Doanh thu 6 tháng đầu năm (triệu đồng)"></div>
-    <div class="field"><label for="tbd-type">Kiểu biểu đồ</label><select id="tbd-type"><option value="bar">Biểu đồ cột</option><option value="line">Biểu đồ đường</option><option value="pie">Biểu đồ tròn (%)</option></select></div>
-  </div>
-  <div class="field"><label for="tbd-data">Số liệu — mỗi dòng một mục: tên, giá trị (tối đa 12 mục)</label><textarea id="tbd-data" rows="6">Tháng 1, 120
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="tbd-title">Tiêu đề biểu đồ</label><input id="tbd-title" type="text" value="Doanh thu 6 tháng đầu năm (triệu đồng)"></div>
+        <div class="field"><label for="tbd-type">Kiểu biểu đồ</label><select id="tbd-type"><option value="bar">Biểu đồ cột</option><option value="line">Biểu đồ đường</option><option value="pie">Biểu đồ tròn (%)</option></select></div>
+        <div class="field"><label for="tbd-data">Số liệu — mỗi dòng một mục: tên, giá trị (tối đa 12 mục)</label><textarea id="tbd-data" rows="6">Tháng 1, 120
 Tháng 2, 150
 Tháng 3, 135
 Tháng 4, 180
 Tháng 5, 210
 Tháng 6, 195</textarea></div>
-  <button type="button" class="btn btn-primary" id="tbd-go">Vẽ biểu đồ</button>
-  <div id="tbd-out"></div>
-  <canvas id="tbd-canvas" width="720" height="440" style="display:none"></canvas>
+        <button type="button" class="btn btn-primary" id="tbd-go">Vẽ biểu đồ</button>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div id="tbd-out"></div>
+      <canvas id="tbd-canvas" width="720" height="440" style="display:none"></canvas>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
   <p class="note">Giá trị có thể là số thập phân (dùng dấu phẩy thập phân hoặc dấu chấm đều được). Tên mục chứa dấu phẩy vẫn tách đúng (ví dụ: Hà Nội, Việt Nam, 100). Biểu đồ tròn chỉ dùng khi mọi giá trị đều dương.</p>
 </div>`;
 }

@@ -416,6 +416,15 @@ const M2_SLUGS = new Set([
   'do-manh-mat-khau', 'mau-hex', 'ti-le-khung-hinh',
   'ky-tay-png', 'tai-file', 'tao-ma-qr',
   'lorem-ipsum-tieng-viet', 'xu-ly-van-ban-slug',
+  // Đợt 12 chuyển M2 (01/12) — Văn phòng B + Dev-web B còn lại:
+  // 7B chỉ-wrapper; logic/nút bấm/thư viện vendor/biến toàn cục giữ
+  // nguyên (UH_ANHTHE, UH_CHUYENMA). vietqr-wifi-qr: needsQR nạp
+  // thư viện qrcode (xem toolPage); drawQR lan truyền false của
+  // renderQR như tao-ma-qr đợt 11. chon-mon-an: random theo lần bấm,
+  // giữ nút "Món khác", không live-calc.
+  'anh-the-3x4-4x6', 'tao-bieu-do',
+  'chuyen-ma-tieng-viet-tcvn3-vni-unicode', 'chinh-sua-anh',
+  'vietqr-wifi-qr', 'dev-tools', 'chon-mon-an',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;

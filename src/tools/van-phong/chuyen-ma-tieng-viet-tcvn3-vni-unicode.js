@@ -15,43 +15,56 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel" data-uh-no-reset="1">
-    <div class="field">
-      <label for="cm-input">Văn bản cần chuyển</label>
-      <textarea id="cm-input" rows="7" spellcheck="false" placeholder="Dán văn bản tiếng Việt vào đây…"></textarea>
-    </div>
-    <div class="cm-row">
-      <div class="field">
-        <label for="cm-from">Mã nguồn</label>
-        <select id="cm-from">
-          <option value="unicode" selected>Unicode</option>
-          <option value="tcvn3">TCVN3 (ABC)</option>
-          <option value="vni">VNI</option>
-        </select>
+  <div class="tool-panel m2-tool" data-uh-no-reset="1">
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="field">
+            <label for="cm-input">Văn bản cần chuyển</label>
+            <textarea id="cm-input" rows="7" spellcheck="false" placeholder="Dán văn bản tiếng Việt vào đây…"></textarea>
+          </div>
+          <div class="cm-row">
+            <div class="field">
+              <label for="cm-from">Mã nguồn</label>
+              <select id="cm-from">
+                <option value="unicode" selected>Unicode</option>
+                <option value="tcvn3">TCVN3 (ABC)</option>
+                <option value="vni">VNI</option>
+              </select>
+            </div>
+            <button class="btn" id="cm-swap" type="button" aria-label="Đổi chiều chuyển mã">⇄</button>
+            <div class="field">
+              <label for="cm-to">Mã đích</label>
+              <select id="cm-to">
+                <option value="unicode">Unicode</option>
+                <option value="tcvn3" selected>TCVN3 (ABC)</option>
+                <option value="vni">VNI</option>
+              </select>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn" id="cm-guess" type="button">Đoán mã</button>
+            <button class="btn btn-ghost" id="cm-sample" type="button">Văn bản mẫu</button>
+            <button class="btn btn-ghost" id="cm-clear" type="button">Xóa</button>
+          </div>
+          <p class="note" data-cm-guess hidden></p>
+        </div>
       </div>
-      <button class="btn" id="cm-swap" type="button" aria-label="Đổi chiều chuyển mã">⇄</button>
-      <div class="field">
-        <label for="cm-to">Mã đích</label>
-        <select id="cm-to">
-          <option value="unicode">Unicode</option>
-          <option value="tcvn3" selected>TCVN3 (ABC)</option>
-          <option value="vni">VNI</option>
-        </select>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div class="field">
+          <textarea data-cm-output rows="7" readonly spellcheck="false" placeholder="Kết quả sẽ hiện ở đây…"></textarea>
+        </div>
+        <div class="btn-row">
+          <button class="btn copy-btn" id="cm-copy" type="button">Chép kết quả</button>
+          <span class="cm-stats" data-cm-stats aria-live="polite"></span>
+        </div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
       </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn" id="cm-guess" type="button">Đoán mã</button>
-      <button class="btn btn-ghost" id="cm-sample" type="button">Văn bản mẫu</button>
-      <button class="btn btn-ghost" id="cm-clear" type="button">Xóa</button>
-    </div>
-    <p class="note" data-cm-guess hidden></p>
-    <div class="field">
-      <label>Kết quả</label>
-      <textarea data-cm-output rows="7" readonly spellcheck="false" placeholder="Kết quả sẽ hiện ở đây…"></textarea>
-    </div>
-    <div class="btn-row">
-      <button class="btn copy-btn" id="cm-copy" type="button">Chép kết quả</button>
-      <span class="cm-stats" data-cm-stats aria-live="polite"></span>
     </div>
     <div class="note">
       <p><strong>Chữ hoa có dấu trong TCVN3:</strong> bảng mã TCVN3 không có ký tự riêng cho chữ hoa có dấu (À, Ế, Ộ…) nên ghi bằng 2 ký tự: chữ hoa không dấu + ký tự thường có dấu (À = A + µ). Khi chuyển sang Unicode, công cụ tự ghép lại thành chữ hoa có dấu.</p>

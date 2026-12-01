@@ -13,8 +13,7 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🧰</span><div><h2>Công cụ lập trình tổng hợp</h2><p class="muted">JWT, JSON, Base64, SHA, UUID, mật khẩu, đếm từ — tất cả chạy ngay trên trình duyệt, không gửi dữ liệu đi đâu.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
   <div class="tabs">
     <button type="button" class="tab tab-active" id="dev-tab-jwt">JWT</button>
     <button type="button" class="tab" id="dev-tab-json">JSON</button>
@@ -25,58 +24,142 @@ export function body() {
   </div>
 
   <div id="dev-pane-jwt">
-    <div class="field"><label for="dev-jwt-in">Dán JWT token</label><textarea id="dev-jwt-in" rows="4" placeholder="eyJhbGciOi..."></textarea></div>
-    <button type="button" class="btn btn-primary" id="dev-jwt-go">Giải mã</button>
-    <div id="dev-jwt-out"></div>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="field"><label for="dev-jwt-in">Dán JWT token</label><textarea id="dev-jwt-in" rows="4" placeholder="eyJhbGciOi..."></textarea></div>
+          <button type="button" class="btn btn-primary" id="dev-jwt-go">Giải mã</button>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="dev-jwt-out"></div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
+    </div>
     <p class="note">Chỉ giải mã phần header và payload để xem nội dung. Công cụ KHÔNG xác minh chữ ký — đừng dùng để kiểm tra token thật.</p>
   </div>
 
   <div id="dev-pane-json" style="display:none">
-    <div class="field"><label for="dev-json-in">JSON</label><textarea id="dev-json-in" rows="6" placeholder='{"ten": "An", "tuoi": 26}'></textarea></div>
-    <div>
-      <button type="button" class="btn btn-primary" id="dev-json-pretty">Định dạng đẹp</button>
-      <button type="button" class="btn btn-ghost" id="dev-json-min">Thu gọn (minify)</button>
-      <button type="button" class="btn btn-ghost" id="dev-json-check">Kiểm tra lỗi</button>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="field"><label for="dev-json-in">JSON</label><textarea id="dev-json-in" rows="6" placeholder='{"ten": "An", "tuoi": 26}'></textarea></div>
+          <div>
+            <button type="button" class="btn btn-primary" id="dev-json-pretty">Định dạng đẹp</button>
+            <button type="button" class="btn btn-ghost" id="dev-json-min">Thu gọn (minify)</button>
+            <button type="button" class="btn btn-ghost" id="dev-json-check">Kiểm tra lỗi</button>
+          </div>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="dev-json-out"></div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
     </div>
-    <div id="dev-json-out"></div>
   </div>
 
   <div id="dev-pane-b64" style="display:none">
-    <div class="field"><label for="dev-b64-in">Văn bản (hỗ trợ tiếng Việt có dấu)</label><textarea id="dev-b64-in" rows="3">xin chào</textarea></div>
-    <div>
-      <button type="button" class="btn btn-primary" id="dev-b64-enc">Mã hóa → Base64</button>
-      <button type="button" class="btn btn-ghost" id="dev-b64-dec">Giải mã ← Base64</button>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="field"><label for="dev-b64-in">Văn bản (hỗ trợ tiếng Việt có dấu)</label><textarea id="dev-b64-in" rows="3">xin chào</textarea></div>
+          <div>
+            <button type="button" class="btn btn-primary" id="dev-b64-enc">Mã hóa → Base64</button>
+            <button type="button" class="btn btn-ghost" id="dev-b64-dec">Giải mã ← Base64</button>
+          </div>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="dev-b64-out"></div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
     </div>
-    <div id="dev-b64-out"></div>
   </div>
 
   <div id="dev-pane-hash" style="display:none">
-    <div class="field"><label for="dev-hash-in">Văn bản cần băm</label><textarea id="dev-hash-in" rows="3">xin chào</textarea></div>
-    <div class="field"><label for="dev-hash-algo">Thuật toán</label><select id="dev-hash-algo"><option value="SHA-256">SHA-256</option><option value="SHA-1">SHA-1</option><option value="SHA-512">SHA-512</option></select></div>
-    <button type="button" class="btn btn-primary" id="dev-hash-go">Băm</button>
-    <div id="dev-hash-out"></div>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="field"><label for="dev-hash-in">Văn bản cần băm</label><textarea id="dev-hash-in" rows="3">xin chào</textarea></div>
+          <div class="field"><label for="dev-hash-algo">Thuật toán</label><select id="dev-hash-algo"><option value="SHA-256">SHA-256</option><option value="SHA-1">SHA-1</option><option value="SHA-512">SHA-512</option></select></div>
+          <button type="button" class="btn btn-primary" id="dev-hash-go">Băm</button>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="dev-hash-out"></div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
+    </div>
   </div>
 
   <div id="dev-pane-gen" style="display:none">
-    <button type="button" class="btn btn-primary" id="dev-uuid-go">Tạo UUID mới</button>
-    <div id="dev-uuid-out"></div>
-    <div class="grid-2">
-      <div class="field"><label for="dev-pw-len">Độ dài mật khẩu</label><input id="dev-pw-len" type="number" min="6" max="64" value="16"></div>
-      <div class="field"><label>Loại ký tự</label><div>
-        <label class="chip"><input type="checkbox" id="dev-pw-upper" checked> A–Z</label>
-        <label class="chip"><input type="checkbox" id="dev-pw-lower" checked> a–z</label>
-        <label class="chip"><input type="checkbox" id="dev-pw-digit" checked> 0–9</label>
-        <label class="chip"><input type="checkbox" id="dev-pw-sym" checked> !@#$…</label>
-      </div></div>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <button type="button" class="btn btn-primary" id="dev-uuid-go">Tạo UUID mới</button>
+          <div class="grid-2">
+            <div class="field"><label for="dev-pw-len">Độ dài mật khẩu</label><input id="dev-pw-len" type="number" min="6" max="64" value="16"></div>
+            <div class="field"><label>Loại ký tự</label><div>
+              <label class="chip"><input type="checkbox" id="dev-pw-upper" checked> A–Z</label>
+              <label class="chip"><input type="checkbox" id="dev-pw-lower" checked> a–z</label>
+              <label class="chip"><input type="checkbox" id="dev-pw-digit" checked> 0–9</label>
+              <label class="chip"><input type="checkbox" id="dev-pw-sym" checked> !@#$…</label>
+            </div></div>
+          </div>
+          <button type="button" class="btn btn-primary" id="dev-pw-go">Tạo mật khẩu</button>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="dev-uuid-out"></div>
+        <div id="dev-pw-out"></div>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
     </div>
-    <button type="button" class="btn btn-primary" id="dev-pw-go">Tạo mật khẩu</button>
-    <div id="dev-pw-out"></div>
   </div>
 
   <div id="dev-pane-words" style="display:none">
-    <div class="field"><label for="dev-words-in">Dán văn bản cần đếm</label><textarea id="dev-words-in" rows="6" placeholder="Dán văn bản vào đây…"></textarea></div>
-    <div id="dev-words-out"></div>
-    <p class="note">Thời gian đọc ước tính theo tốc độ 200 từ/phút.</p>
+    <div class="m2-layout">
+      <div class="m2-input-card">
+        <div class="m2-input-top">
+          <div class="field"><label for="dev-words-in">Dán văn bản cần đếm</label><textarea id="dev-words-in" rows="6" placeholder="Dán văn bản vào đây…"></textarea></div>
+        </div>
+      </div>
+      <div class="m2-result-card">
+        <p class="m2-result-label">Kết quả</p>
+        <div id="dev-words-out"></div>
+        <p class="note">Thời gian đọc ước tính theo tốc độ 200 từ/phút.</p>
+        <div class="m2-result-actions">
+          <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+          <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+          <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+        </div>
+      </div>
+    </div>
   </div>
 </div>`;
 }
