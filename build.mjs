@@ -404,6 +404,18 @@ const M2_SLUGS = new Set([
   'chi-phi-cuoc-hop', 'dem-ngay-lam-viec', 'lich-hop-da-mui-gio',
   'ngay-thang-han-chot', 'anh-sang-pdf', 'gop-pdf', 'tach-trang-pdf',
   'pdf-sang-word',
+  // Đợt 11 chuyển M2 (01/12) — Dev-web + Văn phòng B còn lại (1):
+  // 3A đầy đủ + 5B chỉ-wrapper; công thức/logic giữ trong init()
+  // (không có trong M2_CALC, không thêm vào money-formulas.js).
+  // do-manh-mat-khau: điểm + thời gian bẻ khóa, không bindMoneyFormat,
+  // văn bản chép không chứa mật khẩu. mau-hex: giữ color picker +
+  // swatch trong thẻ kết quả, bảng màu gợi ý dưới bố cục.
+  // tao-ma-qr: theo mẫu tao-ma-vach; needsQR nạp thư viện qrcode
+  // (xem toolPage, sửa đợt 11 — trước đây canvas trắng mà vẫn báo
+  // thành công). Nhóm B giữ nguyên nút bấm/logic/thư viện vendor.
+  'do-manh-mat-khau', 'mau-hex', 'ti-le-khung-hinh',
+  'ky-tay-png', 'tai-file', 'tao-ma-qr',
+  'lorem-ipsum-tieng-viet', 'xu-ly-van-ban-slug',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;
@@ -941,8 +953,10 @@ function toolPageHtml(tool, index, noscriptLinks) {
     body,
     noscriptLinks,
     extraHead: schemaHead,
-    // Chỉ trang VietQR/WiFi QR cần thư viện qrcode-generator (vẽ mã QR).
-    needsQR: tool.slug === 'vietqr-wifi-qr',
+    // Chỉ trang VietQR/WiFi QR và Tạo mã QR cần thư viện qrcode-generator (vẽ mã QR).
+    // (Đợt 11: tao-ma-qr trước đây không được nạp thư viện nên canvas trắng
+    // mà giao diện vẫn báo thành công — sửa needsQR + drawQR trả false khi thiếu thư viện.)
+    needsQR: tool.slug === 'vietqr-wifi-qr' || tool.slug === 'tao-ma-qr',
     // Thư viện vendor riêng theo trang (pdf.js / pdf-lib cho các công cụ PDF).
     vendorScripts: TOOL_VENDOR_SCRIPTS[tool.slug] || [],
   });

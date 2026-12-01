@@ -13,16 +13,28 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>✍️</span><div><h2>Ký tay → PNG trong suốt</h2><p class="muted">Vẽ chữ ký vào khung dưới đây, rồi tải file PNG nền trong suốt để chèn vào tài liệu.</p></div></div>
-  <div class="grid-3">
-    <div class="field"><label for="kt-color">Màu mực</label><input id="kt-color" type="color" value="#1a1a2e"></div>
-    <div class="field"><label for="kt-width">Độ dày bút (px)</label><input id="kt-width" type="number" min="1" max="12" value="3"></div>
-    <div class="field"><label>&nbsp;</label><button type="button" class="btn btn-ghost" id="kt-clear">Xóa / vẽ lại</button></div>
-  </div>
-  <canvas id="kt-canvas" width="640" height="240" style="border:2px dashed #bbb;border-radius:8px;touch-action:none;max-width:100%;cursor:crosshair"></canvas>
-  <div>
-    <button type="button" class="btn btn-primary" id="kt-dl">Tải PNG trong suốt</button>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="grid-3">
+          <div class="field"><label for="kt-color">Màu mực</label><input id="kt-color" type="color" value="#1a1a2e"></div>
+          <div class="field"><label for="kt-width">Độ dày bút (px)</label><input id="kt-width" type="number" min="1" max="12" value="3"></div>
+          <div class="field"><label>&nbsp;</label><button type="button" class="btn btn-ghost" id="kt-clear">Xóa / vẽ lại</button></div>
+        </div>
+        <canvas id="kt-canvas" width="640" height="240" style="border:2px dashed #bbb;border-radius:8px;touch-action:none;max-width:100%;cursor:crosshair"></canvas>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <p class="muted">Vẽ chữ ký ở khung bên trái, rồi bấm Tải PNG để tải file nền trong suốt.</p>
+      <div><button type="button" class="btn btn-primary" id="kt-dl">Tải PNG trong suốt</button></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
   </div>
   <p class="note">Nền khung vẽ trong suốt — file PNG tải về không có nền trắng, chèn thẳng vào Word/PDF là dùng được. Chữ ký chỉ nằm trên máy của bạn.</p>
 </div>`;

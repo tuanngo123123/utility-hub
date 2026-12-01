@@ -13,20 +13,33 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🔤</span><div><h2>Xử lý văn bản &amp; tạo slug</h2><p class="muted">Dán văn bản, chọn thao tác — kết quả chép được ngay.</p></div></div>
-  <div class="field"><label for="xlvb-input">Văn bản cần xử lý</label><textarea id="xlvb-input" rows="6" placeholder="Dán văn bản vào đây..."></textarea></div>
-  <p>
-    <button class="btn btn-primary" id="xlvb-count">Đếm từ &amp; ký tự</button>
-    <button class="btn btn-ghost" id="xlvb-dedup">Xóa dòng trùng</button>
-    <button class="btn btn-ghost" id="xlvb-trim">Dọn khoảng trắng thừa</button>
-    <button class="btn btn-ghost" id="xlvb-slug">Tạo slug</button>
-    <button class="btn btn-ghost" id="xlvb-upper">CHỮ HOA</button>
-    <button class="btn btn-ghost" id="xlvb-lower">chữ thường</button>
-  </p>
-  <div class="result" id="xlvb-stats" hidden></div>
-  <div class="field" id="xlvb-out-wrap" hidden><label for="xlvb-output">Kết quả</label><textarea id="xlvb-output" rows="5" readonly></textarea>
-  <p><button class="btn copy-btn" id="xlvb-copy">📋 Chép kết quả</button></p></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="xlvb-input">Văn bản cần xử lý</label><textarea id="xlvb-input" rows="6" placeholder="Dán văn bản vào đây..."></textarea></div>
+        <p>
+          <button type="button" class="btn btn-primary" id="xlvb-count">Đếm từ &amp; ký tự</button>
+          <button type="button" class="btn btn-ghost" id="xlvb-dedup">Xóa dòng trùng</button>
+          <button type="button" class="btn btn-ghost" id="xlvb-trim">Dọn khoảng trắng thừa</button>
+          <button type="button" class="btn btn-ghost" id="xlvb-slug">Tạo slug</button>
+          <button type="button" class="btn btn-ghost" id="xlvb-upper">CHỮ HOA</button>
+          <button type="button" class="btn btn-ghost" id="xlvb-lower">chữ thường</button>
+        </p>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div class="result" id="xlvb-stats" hidden></div>
+      <div class="field" id="xlvb-out-wrap" hidden><label for="xlvb-output">Kết quả</label><textarea id="xlvb-output" rows="5" readonly></textarea>
+      <p><button type="button" class="btn copy-btn" id="xlvb-copy">📋 Chép kết quả</button></p></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
+  </div>
   <p class="note">Ví dụ slug: "Tôi Yêu Việt Nam" → "toi-yeu-viet-nam".</p>
 </div>`;
 }

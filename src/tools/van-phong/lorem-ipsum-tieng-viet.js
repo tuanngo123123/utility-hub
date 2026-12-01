@@ -13,17 +13,30 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>📝</span><div><h2>Tạo văn bản mẫu Lorem Ipsum tiếng Việt</h2><p class="muted">Văn bản mẫu có nghĩa, dùng để lấp chỗ khi thiết kế hoặc làm bản demo.</p></div></div>
-  <div class="grid-3">
-    <div class="field"><label for="li-paras">Số đoạn</label><input id="li-paras" type="number" min="1" max="20" step="1" value="3"></div>
-    <div class="field"><label for="li-sentences">Số câu mỗi đoạn</label><input id="li-sentences" type="number" min="1" max="10" step="1" value="4"></div>
-    <div class="field"><label for="li-words">Hoặc giới hạn tổng số từ (để trống = không giới hạn)</label><input id="li-words" type="number" min="1" step="1" placeholder="Ví dụ: 100"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="grid-3">
+          <div class="field"><label for="li-paras">Số đoạn</label><input id="li-paras" type="number" min="1" max="20" step="1" value="3"></div>
+          <div class="field"><label for="li-sentences">Số câu mỗi đoạn</label><input id="li-sentences" type="number" min="1" max="10" step="1" value="4"></div>
+          <div class="field"><label for="li-words">Hoặc giới hạn tổng số từ (để trống = không giới hạn)</label><input id="li-words" type="number" min="1" step="1" placeholder="Ví dụ: 100"></div>
+        </div>
+        <p><button type="button" class="btn btn-primary" id="li-gen">Tạo văn bản mẫu</button>
+        <button type="button" class="btn btn-ghost" id="li-shuffle">🔀 Xáo trộn câu</button></p>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <div class="field" id="li-out-wrap" hidden><label for="li-output">Văn bản mẫu</label><textarea id="li-output" rows="10" readonly></textarea>
+      <p><button type="button" class="btn copy-btn" id="li-copy">📋 Chép văn bản</button> <span class="chip" id="li-count"></span></p></div>
+      <div class="m2-result-actions">
+        <button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button>
+        <button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button>
+        <button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button>
+      </div>
+    </div>
   </div>
-  <p><button class="btn btn-primary" id="li-gen">Tạo văn bản mẫu</button>
-  <button class="btn btn-ghost" id="li-shuffle">🔀 Xáo trộn câu</button></p>
-  <div class="field" id="li-out-wrap" hidden><label for="li-output">Văn bản mẫu</label><textarea id="li-output" rows="10" readonly></textarea>
-  <p><button class="btn copy-btn" id="li-copy">📋 Chép văn bản</button> <span class="chip" id="li-count"></span></p></div>
   <p class="note">Chỉ dùng làm văn bản mẫu lấp chỗ — không phải nội dung thật để đăng tải.</p>
 </div>`;
 }

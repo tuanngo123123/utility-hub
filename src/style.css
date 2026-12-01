@@ -4661,6 +4661,10 @@ html:not([data-theme="dark"]) body:has(.m2-page) { background: #F6F7FB; }
    cam (MẪU 6, 20/11). flex-wrap để 4 nút xuống dòng ở thẻ hẹp thay
    vì tràn. */
 .m2-result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+/* display:flex trên thắng kiểu UA [hidden]{display:none} — cần luật này
+   để hidden thật sự ẩn được hàng nút (tao-ma-vach, tai-file, tao-ma-qr
+   dùng hidden cho hàng nút khi chưa có kết quả). */
+.m2-result-actions[hidden] { display: none; }
 .m2-action-btn {
   flex: 1 1 auto;
   min-width: 0;
