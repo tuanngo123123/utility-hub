@@ -2,6 +2,10 @@
 // Tính: ngày âm + can chi, giờ Hoàng đạo/Hắc đạo (bảng theo chi ngày), trực ngày,
 // Tam Nương (3, 7, 13, 18, 22, 27 âm), Nguyệt Kỵ (5, 14, 23 âm) -> chấm điểm kèm lý do.
 // Chỉ mang tính tham khảo dân gian.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút "Xem ngày";
+// thẻ kết quả, bảng từng bước (lý do chấm điểm), 3 nút, thanh dính đáy dùng
+// chung qua UH.m2. Thuật toán + bảng chấm điểm giữ trong init() (không có
+// trong M2_CALC).
 export const meta = {
   id: 'ngay-tot-xau',
   name: 'Xem ngày tốt xấu',
@@ -16,22 +20,37 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel">
-    <div class="tool-head"><h2>📅 Xem ngày tốt xấu</h2><p class="muted">Nhập một ngày dương lịch để xem ngày âm, giờ hoàng đạo, trực ngày và các ngày kiêng theo dân gian.</p></div>
-    <div class="grid-3">
-      <div class="field"><label for="ntx-d">Ngày</label><input id="ntx-d" type="number" min="1" max="31" value="17"></div>
-      <div class="field"><label for="ntx-m">Tháng</label><input id="ntx-m" type="number" min="1" max="12" value="11"></div>
-      <div class="field"><label for="ntx-y">Năm</label><input id="ntx-y" type="number" min="1900" max="2100" value="2026"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="grid-3">
+        <div class="field m2-field"><label for="ntx-d">Ngày</label><input id="ntx-d" class="m2-num" type="number" min="1" max="31" value="17"></div>
+        <div class="field m2-field"><label for="ntx-m">Tháng</label><input id="ntx-m" class="m2-num" type="number" min="1" max="12" value="11"></div>
+        <div class="field m2-field"><label for="ntx-y">Năm</label><input id="ntx-y" class="m2-num" type="number" min="1900" max="2100" value="2026"></div>
+      </div>
+      <div class="btn-row">
+        <button id="ntx-today" class="btn btn-ghost" type="button">Hôm nay</button>
+      </div>
     </div>
-    <button id="ntx-go" class="btn btn-primary" type="button">Xem ngày</button>
-    <button id="ntx-today" class="btn btn-ghost" type="button">Hôm nay</button>
-    <div id="ntx-out" class="result"></div>
-    <p class="note">Thông tin chỉ mang tính tham khảo dân gian, không thay thế quyết định quan trọng trong đời sống. Giờ hoàng đạo tra theo bảng truyền thống ứng với địa chi của ngày.</p>
-  </div>`;
+    <div class="m2-result-card" id="ntx-result-card">
+      <div id="ntx-out"></div>
+    </div>
+  </div>
+  <p class="note">Thông tin chỉ mang tính tham khảo dân gian, không thay thế quyết định quan trọng trong đời sống. Giờ hoàng đạo tra theo bảng truyền thống ứng với địa chi của ngày.</p>
+</div>`;
 }
 
 export function init(root) {
   const $ = (id) => root.querySelector('#' + id);
+  const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
+  const markErr = U.markFieldError || function (el, msg) { $('ntx-out').innerHTML = '<p class="error">' + msg + '</p>'; };
+  const clearErrs = U.clearFieldErrors || function () {};
+  const focusEl = U.focusField || function (el) { if (el) el.focus(); };
+  if (!M2) {
+    $('ntx-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
   const PI = Math.PI;
   const TZ = 7;
   const STEMS = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý'];
@@ -165,14 +184,45 @@ export function init(root) {
     return STEMS[(yStem * 2 + lm + 1) % 10] + ' ' + BRANCHES[(lm + 1) % 12];
   }
 
-  function show(d, m, y) {
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('ntx-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả xem ngày',
+  });
+
+  // Câu lỗi gốc của bản cũ (một câu chung cho mọi ngày không hợp lệ) —
+  // giữ nguyên văn, gắn vào đúng ô gây lỗi thay vì hiện chung dưới kết quả.
+  const INVALID_MSG = 'Ngày không hợp lệ. Nhập ngày có thật, năm 1900–2100.';
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
     const out = $('ntx-out');
-    if (!Number.isInteger(d) || !Number.isInteger(m) || !Number.isInteger(y) || y < 1900 || y > 2100 || m < 1 || m > 12 || d < 1) {
-      out.innerHTML = '<p class="error">Ngày không hợp lệ. Nhập ngày có thật, năm 1900–2100.</p>'; return;
+    const d = parseInt($('ntx-d').value, 10), m = parseInt($('ntx-m').value, 10), y = parseInt($('ntx-y').value, 10);
+    if (!Number.isInteger(d) || d < 1 || d > 31) {
+      if (showErrors) { markErr($('ntx-d'), INVALID_MSG); focusEl($('ntx-d')); }
+      M2.renderEmpty(out, 'Nhập ngày, tháng, năm để xem ngày tốt xấu.');
+      return false;
+    }
+    if (!Number.isInteger(m) || m < 1 || m > 12) {
+      if (showErrors) { markErr($('ntx-m'), INVALID_MSG); focusEl($('ntx-m')); }
+      M2.renderEmpty(out, 'Nhập ngày, tháng, năm để xem ngày tốt xấu.');
+      return false;
+    }
+    if (!Number.isInteger(y) || y < 1900 || y > 2100) {
+      if (showErrors) { markErr($('ntx-y'), INVALID_MSG); focusEl($('ntx-y')); }
+      M2.renderEmpty(out, 'Nhập ngày, tháng, năm để xem ngày tốt xấu.');
+      return false;
     }
     const dt = new Date(y, m - 1, d);
     if (dt.getFullYear() !== y || dt.getMonth() !== m - 1 || dt.getDate() !== d) {
-      out.innerHTML = '<p class="error">Ngày không hợp lệ. Nhập ngày có thật, năm 1900–2100.</p>'; return;
+      if (showErrors) { markErr($('ntx-d'), INVALID_MSG); focusEl($('ntx-d')); }
+      M2.renderEmpty(out, 'Nhập ngày, tháng, năm để xem ngày tốt xấu.');
+      return false;
     }
     const l = solar2lunar(d, m, y);
     const cc = dayBranchIndex(d, m, y);
@@ -199,35 +249,81 @@ export function init(root) {
     const verdict = score >= 70 ? 'Ngày tốt' : score >= 45 ? 'Ngày bình thường' : 'Ngày xấu — nên tránh việc lớn';
     const wd = WEEKDAYS[dt.getDay()];
 
-    let h = '<div class="result-row"><span>Dương lịch</span><strong>' + wd + ', ' + d + '/' + m + '/' + y + '</strong></div>'
-      + '<div class="result-row"><span>Âm lịch</span><strong>ngày ' + l.day + ' tháng ' + MONTH_NAMES[l.month] + (l.leap ? ' nhuận' : '') + ' năm ' + canChiYear(l.year) + '</strong></div>'
-      + '<div class="result-row"><span>Can chi</span><strong>Ngày ' + canChiDay(d, m, y) + ' · Tháng ' + canChiMonth(l.month, l.year) + ' · Năm ' + canChiYear(l.year) + '</strong></div>'
-      + '<div class="result-row"><span>Trực ngày</span><strong>' + truc + ' — ' + (isHoangDao ? 'Hoàng đạo' : 'Hắc đạo') + '</strong></div>'
-      + '<div class="result-row"><span>Giờ hoàng đạo</span><strong>' + hd.map((b) => b + ' (' + HOUR_RANGE[b] + ')').join(', ') + '</strong></div>'
-      + '<div class="result-row"><span>Giờ hắc đạo</span><strong>' + hacDao.map((b) => b + ' (' + HOUR_RANGE[b] + ')').join(', ') + '</strong></div>';
-    if (isTamNuong) h += '<div class="result-row"><span>Ngày kiêng</span><strong>Tam Nương</strong></div>';
-    if (isNguyetKy) h += '<div class="result-row"><span>Ngày kiêng</span><strong>Nguyệt Kỵ</strong></div>';
-    h += '<div class="result-row"><span>Điểm tổng</span><strong>' + score + '/100 — ' + verdict + '</strong></div>';
-    h += '<p><strong>Lý do từng điểm:</strong></p>';
-    reasons.forEach((r) => {
-      h += '<div class="result-row"><span>' + r.text + '</span><strong>' + (r.pts > 0 ? '+' + r.pts : r.pts) + '</strong></div>';
-    });
-    out.innerHTML = h;
+    const solarStr = wd + ', ' + d + '/' + m + '/' + y;
+    const lunarStr = 'ngày ' + l.day + ' tháng ' + MONTH_NAMES[l.month] + (l.leap ? ' nhuận' : '') + ' năm ' + canChiYear(l.year);
+    const canChiStr = 'Ngày ' + canChiDay(d, m, y) + ' · Tháng ' + canChiMonth(l.month, l.year) + ' · Năm ' + canChiYear(l.year);
+    const trucStr = truc + ' — ' + (isHoangDao ? 'Hoàng đạo' : 'Hắc đạo');
+    const hdStr = hd.map((b) => b + ' (' + HOUR_RANGE[b] + ')').join(', ');
+    const hacStr = hacDao.map((b) => b + ' (' + HOUR_RANGE[b] + ')').join(', ');
+    const kieng = [];
+    if (isTamNuong) kieng.push('Tam Nương');
+    if (isNguyetKy) kieng.push('Nguyệt Kỵ');
+    const heroValue = score + '/100 — ' + verdict;
+    const copyText = 'Dương lịch: ' + solarStr
+      + ' · Âm lịch: ' + lunarStr
+      + ' · Can chi: ' + canChiStr
+      + ' · Trực ngày: ' + trucStr
+      + ' · Giờ hoàng đạo: ' + hdStr
+      + ' · Giờ hắc đạo: ' + hacStr
+      + (kieng.length ? ' · Ngày kiêng: ' + kieng.join(', ') : '')
+      + ' · Điểm: ' + heroValue;
+    lastCopyText = copyText;
+    const rows = [
+      { label: 'Dương lịch', value: solarStr },
+      { label: 'Âm lịch', value: lunarStr },
+      { label: 'Can chi', value: canChiStr },
+      { label: 'Trực ngày', value: trucStr },
+      { label: 'Giờ hoàng đạo', value: hdStr },
+      { label: 'Giờ hắc đạo', value: hacStr },
+    ];
+    if (kieng.length) rows.push({ label: 'Ngày kiêng', value: kieng.join(' · ') });
+    M2.renderResult(out, {
+      label: 'Điểm ngày',
+      value: heroValue,
+      pctLine: solarStr,
+      rows,
+      steps: reasons.map((r) => ({ label: r.text, sub: '', amount: r.pts > 0 ? '+' + r.pts : String(r.pts) })),
+      copyText,
+      copyMsg: 'Đã chép kết quả xem ngày',
+      shareTitle: 'Xem ngày tốt xấu',
+      image: {
+        title: 'NGÀY TỐT XẤU',
+        file: 'ngay-tot-xau.png',
+        heroLabel: 'Điểm ngày',
+        heroValue,
+        pctLine: solarStr,
+        rows: [
+          ['Dương lịch', solarStr, false],
+          ['Âm lịch', lunarStr, false],
+          ['Can chi', canChiStr, false],
+          ['Trực ngày', trucStr, false],
+          ['Điểm', heroValue, true],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Điểm ngày', heroValue);
+    return true;
   }
 
   const now = new Date();
   $('ntx-d').value = now.getDate();
   $('ntx-m').value = now.getMonth() + 1;
   $('ntx-y').value = now.getFullYear();
-  $('ntx-go').addEventListener('click', () => {
-    show(parseInt($('ntx-d').value, 10), parseInt($('ntx-m').value, 10), parseInt($('ntx-y').value, 10));
-  });
   $('ntx-today').addEventListener('click', () => {
     const t = new Date();
     $('ntx-d').value = t.getDate();
     $('ntx-m').value = t.getMonth() + 1;
     $('ntx-y').value = t.getFullYear();
-    show(t.getDate(), t.getMonth() + 1, t.getFullYear());
+    tryRender(true);
   });
-  show(now.getDate(), now.getMonth() + 1, now.getFullYear());
+
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['ntx-d', 'ntx-m', 'ntx-y'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
+  });
+
+  tryRender(true);
 }

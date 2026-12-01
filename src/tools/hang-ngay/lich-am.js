@@ -2,6 +2,11 @@
 // (chuỗi tính sóc/new moon + kinh độ Mặt Trời theo Jean Meeus; quy ước lịch Việt Nam:
 // múi giờ +7, tháng 11 âm chứa Đông chí, tháng nhuận là tháng không có trung khí).
 // Đã đối chiếu: 17/02/2026 = 1/1 Bính Ngọ; 17/11/2026 = 9/10 Bính Ngọ; 01/01/2026 = 13/11 Ất Tỵ.
+// Bố cục MẪU 2: 2 tab nội bộ (Dương → Âm / Âm → Dương) trong thẻ nhập, 1 thẻ kết
+// quả chung; tính trực tiếp khi nhập, không nút Tính / Đặt lại / Điền ví dụ.
+// Khối "Hôm nay" + "Lịch tháng" là phần hiển thị, giữ nguyên dưới bố cục 2 cột.
+// Thuật toán lịch âm giữ trong init() (không có trong M2_CALC); thẻ kết quả,
+// 3 nút, thanh dính đáy dùng chung qua UH.m2.
 export const meta = {
   id: 'lich-am',
   name: 'Lịch âm hôm nay & lịch tháng',
@@ -16,57 +21,55 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel">
-    <div class="tool-head"><h2>🌙 Lịch âm hôm nay &amp; lịch tháng</h2><p class="muted">Tính ngay trên máy của bạn theo quy ước lịch Việt Nam (múi giờ +7). Không cần mạng.</p></div>
-    <div id="la-today" class="result" data-uh-keep="1"></div>
-    <h3>Chuyển đổi ngày bất kỳ</h3>
-    <div class="tabs">
-      <button id="la-tab-s2l" class="tab tab-active" type="button">Dương → Âm</button>
-      <button id="la-tab-l2s" class="tab" type="button">Âm → Dương</button>
-    </div>
-    <div id="la-pane-s2l">
-      <div class="grid-3">
-        <div class="field"><label for="la-sd">Ngày dương</label><input id="la-sd" type="number" min="1" max="31" value="17"></div>
-        <div class="field"><label for="la-sm">Tháng dương</label><input id="la-sm" type="number" min="1" max="12" value="11"></div>
-        <div class="field"><label for="la-sy">Năm dương</label><input id="la-sy" type="number" min="1900" max="2100" value="2026"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="tabs">
+        <button id="la-tab-s2l" class="tab tab-active" type="button">Dương → Âm</button>
+        <button id="la-tab-l2s" class="tab" type="button">Âm → Dương</button>
       </div>
-      <p class="hint">Ví dụ: 17/02/2026 là mùng 1 Tết Bính Ngọ.</p>
-      <div class="btn-row">
-        <button id="la-go-s2l" class="btn btn-primary" type="button">Đổi sang âm lịch</button>
-        <button id="la-ex-s2l" class="btn btn-ghost" type="button">Điền ví dụ</button>
+      <div id="la-pane-s2l">
+        <div class="grid-3">
+          <div class="field m2-field"><label for="la-sd">Ngày dương</label><input id="la-sd" class="m2-num" type="number" min="1" max="31" value="17"></div>
+          <div class="field m2-field"><label for="la-sm">Tháng dương</label><input id="la-sm" class="m2-num" type="number" min="1" max="12" value="11"></div>
+          <div class="field m2-field"><label for="la-sy">Năm dương</label><input id="la-sy" class="m2-num" type="number" min="1900" max="2100" value="2026"></div>
+        </div>
+        <p class="muted">Ví dụ: 17/02/2026 là mùng 1 Tết Bính Ngọ. <button type="button" class="m2-example-link" id="la-ex-s2l">Điền vào công cụ ↑</button></p>
       </div>
-    </div>
-    <div id="la-pane-l2s">
-      <div class="grid-3">
-        <div class="field"><label for="la-ld">Ngày âm</label><input id="la-ld" type="number" min="1" max="30" value="1"></div>
-        <div class="field"><label for="la-lm">Tháng âm</label><input id="la-lm" type="number" min="1" max="12" value="1"></div>
-        <div class="field"><label for="la-ly">Năm âm</label><input id="la-ly" type="number" min="1900" max="2100" value="2026"></div>
-      </div>
-      <div class="field"><label><input id="la-leap" type="checkbox"> Tháng nhuận</label></div>
-      <div class="btn-row">
-        <button id="la-go-l2s" class="btn btn-primary" type="button">Đổi sang dương lịch</button>
-        <button id="la-ex-l2s" class="btn btn-ghost" type="button">Điền ví dụ</button>
+      <div id="la-pane-l2s" style="display:none">
+        <div class="grid-3">
+          <div class="field m2-field"><label for="la-ld">Ngày âm</label><input id="la-ld" class="m2-num" type="number" min="1" max="30" value="1"></div>
+          <div class="field m2-field"><label for="la-lm">Tháng âm</label><input id="la-lm" class="m2-num" type="number" min="1" max="12" value="1"></div>
+          <div class="field m2-field"><label for="la-ly">Năm âm</label><input id="la-ly" class="m2-num" type="number" min="1900" max="2100" value="2026"></div>
+        </div>
+        <div class="field m2-field"><label><input id="la-leap" type="checkbox"> Tháng nhuận</label></div>
+        <p class="muted">Ví dụ: mùng 1 tháng Giêng năm Bính Ngọ. <button type="button" class="m2-example-link" id="la-ex-l2s">Điền vào công cụ ↑</button></p>
       </div>
     </div>
-    <div id="la-convert-out" class="result" style="display:none"></div>
-    <h3>Lịch tháng</h3>
-    <div class="grid-3">
-      <div class="field"><label for="la-cm">Tháng</label><input id="la-cm" type="number" min="1" max="12" value="11"></div>
-      <div class="field"><label for="la-cy">Năm</label><input id="la-cy" type="number" min="1900" max="2100" value="2026"></div>
-      <div class="field"><label>&nbsp;</label><button id="la-go-cal" class="btn btn-primary" type="button">Xem lịch tháng</button></div>
+    <div class="m2-result-card" id="la-result-card">
+      <div id="la-convert-out"></div>
     </div>
-    <div class="btn-row">
-      <button id="la-cal-prev" class="btn btn-ghost" type="button">◀ Tháng trước</button>
-      <button id="la-cal-next" class="btn btn-ghost" type="button">Tháng sau ▶</button>
-    </div>
-    <div id="la-cal"></div>
-    <p class="note">Âm lịch tính theo giờ Việt Nam. Ngày âm bắt đầu từ 0h (quy ước phổ biến trên lịch vạn niên). Can chi tháng/năm tính theo lịch âm.</p>
-  </div>`;
+  </div>
+  <div id="la-today" class="result" data-uh-keep="1"></div>
+  <h3>Lịch tháng</h3>
+  <div class="grid-3">
+    <div class="field"><label for="la-cm">Tháng</label><input id="la-cm" type="number" min="1" max="12" value="11"></div>
+    <div class="field"><label for="la-cy">Năm</label><input id="la-cy" type="number" min="1900" max="2100" value="2026"></div>
+    <div class="field"><label>&nbsp;</label><button id="la-go-cal" class="btn btn-primary" type="button">Xem lịch tháng</button></div>
+  </div>
+  <div class="btn-row">
+    <button id="la-cal-prev" class="btn btn-ghost" type="button">◀ Tháng trước</button>
+    <button id="la-cal-next" class="btn btn-ghost" type="button">Tháng sau ▶</button>
+  </div>
+  <div id="la-cal"></div>
+  <p class="note">Âm lịch tính theo giờ Việt Nam. Ngày âm bắt đầu từ 0h (quy ước phổ biến trên lịch vạn niên). Can chi tháng/năm tính theo lịch âm.</p>
+</div>`;
 }
 
 export function init(root) {
   const $ = (id) => root.querySelector('#' + id);
   const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const toast = U.toast || function () {};
   // Trợ giúp trải nghiệm (window.UH) + dự phòng khi UH thiếu.
   const markErr = U.markFieldError || function (el, msg) {
@@ -80,7 +83,6 @@ export function init(root) {
   const clearErrs = U.clearFieldErrors || function () {};
   const focusEl = U.focusField || function (el) { if (el) el.focus(); };
   const withBusy = U.withBusy || function (btn, fn) { fn(); };
-  const fillEx = U.fillExample || function (rootEl, values, btn) { Object.keys(values).forEach(function (id) { const el = rootEl.querySelector('#' + id); if (el) { if (el.type === 'checkbox') el.checked = !!values[id]; else el.value = values[id]; } }); if (btn) btn.click(); };
   const bindCopy = U.bindCopyButtons || function () {};
   const escAttr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
   const PI = Math.PI;
@@ -223,7 +225,7 @@ export function init(root) {
     bindCopy(el);
   }
 
-  // Hôm nay
+  // Hôm nay — phần hiển thị, giữ nguyên dạng result-hero, đặt dưới bố cục 2 cột.
   const now = new Date();
   $('la-sd').value = now.getDate();
   $('la-sm').value = now.getMonth() + 1;
@@ -232,73 +234,7 @@ export function init(root) {
   $('la-cy').value = now.getFullYear();
   showSolar(now.getDate(), now.getMonth() + 1, now.getFullYear(), $('la-today'), 'Chép ngày âm hôm nay');
 
-  // Tabs chuyển đổi
-  function setTab(which) {
-    clearErrs(root);
-    $('la-tab-s2l').className = 'tab' + (which === 's2l' ? ' tab-active' : '');
-    $('la-tab-l2s').className = 'tab' + (which === 'l2s' ? ' tab-active' : '');
-    $('la-pane-s2l').toggleAttribute('hidden', which !== 's2l');
-    $('la-pane-l2s').toggleAttribute('hidden', which !== 'l2s');
-  }
-  $('la-tab-s2l').addEventListener('click', () => setTab('s2l'));
-  $('la-tab-l2s').addEventListener('click', () => setTab('l2s'));
-  setTab('s2l');
-
-  function convertS2L() {
-    clearErrs(root);
-    const d = parseInt($('la-sd').value, 10), m = parseInt($('la-sm').value, 10), y = parseInt($('la-sy').value, 10);
-    const out = $('la-convert-out');
-    if (!Number.isInteger(d) || d < 1 || d > 31) { markErr($('la-sd'), 'Ô Ngày dương chưa đúng — nhập số từ 1 đến 31.'); focusEl($('la-sd')); out.style.display = 'none'; return; }
-    if (!Number.isInteger(m) || m < 1 || m > 12) { markErr($('la-sm'), 'Ô Tháng dương chưa đúng — nhập số từ 1 đến 12.'); focusEl($('la-sm')); out.style.display = 'none'; return; }
-    if (!Number.isInteger(y) || y < 1900 || y > 2100) { markErr($('la-sy'), 'Ô Năm dương chưa đúng — nhập năm từ 1900 đến 2100.'); focusEl($('la-sy')); out.style.display = 'none'; return; }
-    if (!validSolar(d, m, y)) {
-      const dim = new Date(y, m, 0).getDate();
-      markErr($('la-sd'), 'Ngày này không có thật — tháng ' + m + ' năm ' + y + ' chỉ có ' + dim + ' ngày.');
-      focusEl($('la-sd')); out.style.display = 'none'; return;
-    }
-    showSolar(d, m, y, out, 'Chép kết quả đổi ngày');
-  }
-
-  function convertL2S() {
-    clearErrs(root);
-    const d = parseInt($('la-ld').value, 10), m = parseInt($('la-lm').value, 10), y = parseInt($('la-ly').value, 10);
-    const leap = $('la-leap').checked;
-    const out = $('la-convert-out');
-    if (!Number.isInteger(d) || d < 1 || d > 30) { markErr($('la-ld'), 'Ô Ngày âm chưa đúng — nhập số từ 1 đến 30.'); focusEl($('la-ld')); out.style.display = 'none'; return; }
-    if (!Number.isInteger(m) || m < 1 || m > 12) { markErr($('la-lm'), 'Ô Tháng âm chưa đúng — nhập số từ 1 đến 12.'); focusEl($('la-lm')); out.style.display = 'none'; return; }
-    if (!Number.isInteger(y) || y < 1900 || y > 2100) { markErr($('la-ly'), 'Ô Năm âm chưa đúng — nhập năm từ 1900 đến 2100.'); focusEl($('la-ly')); out.style.display = 'none'; return; }
-    const s = lunar2solar(d, m, y, leap);
-    const check = solar2lunar(s.d, s.m, s.y);
-    if (check.day !== d || check.month !== m || check.year !== y || check.leap !== leap) {
-      markErr($('la-ld'), 'Ngày âm này không tồn tại (tháng thiếu chỉ có 29 ngày, hoặc năm ' + y + ' không có tháng ' + m + ' nhuận).');
-      focusEl($('la-ld')); out.style.display = 'none';
-      return;
-    }
-    const wd = WEEKDAYS[new Date(s.y, s.m - 1, s.d).getDay()];
-    const copyText = 'Âm lịch: ngày ' + d + ' tháng ' + MONTH_NAMES[m] + (leap ? ' nhuận' : '') + ' năm ' + canChiYear(y)
-      + ' · Dương lịch: ' + wd + ', ' + s.d + '/' + s.m + '/' + s.y
-      + ' · Can chi ngày: ' + canChiDay(s.d, s.m, s.y);
-    out.style.display = '';
-    out.innerHTML = '<div class="result-hero"><p class="result-hero-label">Dương lịch</p>'
-      + '<div class="result-hero-value">' + wd + ', ' + s.d + '/' + s.m + '/' + s.y + '</div>'
-      + '<p class="result-hero-sub">Âm lịch: ngày ' + d + ' tháng ' + MONTH_NAMES[m] + (leap ? ' nhuận' : '') + ' năm ' + canChiYear(y) + '</p></div>'
-      + '<div class="result-row"><span>Âm lịch</span><strong>ngày ' + d + ' tháng ' + MONTH_NAMES[m] + (leap ? ' nhuận' : '') + ' năm ' + canChiYear(y) + '</strong></div>'
-      + '<div class="result-row"><span>Dương lịch</span><strong>' + wd + ', ' + s.d + '/' + s.m + '/' + s.y + '</strong></div>'
-      + '<div class="result-row"><span>Can chi ngày</span><strong>' + canChiDay(s.d, s.m, s.y) + '</strong></div>'
-      + '<div class="result-actions"><button type="button" class="btn btn-ghost copy-btn" data-copy="' + escAttr(copyText) + '" data-copy-msg="Đã chép kết quả đổi ngày">Chép kết quả</button></div>';
-    bindCopy(out);
-  }
-
-  $('la-go-s2l').addEventListener('click', () => withBusy($('la-go-s2l'), convertS2L));
-  $('la-go-l2s').addEventListener('click', () => withBusy($('la-go-l2s'), convertL2S));
-  // Ví dụ: 17/02/2026 = mùng 1 Tết Bính Ngọ.
-  $('la-ex-s2l').addEventListener('click', () => {
-    fillEx(root, { 'la-sd': '17', 'la-sm': '2', 'la-sy': '2026' }, $('la-go-s2l'));
-  });
-  $('la-ex-l2s').addEventListener('click', () => {
-    fillEx(root, { 'la-ld': '1', 'la-lm': '1', 'la-ly': '2026', 'la-leap': false }, $('la-go-l2s'));
-  });
-
+  // Lịch tháng — phần hiển thị, giữ nguyên.
   function renderCalendar() {
     clearErrs(root);
     const m = parseInt($('la-cm').value, 10), y = parseInt($('la-cy').value, 10);
@@ -343,4 +279,201 @@ export function init(root) {
   $('la-cal-prev').addEventListener('click', () => shiftCalendar(-1));
   $('la-cal-next').addEventListener('click', () => shiftCalendar(1));
   renderCalendar();
+
+  // Đổi ngày — phần tính M2 (live-calc, thẻ kết quả, thanh dính đáy).
+  if (!M2) {
+    $('la-convert-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
+
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+  let activeTab = 's2l';
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('la-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả đổi ngày',
+  });
+
+  function renderS2L(showErrors) {
+    const d = parseInt($('la-sd').value, 10), m = parseInt($('la-sm').value, 10), y = parseInt($('la-sy').value, 10);
+    const out = $('la-convert-out');
+    if (!Number.isInteger(d) || d < 1 || d > 31) {
+      if (showErrors) { markErr($('la-sd'), 'Ô Ngày dương chưa đúng — nhập số từ 1 đến 31.'); focusEl($('la-sd')); }
+      M2.renderEmpty(out, 'Nhập ngày dương để đổi sang âm lịch.');
+      return false;
+    }
+    if (!Number.isInteger(m) || m < 1 || m > 12) {
+      if (showErrors) { markErr($('la-sm'), 'Ô Tháng dương chưa đúng — nhập số từ 1 đến 12.'); focusEl($('la-sm')); }
+      M2.renderEmpty(out, 'Nhập ngày dương để đổi sang âm lịch.');
+      return false;
+    }
+    if (!Number.isInteger(y) || y < 1900 || y > 2100) {
+      if (showErrors) { markErr($('la-sy'), 'Ô Năm dương chưa đúng — nhập năm từ 1900 đến 2100.'); focusEl($('la-sy')); }
+      M2.renderEmpty(out, 'Nhập ngày dương để đổi sang âm lịch.');
+      return false;
+    }
+    if (!validSolar(d, m, y)) {
+      const dim = new Date(y, m, 0).getDate();
+      if (showErrors) { markErr($('la-sd'), 'Ngày này không có thật — tháng ' + m + ' năm ' + y + ' chỉ có ' + dim + ' ngày.'); focusEl($('la-sd')); }
+      M2.renderEmpty(out, 'Nhập ngày dương để đổi sang âm lịch.');
+      return false;
+    }
+    const l = solar2lunar(d, m, y);
+    const wd = WEEKDAYS[new Date(y, m - 1, d).getDay()];
+    const lunarDay = 'Ngày ' + l.day + ' tháng ' + MONTH_NAMES[l.month] + (l.leap ? ' nhuận' : '');
+    const lunarFull = lunarText(l) + ' (' + l.day + '/' + l.month + '/' + l.year + (l.leap ? ' nhuận' : '') + ')';
+    const pctLine = 'Năm ' + canChiYear(l.year) + ' · ' + wd + ', ' + d + '/' + m + '/' + y + ' dương lịch';
+    const copyText = 'Dương lịch: ' + wd + ', ' + d + '/' + m + '/' + y
+      + ' · Âm lịch: ' + lunarText(l) + ' (' + l.day + '/' + l.month + '/' + l.year + (l.leap ? ' nhuận' : '') + ')'
+      + ' · Can chi ngày: ' + canChiDay(d, m, y)
+      + ' · Can chi tháng: ' + canChiMonth(l.month, l.year)
+      + ' · Can chi năm: ' + canChiYear(l.year);
+    lastCopyText = copyText;
+    M2.renderResult(out, {
+      label: 'Âm lịch',
+      value: lunarDay,
+      pctLine,
+      rows: [
+        { label: 'Dương lịch', value: wd + ', ' + d + '/' + m + '/' + y },
+        { label: 'Âm lịch', value: lunarFull },
+        { label: 'Can chi ngày', value: canChiDay(d, m, y) },
+        { label: 'Can chi tháng', value: canChiMonth(l.month, l.year) },
+        { label: 'Can chi năm', value: canChiYear(l.year) },
+      ],
+      copyText,
+      copyMsg: 'Đã chép kết quả đổi ngày',
+      shareTitle: 'Lịch âm hôm nay & lịch tháng',
+      image: {
+        title: 'LỊCH ÂM',
+        file: 'lich-am.png',
+        heroLabel: 'Âm lịch',
+        heroValue: lunarDay,
+        pctLine,
+        rows: [
+          ['Dương lịch', wd + ', ' + d + '/' + m + '/' + y, false],
+          ['Âm lịch', lunarFull, true],
+          ['Can chi ngày', canChiDay(d, m, y), false],
+          ['Can chi tháng', canChiMonth(l.month, l.year), false],
+          ['Can chi năm', canChiYear(l.year), false],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Âm lịch', lunarDay);
+    return true;
+  }
+
+  function renderL2S(showErrors) {
+    const d = parseInt($('la-ld').value, 10), m = parseInt($('la-lm').value, 10), y = parseInt($('la-ly').value, 10);
+    const leap = $('la-leap').checked;
+    const out = $('la-convert-out');
+    if (!Number.isInteger(d) || d < 1 || d > 30) {
+      if (showErrors) { markErr($('la-ld'), 'Ô Ngày âm chưa đúng — nhập số từ 1 đến 30.'); focusEl($('la-ld')); }
+      M2.renderEmpty(out, 'Nhập ngày âm để đổi sang dương lịch.');
+      return false;
+    }
+    if (!Number.isInteger(m) || m < 1 || m > 12) {
+      if (showErrors) { markErr($('la-lm'), 'Ô Tháng âm chưa đúng — nhập số từ 1 đến 12.'); focusEl($('la-lm')); }
+      M2.renderEmpty(out, 'Nhập ngày âm để đổi sang dương lịch.');
+      return false;
+    }
+    if (!Number.isInteger(y) || y < 1900 || y > 2100) {
+      if (showErrors) { markErr($('la-ly'), 'Ô Năm âm chưa đúng — nhập năm từ 1900 đến 2100.'); focusEl($('la-ly')); }
+      M2.renderEmpty(out, 'Nhập ngày âm để đổi sang dương lịch.');
+      return false;
+    }
+    const s = lunar2solar(d, m, y, leap);
+    const check = solar2lunar(s.d, s.m, s.y);
+    if (check.day !== d || check.month !== m || check.year !== y || check.leap !== leap) {
+      if (showErrors) { markErr($('la-ld'), 'Ngày âm này không tồn tại (tháng thiếu chỉ có 29 ngày, hoặc năm ' + y + ' không có tháng ' + m + ' nhuận).'); focusEl($('la-ld')); }
+      M2.renderEmpty(out, 'Nhập ngày âm để đổi sang dương lịch.');
+      return false;
+    }
+    const wd = WEEKDAYS[new Date(s.y, s.m - 1, s.d).getDay()];
+    const solarStr = wd + ', ' + s.d + '/' + s.m + '/' + s.y;
+    const lunarStr = 'ngày ' + d + ' tháng ' + MONTH_NAMES[m] + (leap ? ' nhuận' : '') + ' năm ' + canChiYear(y);
+    const pctLine = 'Âm lịch: ' + lunarStr;
+    const copyText = 'Âm lịch: ' + lunarStr
+      + ' · Dương lịch: ' + solarStr
+      + ' · Can chi ngày: ' + canChiDay(s.d, s.m, s.y);
+    lastCopyText = copyText;
+    M2.renderResult(out, {
+      label: 'Dương lịch',
+      value: solarStr,
+      pctLine,
+      rows: [
+        { label: 'Âm lịch', value: lunarStr },
+        { label: 'Dương lịch', value: solarStr },
+        { label: 'Can chi ngày', value: canChiDay(s.d, s.m, s.y) },
+      ],
+      copyText,
+      copyMsg: 'Đã chép kết quả đổi ngày',
+      shareTitle: 'Lịch âm hôm nay & lịch tháng',
+      image: {
+        title: 'LỊCH ÂM',
+        file: 'lich-am.png',
+        heroLabel: 'Dương lịch',
+        heroValue: solarStr,
+        pctLine,
+        rows: [
+          ['Âm lịch', lunarStr, false],
+          ['Dương lịch', solarStr, true],
+          ['Can chi ngày', canChiDay(s.d, s.m, s.y), false],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Dương lịch', solarStr);
+    return true;
+  }
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
+    if (activeTab === 's2l') return renderS2L(showErrors);
+    return renderL2S(showErrors);
+  }
+
+  function setTab(which) {
+    if (activeTab === which) return;
+    activeTab = which;
+    $('la-tab-s2l').className = 'tab' + (which === 's2l' ? ' tab-active' : '');
+    $('la-tab-l2s').className = 'tab' + (which === 'l2s' ? ' tab-active' : '');
+    $('la-pane-s2l').style.display = which === 's2l' ? '' : 'none';
+    $('la-pane-l2s').style.display = which === 'l2s' ? '' : 'none';
+    tryRender(true);
+  }
+  $('la-tab-s2l').addEventListener('click', () => setTab('s2l'));
+  $('la-tab-l2s').addEventListener('click', () => setTab('l2s'));
+
+  function fill(values) {
+    Object.keys(values).forEach(function (id) {
+      const el = $(id);
+      if (!el) return;
+      if (el.type === 'checkbox') el.checked = !!values[id];
+      else el.value = values[id];
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+  }
+  // Ví dụ: 17/02/2026 = mùng 1 Tết Bính Ngọ.
+  $('la-ex-s2l').addEventListener('click', () => {
+    fill({ 'la-sd': '17', 'la-sm': '2', 'la-sy': '2026' });
+    tryRender(true);
+  });
+  $('la-ex-l2s').addEventListener('click', () => {
+    fill({ 'la-ld': '1', 'la-lm': '1', 'la-ly': '2026', 'la-leap': false });
+    tryRender(true);
+  });
+
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['la-sd', 'la-sm', 'la-sy', 'la-ld', 'la-lm', 'la-ly', 'la-leap'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
+  });
+
+  tryRender(true);
 }

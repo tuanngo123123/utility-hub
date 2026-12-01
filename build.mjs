@@ -385,6 +385,15 @@ const M2_SLUGS = new Set([
   'doi-gio-quoc-te', 'ngan-sach-chuyen-di', 'ngoai-te-ty-gia',
   'tien-xang-chuyen-di', 'doi-don-vi-nhanh', 'du-toan-dam-cuoi',
   'nhom-mau-con',
+  // Đợt 9 chuyển M2 (01/12) — Hằng ngày + Văn phòng loại A: 8 công cụ;
+  // công thức giữ trong init() (không có trong M2_CALC, không thêm vào
+  // money-formulas.js — file đó chỉ cho công cụ tiền). lich-am: 2 tab đổi
+  // ngày trong thẻ nhập, khối "Hôm nay" + lịch tháng giữ dưới bố cục.
+  // dem-tu: bảng từ lặp giữ nguyên STOPWORDS gốc (từ và là bị bỏ;
+  // việc, cơ, bản được giữ). phep-nam: số ngày phép không âm.
+  'boi-tinh-yeu', 'lich-am', 'ngay-tot-xau', 'than-so-hoc',
+  'cham-cong', 'dem-tu-thoi-luong-doc', 'luong-thang-sang-gio',
+  'phep-nam',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;

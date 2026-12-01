@@ -1,4 +1,10 @@
 // Thần số học — số chủ đạo, số ngày sinh, số thái độ, số sứ mệnh từ tên.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút Tính /
+// Đặt lại / Điền ví dụ; ví dụ thành link chữ "Điền vào công cụ ↑". MEANINGS,
+// LETTER_VALUES, digitSum, reduce (giữ 11/22), stripMarks, cách tính
+// lifeTotal/birth/attitude/destiny/soul/persona giữ nguyên trong init()
+// (không có trong M2_CALC); thẻ kết quả, bảng từng bước, 3 nút, thanh dính
+// đáy dùng chung qua UH.m2.
 export const meta = {
   id: 'than-so-hoc',
   name: 'Thần số học: số chủ đạo & ý nghĩa',
@@ -13,41 +19,42 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head">
-    <p class="muted">Thần số học Pythagoras rút gọn ngày sinh và họ tên thành các con số 1–9 (giữ lại số bậc thầy 11, 22) để luận tính cách và hướng đi.</p>
-  </div>
-  <div class="grid-2">
-    <div class="field">
-      <label for="tsh-birth">Ngày sinh</label>
-      <input id="tsh-birth" type="date" value="1995-08-15">
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <p class="muted">Thần số học Pythagoras rút gọn ngày sinh và họ tên thành các con số 1–9 (giữ lại số bậc thầy 11, 22) để luận tính cách và hướng đi.</p>
+      <div class="m2-row2">
+        <div class="field m2-field">
+          <label for="tsh-birth">Ngày sinh</label>
+          <input id="tsh-birth" type="date" value="1995-08-15">
+        </div>
+        <div class="field m2-field">
+          <label for="tsh-name">Họ và tên đầy đủ</label>
+          <input id="tsh-name" type="text" placeholder="Ví dụ: Nguyễn Văn An" maxlength="60">
+          <p class="hint">Dùng tên khai sinh. Bỏ trống vẫn tính được các số theo ngày sinh.</p>
+        </div>
+      </div>
+      <p class="muted">Ví dụ: Nguyễn Văn An, sinh 15/08/1995 — số chủ đạo 11. <button type="button" class="m2-example-link" id="tsh-example">Điền vào công cụ ↑</button></p>
     </div>
-    <div class="field">
-      <label for="tsh-name">Họ và tên đầy đủ</label>
-      <input id="tsh-name" type="text" placeholder="Ví dụ: Nguyễn Văn An" maxlength="60">
-      <p class="hint">Dùng tên khai sinh. Bỏ trống vẫn tính được các số theo ngày sinh.</p>
+    <div class="m2-result-card" id="tsh-result-card">
+      <div id="tsh-out"></div>
     </div>
   </div>
-  <div class="btn-row">
-    <button type="button" class="btn btn-primary" id="tsh-calc">Tính các con số</button>
-    <button type="button" class="btn btn-ghost" id="tsh-example">Điền ví dụ</button>
-  </div>
-  <div id="tsh-out"></div>
   <p class="note">Cách tính: cộng các chữ số rồi rút gọn về 1–9, riêng 11 và 22 giữ nguyên (số bậc thầy). Bảng chữ cái Pythagoras: A=1, B=2, C=3, D=4, E=5, F=6, G=7, H=8, I=9, J=1, K=2, L=3, M=4, N=5, O=6, P=7, Q=8, R=9, S=1, T=2, U=3, V=4, W=5, X=6, Y=7, Z=8. Tên tiếng Việt được bỏ dấu trước khi tính (Đ → D). Thần số học mang tính tham khảo và giải trí, không phải khoa học thực chứng.</p>
 </div>`;
 }
 
 export function init(root) {
   const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const $ = id => root.querySelector('#' + id);
   const markErr = U.markFieldError || function (el, msg) { $('tsh-out').innerHTML = '<p class="error">' + msg + '</p>'; };
   const clearErrs = U.clearFieldErrors || function () {};
   const focusEl = U.focusField || function (el) { if (el) el.focus(); };
-  const withBusy = U.withBusy || function (btn, fn) { fn(); };
-  const fillEx = U.fillExample || function (rootEl, values, btn) { Object.keys(values).forEach(function (id) { const el = rootEl.querySelector('#' + id); if (el) el.value = values[id]; }); if (btn) btn.click(); };
-  const bindCopy = U.bindCopyButtons || function () {};
-  const escAttr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
-  const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  if (!M2) {
+    $('tsh-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
 
   const MEANINGS = {
     1: 'Độc lập, tiên phong, thích dẫn đầu. Bài học: kiên nhẫn và lắng nghe người khác.',
@@ -79,40 +86,103 @@ export function init(root) {
     return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
   }
 
-  function calc() {
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('tsh-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả thần số học',
+  });
+
+  function render(day, month, year, lifeTotal, lifePath, birthNum, attitude, nameRaw, nameCalc) {
+    const birthStr = String(day).padStart(2, '0') + '/' + String(month).padStart(2, '0') + '/' + year;
+    const destinyText = nameCalc ? ' · Số sứ mệnh: ' + nameCalc.destiny : '';
+    lastCopyText = 'Thần số học' + (nameRaw ? ' — ' + nameRaw : '') + ' (sinh ' + birthStr + '): Số chủ đạo ' + lifePath + ' · Số ngày sinh ' + birthNum + ' · Số thái độ ' + attitude + destinyText + '.';
+    const rows = [
+      { label: 'Số ngày sinh', value: birthNum + ' — ' + MEANINGS[birthNum] },
+      { label: 'Số thái độ (ngày + tháng sinh)', value: attitude + ' — cách bạn đón nhận việc mới' },
+    ];
+    const imageRows = [
+      ['Số ngày sinh', String(birthNum), false],
+      ['Số thái độ', String(attitude), false],
+    ];
+    if (nameCalc) {
+      rows.push(
+        { label: 'Số sứ mệnh (từ họ tên)', value: nameCalc.destiny + ' — ' + MEANINGS[nameCalc.destiny] },
+        { label: 'Số linh hồn (nguyên âm trong tên)', value: nameCalc.soulNum + ' — khát vọng bên trong' },
+        { label: 'Số nhân cách (phụ âm trong tên)', value: nameCalc.personaNum + ' — ấn tượng với người ngoài' },
+      );
+      imageRows.push(['Số sứ mệnh', String(nameCalc.destiny), false]);
+      imageRows.push(['Số linh hồn', String(nameCalc.soulNum), false]);
+      imageRows.push(['Số nhân cách', String(nameCalc.personaNum), false]);
+    }
+    imageRows.push(['Số chủ đạo', String(lifePath), true]);
+    M2.renderResult($('tsh-out'), {
+      label: 'Số chủ đạo' + (nameRaw ? ' — ' + nameRaw : ''),
+      value: String(lifePath),
+      pctLine: MEANINGS[lifePath],
+      rows,
+      steps: [
+        { label: 'Cộng các chữ số ngày + tháng + năm', sub: day + ' + ' + month + ' + ' + year, amount: String(lifeTotal) },
+        { label: 'Rút gọn về 1–9 (giữ 11, 22)', sub: 'Tổng ' + lifeTotal, amount: String(lifePath) },
+      ],
+      note: nameCalc ? 'Tên bỏ dấu "' + stripMarks(nameRaw) + '" có tổng giá trị chữ cái ' + nameCalc.total + ' → rút gọn thành ' + nameCalc.destiny + '.' : '',
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả thần số học',
+      shareTitle: 'Thần số học: số chủ đạo & ý nghĩa',
+      image: {
+        title: 'THẦN SỐ HỌC',
+        file: 'than-so-hoc.png',
+        heroLabel: 'Số chủ đạo' + (nameRaw ? ' — ' + nameRaw : ''),
+        heroValue: String(lifePath),
+        pctLine: MEANINGS[lifePath],
+        rows: imageRows,
+      },
+    }, stepsState);
+    sticky.update('Số chủ đạo', String(lifePath));
+  }
+
+  function tryRender(showErrors) {
     clearErrs(root);
-    const out = $('tsh-out');
+    sticky.hide();
     const birthVal = $('tsh-birth').value.trim();
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(birthVal);
     if (!m) {
-      markErr($('tsh-birth'), 'Ô Ngày sinh chưa đúng — chọn một ngày sinh hợp lệ.');
-      focusEl($('tsh-birth'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('tsh-birth'), 'Ô Ngày sinh chưa đúng — chọn một ngày sinh hợp lệ.');
+        focusEl($('tsh-birth'));
+      }
+      M2.renderEmpty($('tsh-out'), 'Chọn ngày sinh để xem các con số.');
+      return false;
     }
     const year = +m[1], month = +m[2], day = +m[3];
     const d = new Date(year, month - 1, day);
     if (d.getFullYear() !== year || d.getMonth() !== month - 1 || d.getDate() !== day) {
-      markErr($('tsh-birth'), 'Ô Ngày sinh chưa đúng — ngày này không tồn tại trong lịch, ví dụ 30/02.');
-      focusEl($('tsh-birth'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('tsh-birth'), 'Ô Ngày sinh chưa đúng — ngày này không tồn tại trong lịch, ví dụ 30/02.');
+        focusEl($('tsh-birth'));
+      }
+      M2.renderEmpty($('tsh-out'), 'Chọn ngày sinh để xem các con số.');
+      return false;
     }
     // Số chủ đạo: cộng tất cả chữ số ngày/tháng/năm.
     const lifeTotal = digitSum(day) + digitSum(month) + digitSum(year);
     const lifePath = reduce(lifeTotal);
     const birthNum = reduce(day);
     const attitude = reduce(digitSum(day) + digitSum(month));
-    let nameRows = '';
-    let destinyText = '';
     const nameRaw = $('tsh-name').value.trim();
+    let nameCalc = null;
     if (nameRaw) {
       const clean = stripMarks(nameRaw).toUpperCase().replace(/[^A-Z]/g, '');
       if (!clean) {
-        markErr($('tsh-name'), 'Ô Họ và tên chưa đúng — nhập tên có chữ cái, ví dụ Nguyễn Văn An.');
-        focusEl($('tsh-name'));
-        out.innerHTML = '';
-        return;
+        if (showErrors) {
+          markErr($('tsh-name'), 'Ô Họ và tên chưa đúng — nhập tên có chữ cái, ví dụ Nguyễn Văn An.');
+          focusEl($('tsh-name'));
+        }
+        M2.renderEmpty($('tsh-out'), 'Chọn ngày sinh để xem các con số.');
+        return false;
       }
       let total = 0;
       let soul = 0;
@@ -125,37 +195,26 @@ export function init(root) {
       const destiny = reduce(total);
       const soulNum = reduce(soul);
       const personaNum = reduce(persona);
-      destinyText = ' · Số sứ mệnh: ' + destiny;
-      nameRows = '<div class="result-row"><span>Số sứ mệnh (từ họ tên)</span><strong>' + destiny + ' — ' + escHtml(MEANINGS[destiny]) + '</strong></div>'
-        + '<div class="result-row"><span>Số linh hồn (nguyên âm trong tên)</span><strong>' + soulNum + ' — khát vọng bên trong</strong></div>'
-        + '<div class="result-row"><span>Số nhân cách (phụ âm trong tên)</span><strong>' + personaNum + ' — ấn tượng với người ngoài</strong></div>'
-        + '<p class="muted small">Tên bỏ dấu "' + escHtml(stripMarks(nameRaw)) + '" có tổng giá trị chữ cái ' + total + ' → rút gọn thành ' + destiny + '.</p>';
+      nameCalc = { total, destiny, soulNum, personaNum };
     }
-    const birthStr = String(day).padStart(2, '0') + '/' + String(month).padStart(2, '0') + '/' + year;
-    const copyText = 'Thần số học' + (nameRaw ? ' — ' + nameRaw : '') + ' (sinh ' + birthStr + '): Số chủ đạo ' + lifePath + ' · Số ngày sinh ' + birthNum + ' · Số thái độ ' + attitude + destinyText + '.';
-    out.innerHTML = `
-<div class="result">
-  <div class="result-hero">
-    <p class="result-hero-label">Số chủ đạo${nameRaw ? ' — ' + escHtml(nameRaw) : ''}</p>
-    <div class="result-hero-value">${lifePath}</div>
-    <p class="result-hero-sub">${escHtml(MEANINGS[lifePath])}</p>
-  </div>
-  <div class="result-row"><span>Cách tính số chủ đạo</span><strong>${day} + ${month} + ${year} → cộng các chữ số = ${lifeTotal} → ${lifePath}</strong></div>
-  <div class="result-row"><span>Số ngày sinh</span><strong>${birthNum} — ${escHtml(MEANINGS[birthNum])}</strong></div>
-  <div class="result-row"><span>Số thái độ (ngày + tháng sinh)</span><strong>${attitude} — cách bạn đón nhận việc mới</strong></div>
-  ${nameRows}
-  <div class="result-actions"><button type="button" class="btn btn-ghost copy-btn" data-copy="${escAttr(copyText)}" data-copy-msg="Đã chép kết quả thần số học">Chép kết quả</button></div>
-</div>`;
-    bindCopy(out);
+    render(day, month, year, lifeTotal, lifePath, birthNum, attitude, nameRaw, nameCalc);
+    return true;
   }
 
-  function runCalc() { withBusy($('tsh-calc'), calc); }
-  $('tsh-calc').addEventListener('click', runCalc);
-  $('tsh-birth').addEventListener('keydown', e => { if (e.key === 'Enter') runCalc(); });
-  $('tsh-name').addEventListener('keydown', e => { if (e.key === 'Enter') runCalc(); });
   // Ví dụ: Nguyễn Văn An, sinh 15/08/1995 — số chủ đạo 11.
-  $('tsh-example').addEventListener('click', () => {
-    fillEx(root, { 'tsh-birth': '1995-08-15', 'tsh-name': 'Nguyễn Văn An' }, $('tsh-calc'));
+  $('tsh-example').addEventListener('click', function () {
+    $('tsh-birth').value = '1995-08-15';
+    $('tsh-name').value = 'Nguyễn Văn An';
+    tryRender(false);
   });
-  calc();
+
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['tsh-birth', 'tsh-name'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
+  });
+
+  tryRender(true);
 }

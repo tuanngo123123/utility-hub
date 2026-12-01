@@ -1,5 +1,11 @@
 // Bói tình yêu — % hợp nhau xác định từ hàm băm tên (cùng cặp tên luôn ra cùng kết
-// quả) + lời nhận xét vui theo khoảng điểm + nút chép/chia sẻ. Chỉ mang tính giải trí.
+// quả) + lời nhận xét vui theo khoảng điểm.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút Tính /
+// Xem độ hợp nhau; ví dụ thành link chữ "Điền vào công cụ ↑". Hàm băm
+// FNV-1a (normalizeName/hashStr), MESSAGES, hearts, cách sort tên để
+// A+B = B+A, seed = hash(pair + '#' + dob), pct = 35 + (seed % 63) giữ
+// nguyên trong init(). Thẻ kết quả, 3 nút, thanh dính đáy dùng chung qua
+// UH.m2; nút Chép/Chia sẻ riêng của bản gốc bỏ (thẻ M2 đã có sẵn 4 nút).
 export const meta = {
   id: 'boi-tinh-yeu',
   name: 'Bói tình yêu',
@@ -14,24 +20,52 @@ export const meta = {
 
 export function body() {
   return `
-  <div class="tool-panel">
-    <div class="tool-head"><h2>💘 Bói tình yêu</h2><p class="muted">Nhập tên hai người — kết quả chỉ để vui, đừng tin quá nhé!</p></div>
-    <div class="grid-2">
-      <div class="field"><label for="bt-name1">Tên người thứ nhất</label><input id="bt-name1" type="text" maxlength="50" placeholder="Ví dụ: Minh Tuấn"></div>
-      <div class="field"><label for="bt-name2">Tên người thứ hai</label><input id="bt-name2" type="text" maxlength="50" placeholder="Ví dụ: Thu Hương"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <p class="muted">Nhập tên hai người — kết quả chỉ để vui, đừng tin quá nhé!</p>
+      <div class="m2-row2">
+        <div class="field m2-field">
+          <label for="bt-name1">Tên người thứ nhất</label>
+          <input id="bt-name1" type="text" maxlength="50" placeholder="Ví dụ: Minh Tuấn">
+        </div>
+        <div class="field m2-field">
+          <label for="bt-name2">Tên người thứ hai</label>
+          <input id="bt-name2" type="text" maxlength="50" placeholder="Ví dụ: Thu Hương">
+        </div>
+      </div>
+      <div class="m2-row2">
+        <div class="field m2-field">
+          <label for="bt-dob1">Ngày sinh người 1 (không bắt buộc)</label>
+          <input id="bt-dob1" type="date">
+        </div>
+        <div class="field m2-field">
+          <label for="bt-dob2">Ngày sinh người 2 (không bắt buộc)</label>
+          <input id="bt-dob2" type="date">
+        </div>
+      </div>
+      <p class="muted">Ví dụ: Minh Tuấn ❤️ Thu Hương. <button type="button" class="m2-example-link" id="bt-example">Điền vào công cụ ↑</button></p>
     </div>
-    <div class="grid-2">
-      <div class="field"><label for="bt-dob1">Ngày sinh người 1 (không bắt buộc)</label><input id="bt-dob1" type="date"></div>
-      <div class="field"><label for="bt-dob2">Ngày sinh người 2 (không bắt buộc)</label><input id="bt-dob2" type="date"></div>
+    <div class="m2-result-card" id="bt-result-card">
+      <div id="bt-out"></div>
     </div>
-    <button id="bt-go" class="btn btn-primary" type="button">Xem độ hợp nhau</button>
-    <div id="bt-out" class="result"></div>
-    <p class="note">Chỉ mang tính giải trí. Tình cảm thật do hai người vun đắp, không do con số quyết định.</p>
-  </div>`;
+  </div>
+  <p class="note">Chỉ mang tính giải trí. Tình cảm thật do hai người vun đắp, không do con số quyết định.</p>
+</div>`;
 }
 
 export function init(root) {
-  const $ = (id) => root.querySelector('#' + id);
+  const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
+  const $ = id => root.querySelector('#' + id);
+  const markErr = U.markFieldError || function (el, msg) { $('bt-out').innerHTML = '<p class="error">' + msg + '</p>'; };
+  const clearErrs = U.clearFieldErrors || function () {};
+  const focusEl = U.focusField || function (el) { if (el) el.focus(); };
+  if (!M2) {
+    $('bt-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
+
   const MESSAGES = [
     { min: 90, text: 'Trời sinh một cặp! Hai bạn hiểu nhau như đã quen từ kiếp trước — giữ lấy nhau nhé.' },
     { min: 75, text: 'Hợp nhau lắm đấy! Có vài khác biệt nhỏ nhưng chính khác biệt đó làm hai bạn thú vị hơn.' },
@@ -40,11 +74,7 @@ export function init(root) {
     { min: 30, text: 'Hơi khắc một chút — nhưng khắc khẩu cũng là một kiểu duyên. Cười nhiều hơn, giận ít đi nhé!' },
     { min: 0, text: 'Hai bạn là hai thái cực! Nếu vượt qua được khác biệt thì tình cảm sẽ rất đặc biệt đấy.' },
   ];
-  let lastShareText = '';
 
-  function esc(s) {
-    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  }
   function normalizeName(s) {
     return String(s || '').toLowerCase()
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -61,53 +91,88 @@ export function init(root) {
     return '❤️'.repeat(n) + '🤍'.repeat(5 - n);
   }
 
-  function show() {
-    const out = $('bt-out');
+  let lastShareText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('bt-result-card'),
+    getCopyText: () => lastShareText,
+    copyMsg: 'Đã chép kết quả bói tình yêu',
+  });
+
+  function render(n1, n2, pct, msg) {
+    lastShareText = n1 + ' ❤️ ' + n2 + ': ' + pct + '% hợp nhau! ' + msg + ' (Bói vui tại Tiện Ích Hub)';
+    M2.renderResult($('bt-out'), {
+      label: n1 + ' ❤️ ' + n2,
+      value: pct + '% hợp nhau',
+      pctLine: hearts(pct),
+      rows: [],
+      note: msg,
+      copyText: lastShareText,
+      copyMsg: 'Đã chép kết quả bói tình yêu',
+      shareTitle: 'Bói tình yêu',
+      image: {
+        title: 'BÓI TÌNH YÊU',
+        file: 'boi-tinh-yeu.png',
+        heroLabel: n1 + ' ❤️ ' + n2,
+        heroValue: pct + '% hợp nhau',
+        pctLine: hearts(pct),
+        rows: [
+          ['Người thứ nhất', n1, false],
+          ['Người thứ hai', n2, false],
+          ['Độ hợp nhau', pct + '%', true],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Độ hợp nhau', pct + '%');
+  }
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
     const n1 = $('bt-name1').value.trim();
     const n2 = $('bt-name2').value.trim();
-    if (!n1 || !n2) { out.innerHTML = '<p class="error">Nhập tên cả hai người rồi bấm xem nhé.</p>'; return; }
+    if (!n1 || !n2) {
+      M2.renderEmpty($('bt-out'), 'Nhập tên cả hai người để xem độ hợp nhau.');
+      return false;
+    }
     const a = normalizeName(n1);
     const b = normalizeName(n2);
-    if (!a || !b) { out.innerHTML = '<p class="error">Tên cần có ít nhất một chữ cái.</p>'; return; }
+    if (!a || !b) {
+      if (showErrors) {
+        const badEl = !a ? $('bt-name1') : $('bt-name2');
+        markErr(badEl, 'Tên cần có ít nhất một chữ cái.');
+        focusEl(badEl);
+      }
+      M2.renderEmpty($('bt-out'), 'Nhập tên cả hai người để xem độ hợp nhau.');
+      return false;
+    }
     // Sắp xếp để "A + B" và "B + A" cho cùng kết quả.
     const pair = [a, b].sort().join('|');
     const dob = [$('bt-dob1').value || '', $('bt-dob2').value || ''].sort().join('|');
     const seed = hashStr(pair + '#' + dob);
     const pct = 35 + (seed % 63); // 35–97%
     const msg = MESSAGES.find((m) => pct >= m.min).text;
-    lastShareText = n1 + ' ❤️ ' + n2 + ': ' + pct + '% hợp nhau! ' + msg + ' (Bói vui tại Tiện Ích Hub)';
-    out.innerHTML = '<div class="result-row"><span>' + esc(n1) + ' ❤️ ' + esc(n2) + '</span><strong>' + pct + '% hợp nhau</strong></div>'
-      + '<p>' + hearts(pct) + '</p>'
-      + '<p>' + msg + '</p>'
-      + '<button id="bt-copy" class="btn btn-ghost copy-btn" type="button">Chép kết quả</button> '
-      + '<button id="bt-share" class="btn btn-ghost" type="button">Chia sẻ</button>'
-      + '<p id="bt-msg" class="muted"></p>';
-    $('bt-copy').addEventListener('click', async () => {
-      const msgEl = $('bt-msg');
-      try {
-        await navigator.clipboard.writeText(lastShareText);
-        msgEl.textContent = 'Đã chép kết quả!';
-      } catch (e) {
-        const ta = document.createElement('textarea');
-        ta.value = lastShareText;
-        root.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); msgEl.textContent = 'Đã chép kết quả!'; }
-        catch (e2) { msgEl.textContent = 'Không chép được — hãy chọn và chép tay nhé.'; }
-        root.removeChild(ta);
-      }
-    });
-    $('bt-share').addEventListener('click', async () => {
-      const msgEl = $('bt-msg');
-      if (navigator.share) {
-        try { await navigator.share({ title: 'Bói tình yêu', text: lastShareText }); msgEl.textContent = ''; }
-        catch (e) { /* người dùng hủy chia sẻ */ }
-      } else {
-        try { await navigator.clipboard.writeText(lastShareText); msgEl.textContent = 'Máy này không có chia sẻ nhanh — đã chép kết quả để bạn dán!'; }
-        catch (e) { msgEl.textContent = 'Không chia sẻ được — hãy chép tay kết quả nhé.'; }
-      }
-    });
+    render(n1, n2, pct, msg);
+    return true;
   }
 
-  $('bt-go').addEventListener('click', show);
+  $('bt-example').addEventListener('click', function () {
+    $('bt-name1').value = 'Minh Tuấn';
+    $('bt-name2').value = 'Thu Hương';
+    $('bt-dob1').value = '';
+    $('bt-dob2').value = '';
+    tryRender(false);
+  });
+
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['bt-name1', 'bt-name2', 'bt-dob1', 'bt-dob2'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
+  });
+
+  tryRender(true);
 }
