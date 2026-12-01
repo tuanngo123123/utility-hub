@@ -14,18 +14,27 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🖼️</span><div><h2>Ảnh → PDF: ghép nhiều ảnh thành file PDF</h2><p class="muted">Chọn nhiều ảnh, xếp thứ tự rồi ghép thành một file PDF — mỗi ảnh một trang.</p></div></div>
-  <p class="note">🔒 Ảnh chỉ được xử lý trên máy của bạn (canvas + trình ghi PDF viết tay), KHÔNG tải lên máy chủ nào. Ảnh PNG nền trong suốt sẽ thành nền trắng trong PDF.</p>
-  <div class="field"><label for="asp-file">Chọn các ảnh (giữ Ctrl/Cmd để chọn nhiều ảnh)</label><input id="asp-file" type="file" accept="image/*" multiple><p class="hint">Tối đa 20 ảnh, mỗi ảnh tối đa 20 MB, mỗi chiều tối đa 8.000 px.</p></div>
-  <div id="asp-list"></div>
-  <div class="grid-2">
-    <div class="field"><label for="asp-size">Khổ trang PDF</label><select id="asp-size"><option value="fit">Vừa ảnh (trang bằng đúng tỷ lệ ảnh)</option><option value="a4">Khổ A4 (ảnh căn giữa, nền trắng)</option></select></div>
-    <div class="field"><label for="asp-quality">Chất lượng ảnh trong PDF: <strong id="asp-quality-val">85%</strong></label><input id="asp-quality" type="range" min="50" max="100" value="85"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="asp-file">Chọn các ảnh (giữ Ctrl/Cmd để chọn nhiều ảnh)</label><input id="asp-file" type="file" accept="image/*" multiple><p class="hint">Tối đa 20 ảnh, mỗi ảnh tối đa 20 MB, mỗi chiều tối đa 8.000 px.</p></div>
+        <div id="asp-list"></div>
+        <div class="grid-2">
+          <div class="field"><label for="asp-size">Khổ trang PDF</label><select id="asp-size"><option value="fit">Vừa ảnh (trang bằng đúng tỷ lệ ảnh)</option><option value="a4">Khổ A4 (ảnh căn giữa, nền trắng)</option></select></div>
+          <div class="field"><label for="asp-quality">Chất lượng ảnh trong PDF: <strong id="asp-quality-val">85%</strong></label><input id="asp-quality" type="range" min="50" max="100" value="85"></div>
+        </div>
+        <div id="asp-status"></div>
+        <div class="btn-row"><button type="button" class="btn btn-primary" id="asp-go">Ghép thành file PDF</button><button type="button" class="btn btn-ghost" id="asp-clear">Xóa hết</button></div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <p class="muted" id="asp-empty">Chọn ảnh rồi bấm Ghép thành file PDF — thông tin file sẽ hiện ở đây.</p>
+      <div id="asp-out"></div>
+    </div>
   </div>
-  <div id="asp-status"></div>
-  <div class="btn-row"><button type="button" class="btn btn-primary" id="asp-go">Ghép thành file PDF</button><button type="button" class="btn btn-ghost" id="asp-clear">Xóa hết</button></div>
-  <div id="asp-out"></div>
+  <p class="note">🔒 Ảnh chỉ được xử lý trên máy của bạn (canvas + trình ghi PDF viết tay), KHÔNG tải lên máy chủ nào. Ảnh PNG nền trong suốt sẽ thành nền trắng trong PDF.</p>
 </div>`;
 }
 
@@ -51,6 +60,29 @@ export function init(root) {
   }
   function showStatus(html) { $('asp-status').innerHTML = html; }
   function showError(msg) { showStatus('<p class="error">' + msg + '</p>'); }
+
+  // Nút "Chép liên kết"/"Chia sẻ Zalo" trong thẻ kết quả sinh ra động
+  // sau khi ghép xong — tool-state.js chạy trước lúc đó nên không
+  // bắt được; bắt bằng lắng nghe trên khung công cụ (xem ghi chú ở
+  // setupShareRow của tool-state.js). Nghe 1 lần ở đây, nút tạo lại
+  // bao nhiêu lần vẫn chạy.
+  root.addEventListener('click', function (ev) {
+    const t = ev.target && ev.target.closest ? ev.target.closest('[data-uh-share-copy], [data-uh-share-zalo]') : null;
+    if (!t) return;
+    const url = window.location.href;
+    if (t.hasAttribute('data-uh-share-copy')) {
+      const p = (U.copyText) ? U.copyText(url) : null;
+      if (p && p.then) p.then(function (ok) { toast(ok ? 'Đã chép liên kết' : 'Không chép được — hãy chép tay'); });
+      else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { toast('Đã chép liên kết'); }, function () { toast('Không chép được — hãy chép tay'); });
+    } else {
+      const title = document.title || '';
+      if (typeof navigator !== 'undefined' && navigator.share) {
+        navigator.share({ title: title, text: title, url: url }).catch(function () { /* người dùng hủy chia sẻ */ });
+      } else if (typeof window !== 'undefined') {
+        window.open('https://zalo.me/share?url=' + encodeURIComponent(url), '_blank', 'noopener');
+      }
+    }
+  });
 
   // Ghi file PDF toi gian: moi trang 1 anh JPEG (DCTDecode). Tu chua hoan
   // toan (khong phu thuoc DOM) de de kiem thu.
@@ -200,6 +232,7 @@ export function init(root) {
     images.forEach(function (im) { URL.revokeObjectURL(im.url); });
     images = [];
     $('asp-out').innerHTML = '';
+    $('asp-empty').style.display = '';
     showStatus('');
     renderList();
   });
@@ -255,7 +288,8 @@ export function init(root) {
       var fname = 'anh-' + pages.length + '-trang.pdf';
       $('asp-out').innerHTML = '<div class="result">' +
         '<div class="result-row"><span>File PDF</span><strong>' + pages.length + ' trang — ' + fmtBytes(blob.size) + '</strong></div></div>' +
-        '<button type="button" class="btn btn-primary" id="asp-dl">Tải file PDF (' + fname + ')</button>';
+        '<div class="m2-result-actions"><button type="button" class="btn btn-primary" id="asp-dl">Tải file PDF (' + fname + ')</button><button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button><button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button><button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button></div>';
+      $('asp-empty').style.display = 'none';
       $('asp-dl').addEventListener('click', function () {
         var a = document.createElement('a');
         a.href = resultURL;

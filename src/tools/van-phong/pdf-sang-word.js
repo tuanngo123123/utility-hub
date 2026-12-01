@@ -15,18 +15,27 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>📄</span><div><h2>PDF → Word: lấy văn bản thành file .docx</h2><p class="muted">Chọn file PDF, trích văn bản rồi tải về file Word để sửa tiếp.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="psw-file">Chọn file PDF</label><input id="psw-file" type="file" accept=".pdf,application/pdf"><p class="hint">Tối đa 30 MB. PDF có mật khẩu chưa hỗ trợ.</p></div>
+        <div class="btn-row"><button type="button" class="btn btn-primary" id="psw-go">Trích văn bản</button></div>
+        <div id="psw-status"></div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <p class="muted" id="psw-empty">Chọn file PDF rồi bấm Trích văn bản — văn bản trích được sẽ hiện ở đây.</p>
+      <div id="psw-out" hidden>
+        <div class="result" id="psw-info"></div>
+        <div class="field"><label for="psw-text">Văn bản trích được — bạn có thể sửa trước khi xuất file Word</label><textarea id="psw-text" rows="12"></textarea></div>
+        <div class="m2-result-actions"><button type="button" class="btn btn-primary" id="psw-dl">Tải file .docx</button><button type="button" class="btn btn-ghost" id="psw-copy">Chép văn bản</button><button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button><button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button><button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button></div>
+      </div>
+    </div>
+  </div>
   <p class="note">🔒 File chỉ được xử lý trên máy của bạn (thư viện pdf.js chạy trong trình duyệt), KHÔNG tải lên máy chủ nào.</p>
   <p class="note">⚠️ Công cụ này <strong>chỉ lấy văn bản</strong> — không giữ nguyên bố cục, hình ảnh hay bảng trong PDF. PDF scan (ảnh chụp, không có lớp chữ) sẽ không trích được chữ.</p>
-  <div class="field"><label for="psw-file">Chọn file PDF</label><input id="psw-file" type="file" accept=".pdf,application/pdf"><p class="hint">Tối đa 30 MB. PDF có mật khẩu chưa hỗ trợ.</p></div>
-  <div class="btn-row"><button type="button" class="btn btn-primary" id="psw-go">Trích văn bản</button></div>
-  <div id="psw-status"></div>
-  <div id="psw-out" hidden>
-    <div class="result" id="psw-info"></div>
-    <div class="field"><label for="psw-text">Văn bản trích được — bạn có thể sửa trước khi xuất file Word</label><textarea id="psw-text" rows="12"></textarea></div>
-    <div class="btn-row"><button type="button" class="btn btn-primary" id="psw-dl">Tải file .docx</button><button type="button" class="btn btn-ghost" id="psw-copy">Chép văn bản</button></div>
-  </div>
 </div>`;
 }
 
@@ -146,6 +155,7 @@ export function init(root) {
   $('psw-go').addEventListener('click', async function () {
     var file = $('psw-file').files && $('psw-file').files[0];
     $('psw-out').hidden = true;
+    $('psw-empty').style.display = '';
     if (!file) { showError('Hãy chọn file PDF trước đã.'); return; }
     if (file.size > MAX_BYTES) {
       showError('File quá lớn (' + fmtBytes(file.size) + '). Giới hạn 30 MB.');
@@ -193,6 +203,7 @@ export function init(root) {
         '<div class="result-row"><span>Số từ trích được</span><strong>' + words.toLocaleString('vi-VN') + '</strong></div>';
       $('psw-text').value = text;
       $('psw-out').hidden = false;
+      $('psw-empty').style.display = 'none';
       if (!text) {
         showStatus('<p class="error">Không trích được chữ nào — file này có thể là PDF scan (ảnh chụp) nên không có lớp chữ để lấy.</p>');
       } else {

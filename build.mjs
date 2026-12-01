@@ -394,6 +394,16 @@ const M2_SLUGS = new Set([
   'boi-tinh-yeu', 'lich-am', 'ngay-tot-xau', 'than-so-hoc',
   'cham-cong', 'dem-tu-thoi-luong-doc', 'luong-thang-sang-gio',
   'phep-nam',
+  // Đợt 10 chuyển M2 (01/12) — Văn phòng còn lại + Văn phòng B file:
+  // 4A đầy đủ + 4B chỉ-wrapper; công thức/logic giữ trong init()
+  // (không có trong M2_CALC, không thêm vào money-formulas.js).
+  // chi-phi-cuoc-hop: đồng hồ đếm tiền theo giây giữ dưới thẻ kết quả.
+  // ngay-thang-han-chot: 3 tab nội bộ, 1 thẻ kết quả chung, thanh dính
+  // đáy theo tab đang mở. lich-hop-da-mui-gio: bảng 24 giờ dưới bố cục.
+  // Nhóm B giữ nguyên nút bấm/logic/thư viện vendor/biến toàn cục.
+  'chi-phi-cuoc-hop', 'dem-ngay-lam-viec', 'lich-hop-da-mui-gio',
+  'ngay-thang-han-chot', 'anh-sang-pdf', 'gop-pdf', 'tach-trang-pdf',
+  'pdf-sang-word',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;

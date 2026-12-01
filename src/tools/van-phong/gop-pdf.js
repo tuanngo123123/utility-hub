@@ -14,14 +14,23 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>📑</span><div><h2>Gộp nhiều PDF thành 1 file</h2><p class="muted">Chọn nhiều file PDF, xếp thứ tự rồi gộp thành một file duy nhất.</p></div></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="m2-input-top">
+        <div class="field"><label for="gp-file">Chọn các file PDF (giữ Ctrl/Cmd để chọn nhiều file)</label><input id="gp-file" type="file" accept=".pdf,application/pdf" multiple><p class="hint">Tối đa 20 file, mỗi file tối đa 30 MB. PDF có mật khẩu chưa hỗ trợ.</p></div>
+        <div id="gp-list"></div>
+        <div id="gp-status"></div>
+        <div class="btn-row"><button type="button" class="btn btn-primary" id="gp-go">Gộp thành 1 file PDF</button><button type="button" class="btn btn-ghost" id="gp-clear">Xóa hết</button></div>
+      </div>
+    </div>
+    <div class="m2-result-card">
+      <p class="m2-result-label">Kết quả</p>
+      <p class="muted" id="gp-empty">Chọn ít nhất 2 file PDF rồi bấm Gộp thành 1 file PDF — thông tin file đã gộp sẽ hiện ở đây.</p>
+      <div id="gp-out"></div>
+    </div>
+  </div>
   <p class="note">🔒 File chỉ được xử lý trên máy của bạn (thư viện pdf-lib chạy trong trình duyệt), KHÔNG tải lên máy chủ nào.</p>
-  <div class="field"><label for="gp-file">Chọn các file PDF (giữ Ctrl/Cmd để chọn nhiều file)</label><input id="gp-file" type="file" accept=".pdf,application/pdf" multiple><p class="hint">Tối đa 20 file, mỗi file tối đa 30 MB. PDF có mật khẩu chưa hỗ trợ.</p></div>
-  <div id="gp-list"></div>
-  <div id="gp-status"></div>
-  <div class="btn-row"><button type="button" class="btn btn-primary" id="gp-go">Gộp thành 1 file PDF</button><button type="button" class="btn btn-ghost" id="gp-clear">Xóa hết</button></div>
-  <div id="gp-out"></div>
 </div>`;
 }
 
@@ -45,6 +54,29 @@ export function init(root) {
   }
   function showStatus(html) { $('gp-status').innerHTML = html; }
   function showError(msg) { showStatus('<p class="error">' + msg + '</p>'); }
+
+  // Nút "Chép liên kết"/"Chia sẻ Zalo" trong thẻ kết quả sinh ra động
+  // sau khi gộp xong — tool-state.js chạy trước lúc đó nên không
+  // bắt được; bắt bằng lắng nghe trên khung công cụ (xem ghi chú ở
+  // setupShareRow của tool-state.js). Nghe 1 lần ở đây, nút tạo lại
+  // bao nhiêu lần vẫn chạy.
+  root.addEventListener('click', function (ev) {
+    const t = ev.target && ev.target.closest ? ev.target.closest('[data-uh-share-copy], [data-uh-share-zalo]') : null;
+    if (!t) return;
+    const url = window.location.href;
+    if (t.hasAttribute('data-uh-share-copy')) {
+      const p = (U.copyText) ? U.copyText(url) : null;
+      if (p && p.then) p.then(function (ok) { toast(ok ? 'Đã chép liên kết' : 'Không chép được — hãy chép tay'); });
+      else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { toast('Đã chép liên kết'); }, function () { toast('Không chép được — hãy chép tay'); });
+    } else {
+      const title = document.title || '';
+      if (typeof navigator !== 'undefined' && navigator.share) {
+        navigator.share({ title: title, text: title, url: url }).catch(function () { /* người dùng hủy chia sẻ */ });
+      } else if (typeof window !== 'undefined') {
+        window.open('https://zalo.me/share?url=' + encodeURIComponent(url), '_blank', 'noopener');
+      }
+    }
+  });
 
   function renderList() {
     if (!files.length) { $('gp-list').innerHTML = ''; return; }
@@ -99,6 +131,7 @@ export function init(root) {
   $('gp-clear').addEventListener('click', function () {
     files = [];
     $('gp-out').innerHTML = '';
+    $('gp-empty').style.display = '';
     showStatus('');
     renderList();
   });
@@ -130,7 +163,8 @@ export function init(root) {
       var fname = 'da-gop-' + files.length + '-file.pdf';
       $('gp-out').innerHTML = '<div class="result">' +
         '<div class="result-row"><span>File đã gộp</span><strong>' + totalPages + ' trang — ' + fmtBytes(blob.size) + '</strong></div></div>' +
-        '<button type="button" class="btn btn-primary" id="gp-dl">Tải file PDF đã gộp (' + fname + ')</button>';
+        '<div class="m2-result-actions"><button type="button" class="btn btn-primary" id="gp-dl">Tải file PDF đã gộp (' + fname + ')</button><button type="button" class="btn btn-ghost" data-uh-share-copy>Chép liên kết</button><button type="button" class="btn btn-ghost" data-uh-share-zalo>Chia sẻ Zalo</button><button type="button" class="btn btn-ghost" data-uh-feedback-open>Góp ý / Báo lỗi</button></div>';
+      $('gp-empty').style.display = 'none';
       $('gp-dl').addEventListener('click', function () {
         var a = document.createElement('a');
         a.href = resultURL;
