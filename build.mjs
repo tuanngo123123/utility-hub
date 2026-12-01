@@ -370,6 +370,13 @@ const M2_SLUGS = new Set([
   'dien-tich-the-tich', 'gpa-tin-chi', 'phan-so', 'phuong-trinh',
   'quy-doi-diem', 'so-la-ma', 'so-nguyen-to', 'tinh-diem-ielts',
   'tinh-diem-thi-thpt',
+  // Đợt 7 chuyển M2 (01/12) — Đời sống tra cứu/ngày tháng loại A: 8 công
+  // cụ; công thức/logic tra cứu giữ trong init() (không có trong M2_CALC,
+  // không thêm vào money-formulas.js — file đó chỉ cho công cụ tiền).
+  // doi-dia-chi-cu-moi giữ lazy-load dữ liệu 10.035 xã lúc chạy.
+  'giai-ma-cccd', 'kiem-tra-so-dien-thoai', 'tra-cuu-bien-so-xe',
+  'doi-dia-chi-cu-moi', 'tinh-ngay-ky-niem', 'tuoi-sinh-nhat',
+  'tuoi-thu-cung', 'can-chi-menh',
 ]);
 const M2_FORMULAS_EXPORT_RE = /^export \{[^}]*\};?\s*$/m;
 let m2FormulasSrc = null;

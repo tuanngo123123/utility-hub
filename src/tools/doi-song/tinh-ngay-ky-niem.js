@@ -1,4 +1,8 @@
 // Tính ngày kỷ niệm — đã bên nhau bao lâu, mốc tiếp theo là khi nào.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi đổi ngày, không nút
+// Tính / Đặt lại / Điền ví dụ (ví dụ thành link chữ "Điền vào công cụ ↑");
+// thẻ kết quả, 3 nút, thanh dính đáy dùng chung qua UH.m2. Công thức giữ
+// trong init(), KHÔNG thêm vào money-formulas.js.
 export const meta = {
   id: 'tinh-ngay-ky-niem',
   name: 'Tính ngày kỷ niệm: đã bên nhau bao lâu',
@@ -13,45 +17,47 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head">
-    <p class="muted">Ngày cưới, ngày yêu nhau, ngày công ty thành lập — nhập ngày bắt đầu để đếm hành trình và đón mốc tiếp theo.</p>
-  </div>
-  <div class="grid-2">
-    <div class="field">
-      <label for="tkn-start">Ngày bắt đầu</label>
-      <input id="tkn-start" type="date" value="2020-02-14">
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <p class="muted">Ngày cưới, ngày yêu nhau, ngày công ty thành lập — nhập ngày bắt đầu để đếm hành trình và đón mốc tiếp theo.</p>
+      <div class="m2-row2">
+        <div class="field m2-field">
+          <label for="tkn-start">Ngày bắt đầu</label>
+          <input id="tkn-start" class="m2-num" type="date" value="2020-02-14">
+        </div>
+        <div class="field m2-field">
+          <label for="tkn-today">Tính tới ngày (để trống = hôm nay)</label>
+          <input id="tkn-today" class="m2-num" type="date">
+        </div>
+      </div>
+      <div class="field m2-field">
+        <label for="tkn-name">Tên dịp (không bắt buộc)</label>
+        <input id="tkn-name" type="text" placeholder="Ví dụ: Ngày cưới, Ngày yêu nhau" maxlength="40">
+      </div>
+      <p class="muted">Ví dụ: yêu nhau từ Valentine 2020. <button type="button" class="m2-example-link" id="tkn-example">Điền vào công cụ ↑</button></p>
     </div>
-    <div class="field">
-      <label for="tkn-today">Tính tới ngày (để trống = hôm nay)</label>
-      <input id="tkn-today" type="date">
+    <div class="m2-result-card" id="tkn-result-card">
+      <div id="tkn-out"></div>
     </div>
   </div>
-  <div class="field">
-    <label for="tkn-name">Tên dịp (không bắt buộc)</label>
-    <input id="tkn-name" type="text" placeholder="Ví dụ: Ngày cưới, Ngày yêu nhau" maxlength="40">
-  </div>
-  <div class="btn-row">
-    <button type="button" class="btn btn-primary" id="tkn-calc">Tính kỷ niệm</button>
-    <button type="button" class="btn btn-ghost" id="tkn-example">Điền ví dụ</button>
-  </div>
-  <div id="tkn-out"></div>
   <p class="note">Tên gọi kỷ niệm năm cưới theo lệ thường: 1 năm đám cưới Giấy, 5 năm Gỗ, 10 năm Thiếc, 15 năm Pha lê, 20 năm Sứ, 25 năm Bạc, 30 năm Ngọc trai, 40 năm Hồng ngọc, 50 năm Vàng, 60 năm Kim cương.</p>
 </div>`;
 }
 
 export function init(root) {
   const U = (typeof window !== 'undefined' && window.UH) || {};
-  const fmtNum = U.fmtNum || (n => n.toLocaleString('vi-VN'));
+  const M2 = U.m2 || null;
+  const fmtNum = U.fmtNum || (n => Math.round(n).toLocaleString('vi-VN'));
   const $ = id => root.querySelector('#' + id);
   const markErr = U.markFieldError || function (el, msg) { $('tkn-out').innerHTML = '<p class="error">' + msg + '</p>'; };
   const clearErrs = U.clearFieldErrors || function () {};
   const focusEl = U.focusField || function (el) { if (el) el.focus(); };
-  const withBusy = U.withBusy || function (btn, fn) { fn(); };
-  const fillEx = U.fillExample || function (rootEl, values, btn) { Object.keys(values).forEach(function (id) { const el = rootEl.querySelector('#' + id); if (el) el.value = values[id]; }); if (btn) btn.click(); };
-  const bindCopy = U.bindCopyButtons || function () {};
-  const escAttr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
   const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  if (!M2) {
+    $('tkn-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
 
   const YEAR_NAMES = { 1: 'Giấy', 2: 'Bông', 3: 'Da', 4: 'Lanh', 5: 'Gỗ', 6: 'Sắt', 7: 'Len', 8: 'Đồng', 9: 'Gốm', 10: 'Thiếc', 11: 'Thép', 12: 'Tơ lụa', 13: 'Ren', 14: 'Ngà', 15: 'Pha lê', 20: 'Sứ', 25: 'Bạc', 30: 'Ngọc trai', 35: 'San hô', 40: 'Hồng ngọc', 45: 'Sapphire', 50: 'Vàng', 55: 'Lục bảo', 60: 'Kim cương', 70: 'Bạch kim' };
   const WEEKDAYS = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'];
@@ -65,18 +71,72 @@ export function init(root) {
   function fmtDate(d) {
     return WEEKDAYS[d.getDay()] + ', ' + String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear();
   }
+  function fmtShort(d) {
+    return String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear();
+  }
   function addDays(d, n) { const r = new Date(d); r.setDate(r.getDate() + n); return r; }
   function dayDiff(a, b) { return Math.round((b - a) / 86400000); }
 
-  function calc() {
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('tkn-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả kỷ niệm',
+  });
+
+  function render(start, today, name, days, weeks, ymd, nextMilestone, milestoneDate, milestoneLeft, anniYears, anniName, anniDate, anniLeft) {
+    const title = name ? escHtml(name) : 'Hành trình';
+    const copyText = (name || 'Kỷ niệm') + ': từ ' + fmtDate(start) + ' đến ' + fmtDate(today) + ' là ' + days + ' ngày (' + ymd.trim() + '). Mốc ' + nextMilestone + ' ngày vào ' + fmtDate(milestoneDate) + ' (còn ' + milestoneLeft + ' ngày). Kỷ niệm ' + anniYears + ' năm vào ' + fmtDate(anniDate) + ' (còn ' + anniLeft + ' ngày).';
+    lastCopyText = copyText;
+    M2.renderResult($('tkn-out'), {
+      label: title + ' — đã qua',
+      value: fmtNum(days) + ' ngày',
+      pctLine: 'Tức ' + ymd.trim() + ' · ' + fmtNum(weeks) + ' tuần · Từ ' + fmtDate(start),
+      rows: [
+        { label: 'Mốc ngày tiếp theo', value: fmtNum(nextMilestone) + ' ngày — ' + fmtDate(milestoneDate) + ' (còn ' + fmtNum(milestoneLeft) + ' ngày)' },
+        { label: 'Kỷ niệm năm tiếp theo', value: anniYears + ' năm' + anniName + ' — ' + fmtDate(anniDate) + ' (còn ' + fmtNum(anniLeft) + ' ngày)' },
+      ],
+      steps: [
+        { label: 'Ngày bắt đầu', sub: '', amount: fmtDate(start) },
+        { label: 'Tính tới ngày', sub: '', amount: fmtDate(today) },
+        { label: 'Số ngày đã qua', sub: 'Tính tới ngày − ngày bắt đầu', amount: fmtNum(days) + ' ngày' },
+        { label: 'Mốc ngày tiếp theo', sub: 'Mốc ' + fmtNum(nextMilestone) + ' ngày', amount: fmtDate(milestoneDate) },
+        { label: 'Kỷ niệm năm tiếp theo', sub: 'Kỷ niệm ' + anniYears + ' năm' + anniName, amount: fmtDate(anniDate) },
+      ],
+      copyText,
+      copyMsg: 'Đã chép kết quả kỷ niệm',
+      shareTitle: 'Tính ngày kỷ niệm: đã bên nhau bao lâu',
+      image: {
+        title: 'NGÀY KỶ NIỆM',
+        file: 'tinh-ngay-ky-niem.png',
+        heroLabel: title + ' — đã qua',
+        heroValue: fmtNum(days) + ' ngày',
+        pctLine: 'Tức ' + ymd.trim() + ' · ' + fmtNum(weeks) + ' tuần · Từ ' + fmtDate(start),
+        rows: [
+          ['Ngày bắt đầu', fmtShort(start), false],
+          ['Mốc ngày tiếp theo', fmtNum(nextMilestone) + ' ngày — ' + fmtShort(milestoneDate), false],
+          ['Kỷ niệm năm tiếp theo', anniYears + ' năm — ' + fmtShort(anniDate), false],
+          ['Đã qua', fmtNum(days) + ' ngày', true],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Đã qua', fmtNum(days) + ' ngày');
+  }
+
+  function tryRender(showErrors) {
     clearErrs(root);
-    const out = $('tkn-out');
+    sticky.hide();
     const start = parseDate($('tkn-start').value);
     if (!start) {
-      markErr($('tkn-start'), 'Ô Ngày bắt đầu chưa đúng — chọn một ngày hợp lệ.');
-      focusEl($('tkn-start'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('tkn-start'), 'Ô Ngày bắt đầu chưa đúng — chọn một ngày hợp lệ.');
+        focusEl($('tkn-start'));
+      }
+      M2.renderEmpty($('tkn-out'), 'Chọn ngày bắt đầu để xem hành trình kỷ niệm.');
+      return false;
     }
     let today = new Date();
     today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
@@ -84,21 +144,24 @@ export function init(root) {
     if (toVal) {
       const parsed = parseDate(toVal);
       if (!parsed) {
-        markErr($('tkn-today'), 'Ô Tính tới ngày chưa đúng — chọn một ngày hợp lệ hoặc để trống.');
-        focusEl($('tkn-today'));
-        out.innerHTML = '';
-        return;
+        if (showErrors) {
+          markErr($('tkn-today'), 'Ô Tính tới ngày chưa đúng — chọn một ngày hợp lệ hoặc để trống.');
+          focusEl($('tkn-today'));
+        }
+        M2.renderEmpty($('tkn-out'), 'Chọn ngày bắt đầu để xem hành trình kỷ niệm.');
+        return false;
       }
       today = parsed;
     }
     if (start > today) {
-      markErr($('tkn-start'), 'Ngày bắt đầu nằm sau ngày tính tới — chọn ngày bắt đầu trong quá khứ.');
-      focusEl($('tkn-start'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('tkn-start'), 'Ngày bắt đầu nằm sau ngày tính tới — chọn ngày bắt đầu trong quá khứ.');
+        focusEl($('tkn-start'));
+      }
+      M2.renderEmpty($('tkn-out'), 'Chọn ngày bắt đầu để xem hành trình kỷ niệm.');
+      return false;
     }
     const name = $('tkn-name').value.trim();
-    const title = name ? escHtml(name) : 'Hành trình';
     const days = dayDiff(start, today);
     const weeks = Math.floor(days / 7);
     // Chia năm/tháng/ngày theo lịch.
@@ -124,27 +187,26 @@ export function init(root) {
     const anniYears = anniDate.getFullYear() - start.getFullYear();
     const anniLeft = dayDiff(today, anniDate);
     const anniName = YEAR_NAMES[anniYears] ? ' — đám cưới ' + YEAR_NAMES[anniYears] : '';
-    const copyText = (name || 'Kỷ niệm') + ': từ ' + fmtDate(start) + ' đến ' + fmtDate(today) + ' là ' + days + ' ngày (' + ymd.trim() + '). Mốc ' + nextMilestone + ' ngày vào ' + fmtDate(milestoneDate) + ' (còn ' + milestoneLeft + ' ngày). Kỷ niệm ' + anniYears + ' năm vào ' + fmtDate(anniDate) + ' (còn ' + anniLeft + ' ngày).';
-    out.innerHTML = `
-<div class="result">
-  <div class="result-hero">
-    <p class="result-hero-label">${title} — đã qua</p>
-    <div class="result-hero-value">${fmtNum(days)} ngày</div>
-    <p class="result-hero-sub">Tức ${ymd.trim()} · ${fmtNum(weeks)} tuần · Từ ${fmtDate(start)}</p>
-  </div>
-  <div class="result-row"><span>Mốc ngày tiếp theo</span><strong>${fmtNum(nextMilestone)} ngày — ${fmtDate(milestoneDate)} (còn ${fmtNum(milestoneLeft)} ngày)</strong></div>
-  <div class="result-row"><span>Kỷ niệm năm tiếp theo</span><strong>${anniYears} năm${anniName} — ${fmtDate(anniDate)} (còn ${fmtNum(anniLeft)} ngày)</strong></div>
-  <div class="result-actions"><button type="button" class="btn btn-ghost copy-btn" data-copy="${escAttr(copyText)}" data-copy-msg="Đã chép kết quả kỷ niệm">Chép kết quả</button></div>
-</div>`;
-    bindCopy(out);
+    render(start, today, name, days, weeks, ymd, nextMilestone, milestoneDate, milestoneLeft, anniYears, anniName, anniDate, anniLeft);
+    return true;
   }
 
-  function runCalc() { withBusy($('tkn-calc'), calc); }
-  $('tkn-calc').addEventListener('click', runCalc);
-  $('tkn-start').addEventListener('keydown', e => { if (e.key === 'Enter') runCalc(); });
-  // Ví dụ: yêu nhau từ Valentine 2020.
-  $('tkn-example').addEventListener('click', () => {
-    fillEx(root, { 'tkn-start': '2020-02-14', 'tkn-today': '', 'tkn-name': 'Ngày yêu nhau' }, $('tkn-calc'));
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  ['tkn-start', 'tkn-today', 'tkn-name'].forEach(function (id) {
+    const el = $(id);
+    if (!el) return;
+    el.addEventListener('input', liveCalc);
+    el.addEventListener('change', liveCalc);
   });
-  calc();
+
+  // Ví dụ: yêu nhau từ Valentine 2020.
+  const exBtn = $('tkn-example');
+  if (exBtn) exBtn.addEventListener('click', function () {
+    $('tkn-start').value = '2020-02-14';
+    $('tkn-today').value = '';
+    $('tkn-name').value = 'Ngày yêu nhau';
+    tryRender(false);
+  });
+
+  tryRender(true);
 }

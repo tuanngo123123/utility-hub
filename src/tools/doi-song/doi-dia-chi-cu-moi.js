@@ -5,6 +5,12 @@
 // /data/dia-chi-cu-moi.json (tỉnh) và /data/xa-cu-moi.json (xã — nguồn
 // Atlas34, giấy phép MIT; xem src/data/xa-cu-moi-NGUON.md). Phần
 // thôn/ấp/tổ/bản giữ nguyên như đã gõ (chưa có dữ liệu thôn toàn quốc).
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi chọn/gõ, không nút
+// Tra cứu / Đặt lại / Điền ví dụ; ví dụ thành link chữ "Điền vào công
+// cụ ↑", "Đặt lại" thành link chữ cùng hàng. Dữ liệu vẫn tải lười lúc
+// chạy (tỉnh bắt buộc, xã kèm theo — lỗi xã thì vẫn chạy tới tỉnh);
+// bảng đối chiếu 63 → 34 tỉnh đặt dưới bố cục 2 cột. Thẻ kết quả,
+// 3 nút, thanh dính đáy dùng chung qua UH.m2.
 export const meta = {
   id: 'doi-dia-chi-cu-moi',
   name: 'Đổi địa chỉ cũ sang mới (sáp nhập 2025)',
@@ -19,23 +25,22 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🗺️</span><div><h2>Đổi địa chỉ cũ sang mới</h2><p class="muted">Từ 1/7/2025, cả nước còn 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu. Chọn tỉnh cũ để biết tỉnh mới; nhập địa chỉ đầy đủ để biết cả tên xã mới.</p></div></div>
-  <p class="note">Tra cứu tới cấp xã/phường: nhập địa chỉ đầy đủ để biết tên xã/phường mới (10.035 xã/phường cũ sắp xếp lại thành 3.321 xã/phường/đặc khu từ 1/7/2025). Cấp huyện (quận/huyện/thị xã) đã bãi bỏ, địa chỉ mới chỉ còn 2 cấp: xã/phường + tỉnh/thành phố. Phần thôn/ấp/tổ/bản giữ nguyên như đã gõ — chưa có dữ liệu thôn toàn quốc.</p>
-  <p class="muted" id="ddc-status">Đang tải dữ liệu đối chiếu…</p>
-  <div class="error" id="ddc-error" style="display:none"></div>
-  <div id="ddc-form" style="display:none">
-    <div class="grid-2">
-      <div class="field"><label for="ddc-tinh">Tỉnh/thành cũ (tính đến 30/6/2025)</label><select id="ddc-tinh"></select><p class="hint">Chọn tỉnh/thành ghi trên giấy tờ, địa chỉ cũ của bạn.</p></div>
-      <div class="field"><label for="ddc-diachi">Địa chỉ cũ đầy đủ (không bắt buộc)</label><input id="ddc-diachi" type="text" placeholder="Ví dụ: Số 12, đường Lê Lợi, phường Phú Cường, TP Thủ Dầu Một, tỉnh Bình Dương"><p class="hint">Nếu nhập, công cụ gợi ý cách viết lại địa chỉ với tỉnh và xã mới (tự bỏ phần quận/huyện đã bãi bỏ).</p></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <p class="muted" id="ddc-status">Đang tải dữ liệu đối chiếu…</p>
+      <div class="error" id="ddc-error" style="display:none"></div>
+      <div id="ddc-form" style="display:none">
+        <div class="field m2-field"><label for="ddc-tinh">Tỉnh/thành cũ (tính đến 30/6/2025)</label><select id="ddc-tinh" class="m2-select"></select><p class="hint">Chọn tỉnh/thành ghi trên giấy tờ, địa chỉ cũ của bạn.</p></div>
+        <div class="field m2-field"><label for="ddc-diachi">Địa chỉ cũ đầy đủ (không bắt buộc)</label><input id="ddc-diachi" class="m2-num" type="text" placeholder="Ví dụ: Số 12, đường Lê Lợi, phường Phú Cường, TP Thủ Dầu Một, tỉnh Bình Dương"><p class="hint">Nếu nhập, công cụ gợi ý cách viết lại địa chỉ với tỉnh và xã mới (tự bỏ phần quận/huyện đã bãi bỏ).</p></div>
+        <p class="muted">Ví dụ: địa chỉ cũ ở tỉnh Bình Dương. <button type="button" class="m2-example-link" id="ddc-vidu">Điền vào công cụ ↑</button> · <button type="button" class="m2-example-link" id="ddc-reset">Đặt lại</button></p>
+      </div>
     </div>
-    <div class="btn-row">
-      <button type="button" class="btn btn-primary" id="ddc-tim">Tra cứu</button>
-      <button type="button" class="btn btn-ghost" id="ddc-vidu">Điền ví dụ</button>
-      <button type="button" class="btn btn-ghost" id="ddc-reset" data-uh-reset="1">Đặt lại</button>
+    <div class="m2-result-card" id="ddc-result-card">
+      <div id="ddc-out"></div>
     </div>
   </div>
-  <div id="ddc-ketqua"></div>
+  <p class="note">Tra cứu tới cấp xã/phường: nhập địa chỉ đầy đủ để biết tên xã/phường mới (10.035 xã/phường cũ sắp xếp lại thành 3.321 xã/phường/đặc khu từ 1/7/2025). Cấp huyện (quận/huyện/thị xã) đã bãi bỏ, địa chỉ mới chỉ còn 2 cấp: xã/phường + tỉnh/thành phố. Phần thôn/ấp/tổ/bản giữ nguyên như đã gõ — chưa có dữ liệu thôn toàn quốc.</p>
   <div id="ddc-bang-khu" style="display:none">
     <button type="button" class="btn btn-ghost" id="ddc-bang-nut">Xem toàn bộ bảng đối chiếu 63 tỉnh cũ → 34 tỉnh mới</button>
     <div id="ddc-bang" style="display:none"></div>
@@ -46,18 +51,11 @@ export function body() {
 
 export function init(root) {
   const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const toast = U.toast || function (msg) { try { alert(msg); } catch (e) {} };
   const markFieldError = U.markFieldError || function () {};
   const clearFieldErrors = U.clearFieldErrors || function () {};
   const focusField = U.focusField || function (el) { try { el.focus(); } catch (e) {} };
-  const bindCopyButtons = U.bindCopyButtons || function () {};
-  const fillEx = U.fillExample || function (rootEl, values, btn) {
-    Object.keys(values).forEach(function (id) {
-      const el = rootEl.querySelector('#' + id);
-      if (el) el.value = values[id];
-    });
-    if (btn) btn.click();
-  };
   const $ = id => root.querySelector('#' + id);
   const DATA_URL = '/data/dia-chi-cu-moi.json';
   const XA_URL = '/data/xa-cu-moi.json';
@@ -68,6 +66,21 @@ export function init(root) {
   let wardByName = {}; // tên xã chuẩn hóa (bỏ dấu, bỏ tiền tố) -> [row]
   let districtByProvince = {}; // tỉnh chuẩn hóa -> Set(huyện chuẩn hóa)
   let mergedByTarget = {}; // mã xã mới -> [{code, name, fraction}]
+
+  if (!M2) {
+    $('ddc-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
+
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('ddc-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả tra cứu',
+  });
 
   function esc(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -287,8 +300,8 @@ export function init(root) {
     let canCu;
     let hieuLuc;
     if (isLegacy) {
-      hinhThuc = 'Đã sáp nhập/đổi tên trước đợt 2025 — ' + esc(entry.note || '');
-      canCu = esc(entry.legalBasis || '');
+      hinhThuc = 'Đã sáp nhập/đổi tên trước đợt 2025 — ' + (entry.note || '');
+      canCu = entry.legalBasis || '';
       hieuLuc = entry.effectiveFrom === '2008-08-01' ? 'Áp dụng từ 1/8/2008' : 'Áp dụng từ 1/1/2025';
     } else if (entry.unchanged) {
       hinhThuc = 'Giữ nguyên, không thực hiện sắp xếp trong đợt 2025.';
@@ -299,82 +312,106 @@ export function init(root) {
         const e = byOld[n];
         return e ? fullName(n, e.oldKind) : n;
       });
-      hinhThuc = 'Hợp nhất từ: ' + esc(parts.join(' + ')) + '.';
+      hinhThuc = 'Hợp nhất từ: ' + parts.join(' + ') + '.';
       canCu = 'Nghị quyết 202/2025/QH15 của Quốc hội, Điều 1.';
       hieuLuc = 'Áp dụng từ 1/7/2025';
     }
 
     let copyText = 'Địa chỉ cũ: ' + oldFull + ' → Địa chỉ mới: ' + newFull + ' (' + hieuLuc.toLowerCase() + ').';
-    let addrHtml = '';
+    const addrRows = [];
     if (addr) {
       if (!analysis) {
-        addrHtml = '<div class="result-row"><span>Địa chỉ cũ đã nhập</span><span class="muted">Không tìm thấy tên tỉnh cũ trong địa chỉ đã nhập nên chưa gợi ý được cách viết lại — hãy kiểm tra lại chính tả tên tỉnh.</span></div>';
+        addrRows.push({ label: 'Địa chỉ cũ đã nhập', value: 'Không tìm thấy tên tỉnh cũ trong địa chỉ đã nhập nên chưa gợi ý được cách viết lại — hãy kiểm tra lại chính tả tên tỉnh.' });
       } else {
         const wardRes = analysis.wardRes;
         if (wardRes) {
           if (wardRes.status === 'ok' || wardRes.status === 'unchanged') {
             if (wardRes.status === 'ok') {
-              addrHtml += '<div class="result-row"><span>Xã/phường cũ → mới</span><span><strong>' + esc(wardRes.row[1]) + ' → ' + esc(wardRes.newName) + '</strong></span></div>';
+              addrRows.push({ label: 'Xã/phường cũ → mới', value: wardRes.row[1] + ' → ' + wardRes.newName });
             } else {
-              addrHtml += '<div class="result-row"><span>Xã/phường</span><span><strong>' + esc(wardRes.newName) + '</strong> <span class="muted">(giữ nguyên tên sau sắp xếp)</span></span></div>';
+              addrRows.push({ label: 'Xã/phường', value: wardRes.newName + ' (giữ nguyên tên sau sắp xếp)' });
             }
             if (wardRes.merged && wardRes.merged.length) {
               const names = wardRes.merged.map(m => m.name + (m.fraction < 1 ? ' (một phần)' : ''));
               const shown = names.slice(0, 8);
               let txt = shown.join(', ');
               if (names.length > 8) txt += ' và ' + (names.length - 8) + ' xã/phường khác';
-              addrHtml += '<div class="result-row"><span>Cùng nhập với</span><span class="muted">' + esc(txt) + '</span></div>';
+              addrRows.push({ label: 'Cùng nhập với', value: txt });
             }
             copyText += '\nXã/phường: ' + wardRes.row[1] + ' → ' + wardRes.newName + '.';
           } else if (wardRes.status === 'split') {
-            addrHtml += '<div class="result-row"><span>Xã/phường cũ</span><span><strong>' + esc(wardRes.row[1]) + '</strong> <span class="muted">bị chia cho nhiều xã/phường mới — cần số nhà/đường hoặc hỏi UBND xã để xác định đúng.</span></span></div>';
+            addrRows.push({ label: 'Xã/phường cũ', value: wardRes.row[1] + ' bị chia cho nhiều xã/phường mới — cần số nhà/đường hoặc hỏi UBND xã để xác định đúng.' });
             if (wardRes.targets && wardRes.targets.length) {
-              addrHtml += '<div class="result-row"><span>Các xã/phường mới</span><span>' + esc(wardRes.targets.join(', ')) + '</span></div>';
+              addrRows.push({ label: 'Các xã/phường mới', value: wardRes.targets.join(', ') });
             }
           } else if (wardRes.status === 'ambiguous') {
             const opts = wardRes.candidates.map(r => r[1] + ' (' + r[2] + ')').join(', ');
-            addrHtml += '<div class="result-row"><span>Xã/phường cũ</span><span class="muted">Tên xã này có ở nhiều huyện trong tỉnh — ghi thêm tên huyện cũ vào địa chỉ để tra đúng. Các ứng viên: ' + esc(opts) + '.</span></span></div>';
+            addrRows.push({ label: 'Xã/phường cũ', value: 'Tên xã này có ở nhiều huyện trong tỉnh — ghi thêm tên huyện cũ vào địa chỉ để tra đúng. Các ứng viên: ' + opts + '.' });
           } else if (wardRes.status === 'nodata') {
-            addrHtml += '<div class="result-row"><span>Xã/phường</span><span class="muted">Chưa tải được dữ liệu xã nên chưa tra được tên xã mới — tên xã giữ nguyên như đã gõ.</span></span></div>';
+            addrRows.push({ label: 'Xã/phường', value: 'Chưa tải được dữ liệu xã nên chưa tra được tên xã mới — tên xã giữ nguyên như đã gõ.' });
           } else {
-            addrHtml += '<div class="result-row"><span>Xã/phường</span><span class="muted">Không tìm thấy tên xã đã nhập trong dữ liệu — kiểm tra lại chính tả, hoặc tra riêng theo nghị quyết sắp xếp xã của tỉnh.</span></span></div>';
+            addrRows.push({ label: 'Xã/phường', value: 'Không tìm thấy tên xã đã nhập trong dữ liệu — kiểm tra lại chính tả, hoặc tra riêng theo nghị quyết sắp xếp xã của tỉnh.' });
           }
         }
-        addrHtml += '<div class="result-row"><span>Địa chỉ mới (gợi ý)</span><span><strong>' + esc(analysis.suggested) + '</strong></span></div>';
+        addrRows.push({ label: 'Địa chỉ mới (gợi ý)', value: analysis.suggested, strong: true });
         copyText += '\nĐịa chỉ mới (gợi ý): ' + analysis.suggested;
-        addrHtml += '<div class="result-row"><span class="muted">Lưu ý khi viết lại</span><span class="muted">Gợi ý đã bỏ phần quận/huyện/thị xã (cấp huyện đã bãi bỏ) và đổi tên xã/phường theo dữ liệu sắp xếp 2025. Phần thôn/ấp/tổ/bản giữ nguyên như đã gõ. Xã cũ bị chia cho nhiều xã mới thì cần số nhà/đường để xác định đúng.</span></div>';
+        addrRows.push({ label: 'Lưu ý khi viết lại', value: 'Gợi ý đã bỏ phần quận/huyện/thị xã (cấp huyện đã bãi bỏ) và đổi tên xã/phường theo dữ liệu sắp xếp 2025. Phần thôn/ấp/tổ/bản giữ nguyên như đã gõ. Xã cũ bị chia cho nhiều xã mới thì cần số nhà/đường để xác định đúng.' });
       }
     }
 
-    $('ddc-ketqua').innerHTML =
-      '<div class="result">' +
-        '<div class="result-hero"><div class="result-hero-label">Tỉnh/thành mới</div>' +
-        '<div class="result-hero-value">' + esc(newFull) + '</div>' +
-        '<div class="result-hero-sub">' + esc(hieuLuc) + '</div></div>' +
-        '<div class="result-row"><span>Tỉnh/thành cũ</span><span>' + esc(oldFull) + '</span></div>' +
-        '<div class="result-row"><span>Hình thức</span><span>' + hinhThuc + '</span></div>' +
-        '<div class="result-row"><span>Căn cứ</span><span class="small">' + canCu + '</span></div>' +
-        addrHtml +
-      '<div class="result-actions"><button type="button" class="btn btn-ghost copy-btn" data-copy="' + esc(copyText) + '" data-copy-msg="Đã chép kết quả tra cứu">Chép kết quả</button></div>' +
-      '</div>';
-    bindCopyButtons(root);
+    lastCopyText = copyText;
+    M2.renderResult($('ddc-out'), {
+      label: 'Tỉnh/thành mới',
+      value: newFull,
+      pctLine: hieuLuc,
+      rows: [
+        { label: 'Tỉnh/thành cũ', value: oldFull },
+        { label: 'Hình thức', value: hinhThuc },
+        { label: 'Căn cứ', value: canCu },
+      ].concat(addrRows),
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả tra cứu',
+      shareTitle: 'Đổi địa chỉ cũ sang mới (sáp nhập 2025)',
+      image: {
+        title: 'ĐỔI ĐỊA CHỈ CŨ SANG MỚI',
+        file: 'doi-dia-chi-cu-moi.png',
+        heroLabel: 'Tỉnh/thành mới',
+        heroValue: newFull,
+        pctLine: hieuLuc,
+        rows: [
+          ['Tỉnh/thành cũ', oldFull, false],
+          ['Tỉnh/thành mới', newFull, true],
+          ['Áp dụng', hieuLuc, false],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Tỉnh mới', newFull);
   }
 
-  function lookup() {
+  function tryRender(showErrors) {
     clearFieldErrors(root);
+    sticky.hide();
+    if (!data) {
+      M2.renderEmpty($('ddc-out'), 'Đang tải dữ liệu đối chiếu…');
+      return false;
+    }
     const sel = $('ddc-tinh');
     const val = sel.value;
     if (!val) {
-      markFieldError(sel, 'Vui lòng chọn tỉnh/thành cũ để tra cứu.');
-      focusField(sel);
-      return;
+      if (showErrors) {
+        markFieldError(sel, 'Vui lòng chọn tỉnh/thành cũ để tra cứu.');
+        focusField(sel);
+      }
+      M2.renderEmpty($('ddc-out'), 'Chọn tỉnh/thành cũ để xem tỉnh/thành mới.');
+      return false;
     }
     const entry = byOld[val];
     if (!entry) {
-      $('ddc-ketqua').innerHTML = '<p class="error">Không tìm thấy tỉnh/thành này trong dữ liệu đối chiếu.</p>';
-      return;
+      $('ddc-out').innerHTML = '<p class="error">Không tìm thấy tỉnh/thành này trong dữ liệu đối chiếu.</p>';
+      return false;
     }
     renderResult(entry, !!entry.isLegacy);
+    return true;
   }
 
   function renderTable() {
@@ -408,6 +445,7 @@ export function init(root) {
     $('ddc-error').style.display = 'none';
     $('ddc-form').style.display = '';
     $('ddc-bang-khu').style.display = '';
+    tryRender(false);
   }
 
   function showError() {
@@ -450,24 +488,23 @@ export function init(root) {
     }).catch(() => showError());
   }
 
-  $('ddc-tim').addEventListener('click', lookup);
-  $('ddc-tinh').addEventListener('change', () => {
-    if ($('ddc-tinh').value) lookup();
-  });
+  $('ddc-tinh').addEventListener('change', () => tryRender(false));
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  $('ddc-diachi').addEventListener('input', liveCalc);
+  $('ddc-diachi').addEventListener('change', liveCalc);
   $('ddc-vidu').addEventListener('click', () => {
-    fillEx(root, {
-      'ddc-tinh': 'Bình Dương',
-      'ddc-diachi': 'Số 12, đường Lê Lợi, phường Phú Cường, TP Thủ Dầu Một, tỉnh Bình Dương'
-    }, $('ddc-tim'));
+    $('ddc-tinh').value = 'Bình Dương';
+    $('ddc-diachi').value = 'Số 12, đường Lê Lợi, phường Phú Cường, TP Thủ Dầu Một, tỉnh Bình Dương';
+    tryRender(false);
     toast('Ví dụ: địa chỉ cũ ở tỉnh Bình Dương.');
   });
   $('ddc-reset').addEventListener('click', () => {
     clearFieldErrors(root);
     $('ddc-tinh').value = '';
     $('ddc-diachi').value = '';
-    $('ddc-ketqua').innerHTML = '';
-    // Nút này có data-uh-reset nên khung không chèn thêm nút Đặt lại nữa;
-    // tự xóa query string như resetPanel của khung.
+    sticky.hide();
+    M2.renderEmpty($('ddc-out'), 'Chọn tỉnh/thành cũ để xem tỉnh/thành mới.');
+    // Tự xóa query string như resetPanel của khung.
     try { window.history.replaceState(null, '', window.location.pathname + (window.location.hash || '')); } catch (e) { /* bỏ qua */ }
   });
   $('ddc-bang-nut').addEventListener('click', () => {
@@ -480,5 +517,6 @@ export function init(root) {
       : 'Xem toàn bộ bảng đối chiếu 63 tỉnh cũ → 34 tỉnh mới';
   });
 
+  M2.renderEmpty($('ddc-out'), 'Đang tải dữ liệu đối chiếu…');
   loadData();
 }

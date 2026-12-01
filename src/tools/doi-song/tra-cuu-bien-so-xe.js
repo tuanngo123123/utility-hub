@@ -1,4 +1,9 @@
 // Tra cứu biển số xe — 2 số đầu thuộc tỉnh/thành nào (và ngược lại).
+// Bố cục MẪU 2: 2 tab nội bộ, 1 thẻ kết quả chung theo tab đang mở,
+// tính trực tiếp khi gõ, không nút Tra cứu / Đặt lại / Điền ví dụ; ví
+// dụ thành link chữ "Điền vào công cụ ↑". Bảng CODES + BY_PROVINCE +
+// PROVINCE_LIST giữ nguyên từng chữ; thẻ kết quả, 3 nút, thanh dính
+// đáy dùng chung qua UH.m2.
 export const meta = {
   id: 'tra-cuu-bien-so-xe',
   name: 'Tra cứu biển số xe các tỉnh thành',
@@ -13,33 +18,33 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
+<div class="tool-panel m2-tool" data-uh-no-reset>
   <div class="tool-head">
     <div class="tabs">
       <button type="button" class="tab tab-active" id="tbs-tab-plate">Tra theo biển số</button>
       <button type="button" class="tab" id="tbs-tab-prov">Tra theo tỉnh</button>
     </div>
   </div>
-
-  <div id="tbs-pane-plate">
-    <div class="field">
-      <label for="tbs-plate">Biển số xe</label>
-      <input id="tbs-plate" type="text" autocomplete="off" placeholder="Ví dụ: 59A-12345 hoặc chỉ nhập 59" maxlength="12">
-      <p class="hint">Chỉ cần 2 số đầu là đủ — phần còn lại là ký tự series và số thứ tự đăng ký.</p>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div id="tbs-pane-plate">
+        <div class="field m2-field">
+          <label for="tbs-plate">Biển số xe</label>
+          <input id="tbs-plate" class="m2-num" type="text" autocomplete="off" placeholder="Ví dụ: 59A-12345 hoặc chỉ nhập 59" maxlength="12">
+          <p class="hint">Chỉ cần 2 số đầu là đủ — phần còn lại là ký tự series và số thứ tự đăng ký.</p>
+          <p class="muted">Ví dụ: biển 59A-12345 — TP. Hồ Chí Minh. <button type="button" class="m2-example-link" id="tbs-example">Điền vào công cụ ↑</button></p>
+        </div>
+      </div>
+      <div id="tbs-pane-prov" style="display:none">
+        <div class="field m2-field">
+          <label for="tbs-prov">Chọn tỉnh / thành phố</label>
+          <select id="tbs-prov" class="m2-select"></select>
+        </div>
+      </div>
     </div>
-    <div class="btn-row">
-      <button type="button" class="btn btn-primary" id="tbs-calc">Tra cứu</button>
-      <button type="button" class="btn btn-ghost" id="tbs-example">Điền ví dụ</button>
+    <div class="m2-result-card" id="tbs-result-card">
+      <div id="tbs-out"></div>
     </div>
-    <div id="tbs-out"></div>
-  </div>
-
-  <div id="tbs-pane-prov" style="display:none">
-    <div class="field">
-      <label for="tbs-prov">Chọn tỉnh / thành phố</label>
-      <select id="tbs-prov"></select>
-    </div>
-    <div id="tbs-prov-out"></div>
   </div>
   <p class="note">Ký hiệu địa phương theo Phụ lục 02, Thông tư 24/2023/TT-BCA (giữ nguyên trong Thông tư 79/2024/TT-BCA). Từ 15/8/2023 biển số định danh theo chủ xe, nhưng 2 số đầu vẫn cho biết nơi đăng ký. Không có địa phương nào mang số 13. Công cụ chỉ tra địa phương đăng ký, không tra thông tin chủ xe hay phương tiện.</p>
 </div>`;
@@ -47,13 +52,16 @@ export function body() {
 
 export function init(root) {
   const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const $ = id => root.querySelector('#' + id);
   const markErr = U.markFieldError || function (el, msg) { $('tbs-out').innerHTML = '<p class="error">' + msg + '</p>'; };
   const clearErrs = U.clearFieldErrors || function () {};
   const focusEl = U.focusField || function (el) { if (el) el.focus(); };
-  const withBusy = U.withBusy || function (btn, fn) { fn(); };
-  const fillEx = U.fillExample || function (rootEl, values, btn) { Object.keys(values).forEach(function (id) { const el = rootEl.querySelector('#' + id); if (el) el.value = values[id]; }); if (btn) btn.click(); };
   const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  if (!M2) {
+    $('tbs-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
 
   // Ký hiệu 2 số -> tỉnh/thành (Phụ lục 02, Thông tư 24/2023/TT-BCA).
   const CODES = {
@@ -84,82 +92,161 @@ export function init(root) {
   });
   const PROVINCE_LIST = Object.keys(BY_PROVINCE).sort((a, b) => a.localeCompare(b, 'vi'));
 
-  ['plate', 'prov'].forEach(k => {
-    $('tbs-tab-' + k).addEventListener('click', () => {
-      ['plate', 'prov'].forEach(j => {
-        $('tbs-tab-' + j).classList.toggle('tab-active', j === k);
-        $('tbs-pane-' + j).style.display = j === k ? '' : 'none';
-      });
-    });
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+  let activeTab = 'plate';
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('tbs-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả tra cứu biển số',
   });
 
-  function lookupPlate() {
-    clearErrs(root);
-    const out = $('tbs-out');
+  function lookupPlate(showErrors) {
     const raw = $('tbs-plate').value.trim().toUpperCase().replace(/[\s.-]/g, '');
     if (!raw) {
-      markErr($('tbs-plate'), 'Ô Biển số xe chưa đúng — nhập biển số, ví dụ 59A-12345 hoặc chỉ nhập 59.');
-      focusEl($('tbs-plate'));
-      out.innerHTML = '';
-      return;
+      // Ô trống là trạng thái mặc định hợp lệ (chưa nhập) — chỉ hiện thẻ
+      // trống, không báo lỗi đỏ (mẫu du-sinh đợt 4). Lỗi đỏ chỉ khi đã
+      // gõ nội dung không hợp lệ (không bắt đầu bằng 2 chữ số).
+      M2.renderEmpty($('tbs-out'), 'Nhập biển số xe để xem tỉnh/thành đăng ký.');
+      return false;
     }
     if (!/^\d{2}/.test(raw)) {
-      markErr($('tbs-plate'), 'Ô Biển số xe chưa đúng — biển số bắt đầu bằng 2 chữ số ký hiệu địa phương (ví dụ 59, 29, 43).');
-      focusEl($('tbs-plate'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('tbs-plate'), 'Ô Biển số xe chưa đúng — biển số bắt đầu bằng 2 chữ số ký hiệu địa phương (ví dụ 59, 29, 43).');
+        focusEl($('tbs-plate'));
+      }
+      M2.renderEmpty($('tbs-out'), 'Nhập biển số xe để xem tỉnh/thành đăng ký.');
+      return false;
     }
     const code = raw.slice(0, 2);
     const prov = CODES[code];
     if (!prov) {
-      out.innerHTML = '<div class="result"><div class="result-row"><span>Ký hiệu</span><strong>' + code + '</strong></div>'
-        + '<p class="error">Mã ' + code + ' không gắn với tỉnh/thành nào trong bảng ký hiệu hiện hành'
+      const msg = 'Mã ' + code + ' không gắn với tỉnh/thành nào trong bảng ký hiệu hiện hành'
         + (code === '13' ? ' — theo quy định, không có địa phương nào mang số 13.' : '.')
-        + ' Kiểm tra lại biển số bạn nhập.</p></div>';
-      return;
+        + ' Kiểm tra lại biển số bạn nhập.';
+      lastCopyText = 'Biển số ' + raw + ' — ' + msg;
+      M2.renderResult($('tbs-out'), {
+        label: 'Ký hiệu ' + code,
+        value: 'Không gắn tỉnh nào',
+        note: msg,
+        copyText: lastCopyText,
+        copyMsg: 'Đã chép kết quả tra cứu biển số',
+        shareTitle: 'Tra cứu biển số xe các tỉnh thành',
+        image: {
+          title: 'TRA CỨU BIỂN SỐ XE',
+          file: 'tra-cuu-bien-so-xe.png',
+          heroLabel: 'Ký hiệu ' + code,
+          heroValue: 'Không gắn tỉnh nào',
+          pctLine: msg,
+          rows: [
+            ['Biển số', raw, false],
+            ['Ký hiệu', code, true],
+          ],
+        },
+      }, stepsState);
+      return false;
     }
     const siblings = BY_PROVINCE[prov].filter(c => c !== code);
-    const sibNote = siblings.length
-      ? '<div class="result-row"><span>Cùng địa phương</span><strong>' + escHtml(prov) + ' còn dùng ký hiệu: ' + siblings.join(', ') + '</strong></div>'
-      : '';
-    const centralNote = code === '80'
-      ? '<p class="muted">Biển 80 cấp cho xe của các cơ quan, đơn vị thuộc Trung ương (bộ, ngành, Văn phòng Chủ tịch nước, Quốc hội, Chính phủ…), không phải biển của một tỉnh.</p>'
-      : '';
-    out.innerHTML = `
-<div class="result">
-  <div class="result-hero">
-    <p class="result-hero-label">Biển số ${escHtml(raw)} — đăng ký tại</p>
-    <div class="result-hero-value">${escHtml(prov)}</div>
-    <p class="result-hero-sub">Ký hiệu địa phương: ${code}</p>
-  </div>
-  ${sibNote}
-</div>${centralNote}`;
+    const sibText = siblings.length ? prov + ' còn dùng ký hiệu: ' + siblings.join(', ') : '';
+    lastCopyText = 'Biển số ' + raw + ' — đăng ký tại ' + prov + ' (ký hiệu ' + code + ')'
+      + (siblings.length ? ' · Cùng địa phương còn dùng: ' + siblings.join(', ') : '');
+    M2.renderResult($('tbs-out'), {
+      label: 'Biển số ' + raw + ' — đăng ký tại',
+      value: prov,
+      pctLine: 'Ký hiệu địa phương: ' + code,
+      rows: siblings.length ? [{ label: 'Cùng địa phương', value: sibText }] : [],
+      note: code === '80'
+        ? 'Biển 80 cấp cho xe của các cơ quan, đơn vị thuộc Trung ương (bộ, ngành, Văn phòng Chủ tịch nước, Quốc hội, Chính phủ…), không phải biển của một tỉnh.'
+        : undefined,
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả tra cứu biển số',
+      shareTitle: 'Tra cứu biển số xe các tỉnh thành',
+      image: {
+        title: 'TRA CỨU BIỂN SỐ XE',
+        file: 'tra-cuu-bien-so-xe.png',
+        heroLabel: 'Biển số ' + raw + ' — đăng ký tại',
+        heroValue: prov,
+        pctLine: 'Ký hiệu địa phương: ' + code,
+        rows: [
+          ['Biển số', raw, false],
+          ['Ký hiệu', code, false],
+          ['Cùng địa phương còn dùng', siblings.length ? siblings.join(', ') : '—', true],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Đăng ký tại', prov);
+    return true;
   }
 
   function lookupProvince() {
     const prov = $('tbs-prov').value;
     const codes = BY_PROVINCE[prov] || [];
-    $('tbs-prov-out').innerHTML = `
-<div class="result">
-  <div class="result-hero">
-    <p class="result-hero-label">Ký hiệu biển số của ${escHtml(prov)}</p>
-    <div class="result-hero-value">${codes.join(', ')}</div>
-    <p class="result-hero-sub">${codes.length > 1 ? codes.length + ' ký hiệu' : '1 ký hiệu duy nhất'}</p>
-  </div>
-</div>`;
+    const countLabel = codes.length > 1 ? codes.length + ' ký hiệu' : '1 ký hiệu duy nhất';
+    lastCopyText = 'Ký hiệu biển số của ' + prov + ': ' + codes.join(', ') + ' (' + countLabel + ')';
+    M2.renderResult($('tbs-out'), {
+      label: 'Ký hiệu biển số của ' + prov,
+      value: codes.join(', '),
+      pctLine: countLabel,
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả tra cứu biển số',
+      shareTitle: 'Tra cứu biển số xe các tỉnh thành',
+      image: {
+        title: 'TRA CỨU BIỂN SỐ XE',
+        file: 'tra-cuu-bien-so-xe.png',
+        heroLabel: 'Ký hiệu biển số của ' + prov,
+        heroValue: codes.join(', '),
+        pctLine: countLabel,
+        rows: [
+          ['Tỉnh/thành', prov, false],
+          ['Ký hiệu', codes.join(', '), true],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Ký hiệu', codes.join(', '));
+    return true;
   }
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
+    if (activeTab === 'plate') return lookupPlate(showErrors);
+    return lookupProvince();
+  }
+
+  function showTab(k) {
+    if (activeTab === k) return;
+    activeTab = k;
+    ['plate', 'prov'].forEach(j => {
+      $('tbs-tab-' + j).classList.toggle('tab-active', j === k);
+      $('tbs-pane-' + j).style.display = j === k ? '' : 'none';
+    });
+    tryRender(true);
+  }
+
+  $('tbs-tab-plate').addEventListener('click', () => showTab('plate'));
+  $('tbs-tab-prov').addEventListener('click', () => showTab('prov'));
 
   // Đổ danh sách tỉnh vào select.
   $('tbs-prov').innerHTML = PROVINCE_LIST.map(p => '<option value="' + escHtml(p) + '">' + escHtml(p) + '</option>').join('');
   $('tbs-prov').value = 'TP. Hồ Chí Minh';
-  $('tbs-prov').addEventListener('change', lookupProvince);
-  lookupProvince();
+  $('tbs-prov').addEventListener('change', () => tryRender(false));
 
-  function runCalc() { withBusy($('tbs-calc'), lookupPlate); }
-  $('tbs-calc').addEventListener('click', runCalc);
-  $('tbs-plate').addEventListener('keydown', e => { if (e.key === 'Enter') runCalc(); });
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  $('tbs-plate').addEventListener('input', function () {
+    const el = $('tbs-plate');
+    const upper = el.value.toUpperCase();
+    if (el.value !== upper) el.value = upper;
+    liveCalc();
+  });
+  $('tbs-plate').addEventListener('change', liveCalc);
+
   // Ví dụ: 59A-12345 — TP. Hồ Chí Minh.
   $('tbs-example').addEventListener('click', () => {
-    fillEx(root, { 'tbs-plate': '59A-12345' }, $('tbs-calc'));
+    $('tbs-plate').value = '59A-12345';
+    tryRender(false);
   });
+
+  tryRender(true);
 }

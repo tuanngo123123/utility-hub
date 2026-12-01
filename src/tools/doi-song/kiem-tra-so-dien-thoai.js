@@ -1,4 +1,8 @@
 // Kiểm tra số điện thoại Việt Nam — định dạng, đầu số, nhà mạng.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút Kiểm tra /
+// Đặt lại / Điền ví dụ; ví dụ thành link chữ "Điền vào công cụ ↑". Logic tra
+// cứu giữ trong init() (không có trong M2_CALC); thẻ kết quả, 3 nút, thanh
+// dính đáy dùng chung qua UH.m2.
 export const meta = {
   id: 'kiem-tra-so-dien-thoai',
   name: 'Kiểm tra số điện thoại: đầu số, nhà mạng',
@@ -13,35 +17,35 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head">
-    <p class="muted">Nhập số điện thoại (10 số, bắt đầu bằng 0 — hoặc dạng +84) để biết đầu số và nhà mạng phát hành.</p>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="field m2-field">
+        <label for="ktdt-num">Số điện thoại</label>
+        <input id="ktdt-num" class="m2-num" type="text" inputmode="tel" autocomplete="off" placeholder="Ví dụ: 0987654321 hoặc +84987654321" value="0987654321">
+        <p class="hint">Nhập cả số cố định (bắt đầu 02) để tra mã vùng. Số chỉ được xử lý trên trình duyệt của bạn.</p>
+        <p class="muted">Ví dụ: 0987654321 — đầu số 098, Viettel. <button type="button" class="m2-example-link" id="ktdt-example">Điền vào công cụ ↑</button></p>
+      </div>
+    </div>
+    <div class="m2-result-card" id="ktdt-result-card">
+      <div id="ktdt-out"></div>
+    </div>
   </div>
-  <div class="field">
-    <label for="ktdt-num">Số điện thoại</label>
-    <input id="ktdt-num" type="text" inputmode="tel" autocomplete="off" placeholder="Ví dụ: 0987654321 hoặc +84987654321">
-    <p class="hint">Nhập cả số cố định (bắt đầu 02) để tra mã vùng. Số chỉ được xử lý trên trình duyệt của bạn.</p>
-  </div>
-  <div class="btn-row">
-    <button type="button" class="btn btn-primary" id="ktdt-calc">Kiểm tra</button>
-    <button type="button" class="btn btn-ghost" id="ktdt-example">Điền ví dụ</button>
-  </div>
-  <div id="ktdt-out"></div>
   <p class="note">Đầu số di động sau đợt chuyển đổi 11 số về 10 số (tháng 9/2018): Viettel 086, 096–098, 032–039; Vinaphone 088, 091, 094, 081–085; Mobifone 090, 093, 089, 070, 076–079; Vietnamobile 092, 052, 056, 058; Gmobile 099, 059; iTelecom 087; Wintel 055. Lưu ý: từ 2018 thuê bao được chuyển mạng giữ số, nên nhà mạng theo đầu số có thể khác nhà mạng thực tế nếu số đã chuyển mạng.</p>
 </div>`;
 }
 
 export function init(root) {
   const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const $ = id => root.querySelector('#' + id);
   const markErr = U.markFieldError || function (el, msg) { $('ktdt-out').innerHTML = '<p class="error">' + msg + '</p>'; };
   const clearErrs = U.clearFieldErrors || function () {};
   const focusEl = U.focusField || function (el) { if (el) el.focus(); };
-  const withBusy = U.withBusy || function (btn, fn) { fn(); };
-  const fillEx = U.fillExample || function (rootEl, values, btn) { Object.keys(values).forEach(function (id) { const el = rootEl.querySelector('#' + id); if (el) el.value = values[id]; }); if (btn) btn.click(); };
-  const bindCopy = U.bindCopyButtons || function () {};
-  const escAttr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
-  const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  if (!M2) {
+    $('ktdt-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
 
   // Đầu số di động 3 chữ số -> nhà mạng (sau chuyển đổi 2018).
   const MOBILE = {};
@@ -72,32 +76,76 @@ export function init(root) {
     '0219': 'Hà Giang', '0226': 'Hà Nam', '0254': 'Bà Rịa – Vũng Tàu'
   };
 
-  function check() {
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('ktdt-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả kiểm tra số',
+  });
+
+  function showResult(cfg, stickyLabel, stickyValue) {
+    lastCopyText = cfg.copyText;
+    M2.renderResult($('ktdt-out'), cfg, stepsState);
+    sticky.update(stickyLabel, stickyValue);
+  }
+
+  function tryRender(showErrors) {
     clearErrs(root);
+    sticky.hide();
     const out = $('ktdt-out');
     let raw = $('ktdt-num').value.trim().replace(/[\s.()-]/g, '');
     if (raw.charAt(0) === '+') raw = raw.slice(1);
     if (/^84/.test(raw) && raw.length >= 11) raw = '0' + raw.slice(2);
+    if (raw === '') {
+      M2.renderEmpty(out, 'Nhập số điện thoại để kiểm tra đầu số và nhà mạng.');
+      return false;
+    }
     if (!/^\d+$/.test(raw)) {
-      markErr($('ktdt-num'), 'Ô Số điện thoại chưa đúng — chỉ nhập chữ số (có thể bắt đầu bằng +84), không nhập chữ cái.');
-      focusEl($('ktdt-num'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('ktdt-num'), 'Ô Số điện thoại chưa đúng — chỉ nhập chữ số (có thể bắt đầu bằng +84), không nhập chữ cái.');
+        focusEl($('ktdt-num'));
+      }
+      M2.renderEmpty(out, 'Nhập số điện thoại để kiểm tra đầu số và nhà mạng.');
+      return false;
     }
     // Tổng đài 1800 (miễn phí) / 1900 (tính phí).
     if (/^(1800|1900)\d{4,6}$/.test(raw)) {
       const kind = raw.indexOf('1800') === 0 ? 'Tổng đài miễn phí (1800)' : 'Tổng đài tính phí (1900)';
-      out.innerHTML = '<div class="result"><div class="result-hero"><p class="result-hero-label">Loại số</p>'
-        + '<div class="result-hero-value">' + escHtml(kind) + '</div><p class="result-hero-sub">Số ' + escHtml(raw) + ' · ' + raw.length + ' chữ số</p></div>'
-        + '<div class="result-row"><span>Đầu số</span><strong>' + raw.slice(0, 4) + '</strong></div>'
-        + '<div class="result-row"><span>Định dạng</span><strong>Hợp lệ — số tổng đài doanh nghiệp, không gắn nhà mạng di động</strong></div></div>';
-      return;
+      showResult({
+        label: 'Loại số',
+        value: kind,
+        pctLine: 'Số ' + raw + ' · ' + raw.length + ' chữ số',
+        rows: [
+          { label: 'Đầu số', value: raw.slice(0, 4) },
+          { label: 'Định dạng', value: 'Hợp lệ — số tổng đài doanh nghiệp, không gắn nhà mạng di động' },
+        ],
+        copyText: 'Số ' + raw + ' — ' + kind + ' · Đầu số ' + raw.slice(0, 4) + ' · Hợp lệ — số tổng đài doanh nghiệp, không gắn nhà mạng di động.',
+        copyMsg: 'Đã chép kết quả kiểm tra số',
+        shareTitle: 'Kiểm tra số điện thoại: đầu số, nhà mạng',
+        image: {
+          title: 'KIỂM TRA SỐ ĐIỆN THOẠI',
+          file: 'kiem-tra-so-dien-thoai.png',
+          heroLabel: 'Loại số',
+          heroValue: kind,
+          pctLine: 'Số ' + raw + ' · ' + raw.length + ' chữ số',
+          rows: [
+            ['Đầu số', raw.slice(0, 4), false],
+            ['Định dạng', 'Hợp lệ — số tổng đài doanh nghiệp', false],
+          ],
+        },
+      }, 'Loại số', kind);
+      return true;
     }
     if (raw.charAt(0) !== '0') {
-      markErr($('ktdt-num'), 'Ô Số điện thoại chưa đúng — số Việt Nam bắt đầu bằng 0 (hoặc +84).');
-      focusEl($('ktdt-num'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('ktdt-num'), 'Ô Số điện thoại chưa đúng — số Việt Nam bắt đầu bằng 0 (hoặc +84).');
+        focusEl($('ktdt-num'));
+      }
+      M2.renderEmpty(out, 'Nhập số điện thoại để kiểm tra đầu số và nhà mạng.');
+      return false;
     }
     // Số cố định: bắt đầu 02.
     if (raw.slice(0, 2) === '02') {
@@ -106,50 +154,119 @@ export function init(root) {
       const area = area4 || area3 || null;
       const code = area4 ? raw.slice(0, 4) : raw.slice(0, 3);
       const okLen = raw.length === 10 || raw.length === 11;
-      out.innerHTML = '<div class="result"><div class="result-hero"><p class="result-hero-label">Loại số</p>'
-        + '<div class="result-hero-value">Số cố định' + (area ? ' — ' + escHtml(area) : '') + '</div>'
-        + '<p class="result-hero-sub">Số ' + escHtml(raw) + ' · ' + raw.length + ' chữ số</p></div>'
-        + '<div class="result-row"><span>Mã vùng</span><strong>' + code + (area ? ' (' + escHtml(area) + ')' : ' (chưa có trong bảng mã vùng)') + '</strong></div>'
-        + '<div class="result-row"><span>Định dạng</span><strong>' + (okLen ? 'Hợp lệ — số cố định thường có 10–11 chữ số' : 'Độ dài bất thường — số cố định thường có 10–11 chữ số, số này có ' + raw.length + ' số') + '</strong></div></div>';
-      return;
+      const heroValue = 'Số cố định' + (area ? ' — ' + area : '');
+      const formatText = okLen
+        ? 'Hợp lệ — số cố định thường có 10–11 chữ số'
+        : 'Độ dài bất thường — số cố định thường có 10–11 chữ số, số này có ' + raw.length + ' số';
+      showResult({
+        label: 'Loại số',
+        value: heroValue,
+        pctLine: 'Số ' + raw + ' · ' + raw.length + ' chữ số',
+        rows: [
+          { label: 'Mã vùng', value: code + (area ? ' (' + area + ')' : ' (chưa có trong bảng mã vùng)') },
+          { label: 'Định dạng', value: formatText },
+        ],
+        copyText: 'Số ' + raw + ' — ' + heroValue + ' · Mã vùng ' + code + (area ? ' (' + area + ')' : '') + ' · ' + formatText + '.',
+        copyMsg: 'Đã chép kết quả kiểm tra số',
+        shareTitle: 'Kiểm tra số điện thoại: đầu số, nhà mạng',
+        image: {
+          title: 'KIỂM TRA SỐ ĐIỆN THOẠI',
+          file: 'kiem-tra-so-dien-thoai.png',
+          heroLabel: 'Loại số',
+          heroValue: heroValue,
+          pctLine: 'Số ' + raw + ' · ' + raw.length + ' chữ số',
+          rows: [
+            ['Mã vùng', code + (area ? ' (' + area + ')' : ''), false],
+            ['Định dạng', formatText, false],
+          ],
+        },
+      }, 'Loại số', heroValue);
+      return true;
     }
     // Di động: phải 10 số.
     if (raw.length !== 10) {
-      markErr($('ktdt-num'), 'Ô Số điện thoại chưa đúng — số di động Việt Nam có đúng 10 chữ số (số này có ' + raw.length + ' số). Số 11 số cũ đã chuyển về 10 số từ 2018.');
-      focusEl($('ktdt-num'));
-      out.innerHTML = '';
-      return;
+      if (showErrors) {
+        markErr($('ktdt-num'), 'Ô Số điện thoại chưa đúng — số di động Việt Nam có đúng 10 chữ số (số này có ' + raw.length + ' số). Số 11 số cũ đã chuyển về 10 số từ 2018.');
+        focusEl($('ktdt-num'));
+      }
+      M2.renderEmpty(out, 'Nhập số điện thoại để kiểm tra đầu số và nhà mạng.');
+      return false;
     }
     const prefix = raw.slice(0, 3);
     const carrier = MOBILE[prefix];
     if (!carrier) {
-      out.innerHTML = '<div class="result"><div class="result-row"><span>Số điện thoại</span><strong>' + escHtml(raw) + '</strong></div>'
-        + '<div class="result-row"><span>Đầu số</span><strong>' + prefix + '</strong></div>'
-        + '<p class="error">Đầu số ' + prefix + ' không nằm trong bảng đầu số di động đang lưu hành — kiểm tra lại số. Có thể số này thuộc đầu số mới chưa cập nhật, hoặc bạn nhập sai.</p></div>';
-      return;
+      showResult({
+        label: 'Đầu số ' + prefix,
+        value: 'Chưa rõ nhà mạng',
+        pctLine: 'Số ' + raw + ' · Di động 10 số',
+        rows: [
+          { label: 'Số điện thoại', value: raw },
+          { label: 'Đầu số', value: prefix },
+        ],
+        note: 'Đầu số ' + prefix + ' không nằm trong bảng đầu số di động đang lưu hành — kiểm tra lại số. Có thể số này thuộc đầu số mới chưa cập nhật, hoặc bạn nhập sai.',
+        copyText: 'Số ' + raw + ' — Đầu số ' + prefix + ' không nằm trong bảng đầu số di động đang lưu hành.',
+        copyMsg: 'Đã chép kết quả kiểm tra số',
+        shareTitle: 'Kiểm tra số điện thoại: đầu số, nhà mạng',
+        image: {
+          title: 'KIỂM TRA SỐ ĐIỆN THOẠI',
+          file: 'kiem-tra-so-dien-thoai.png',
+          heroLabel: 'Đầu số ' + prefix,
+          heroValue: 'Chưa rõ nhà mạng',
+          pctLine: 'Số ' + raw + ' · Di động 10 số',
+          rows: [
+            ['Số điện thoại', raw, false],
+            ['Đầu số', prefix, false],
+          ],
+        },
+      }, 'Đầu số', prefix);
+      return true;
     }
+    const intl = '+84' + raw.slice(1);
     const copyText = 'Số ' + raw + ' — Đầu số ' + prefix + ' · Nhà mạng: ' + carrier + ' · Số di động 10 số hợp lệ.';
-    out.innerHTML = `
-<div class="result">
-  <div class="result-hero">
-    <p class="result-hero-label">Nhà mạng (theo đầu số ${prefix})</p>
-    <div class="result-hero-value">${escHtml(carrier)}</div>
-    <p class="result-hero-sub">Số ${escHtml(raw)} · Di động 10 số · Định dạng hợp lệ</p>
-  </div>
-  <div class="result-row"><span>Đầu số</span><strong>${prefix}</strong></div>
-  <div class="result-row"><span>Loại thuê bao</span><strong>Di động</strong></div>
-  <div class="result-row"><span>Dạng quốc tế</span><strong>+84${raw.slice(1)}</strong></div>
-  <div class="result-actions"><button type="button" class="btn btn-ghost copy-btn" data-copy="${escAttr(copyText)}" data-copy-msg="Đã chép kết quả kiểm tra số">Chép kết quả</button></div>
-</div>
-<p class="note">Nhà mạng trên là nhà mạng phát hành đầu số. Nếu thuê bao đã chuyển mạng giữ số, nhà mạng thực tế có thể khác.</p>`;
-    bindCopy(out);
+    showResult({
+      label: 'Nhà mạng (theo đầu số ' + prefix + ')',
+      value: carrier,
+      pctLine: 'Số ' + raw + ' · Di động 10 số · Định dạng hợp lệ',
+      rows: [
+        { label: 'Đầu số', value: prefix },
+        { label: 'Loại thuê bao', value: 'Di động' },
+        { label: 'Dạng quốc tế', value: intl },
+      ],
+      steps: [
+        { label: 'Đầu số', sub: '3 số đầu của số di động', amount: prefix + ' — ' + carrier },
+        { label: 'Định dạng', sub: 'Di động 10 số, bắt đầu bằng 0', amount: 'Hợp lệ' },
+        { label: 'Dạng quốc tế', sub: 'Thay số 0 đầu bằng +84', amount: intl },
+      ],
+      note: 'Nhà mạng trên là nhà mạng phát hành đầu số. Nếu thuê bao đã chuyển mạng giữ số, nhà mạng thực tế có thể khác.',
+      copyText: copyText,
+      copyMsg: 'Đã chép kết quả kiểm tra số',
+      shareTitle: 'Kiểm tra số điện thoại: đầu số, nhà mạng',
+      image: {
+        title: 'KIỂM TRA SỐ ĐIỆN THOẠI',
+        file: 'kiem-tra-so-dien-thoai.png',
+        heroLabel: 'Nhà mạng (theo đầu số ' + prefix + ')',
+        heroValue: carrier,
+        pctLine: 'Số ' + raw + ' · Di động 10 số · Định dạng hợp lệ',
+        rows: [
+          ['Đầu số', prefix, false],
+          ['Loại thuê bao', 'Di động', false],
+          ['Dạng quốc tế', intl, false],
+          ['Nhà mạng', carrier, true],
+        ],
+      },
+    }, 'Nhà mạng', carrier);
+    return true;
   }
 
-  function runCalc() { withBusy($('ktdt-calc'), check); }
-  $('ktdt-calc').addEventListener('click', runCalc);
-  $('ktdt-num').addEventListener('keydown', e => { if (e.key === 'Enter') runCalc(); });
-  // Ví dụ: 0987654321 — đầu số 098, Viettel.
-  $('ktdt-example').addEventListener('click', () => {
-    fillEx(root, { 'ktdt-num': '0987654321' }, $('ktdt-calc'));
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  $('ktdt-num').addEventListener('input', liveCalc);
+  $('ktdt-num').addEventListener('change', liveCalc);
+  $('ktdt-example').addEventListener('click', function () {
+    const el = $('ktdt-num');
+    el.value = '0987654321';
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+    el.dispatchEvent(new Event('change', { bubbles: true }));
   });
+
+  tryRender(true);
 }

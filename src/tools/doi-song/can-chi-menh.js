@@ -1,4 +1,8 @@
 // Tra can chi & mệnh — năm sinh → can chi, mệnh ngũ hành (60 hoa giáp), con giáp, hợp/kỵ.
+// Bố cục MẪU 2: 2 thẻ cạnh nhau, tính trực tiếp khi nhập, không nút Tra cứu /
+// Đặt lại / Điền ví dụ; giá trị mặc định của ô nhập chính là ví dụ tính sẵn.
+// Công thức và bảng giữ trong init() (CAN/CHI/CON_GIAP/MENH/TAM_HOP/TU_XUNG);
+// thẻ kết quả, bảng từng bước, 3 nút, thanh dính đáy dùng chung qua UH.m2.
 export const meta = {
   id: 'can-chi-menh',
   name: 'Tra can chi & mệnh',
@@ -13,17 +17,38 @@ export const meta = {
 
 export function body() {
   return `
-<div class="tool-panel">
-  <div class="tool-head"><span>🔮</span><div><h2>Tra can chi & mệnh</h2><p class="muted">Nhập năm sinh dương lịch để tra can chi, mệnh ngũ hành và tuổi hợp/kỵ.</p></div></div>
-  <div class="field"><label for="ccm-year">Năm sinh (dương lịch)</label><input id="ccm-year" type="number" min="1900" max="2100" value="1997" placeholder="Ví dụ: 1997"></div>
-  <button type="button" class="btn btn-primary" id="ccm-calc">Tra cứu</button>
-  <div id="ccm-out"></div>
+<div class="tool-panel m2-tool" data-uh-no-reset>
+  <div class="tool-head">
+    <p class="muted">Nhập năm sinh dương lịch để tra can chi, mệnh ngũ hành và tuổi hợp/kỵ.</p>
+  </div>
+  <div class="m2-layout">
+    <div class="m2-input-card">
+      <div class="field m2-field">
+        <label for="ccm-year">Năm sinh (dương lịch)</label>
+        <input id="ccm-year" class="m2-num" type="number" min="1900" max="2100" step="1" value="1997" placeholder="Ví dụ: 1997">
+        <p class="hint">Năm sinh từ 1900 đến 2100. Ví dụ: 1997 là Đinh Sửu, mệnh Giản Hạ Thủy.</p>
+      </div>
+    </div>
+    <div class="m2-result-card" id="ccm-result-card">
+      <div id="ccm-out"></div>
+    </div>
+  </div>
   <p class="note">Can chi tính theo công thức: can = (năm + 6) % 10, chi = (năm + 8) % 12. Mệnh theo bảng lục thập hoa giáp chuẩn. Kết quả mang tính tham khảo văn hóa dân gian.</p>
 </div>`;
 }
 
 export function init(root) {
+  const U = (typeof window !== 'undefined' && window.UH) || {};
+  const M2 = U.m2 || null;
   const $ = id => root.querySelector('#' + id);
+  const markErr = U.markFieldError || function (el, msg) { $('ccm-out').innerHTML = '<p class="error">' + msg + '</p>'; };
+  const clearErrs = U.clearFieldErrors || function () {};
+  const focusEl = U.focusField || function (el) { if (el) el.focus(); };
+  if (!M2) {
+    $('ccm-out').innerHTML = '<p class="error">Công cụ chưa tải đủ — bạn tải lại trang nhé.</p>';
+    return;
+  }
+
   const CAN = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý'];
   const CHI = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi'];
   const CON_GIAP = ['Chuột', 'Trâu', 'Hổ', 'Mèo', 'Rồng', 'Rắn', 'Ngựa', 'Dê', 'Khỉ', 'Gà', 'Chó', 'Heo'];
@@ -102,11 +127,27 @@ export function init(root) {
     Thân: 'Dần – Tỵ – Hợi', Dậu: 'Mão – Tý – Ngọ', Tuất: 'Thìn – Sửu – Mùi', Hợi: 'Tỵ – Dần – Thân',
   };
 
-  $('ccm-calc').addEventListener('click', () => {
+  let lastCopyText = '';
+  const stepsState = { stepsOpen: false };
+
+  const sticky = M2.setupSticky({
+    root,
+    resultEl: $('ccm-result-card'),
+    getCopyText: () => lastCopyText,
+    copyMsg: 'Đã chép kết quả can chi & mệnh',
+  });
+
+  function tryRender(showErrors) {
+    clearErrs(root);
+    sticky.hide();
     const year = parseInt($('ccm-year').value, 10);
     if (isNaN(year) || year < 1900 || year > 2100) {
-      $('ccm-out').innerHTML = '<p class="error">Vui lòng nhập năm sinh từ 1900 đến 2100.</p>';
-      return;
+      if (showErrors) {
+        markErr($('ccm-year'), 'Vui lòng nhập năm sinh từ 1900 đến 2100.');
+        focusEl($('ccm-year'));
+      }
+      M2.renderEmpty($('ccm-out'), 'Nhập năm sinh từ 1900 đến 2100 để tra can chi & mệnh.');
+      return false;
     }
     const canIdx = (((year + 6) % 10) + 10) % 10;
     const chiIdx = (((year + 8) % 12) + 12) % 12;
@@ -115,12 +156,53 @@ export function init(root) {
     const idx = (((year - 1984) % 60) + 60) % 60;
     const menh = MENH[idx];
     const chi = CHI[chiIdx];
-    $('ccm-out').innerHTML = `<div class="result">
-      <div class="result-row"><span>Can chi năm ${year}</span><strong>${canChi}</strong></div>
-      <div class="result-row"><span>Mệnh ngũ hành</span><strong>${menh[0]} (mệnh ${menh[1]})</strong></div>
-      <div class="result-row"><span>Con giáp</span><strong>Tuổi ${chi} (${CON_GIAP[chiIdx]})</strong></div>
-      <div class="result-row"><span>Tam hợp (hợp)</span><strong>${chi} hợp với ${TAM_HOP[chi]}</strong></div>
-      <div class="result-row"><span>Tứ hành xung (kỵ)</span><strong>${chi} xung với ${TU_XUNG[chi]}</strong></div>
-    </div>`;
-  });
+    const menhStr = menh[0] + ' (mệnh ' + menh[1] + ')';
+    const conGiapStr = 'Tuổi ' + chi + ' (' + CON_GIAP[chiIdx] + ')';
+    const hopStr = chi + ' hợp với ' + TAM_HOP[chi];
+    const xungStr = chi + ' xung với ' + TU_XUNG[chi];
+    const steps = [
+      { label: 'Can', sub: '(' + year + ' + 6) % 10 = ' + canIdx, amount: CAN[canIdx] },
+      { label: 'Chi', sub: '(' + year + ' + 8) % 12 = ' + chiIdx, amount: CHI[chiIdx] },
+      { label: 'Mệnh (vòng 60 hoa giáp)', sub: '(' + year + ' − 1984) % 60 = ' + idx, amount: menh[0] },
+    ];
+    lastCopyText = 'Năm ' + year + ' · ' + canChi + ' · Mệnh ' + menhStr + ' · ' + conGiapStr + ' · Hợp: ' + TAM_HOP[chi] + ' · Xung: ' + TU_XUNG[chi];
+    M2.renderResult($('ccm-out'), {
+      label: 'Can chi năm ' + year,
+      value: canChi,
+      pctLine: 'Năm ' + year + ' · ' + conGiapStr,
+      rows: [
+        { label: 'Mệnh ngũ hành', value: menhStr },
+        { label: 'Con giáp', value: conGiapStr },
+        { label: 'Tam hợp (hợp)', value: hopStr },
+        { label: 'Tứ hành xung (kỵ)', value: xungStr },
+      ],
+      steps,
+      copyText: lastCopyText,
+      copyMsg: 'Đã chép kết quả can chi & mệnh',
+      shareTitle: 'Tra can chi & mệnh',
+      image: {
+        title: 'CAN CHI & MỆNH',
+        file: 'can-chi-menh.png',
+        heroLabel: 'Can chi năm ' + year,
+        heroValue: canChi,
+        pctLine: 'Năm ' + year + ' · ' + conGiapStr,
+        rows: [
+          ['Can chi', canChi, true],
+          ['Mệnh ngũ hành', menhStr, false],
+          ['Con giáp', conGiapStr, false],
+          ['Tam hợp', TAM_HOP[chi], false],
+          ['Tứ hành xung', TU_XUNG[chi], false],
+        ],
+      },
+    }, stepsState);
+    sticky.update('Can chi', canChi);
+    return true;
+  }
+
+  const liveCalc = M2.debounce(function () { tryRender(false); }, 400);
+  const yearEl = $('ccm-year');
+  yearEl.addEventListener('input', liveCalc);
+  yearEl.addEventListener('change', liveCalc);
+
+  tryRender(true);
 }
