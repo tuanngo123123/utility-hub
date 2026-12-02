@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:14:43.590Z",
+  "updatedAt": "2026-12-02T21:54:56.658Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,7 +8,7 @@
       "name": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
       "description": "",
-      "stars": 4701,
+      "stars": 5556,
       "language": "Rust",
       "purpose": ""
     },
@@ -16,43 +16,43 @@
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 3838,
+      "stars": 4052,
       "language": "Python",
-      "purpose": "Công cụ Python tự động gửi yêu cầu xóa và dừng chia sẻ dữ liệu cá nhân tới các bên môi giới dữ liệu."
+      "purpose": "Gửi yêu cầu từ chối thu thập và xóa dữ liệu cá nhân đến các công ty môi giới dữ liệu thay bạn"
     },
     {
       "name": "readmet3xt-lab/foxhound",
       "url": "https://github.com/readmet3xt-lab/foxhound",
       "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
-      "stars": 2987,
+      "stars": 3234,
       "language": "Rust",
-      "purpose": "Lớp tương thích giúp chạy các tệp thực thi của Xbox Series trực tiếp trên hệ điều hành Windows."
+      "purpose": "Chạy ứng dụng Xbox Series trên Windows bằng cách chuyển đổi đồ họa và mô phỏng các API của máy chơi game"
     },
     {
       "name": "sol1560/Captae",
       "url": "https://github.com/sol1560/Captae",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 1726,
+      "stars": 1767,
       "language": "Rust",
-      "purpose": "Công cụ tải và quản lý phương tiện nội bộ, kèm tiện ích mở rộng trình duyệt và MCP server cho trợ lý AI."
+      "purpose": "Tải xuống và quản lý thư viện nội dung đa phương tiện trên máy tính"
     },
     {
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 1640,
+      "stars": 1755,
       "language": "Go",
-      "purpose": "Công cụ khởi chạy máy ảo macOS có hỗ trợ tăng tốc GPU trên máy tính Windows."
+      "purpose": "Chạy máy ảo macOS có tăng tốc GPU trên máy tính Windows dùng chip x86"
     },
     {
       "name": "beautifulrem/tdl-next",
       "url": "https://github.com/beautifulrem/tdl-next",
       "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "stars": 1601,
+      "stars": 1747,
       "language": "Rust",
-      "purpose": "Công cụ dòng lệnh giúp tải, tải lên và xuất dữ liệu Telegram tốc độ cao, hỗ trợ tiếp tục khi gián đoạn."
+      "purpose": "Tải xuống, tải lên và xuất dữ liệu Telegram, hỗ trợ tiếp tục khi bị gián đoạn"
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "pollinations-openai"
 }
