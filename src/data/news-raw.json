@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:30:04.256Z",
+  "updatedAt": "2026-12-02T09:14:45.394Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,68 +49,68 @@
   ],
   "items": [
     {
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 01 Dec 2026 16:01:24 +0000",
-      "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 23:45:58 +0000",
+      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
     },
     {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 01 Dec 2026 15:10:22 +0000",
-      "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny."
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 23:25:16 +0000",
+      "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
     },
     {
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
       "source": "TechCrunch",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000",
-      "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
+      "group": "thoi-su",
+      "publishedAt": "Tue, 01 Dec 2026 21:31:12 +0000",
+      "description": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
     },
     {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
       "source": "TechCrunch",
       "group": "ai",
-      "publishedAt": "Tue, 01 Dec 2026 08:30:00 +0000",
-      "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+      "publishedAt": "Tue, 01 Dec 2026 21:21:29 +0000",
+      "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
     },
     {
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
       "source": "TechCrunch",
       "group": "ai",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 +0000",
-      "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+      "publishedAt": "Tue, 01 Dec 2026 20:50:04 +0000",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
     },
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
       "source": "TechCrunch",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 21:17:40 +0000",
-      "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+      "publishedAt": "Tue, 01 Dec 2026 20:16:23 +0000",
+      "description": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
     },
     {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
       "source": "TechCrunch",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 20:09:28 +0000",
-      "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+      "publishedAt": "Tue, 01 Dec 2026 20:11:18 +0000",
+      "description": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
     },
     {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "source": "TechCrunch",
       "group": "ai",
-      "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+      "publishedAt": "Tue, 01 Dec 2026 18:59:25 +0000",
+      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
     },
     {
       "title": "Building the next cognitive network",
@@ -137,172 +137,172 @@
       "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…"
     },
     {
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "source": "Wired",
-      "group": "ai",
-      "publishedAt": "Tue, 01 Dec 2026 16:08:37 +0000",
-      "description": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed."
-    },
-    {
-      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-      "source": "Wired",
-      "group": "ai",
-      "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000",
-      "description": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy."
-    },
-    {
-      "title": "If You Only Read One Book About Shitty Men, Make It This",
-      "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+      "title": "TurboTax Full Service Coupons This December 2026",
+      "link": "https://www.wired.com/story/turbotax-coupon/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 11:30:00 +0000",
-      "description": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless."
+      "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000",
+      "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED."
     },
     {
-      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "title": "20% Off Brooks Promo Code | December 2026",
+      "link": "https://www.wired.com/story/brooks-promo-code/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000",
+      "description": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes."
+    },
+    {
+      "title": "Office Depot Coupons: $20 Off December 2026",
+      "link": "https://www.wired.com/story/office-depot-promo-codes/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000",
+      "description": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential."
+    },
+    {
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 15:20:51 GMT",
-      "description": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees."
+      "publishedAt": "Wed, 02 Dec 2026 01:10:27 GMT",
+      "description": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors."
     },
     {
-      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 16:04:12 GMT",
-      "description": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year."
-    },
-    {
-      "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 16:17:44 GMT",
-      "description": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections."
-    },
-    {
-      "title": "Job openings rose in October to highest level in more than two years",
-      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 16:01:39 GMT",
-      "description": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
-    },
-    {
-      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+      "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
       "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Tue, 01 Dec 2026 13:19:09 GMT",
-      "description": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively."
+      "publishedAt": "Wed, 02 Dec 2026 04:21:06 GMT",
+      "description": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses."
     },
     {
-      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 15:07:46 GMT",
-      "description": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford."
+      "publishedAt": "Wed, 02 Dec 2026 03:32:08 GMT",
+      "description": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony."
     },
     {
-      "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-      "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+      "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+      "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 16:13:00 GMT",
-      "description": "IRMAA sneaks up on a lot of people when notices come around the holidays."
+      "publishedAt": "Wed, 02 Dec 2026 06:43:32 GMT",
+      "description": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade."
     },
     {
-      "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-      "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 16:08:00 GMT",
-      "description": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027."
-    },
-    {
-      "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 16:03:00 GMT",
-      "description": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children."
-    },
-    {
-      "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
-      "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 15:45:00 GMT",
-      "description": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years."
-    },
-    {
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Tue, 01 Dec 2026 13:53:35 +0000",
-      "description": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays."
+      "publishedAt": "Tue, 01 Dec 2026 23:04:20 GMT",
+      "description": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence."
+    },
+    {
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 02 Dec 2026 04:20:11 GMT",
+      "description": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive."
+    },
+    {
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 02 Dec 2026 03:15:00 GMT",
+      "description": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
+    },
+    {
+      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+      "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 02 Dec 2026 01:07:00 GMT",
+      "description": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more."
+    },
+    {
+      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+      "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 02 Dec 2026 01:00:00 GMT",
+      "description": "Executives bought stocks in their own companies in November at the highest rate in three years"
+    },
+    {
+      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 02 Dec 2026 00:30:00 GMT",
+      "description": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
+    },
+    {
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Wed, 02 Dec 2026 08:32:09 +0000",
+      "description": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits."
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Tue, 01 Dec 2026 13:33:56 +0000",
+      "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-      "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Tue, 01 Dec 2026 13:30:00 +0000",
-      "description": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?"
+      "group": "thoi-su",
+      "publishedAt": "Wed, 02 Dec 2026 04:57:34 +0000",
+      "description": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions."
     },
     {
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Tue, 01 Dec 2026 16:17:59 +0000",
-      "description": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said."
+      "publishedAt": "Wed, 02 Dec 2026 08:14:35 +0000",
+      "description": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges."
     },
     {
-      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+      "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
       "source": "CoinDesk",
       "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 15:38:03 +0000",
-      "description": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress."
+      "publishedAt": "Wed, 02 Dec 2026 07:13:47 +0000",
+      "description": "A New York judge approved the restriction, which Kalshi offered while fighting the state's attempt to shut it down."
     },
     {
-      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Tue, 01 Dec 2026 15:06:18 +0000",
-      "description": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
+      "publishedAt": "Wed, 02 Dec 2026 07:03:17 +0000",
+      "description": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October."
     },
     {
-      "title": "Inside The Community Racing to Port GTA 6 to PC",
-      "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+      "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+      "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
       "source": "Decrypt",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 01 Dec 2026 16:23:36 +0000",
-      "description": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop."
+      "group": "ai",
+      "publishedAt": "Tue, 01 Dec 2026 22:36:03 +0000",
+      "description": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models."
     },
     {
-      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
       "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Tue, 01 Dec 2026 14:01:03 +0000",
-      "description": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules."
+      "group": "ai",
+      "publishedAt": "Tue, 01 Dec 2026 21:46:03 +0000",
+      "description": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3."
     }
   ]
 }

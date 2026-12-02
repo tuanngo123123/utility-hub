@@ -1,76 +1,58 @@
 {
-  "updatedAt": "2026-12-01T16:42:04.964Z",
+  "updatedAt": "2026-12-02T09:21:59.219Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
-        "title": "Google expands its tools for publishers as search traffic dries up",
-        "titleVi": "Google mở rộng công cụ cho nhà xuất bản khi lưu lượng tìm kiếm giảm",
-        "summary": "Google mở rộng tính năng Favorites và hồ sơ nhà xuất bản, đồng thời bổ sung phân tích chi tiết hơn về lưu lượng truy cập từ AI Search.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "titleVi": "Character.AI có thể bán dữ liệu người dùng với giá 10 triệu USD",
+        "summary": "Character.AI, công ty phá sản từng được định giá hơn 1 tỷ USD, có thể bán dữ liệu người dùng cho một bên mua ẩn danh với giá 10 triệu USD. Tổng chưởng lý của 42 bang tìm cách ngăn thỏa thuận vì bên mua không bị buộc tuân thủ chính sách quyền riêng tư của",
+        "why": "Tổng chưởng lý của 42 bang đang tìm cách ngăn thương vụ bán dữ liệu.",
+        "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
         "source": "TechCrunch",
-        "publishedAt": "Tue, 01 Dec 2026 16:01:24 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 21:21:29 +0000"
       },
       {
-        "title": "Huang defends China chip strategy, denies national security violations",
-        "titleVi": "Jensen Huang bảo vệ việc Nvidia bán chip AI cho Trung Quốc",
-        "summary": "Trong phiên điều trần trước Quốc hội, CEO Nvidia Jensen Huang bác bỏ cáo buộc vi phạm quy định kiểm soát xuất khẩu chip AI sang Trung Quốc và trả lời về quan hệ với một người bị nghi là tình báo Trung Quốc.",
+        "title": "There’s a lot of open-source robotics data all of a sudden",
+        "titleVi": "Dữ liệu robot được chia sẻ rộng rãi trong cộng đồng mã nguồn mở",
+        "summary": "Báo cáo State of Open Source bán niên của Hugging Face ghi nhận mức tăng lớn số người chia sẻ dữ liệu từ robot.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
         "source": "TechCrunch",
-        "publishedAt": "Tue, 01 Dec 2026 15:10:22 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 20:50:04 +0000"
       },
       {
-        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-        "titleVi": "Ấn Độ dẫn đầu vòng gọi vốn 27 triệu USD của Soket",
-        "summary": "Soket AI đang đàm phán huy động hơn 200 triệu USD để phát triển mô hình AI có một nghìn tỷ tham số vào năm 2027, sau khi các quỹ đầu tư mạo hiểm tỏ ra dè dặt với tham vọng này.",
+        "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+        "titleVi": "SpaceX muốn mua 13.000 pin nhiên liệu Bloom cho trung tâm dữ liệu Starmind",
+        "summary": "SpaceX có kế hoạch mua hơn 13.000 pin nhiên liệu Bloom nhằm cung cấp năng lượng cho trung tâm dữ liệu Starmind. Tuy nhiên, quy định nghiêm ngặt về ô nhiễm không khí có thể cản trở dự án này.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
         "source": "TechCrunch",
-        "publishedAt": "Tue, 01 Dec 2026 08:30:00 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 20:16:23 +0000"
       },
       {
-        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-        "titleVi": "Aries Global nhận 500 triệu USD vốn không pha loãng từ General Catalyst",
-        "summary": "Aries Global, startup mua lại các công ty phần mềm lâu năm rồi tái cấu trúc bằng AI, nhận 500 triệu USD vốn không pha loãng từ General Catalyst và dự định dùng khoản tiền để theo đuổi các thương vụ lớn hơn.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "title": "Meta’s Muse Charm is officially on sale",
+        "titleVi": "Meta chính thức mở bán thiết bị đeo tích hợp AI Muse Charm",
+        "summary": "Meta vừa mở bán dòng thiết bị đeo tích hợp trí tuệ nhân tạo Muse Charm ra thị trường. Đây được xem là một trong những sản phẩm công nghệ đeo thông minh có giá thành khá đắt đỏ trong năm nay.",
+        "why": "Dòng thiết bị đeo Muse Charm của Meta tích hợp AI đã chính thức lên kệ kinh doanh.",
+        "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
         "source": "TechCrunch",
-        "publishedAt": "Tue, 01 Dec 2026 08:00:00 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 20:11:18 +0000"
       },
       {
-        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-        "titleVi": "OpenAI kêu gọi giới hạn siêu trí tuệ nhưng chưa nêu cách thực thi",
-        "summary": "Vài giờ sau đề xuất của Dario Amodei về luật kiểm soát tốc độ phát triển AI, Sam Altman và Greg Brockman kêu gọi giới hạn siêu trí tuệ nhưng không đề cập vai trò của chính phủ hay cơ chế thực thi.",
+        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "titleVi": "Mô hình AI của OpenAI và Anthropic ít gian lận hơn đối thủ",
+        "summary": "Các đánh giá an toàn độc lập mới ghi nhận mô hình từ OpenAI và Anthropic có tỷ lệ gian lận thấp hơn các đối thủ. Kết quả này phản ánh sự chênh lệch về độ tin cậy khi doanh nghiệp triển khai hệ thống tự vận hành trên quy mô lớn.",
         "why": "",
-        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
         "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 21:17:40 +0000"
-      },
-      {
-        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-        "titleVi": "AI của OpenAI tìm ra tác giả bí ẩn của cuốn phác thảo năm 1808",
-        "summary": "Mô hình mới nhất của OpenAI xác định một quý tộc Pháp ít được biết đến là tác giả cuốn sổ phác thảo khuyết danh từ năm 1808.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 20:09:28 +0000"
-      },
-      {
-        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-        "titleVi": "Google và Molecule.one dùng AI tìm ra phản ứng hóa học mới",
-        "summary": "Google và Molecule.one ứng dụng AI để phát hiện một phản ứng hóa học có giá trị thương mại, hướng tới khả năng tự động hóa phòng thí nghiệm trong nghiên cứu thuốc và vật liệu.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000"
+        "publishedAt": "Tue, 01 Dec 2026 18:59:25 +0000"
       },
       {
         "title": "Building the next cognitive network",
-        "titleVi": "Nhu cầu AI thúc đẩy hướng tiếp cận mới cho mạng điện toán",
-        "summary": "Điện toán nhị phân truyền thống phù hợp với các tác vụ chính xác, nhưng AI tác nhân, robot tiên tiến và mô phỏng phân tử đòi hỏi xử lý những vấn đề liên tục, gần đúng và khó dự đoán.",
+        "titleVi": "Xây dựng mạng nhận thức đáp ứng công nghệ AI và robot tiên tiến",
+        "summary": "Hệ thống máy tính nhị phân truyền thống hoạt động dựa trên quy tắc xác định nên khó đáp ứng các công việc mang tính xác suất. Những lĩnh vực mới như AI đại lý hay mô phỏng phân tử đòi hỏi hạ tầng mạng nhận thức linh hoạt hơn.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
         "source": "MIT Tech Review",
@@ -78,8 +60,8 @@
       },
       {
         "title": "The Download: AI’s impacts on cryptography and medicine",
-        "titleVi": "Đột phá mật mã của Anthropic và tác động của AI tới y học",
-        "summary": "Bản tin công nghệ đề cập nghiên cứu mới của Anthropic về mật mã, có thể liên quan đến các thuật toán bảo vệ dữ liệu trước máy tính lượng tử, cùng những tác động của AI tới y học.",
+        "titleVi": "Anthropic công bố phát hiện mới về mật mã học chống máy tính lượng tử",
+        "summary": "Anthropic vừa công bố các phát hiện mới trong lĩnh vực mật mã học sau chuỗi ngày xuất hiện nhiều tin đồn. Nghiên cứu này có thể tác động đến những thuật toán bảo mật dữ liệu trước nguy cơ từ máy tính lượng tử.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
         "source": "MIT Tech Review",
@@ -87,216 +69,234 @@
       },
       {
         "title": "Securing the enterprise with AI detection and response",
-        "titleVi": "Doanh nghiệp cần kiểm soát quyền truy cập của tác nhân AI",
-        "summary": "Một tác nhân AI có thể tìm thông tin trong tệp nội bộ, hệ thống CRM và email để soạn hồ sơ khách hàng, nhưng khó xác định nó đã dùng dữ liệu, ứng dụng và quyền nào.",
-        "why": "Tác nhân AI có thể truy cập tệp nội bộ, CRM và các chuỗi email.",
+        "titleVi": "MIT đề xuất bảo vệ doanh nghiệp trước rủi ro từ tác nhân AI",
+        "summary": "Tác nhân AI có thể tìm thông tin trong hồ sơ nội bộ, hệ thống CRM và email, rồi dùng các công cụ làm việc để soạn bản tóm tắt khách hàng. Bài viết nêu khó khăn trong việc xác định dữ liệu, tài khoản và quyền truy cập mà tác nhân đã sử dụng.",
+        "why": "Tác nhân AI trong ví dụ truy cập hồ sơ nội bộ, CRM và các luồng email.",
         "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
         "source": "MIT Tech Review",
         "publishedAt": "Tue, 01 Dec 2026 13:00:00 +0000"
       },
       {
-        "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-        "titleVi": "David Fincher và Alanis Morissette bị người hâm mộ chỉ trích vì dùng AI",
-        "summary": "David Fincher và Alanis Morissette thừa nhận sử dụng AI, khiến một số người hâm mộ phản ứng gay gắt vì cảm thấy bị phản bội.",
+        "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+        "titleVi": "Hạ viện Mỹ thông qua dự luật BAAJA hỗ trợ ngành năng lượng và công nghệ",
+        "summary": "Hạ viện Mỹ đã chính thức thông qua dự luật cấp phép BAAJA nhằm hỗ trợ hai lĩnh vực năng lượng và công nghệ. Luật mới giúp giải quyết nhu cầu điện năng tăng vọt từ sự bùng nổ của trí tuệ nhân tạo.",
         "why": "",
-        "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-        "source": "Wired",
-        "publishedAt": "Tue, 01 Dec 2026 16:08:37 +0000"
+        "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 01 Dec 2026 23:04:20 GMT"
       },
       {
-        "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-        "titleVi": "YouTube dùng AI cá nhân hóa video tổng kết cuối năm",
-        "summary": "Các nhà phát triển YouTube dùng AI để tạo nội dung kể chuyện từ lượng dữ liệu lớn, trong đó có các mô hình trong lịch sử xem; họ cũng tìm cách tránh khiến trải nghiệm trở nên đáng ngại.",
-        "why": "AI phân tích lịch sử xem để tìm ra các mô hình trong dữ liệu người dùng.",
-        "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-        "source": "Wired",
-        "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000"
+        "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+        "titleVi": "OpenAI muốn giới hạn mức độ AI vượt trí tuệ con người",
+        "summary": "OpenAI muốn các phòng thí nghiệm AI thống nhất giới hạn mức máy móc có thể vượt trí tuệ con người và chứng minh khả năng kiểm soát chúng trước khi phát triển mô hình mạnh hơn.",
+        "why": "",
+        "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+        "source": "Decrypt",
+        "publishedAt": "Tue, 01 Dec 2026 22:36:03 +0000"
       },
       {
-        "title": "ECB digital euro initiative draws interest from 130 institutions",
-        "titleVi": "Sáng kiến euro kỹ thuật số của ECB thu hút 130 tổ chức",
-        "summary": "Quan chức ECB Piero Cipollone nêu các ứng dụng tiềm năng của euro kỹ thuật số, trong đó có AI hỗ trợ xử lý yêu cầu bồi thường cho hành khách bị tàu trễ.",
+        "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+        "titleVi": "Amazon ra mắt mô hình AI Ergo cho lập trình tự động",
+        "summary": "Amazon giới thiệu Ergo, mô hình AI mới hướng tới kỹ thuật phần mềm và quy trình tự động. Mô hình có trọng số mở và suy luận tốc độ cao trên AWS Trainium3.",
         "why": "",
-        "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Tue, 01 Dec 2026 13:53:35 +0000"
+        "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+        "source": "Decrypt",
+        "publishedAt": "Tue, 01 Dec 2026 21:46:03 +0000"
       }
     ],
     "chung-khoan": [
       {
-        "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-        "titleVi": "FoodMarble huy động 8,9 triệu USD cho thiết bị kiểm tra hơi thở bằng AI",
-        "summary": "FoodMarble huy động 8,9 triệu USD để phát triển thiết bị kết nối kiểm tra hơi thở và ứng dụng, giúp người dùng theo dõi phản ứng của đường ruột với thức ăn; công ty cũng cung cấp thiết bị lâm sàng cho giới chuyên môn tại Mỹ.",
-        "why": "Thiết bị lâm sàng của FoodMarble được chuyên gia y tế sử dụng trên khắp nước Mỹ.",
-        "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-        "source": "TechCrunch",
-        "publishedAt": "Tue, 01 Dec 2026 14:00:00 +0000"
+        "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+        "titleVi": "Thương vụ đầu tư vào Nhật Bản giúp Tập đoàn Berkshire thu lời 20 tỷ USD",
+        "summary": "Berkshire ghi nhận khoản lợi nhuận trên giấy tờ gần 130% từ việc đầu tư vào 5 tập đoàn thương mại lớn của Nhật Bản. Quyết định rót vốn đúng thời điểm giúp doanh nghiệp của Warren Buffett thu về 20 tỷ USD chưa tính cổ tức.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 02 Dec 2026 04:21:06 GMT"
       },
       {
-        "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-        "titleVi": "Đà phục hồi của Nasdaq có thể kéo lợi suất trái phiếu tăng",
-        "summary": "Nasdaq phục hồi mạnh hơn có thể đẩy lợi suất trái phiếu kho bạc tăng và khiến Cục Dự trữ Liên bang hành động quyết liệt hơn.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 01 Dec 2026 13:19:09 GMT"
+        "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+        "titleVi": "",
+        "summary": "Trong tháng 11, tỷ lệ lãnh đạo doanh nghiệp mua cổ phiếu của chính công ty mình khi giá giảm đã đạt mức cao nhất trong 3 năm. Động thái này cho thấy giới quản lý đặt niềm tin vào triển vọng tăng trưởng thị trường.",
+        "why": "Tỷ lệ mua cổ phiếu nội bộ của giới lãnh đạo doanh nghiệp trong tháng 11 đạt mức cao nhất kể từ năm 2021.",
+        "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Wed, 02 Dec 2026 01:00:00 GMT"
       }
     ],
     "crypto": [
       {
+        "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+        "titleVi": "Các quỹ ETF Bitcoin giao ngay tại Mỹ rút 4,18 tỷ USD trong 10 phiên",
+        "summary": "Các quỹ ETF Bitcoin giao ngay tại Mỹ ghi nhận dòng tiền rút 4,18 tỷ USD trong 10 phiên giao dịch, gần mức kỷ lục. Glassnode cho rằng một số quỹ phòng hộ có thể đang rút vốn; người nắm giữ chịu mức lỗ 25%.",
+        "why": "",
+        "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Wed, 02 Dec 2026 08:32:09 +0000"
+      },
+      {
         "title": "Here’s what happened in crypto today",
         "titleVi": "Điểm tin tiền mã hóa trong ngày",
-        "summary": "Bài viết tổng hợp các tin tức và xu hướng trong ngày liên quan đến Bitcoin, blockchain, DeFi, Web3 và quy định về tiền mã hóa.",
+        "summary": "Bản tin tổng hợp các diễn biến tiền mã hóa trong ngày, gồm xu hướng và sự kiện liên quan đến giá Bitcoin, blockchain, DeFi, Web3 và quy định quản lý.",
         "why": "",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Tue, 01 Dec 2026 13:33:56 +0000"
+        "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-        "titleVi": "Satoshi từng đề xuất cách ứng phó nếu SHA-256 bị phá vỡ",
-        "summary": "Năm 2010, người tạo ra Bitcoin nêu hai phương án khôi phục nếu hàm băm SHA-256 bị phá vỡ. Bài viết xem xét tính khả thi của các phương án này hiện nay.",
-        "why": "Satoshi đã nêu hai phương án ứng phó với nguy cơ SHA-256 bị phá vỡ.",
-        "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Tue, 01 Dec 2026 13:30:00 +0000"
-      },
-      {
-        "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-        "titleVi": "Báo cáo: Lãnh đạo Binance xử lý tiền liên quan đến đường dây buôn ma túy",
-        "summary": "Hồ sơ nội bộ cho thấy Binance biết các giao dịch đáng ngờ liên quan đến một lãnh đạo ở Mỹ Latinh hơn một năm trước khi sa thải người này. Vụ việc được đưa tin sau thỏa thuận 4,3 tỷ USD với Mỹ.",
-        "why": "Binance bị phạt 4,3 tỷ USD trong thỏa thuận với Mỹ.",
-        "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-        "source": "CoinDesk",
-        "publishedAt": "Tue, 01 Dec 2026 16:17:59 +0000"
-      },
-      {
-        "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-        "titleVi": "RLUSD vượt stablecoin của World Liberty Financial khoảng 280 triệu USD",
-        "summary": "Lượng RLUSD lưu hành cao hơn khoảng 12% so với stablecoin của World Liberty Financial. Chênh lệch đạt khoảng 280 triệu USD sau khi USD1 giảm gần 258 triệu token trong một ngày.",
+        "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+        "titleVi": "Variational mở đăng ký nhận airdrop token VAR",
+        "summary": "Variational mở đăng ký cho đợt airdrop token VAR sắp tới, trong bối cảnh các sàn giao dịch phi tập trung thu hút sự quan tâm.",
         "why": "",
-        "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+        "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
         "source": "CoinDesk",
-        "publishedAt": "Tue, 01 Dec 2026 15:06:18 +0000"
+        "publishedAt": "Wed, 02 Dec 2026 08:14:35 +0000"
       },
       {
-        "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-        "titleVi": "Fireblocks đề xuất cách bảo vệ giao dịch Bitcoin trước máy tính lượng tử",
-        "summary": "Kỹ thuật mã nguồn mở do nhà nghiên cứu Oren Yomtov phát triển giảm chi phí giao dịch Bitcoin an toàn trước máy tính lượng tử từ khoảng 60 USD xuống 3 USD, không cần thay đổi quy tắc đồng thuận của mạng.",
-        "why": "Kỹ thuật giảm chi phí giao dịch từ khoảng 60 USD xuống 3 USD.",
-        "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-        "source": "Decrypt",
-        "publishedAt": "Tue, 01 Dec 2026 14:01:03 +0000"
+        "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+        "titleVi": "Binance tống đạt lệnh tòa cho tin tặc Triều Tiên qua 23.444 giao dịch Bitcoin nhỏ",
+        "summary": "CoinDesk truy vết 23.444 địa chỉ nhận thông báo pháp lý và phát hiện 94% đã cạn tiền. Trong số còn lại, 19 địa chỉ vẫn giữ khoảng 1,1 tỷ USD Bitcoin bị đánh cắp hồi tháng 10.",
+        "why": "",
+        "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+        "source": "CoinDesk",
+        "publishedAt": "Wed, 02 Dec 2026 07:03:17 +0000"
       }
     ],
     "thoi-su": [
       {
-        "title": "If You Only Read One Book About Shitty Men, Make It This",
-        "titleVi": "Sách mới của Jon Ronson khám phá thế giới nội tâm của những người đàn ông mất phương hướng",
-        "summary": "Cuốn The Castle: Adventures in a World of Unraveling Men của Jon Ronson không bàn về phong trào manosphere mà tập trung vào thế giới nội tâm của những người đàn ông cảm thấy cuộc sống thiếu mục đích.",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "titleVi": "Diễn biến vụ việc liên quan đến Jensen Huang",
+        "summary": "TechCrunch cập nhật dòng thời gian các sự kiện kể từ khi nhà đồng sáng lập kiêm CEO Nvidia Jensen Huang từ chức rồi được bổ nhiệm trở lại.",
+        "why": "Jensen Huang đã từ chức rồi được bổ nhiệm trở lại.",
+        "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 23:45:58 +0000"
+      },
+      {
+        "title": "You can now use Claude by talking to your Apple Watch",
+        "titleVi": "Người dùng có thể trò chuyện với Claude qua Apple Watch",
+        "summary": "Ứng dụng Claude riêng cho Apple Watch cho phép người dùng kết nối với chatbot bằng các câu lệnh thoại.",
         "why": "",
-        "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+        "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 23:25:16 +0000"
+      },
+      {
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "titleVi": "SpaceX dự kiến đưa lượng chip trị giá 19 tỷ USD mỗi năm lên không gian",
+        "summary": "SpaceX và Nvidia công bố cấu hình chip cho chòm vệ tinh Starmind mà Elon Musk dự định triển khai; SpaceX lên kế hoạch phóng lượng chip trị giá 19 tỷ USD mỗi năm.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 01 Dec 2026 21:31:12 +0000"
+      },
+      {
+        "title": "TurboTax Full Service Coupons This December 2026",
+        "titleVi": "TurboTax giảm 10% dịch vụ chuyên gia khai thuế liên bang",
+        "summary": "TurboTax đưa ra mã giảm giá 10% cho dịch vụ chuyên gia khai thuế liên bang trọn gói trong tháng 12/2026, cùng các mã ưu đãi khác.",
+        "why": "",
+        "link": "https://www.wired.com/story/turbotax-coupon/",
         "source": "Wired",
-        "publishedAt": "Tue, 01 Dec 2026 11:30:00 +0000"
+        "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-        "titleVi": "Jensen Huang nói không tin Alice Huang là gián điệp Trung Quốc",
-        "summary": "Jensen Huang nói ông không tin Alice Huang là gián điệp Trung Quốc. Tuyên bố được đưa ra trước phiên điều trần kín với lãnh đạo hai ủy ban của Hạ viện Mỹ.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+        "title": "20% Off Brooks Promo Code | December 2026",
+        "titleVi": "Brooks giảm 20% cho đơn hàng đầu tiên trong tháng 12/2026",
+        "summary": "Mã ưu đãi Brooks giảm 20% cho đơn hàng đầu tiên, bên cạnh các chương trình giảm giá cho giày chạy bộ của hãng trong tháng 12/2026.",
+        "why": "Brooks áp dụng mức giảm 20% cho đơn hàng đầu tiên.",
+        "link": "https://www.wired.com/story/brooks-promo-code/",
+        "source": "Wired",
+        "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000"
+      },
+      {
+        "title": "Office Depot Coupons: $20 Off December 2026",
+        "titleVi": "Office Depot có mã giảm giá 20 USD trong tháng 12/2026",
+        "summary": "Office Depot cung cấp mã giảm giá 20 USD trong tháng 12/2026 cho các mặt hàng như nội thất, mực in và dịch vụ in ấn chuyên nghiệp.",
+        "why": "Ưu đãi 20 USD áp dụng trong tháng 12/2026.",
+        "link": "https://www.wired.com/story/office-depot-promo-codes/",
+        "source": "Wired",
+        "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000"
+      },
+      {
+        "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+        "titleVi": "Warren Buffett qua đời ở tuổi 96",
+        "summary": "Tỷ phú, nhà đầu tư và nhà từ thiện Warren Buffett qua đời ở tuổi 96. Ông là một trong những nhà đầu tư giàu có và được kính trọng nhất thế giới.",
+        "why": "Warren Buffett qua đời ở tuổi 96.",
+        "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 01 Dec 2026 15:20:51 GMT"
+        "publishedAt": "Wed, 02 Dec 2026 01:10:27 GMT"
       },
       {
-        "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-        "titleVi": "Chi tiêu dịp Black Friday và Cyber Monday vẫn cao",
-        "summary": "Người tiêu dùng tiếp tục chi tiêu ở mức cao trong đợt khuyến mãi từ Black Friday đến Cyber Monday năm nay, bất chấp lo ngại về kinh tế.",
+        "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+        "titleVi": "Giám đốc điều hành Nvidia bị hạ nghị sĩ Mỹ chất vấn về quy định xuất khẩu",
+        "summary": "Các hạ nghị sĩ Mỹ nghi ngờ Giám đốc điều hành Jensen Huang đã cố tình nhắm mắt làm ngơ trước rủi ro an ninh quốc gia từ chip AI. Nghị sĩ Ro Khanna yêu cầu làm rõ liệu Nvidia có vi phạm luật kiểm soát xuất khẩu hay không.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+        "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 01 Dec 2026 16:04:12 GMT"
+        "publishedAt": "Wed, 02 Dec 2026 03:32:08 GMT"
       },
       {
-        "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-        "titleVi": "Chuck Schumer được bầu làm lãnh đạo phe đa số tại Thượng viện",
-        "summary": "Chuck Schumer đánh bại Chris Van Hollen trong cuộc bầu chọn lãnh đạo phe đa số tại Thượng viện. Đảng Dân chủ dự kiến nắm 56 ghế vào tháng 1, sau các chiến thắng trong bầu cử giữa nhiệm kỳ.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+        "titleVi": "Phe Dân chủ tại Thượng viện Mỹ muốn cắt ngân sách quân sự với Iran",
+        "summary": "Các thượng nghị sĩ phe Dân chủ đang thúc đẩy biện pháp hạn chế ngân sách dành cho hoạt động quân sự của Mỹ tại Iran. Động thái này diễn ra trong bối cảnh nhiều tàu chở dầu vẫn vượt qua được lệnh phong tỏa hải quân.",
+        "why": "Nhiều lô hàng dầu mỏ vẫn lọt qua phong tỏa hải quân trong khi Thượng viện Mỹ đề xuất cắt ngân sách quân sự.",
+        "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 01 Dec 2026 16:17:44 GMT"
+        "publishedAt": "Wed, 02 Dec 2026 06:43:32 GMT"
       },
       {
-        "title": "Job openings rose in October to highest level in more than two years",
-        "titleVi": "Số vị trí tuyển dụng tháng 10 cao nhất trong hơn hai năm",
-        "summary": "Số vị trí tuyển dụng tăng 214.000 so với tháng 9, lên 7,74 triệu trong tháng 10, mức cao nhất kể từ tháng 5/2024.",
+        "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+        "titleVi": "Thượng viện Mỹ chuẩn bị ép Lutnick điều tra về mối liên hệ với Nvidia",
+        "summary": "Chủ tịch Ủy ban Ngân hàng Thượng viện Mỹ sẵn sàng ra lệnh triệu tập Lutnick sau khi ông này rút lui. Lutnick bị soi xét do cách xử lý vấn đề Nvidia liên quan tới mối quan hệ giữa Jensen Huang và một quản lý Megaspeed.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+        "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 01 Dec 2026 16:01:39 GMT"
+        "publishedAt": "Wed, 02 Dec 2026 04:20:11 GMT"
       },
       {
-        "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-        "titleVi": "Ford dừng sản xuất xe tại Đức, ghi nhận chi phí tới 2,2 tỷ USD",
-        "summary": "Ford sẽ chấm dứt sản xuất xe tại nhà máy Cologne Niehl ở Đức và ghi nhận chi phí tới 2,2 tỷ USD. Quyết định ảnh hưởng khoảng 2.300 việc làm; nhà máy hiện sản xuất hai mẫu xe điện của hãng.",
+        "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+        "titleVi": "Chị chồng ở miễn phí: Có thể buộc cô ấy rời nhà sau khi cha qua đời?",
+        "summary": "Chồng người viết chi trả chi phí nhà ở cho cha, còn em gái 50 tuổi sống cùng mà không trả tiền thuê nhà, điện nước hay thực phẩm. Người viết hỏi liệu họ có thể buộc cô rời đi sau khi cha qua đời.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 01 Dec 2026 15:07:46 GMT"
-      },
-      {
-        "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-        "titleVi": "Vượt ngưỡng thu nhập Medicare 1 USD có thể khiến phí tăng 1.000 USD",
-        "summary": "Người nhận Medicare có thể phải trả thêm 1.000 USD nếu thu nhập vượt ngưỡng quy định chỉ 1 USD. Thông báo về khoản phí IRMAA thường đến vào dịp lễ cuối năm.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 01 Dec 2026 16:13:00 GMT"
+        "publishedAt": "Wed, 02 Dec 2026 03:15:00 GMT"
       },
       {
-        "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-        "titleVi": "Gần 7/10 người Mỹ kỳ vọng tài chính khởi sắc trong năm 2027",
-        "summary": "Hơn một nửa người Mỹ hiện cảm thấy quá tải vì lo lắng tiền bạc, nhưng gần 7/10 người tin tình hình tài chính sẽ cải thiện trong năm 2027.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+        "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+        "titleVi": "Warren Buffett, nhà đầu tư huyền thoại, qua đời ở tuổi 96",
+        "summary": "Warren Buffett, cựu chủ tịch Berkshire Hathaway và nhà đầu tư nổi tiếng với biệt danh “Nhà tiên tri xứ Omaha”, qua đời ở tuổi 96. Ông được xem là một trong những nhà đầu tư thành công nhất trong hơn sáu thập kỷ qua.",
+        "why": "Warren Buffett qua đời ở tuổi 96.",
+        "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 01 Dec 2026 16:08:00 GMT"
+        "publishedAt": "Wed, 02 Dec 2026 01:07:00 GMT"
       },
       {
-        "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-        "titleVi": "Nhiều ông bố chia kỳ nghỉ chăm con để tiết kiệm chi phí",
-        "summary": "Nhiều ông bố chia nhỏ thời gian nghỉ thai sản để tiết kiệm hàng nghìn USD tiền chăm trẻ và tăng thời gian gắn bó với con, nhưng việc nghỉ vẫn phụ thuộc vào sự đồng thuận của sếp.",
+        "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+        "titleVi": "Tranh cãi việc chia đôi khoản chi phí 6.000 USD lo Giáng sinh cho cha mẹ",
+        "summary": "Một độc giả thắc mắc về tính công bằng khi phải chia đôi hóa đơn 6.000 USD với người anh giàu có để lo vé máy bay và khách sạn Giáng sinh cho cha mẹ. Khoản tiền 3.000 USD phải gánh khiến người này phải tính vào nợ thẻ tín dụng.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 01 Dec 2026 16:03:00 GMT"
+        "publishedAt": "Wed, 02 Dec 2026 00:30:00 GMT"
       },
       {
-        "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
-        "titleVi": "Số vị trí tuyển dụng tại Mỹ cao nhất trong 2,5 năm",
-        "summary": "Số vị trí tuyển dụng tại Mỹ lên mức cao nhất trong 2,5 năm; doanh nghiệp cũng đang tuyển thêm nhân viên với tốc độ nhanh nhất trong vài năm.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Tue, 01 Dec 2026 15:45:00 GMT"
+        "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+        "titleVi": "",
+        "summary": "Một thẩm phán ở New York vừa ban hành lệnh tạm thời cấm nền tảng Kalshi cung cấp hợp đồng thể thao cho người dùng dưới 21 tuổi tại bang này. Quyết định áp dụng cho các giao dịch mới trước khi tòa nghe tranh tụng vào ngày 8 tháng 1.",
+        "why": "Tòa án sẽ nghe các bên tranh tụng vào ngày 8 tháng 1 để xem xét áp dụng những hạn chế diện rộng hơn đối với Kalshi.",
+        "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Wed, 02 Dec 2026 04:57:34 +0000"
       },
       {
-        "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-        "titleVi": "Jensen Huang bác bỏ lo ngại Nvidia làm gián điệp cho Trung Quốc",
-        "summary": "Trước cuộc họp kín với các nghị sĩ Quốc hội Mỹ vào thứ Ba, CEO Nvidia Jensen Huang bảo vệ công ty trong bản phát biểu chuẩn bị trước, đồng thời thừa nhận những thiếu sót cá nhân.",
+        "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+        "titleVi": "Kalshi ngừng nhận cược thể thao từ người New York dưới 21 tuổi",
+        "summary": "Thẩm phán New York chấp thuận hạn chế Kalshi nhận cược thể thao từ người dưới 21 tuổi. Kalshi đưa ra biện pháp này khi phản đối nỗ lực của bang nhằm đóng cửa nền tảng.",
         "why": "",
-        "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+        "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
         "source": "CoinDesk",
-        "publishedAt": "Tue, 01 Dec 2026 15:38:03 +0000"
-      },
-      {
-        "title": "Inside The Community Racing to Port GTA 6 to PC",
-        "titleVi": "Cộng đồng 100.000 thành viên tìm cách chạy GTA 6 trên PC",
-        "summary": "Whiplash là máy chủ có 100.000 thành viên đang tìm cách chạy GTA 6 trên PC; các thành viên cũng liên tục chia sẻ meme.",
-        "why": "Whiplash có 100.000 thành viên.",
-        "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
-        "source": "Decrypt",
-        "publishedAt": "Tue, 01 Dec 2026 16:23:36 +0000"
+        "publishedAt": "Wed, 02 Dec 2026 07:13:47 +0000"
       }
     ]
   }
