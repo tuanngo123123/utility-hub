@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:54:57.699Z",
+  "updatedAt": "2026-12-03T13:39:36.335Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,12 +49,20 @@
   ],
   "items": [
     {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Thu, 03 Dec 2026 02:10:36 +0000",
+      "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+    },
+    {
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch",
       "group": "ai",
       "publishedAt": "Wed, 02 Dec 2026 20:46:53 +0000",
-      "description": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+      "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
     },
     {
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
@@ -62,7 +70,7 @@
       "source": "TechCrunch",
       "group": "crypto",
       "publishedAt": "Wed, 02 Dec 2026 19:29:16 +0000",
-      "description": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool."
+      "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
     },
     {
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
@@ -105,12 +113,12 @@
       "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
     },
     {
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 13:01:50 +0000",
-      "description": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "source": "MIT Tech Review",
+      "group": "thoi-su",
+      "publishedAt": "Thu, 03 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…"
     },
     {
       "title": "How renewables can work together for cheaper power",
@@ -129,180 +137,172 @@
       "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…"
     },
     {
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 10:00:00 +0000",
-      "description": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…"
-    },
-    {
-      "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
-      "link": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+      "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+      "link": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Wed, 02 Dec 2026 21:48:35 +0000",
-      "description": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found."
+      "publishedAt": "Thu, 03 Dec 2026 12:30:00 +0000",
+      "description": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now."
     },
     {
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "source": "Wired",
-      "group": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 19:38:13 +0000",
-      "description": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models"
-    },
-    {
-      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-      "link": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+      "title": "Peloton Tread+ Vision Review: Is It Worth It?",
+      "link": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Wed, 02 Dec 2026 19:33:33 +0000",
-      "description": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year."
+      "publishedAt": "Thu, 03 Dec 2026 12:02:00 +0000",
+      "description": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything."
     },
     {
-      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-      "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-      "source": "CNBC",
+      "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
+      "link": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+      "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Wed, 02 Dec 2026 21:28:02 GMT",
-      "description": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food."
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "description": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price."
     },
     {
-      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-      "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 02 Dec 2026 20:08:44 GMT",
-      "description": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China."
-    },
-    {
-      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 02 Dec 2026 21:04:02 GMT",
-      "description": "Huang had been absent from the conference's first day as he testified on Capitol Hill."
-    },
-    {
-      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-      "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Wed, 02 Dec 2026 21:12:07 GMT",
-      "description": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter."
-    },
-    {
-      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
-      "link": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 21:37:38 GMT",
-      "description": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next."
+      "publishedAt": "Thu, 03 Dec 2026 11:47:35 GMT",
+      "description": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases."
     },
     {
-      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-      "link": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "title": "Bitcoin plunges 13% as quantum security worries grow",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "source": "CNBC",
+      "group": "crypto",
+      "publishedAt": "Thu, 03 Dec 2026 13:13:34 GMT",
+      "description": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that."
+    },
+    {
+      "title": "Tech companies give markets a scare about encryption. What investors need to know",
+      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 21:28:43 GMT",
-      "description": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security"
+      "publishedAt": "Thu, 03 Dec 2026 13:08:37 GMT",
+      "description": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards"
     },
     {
-      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-      "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Thu, 03 Dec 2026 11:46:16 GMT",
+      "description": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries."
+    },
+    {
+      "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+      "link": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Thu, 03 Dec 2026 12:09:32 GMT",
+      "description": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move."
+    },
+    {
+      "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+      "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Thu, 03 Dec 2026 11:36:48 GMT",
+      "description": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options."
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Wed, 02 Dec 2026 21:49:00 GMT",
-      "description": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade."
+      "group": "thoi-su",
+      "publishedAt": "Thu, 03 Dec 2026 13:30:00 GMT",
+      "description": "“He said I’m treating a conversation we had 10 years ago as a contract.”"
     },
     {
-      "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
-      "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+      "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Wed, 02 Dec 2026 21:40:00 GMT",
-      "description": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings."
+      "group": "thoi-su",
+      "publishedAt": "Thu, 03 Dec 2026 13:30:00 GMT",
+      "description": "The trust funds that support Social Security are expected to run out of money within the next six years."
     },
     {
-      "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
+      "title": "Warren Buffett found these three ‘magic beans’ to grow your wealth",
       "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 02 Dec 2026 21:30:00 GMT",
+      "publishedAt": "Thu, 03 Dec 2026 13:30:00 GMT",
       "description": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance."
     },
     {
-      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Wed, 02 Dec 2026 21:10:00 GMT",
-      "description": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings."
-    },
-    {
-      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-      "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 21:46:10 +0000",
-      "description": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk."
-    },
-    {
-      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-      "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Wed, 02 Dec 2026 21:33:40 +0000",
-      "description": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering."
-    },
-    {
-      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-      "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Wed, 02 Dec 2026 20:18:37 +0000",
-      "description": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes."
-    },
-    {
-      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-      "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Wed, 02 Dec 2026 19:48:01 +0000",
-      "description": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source."
-    },
-    {
-      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-      "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-      "source": "CoinDesk",
       "group": "thoi-su",
-      "publishedAt": "Wed, 02 Dec 2026 19:41:58 +0000",
-      "description": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions."
+      "publishedAt": "Thu, 03 Dec 2026 13:15:00 GMT",
+      "description": "“The paucity of her personal details makes it impossible to stand in judgment.”"
     },
     {
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Thu, 03 Dec 2026 13:15:52 +0000",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Thu, 03 Dec 2026 12:02:13 +0000",
+      "description": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security."
+    },
+    {
+      "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+      "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Thu, 03 Dec 2026 11:23:21 +0000",
+      "description": "Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks."
+    },
+    {
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "source": "CoinDesk",
+      "group": "ai",
+      "publishedAt": "Thu, 03 Dec 2026 12:10:56 +0000",
+      "description": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within weeks, as U.S. officials urge faster preparations for future quantum threats."
+    },
+    {
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Wed, 02 Dec 2026 16:54:36 +0000",
-      "description": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target."
+      "publishedAt": "Thu, 03 Dec 2026 11:48:26 +0000",
+      "description": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow."
     },
     {
-      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+      "title": "South Korea delays crypto income tax for fourth time",
+      "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Thu, 03 Dec 2026 11:18:48 +0000",
+      "description": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029."
+    },
+    {
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Wed, 02 Dec 2026 21:16:04 +0000",
-      "description": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin."
+      "publishedAt": "Thu, 03 Dec 2026 13:19:41 +0000",
+      "description": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography."
     },
     {
-      "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-      "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
       "source": "Decrypt",
-      "group": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 20:36:04 +0000",
-      "description": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation."
+      "group": "crypto",
+      "publishedAt": "Thu, 03 Dec 2026 11:28:20 +0000",
+      "description": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected."
     }
   ]
 }
