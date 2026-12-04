@@ -1,46 +1,38 @@
 {
-  "updatedAt": "2026-12-03T13:39:35.393Z",
+  "updatedAt": "2026-12-04T01:22:11.764Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
   "items": [
     {
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "description": "",
-      "stars": 6050,
-      "language": "Rust",
-      "purpose": ""
-    },
-    {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 3138,
+      "stars": 5170,
       "language": "Rust",
-      "purpose": "Công cụ dựng mô hình 3D, dòng lệnh và máy chủ MCP viết bằng Rust, dành cho tác nhân AI."
-    },
-    {
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 1959,
-      "language": "Go",
-      "purpose": "Công cụ chạy máy ảo macOS có tăng tốc GPU trên Windows."
+      "purpose": ""
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 1763,
+      "stars": 2218,
       "language": "C++",
-      "purpose": "Chạy ứng dụng macOS trên desktop Windows với cửa sổ ứng dụng tích hợp."
+      "purpose": ""
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 2034,
+      "language": "Go",
+      "purpose": ""
     },
     {
       "name": "lobomfz/VIctory-xmem",
       "url": "https://github.com/lobomfz/VIctory-xmem",
       "description": "",
-      "stars": 1707,
+      "stars": 1868,
       "language": "Rust",
       "purpose": ""
     },
@@ -48,11 +40,18 @@
       "name": "Wangdev0/ebti",
       "url": "https://github.com/Wangdev0/ebti",
       "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "stars": 1159,
+      "stars": 1160,
       "language": "TypeScript",
-      "purpose": "Công cụ gom sự kiện thị trường từ Solana, Robinhood Chain và tệp nhập thành bản ghi có thể kiểm chứng."
+      "purpose": ""
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "stars": 1097,
+      "language": "HTML",
+      "purpose": ""
     }
   ],
-  "purposeSummarized": true,
-  "purposeModel": "pollinations-openai"
+  "purposeSummarized": false
 }
