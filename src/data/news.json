@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-04T01:36:05.055Z",
+  "updatedAt": "2026-12-04T19:55:38.479Z",
   "summarized": true,
-  "model": "pollinations-openai",
+  "model": "gemini-3.5-flash",
   "groups": {
     "ai": [
       {
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "titleVi": "Chi phí điện toán có thể cản trở AI tự vận hành lan rộng",
+        "summary": "Khó tìm và thanh toán năng lực điện toán cần thiết có thể cản trở các tác nhân AI phát triển không kiểm soát.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "source": "TechCrunch",
+        "publishedAt": "Fri, 04 Dec 2026 13:00:00 +0000"
+      },
+      {
         "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "titleVi": "Các nền tảng lập trình AI tích hợp quảng cáo Google để thu hút khách hàng",
-        "summary": "Emergent, được Google hậu thuẫn, và startup Replit đang tích hợp Google Ads vào nền tảng lập trình AI để giúp người dùng thu hút khách hàng; việc này cũng làm dấy lên nguy cơ spam.",
+        "titleVi": "Emergent và Replit tích hợp quảng cáo Google vào nền tảng lập trình AI",
+        "summary": "Emergent, được Google hậu thuẫn, và startup Replit tích hợp Google Ads vào nền tảng lập trình AI để giúp người dùng thu hút khách hàng; việc này cũng làm dấy lên lo ngại về thư rác.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
         "source": "TechCrunch",
@@ -15,167 +24,122 @@
       },
       {
         "title": "The most important indicator in AI hasn’t turned red yet",
-        "titleVi": "Giá thuê GPU vẫn ổn định giữa lúc thị trường đánh giá Nvidia",
-        "summary": "Giá thuê GPU, một chỉ báo được theo dõi sát trong lĩnh vực AI, vẫn ổn định khi thị trường điện toán đánh giá tình hình của Nvidia.",
-        "why": "Giá thuê GPU vẫn ổn định.",
+        "titleVi": "Giá thuê GPU giữ ổn định giữa lúc thị trường đánh giá Nvidia",
+        "summary": "Giá dịch vụ cho thuê GPU tiếp tục duy trì ở mức ổn định trong bối cảnh thị trường điện toán đám mây theo dõi tình hình của Nvidia. Chỉ số này phản ánh nguồn cung tài nguyên phục vụ các mô hình trí tuệ nhân tạo.",
+        "why": "Giá thuê đơn vị xử lý đồ họa GPU vẫn giữ mức ổn định thay vì biến động.",
         "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
         "source": "TechCrunch",
         "publishedAt": "Thu, 03 Dec 2026 19:59:55 +0000"
       },
       {
-        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-        "titleVi": "Nvidia ngừng cung cấp chip AI cho Megaspeed",
-        "summary": "CEO Jensen Huang cho biết Nvidia đã dừng cấp chip AI cho doanh nghiệp vận hành trung tâm dữ liệu Megaspeed của Malaysia từ tháng 6 năm 2025. Quyết định này diễn ra sau khi Megaspeed từ chối kiểm tra thiết bị giữa những lo ngại về nguy cơ tuồn chip sang Trung",
-        "why": "Megaspeed bị Nvidia ngừng cấp chip AI vào tháng 6 năm 2025 do không hợp tác kiểm tra thiết bị nghi buôn lậu sang Trung Quốc.",
-        "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-        "source": "TechCrunch",
-        "publishedAt": "Thu, 03 Dec 2026 16:40:08 +0000"
-      },
-      {
-        "title": "Rethinking governance for AI at scale",
-        "titleVi": "Thiết kế lại cách quản trị AI khi triển khai ở quy mô lớn",
-        "summary": "Bài viết bàn về cách quản trị AI ở quy mô lớn, nhấn mạnh thiết kế tốt giúp các giải pháp vận hành gần như vô hình với người dùng, tương tự hệ thống giao thông dễ sử dụng.",
-        "why": "Bài viết lấy ví dụ hệ thống giao thông được thiết kế tốt giúp hành khách đến nơi cần đến mà không phải giải mã biển chỉ dẫn khó hiểu.",
-        "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "titleVi": "Cuộc đua vệ tinh dùng động cơ hút không khí ở quỹ đạo thấp",
+        "summary": "Các quốc gia đang cạnh tranh để kiểm soát quỹ đạo Trái Đất rất thấp, nơi gần hành tinh nhất. Bài viết cũng đề cập AI và ngành công nghiệp dược phẩm.",
+        "why": "Các động cơ hút không khí đang được phát triển cho vệ tinh hoạt động ở quỹ đạo rất thấp.",
+        "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
         "source": "MIT Tech Review",
-        "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000"
-      },
-      {
-        "title": "Building for two complementary modes of AI work",
-        "titleVi": "Gartner dự báo AI xử lý 80% vụ việc chăm sóc khách hàng vào năm 2029",
-        "summary": "Gartner dự báo trí tuệ nhân tạo sẽ tự giải quyết 80% các vấn đề dịch vụ khách hàng phổ biến vào năm 2029. Do đó, các doanh nghiệp đang tính toán ranh giới giữa việc sử dụng AI để hỗ trợ và trao quyền tự chủ hoàn toàn cho công nghệ.",
-        "why": "",
-        "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-        "source": "MIT Tech Review",
-        "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000"
-      },
-      {
-        "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
-        "titleVi": "Lời khai “không nhớ” của Jensen Huang tại phiên điều trần",
-        "summary": "Podcast “Uncanny Valley” bàn về phiên điều trần của Jensen Huang trước Quốc hội, tin đồn sai lệch rằng Anthropic phá mã hóa, cùng động đất và bão tại Los Angeles.",
-        "why": "",
-        "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
-        "source": "Wired",
-        "publishedAt": "Thu, 03 Dec 2026 21:35:43 +0000"
-      },
-      {
-        "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
-        "titleVi": "Cảnh báo về mã hóa AI của NSA và các hãng công nghệ lớn",
-        "summary": "Bài viết phân tích cảnh báo về mã hóa từ NSA và các hãng công nghệ lớn, đồng thời cho rằng ngành công nghệ cần đẩy nhanh chuyển đổi sang mã hóa hậu lượng tử, còn gọi là “hậu AI”.",
-        "why": "",
-        "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
-        "source": "Wired",
-        "publishedAt": "Thu, 03 Dec 2026 19:07:46 +0000"
-      },
-      {
-        "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-        "titleVi": "AI thúc đẩy làn sóng tấn công mạng, nghiên cứu mã hóa làm tăng cảnh báo",
-        "summary": "Các nhóm an ninh mạng đối mặt với nhiều cuộc tấn công có AI hỗ trợ. Nghiên cứu của Anthropic làm tăng tính cấp bách của việc chuyển sang mã hóa hậu lượng tử.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 03 Dec 2026 23:47:56 GMT"
-      },
-      {
-        "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-        "titleVi": "Tesla bàn về robot và Cybercab, ít thông tin mới về khả năng sáp nhập SpaceX",
-        "summary": "Tại cuộc họp thường niên, Elon Musk nói về bàn tay robot, “mèo ma thuật” và Cybercab; Tesla không đưa ra nhiều chi tiết mới về triển vọng sáp nhập với SpaceX.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 03 Dec 2026 23:23:00 GMT"
-      },
-      {
-        "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-        "titleVi": "Báo cáo: OpenAI và Anthropic chưa phá được mã hóa RSA",
-        "summary": "Thông tin mới từ OpenAI và Anthropic gây lo ngại về mã hóa trên toàn cầu, nhưng những người được phổ biến kết quả cho biết RSA-2048 vẫn chưa bị phá.",
-        "why": "Những người được phổ biến kết quả xác nhận RSA-2048 vẫn nguyên vẹn.",
-        "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-        "source": "Decrypt",
-        "publishedAt": "Thu, 03 Dec 2026 22:06:03 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000"
       }
     ],
     "chung-khoan": [
       {
-        "title": "Anthropic rises 8%, closing above $111.50 debut price",
-        "titleVi": "Cổ phiếu Anthropic tăng 8%, đóng cửa trên giá chào sàn",
-        "summary": "Cổ phiếu Anthropic tăng 8%, đóng cửa trên mức giá chào sàn 111,50 USD. Công ty hoàn tất đợt IPO lớn nhất lịch sử vào tháng 11, nhưng giao dịch biến động.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 03 Dec 2026 21:40:08 GMT"
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "titleVi": "Anthropic gia tăng vị thế trong ngành sản xuất dược phẩm",
+        "summary": "Phòng nghiên cứu trí tuệ nhân tạo Anthropic đang tạo ra ảnh hưởng lớn đối với ngành dược phẩm. Doanh nghiệp do CEO Dario Amodei lãnh đạo vừa thực hiện đợt phát hành cổ phiếu lớn để phục vụ các mục tiêu phát triển.",
+        "why": "Anthropic thực hiện đợt phát hành cổ phiếu ra công chúng với quy mô lớn nhất lịch sử.",
+        "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "source": "MIT Tech Review",
+        "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-        "titleVi": "CEO Jensen Huang bị chỉ trích giữa lúc chỉ số S&P 500 phụ thuộc lớn vào AI",
-        "summary": "CEO Jensen Huang của Nvidia đang chịu nhiều chỉ trích trong thời điểm thị trường trí tuệ nhân tạo biến động mạnh. Theo ước tính, khoảng 4 trên mỗi 10 USD giá trị của chỉ số S&P 500 phụ thuộc trực tiếp vào đợt phát triển AI.",
-        "why": "Khoảng 40% giá trị của chỉ số S&P 500 hiện phụ thuộc trực tiếp vào làn sóng đầu tư hạ tầng trí tuệ nhân tạo.",
-        "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Fri, 04 Dec 2026 00:17:00 GMT"
+        "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+        "titleVi": "Kinh tế Mỹ mất 6.000 việc làm trước quyết định lãi suất của Fed",
+        "summary": "Kinh tế Mỹ mất 6.000 việc làm trong tháng 11. Dù vậy, giới giao dịch vẫn dự đoán Fed sẽ tăng lãi suất vào tuần tới khi lạm phát còn cao.",
+        "why": "Mỹ mất 6.000 việc làm trong tháng 11.",
+        "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Fri, 04 Dec 2026 17:18:57 +0000"
       }
     ],
     "crypto": [
       {
-        "title": "Trump signs law making data centers pay their own grid costs",
-        "titleVi": "Trump ký luật buộc trung tâm dữ liệu tự chi trả chi phí lưới điện",
-        "summary": "Luật do Trump ký yêu cầu các trung tâm dữ liệu AI và cơ sở khai thác tiền mã hóa tự trả chi phí lưới điện, sau cam kết hồi tháng 3 của các công ty công nghệ lớn.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Fri, 04 Dec 2026 00:37:19 +0000"
+        "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+        "titleVi": "Nhà đầu tư có thể bù trừ lỗ để giảm thuế khi giá Bitcoin hạ",
+        "summary": "Khi giá Bitcoin đi xuống, nhà đầu tư có thể bán chịu lỗ trước cuối năm để khấu trừ thuế thu nhập. Tuy nhiên, các chuyên gia lưu ý người tham gia thị trường cần nắm rõ các quy định pháp lý hiện hành trước khi giao dịch.",
+        "why": "Hoạt động ghi nhận khoản lỗ từ Bitcoin trước cuối năm giúp hạ nghĩa vụ thuế thu nhập cá nhân.",
+        "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+        "source": "CNBC",
+        "publishedAt": "Fri, 04 Dec 2026 19:12:11 GMT"
       },
       {
-        "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "titleVi": "Metaplanet lập công ty con tại Mỹ giữa lúc Bitcoin giảm sâu",
-        "summary": "Metaplanet của Nhật Bản thành lập công ty con tại Mỹ khi Bitcoin rơi xuống mức thấp mới. CEO Nvidia nói với các thượng nghị sĩ rằng ông tin chip của hãng đang bị buôn lậu vào Trung Quốc.",
+        "title": "Bitcoin faces a race against time to prepare for quantum threat",
+        "titleVi": "Bitcoin chạy đua với thời gian để ứng phó nguy cơ máy tính lượng tử",
+        "summary": "Bitcoin cần giải quyết nguy cơ từ máy tính lượng tử, đồng thời thuyết phục cộng đồng phi tập trung thống nhất và triển khai một giải pháp.",
         "why": "",
-        "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Thu, 03 Dec 2026 22:27:13 +0000"
+        "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+        "source": "CNBC",
+        "publishedAt": "Fri, 04 Dec 2026 18:42:58 GMT"
       },
       {
-        "title": "Here’s what happened in crypto today",
-        "titleVi": "Diễn biến mới nhất về Bitcoin, blockchain và thị trường tiền số",
-        "summary": "Bản tin tổng hợp các xu hướng và sự kiện hằng ngày tác động đến giá Bitcoin, blockchain, DeFi, Web3 và quy định về tiền số.",
+        "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+        "titleVi": "Bitcoin giữ mốc 50.000 USD khi chứng khoán giảm vì lo ngại Nvidia",
+        "summary": "Bitcoin tránh giảm sâu hơn khi Phố Wall mở cửa hôm thứ Sáu, trong khi chứng khoán đi xuống vì lo ngại mới liên quan đến Nvidia và OpenAI.",
         "why": "",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Thu, 03 Dec 2026 22:21:25 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 17:02:57 +0000"
       },
       {
-        "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-        "titleVi": "Bitcoin Core dự kiến đề xuất giải pháp chống máy tính lượng tử trước tháng 2/2027",
-        "summary": "Một nhóm nhà phát triển Bitcoin Core cam kết đưa ra các đề xuất khắc phục trước cuối tháng 1/2027, đồng thời ưu tiên triển khai chữ ký hậu lượng tử cho Bitcoin.",
-        "why": "Nhóm nhà phát triển đặt mục tiêu công bố đề xuất trước cuối tháng 1/2027.",
-        "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+        "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+        "titleVi": "Bitcoin xuống dưới 50.000 USD lần đầu sau gần ba năm",
+        "summary": "Bitcoin tiếp tục lao dốc, xuống dưới 50.000 USD lần đầu trong gần ba năm. Đồng tiền này chịu áp lực khi các thị trường tài sản rủi ro truyền thống giảm điểm hôm thứ Sáu.",
+        "why": "Bitcoin lần đầu xuống dưới 50.000 USD trong gần ba năm.",
+        "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
         "source": "CoinDesk",
-        "publishedAt": "Thu, 03 Dec 2026 21:42:27 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 16:40:07 +0000"
       },
       {
-        "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-        "titleVi": "Bitcoin giảm sau cảnh báo mật mã không nêu rõ hệ thống gặp rủi ro",
-        "summary": "Bitcoin lao dốc sau cảnh báo về mật mã nhưng cảnh báo không chỉ rõ hệ thống nào gặp rủi ro. Các chuyên gia mật mã và lãnh đạo ngành nói tài sản blockchain chưa đối mặt nguy cơ trước mắt.",
-        "why": "",
-        "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+        "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+        "titleVi": "Ethereum hoãn nâng cấp lớn để ưu tiên bảo mật chống lượng tử",
+        "summary": "Các nhà phát triển Ethereum thống nhất loại bỏ một tính năng chống kiểm duyệt quan trọng khỏi bản nâng cấp Hegotá để tập trung chữ ký kháng lượng tử. Mạng lưới này đang hướng tới triển khai bản cập nhật nhỏ hơn sớm nhất vào tháng 3.",
+        "why": "Ethereum dự kiến triển khai bản nâng cấp quy mô nhỏ hơn sớm nhất vào tháng 3.",
+        "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
         "source": "CoinDesk",
-        "publishedAt": "Thu, 03 Dec 2026 17:03:38 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 15:10:31 +0000"
       },
       {
-        "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-        "titleVi": "Coinbase ưu tiên tăng tốc bảo vệ trước máy tính lượng tử",
-        "summary": "Sau cảnh báo tình báo Mỹ làm chao đảo thị trường tiền mã hóa, CEO Brian Armstrong yêu cầu nhân viên Coinbase đẩy nhanh biện pháp bảo mật chống máy tính lượng tử; ông nói tài sản khách hàng chưa bị đe dọa ngay.",
-        "why": "Brian Armstrong nói tài sản khách hàng chưa đối mặt nguy cơ tức thời từ các phát hiện mới.",
-        "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+        "titleVi": "Giá Bitcoin giảm xuống dưới 50.000 USD do lo ngại bảo mật và kinh tế vĩ mô",
+        "summary": "Bitcoin đã mất hơn 60% giá trị so với đỉnh lịch sử khi giảm xuống dưới 50.000 USD. Mức sụt giảm này diễn ra trong bối cảnh mối lo về an ninh mật mã gia tăng cùng các điều kiện kinh tế xấu đi.",
+        "why": "Bitcoin đã mất hơn 60% giá trị kể từ khi đạt mức cao nhất mọi thời đại.",
+        "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
         "source": "Decrypt",
-        "publishedAt": "Thu, 03 Dec 2026 21:16:02 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 18:44:59 +0000"
+      },
+      {
+        "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+        "titleVi": "Elon Musk nhận định Bitcoin không chịu rủi ro tức thì từ trí tuệ nhân tạo",
+        "summary": "Giám đốc điều hành Tesla Elon Musk vừa bảo vệ triển vọng dài hạn của Bitcoin trước lo ngại AI có thể phá vỡ mật mã. Tuyên bố xuất hiện khi thị trường tiền số vừa rơi xuống mức thấp nhất trong hơn hai năm.",
+        "why": "Thị trường tiền số vừa rơi xuống mức thấp nhất trong hơn hai năm qua.",
+        "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+        "source": "Decrypt",
+        "publishedAt": "Fri, 04 Dec 2026 18:15:47 +0000"
       }
     ],
     "thoi-su": [
       {
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "titleVi": "Lời khai của Jensen Huang khiến vụ việc liên quan Nvidia thêm rắc rối",
+        "summary": "Jensen Huang ra điều trần tại Quốc hội Mỹ nhằm bác bỏ câu chuyện buôn lậu chip, nhưng lời khai của ông lại khiến vụ việc thêm rắc rối.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "source": "TechCrunch",
+        "publishedAt": "Fri, 04 Dec 2026 18:52:15 +0000"
+      },
+      {
         "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-        "titleVi": "Các thượng nghị sĩ chất vấn độ tin cậy của CEO Nvidia",
-        "summary": "Thượng nghị sĩ hai đảng chất vấn CEO Nvidia Jensen Huang về việc tuồn chip sang Trung Quốc, quan hệ với Donald Trump và mối quan hệ với một cựu lãnh đạo Megaspeed.",
+        "titleVi": "Thượng nghị sĩ Mỹ chất vấn độ tin cậy của Jensen Huang",
+        "summary": "Thượng nghị sĩ hai đảng chất vấn độ tin cậy của CEO Nvidia Jensen Huang về việc tuồn chip sang Trung Quốc, quan hệ với Trump và mối quan hệ với một cựu lãnh đạo Megaspeed.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
         "source": "TechCrunch",
@@ -183,8 +147,8 @@
       },
       {
         "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-        "titleVi": "Elizabeth Warren nói Jensen Huang khai man trước Quốc hội",
-        "summary": "Elizabeth Warren, thành viên cấp cao nhất của phe Dân chủ tại Ủy ban Ngân hàng Thượng viện, nói sẽ trao đổi với đồng nghiệp về việc chuyển hồ sơ Jensen Huang tới Bộ Tư pháp để xem xét truy tố hình sự.",
+        "titleVi": "Elizabeth Warren đề nghị xem xét truy tố Jensen Huang",
+        "summary": "Elizabeth Warren, thành viên cấp cao của đảng Dân chủ trong Ủy ban Ngân hàng Thượng viện, cho biết sẽ trao đổi với đồng nghiệp về việc chuyển vụ việc của Huang tới Bộ Tư pháp để xem xét truy tố hình sự.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
         "source": "TechCrunch",
@@ -192,111 +156,111 @@
       },
       {
         "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-        "titleVi": "Jensen Huang nói chip Nvidia bị tuồn qua các mắt xích chuỗi cung ứng",
-        "summary": "Tại phiên điều trần Thượng viện hôm thứ Năm, CEO Nvidia Jensen Huang nói công ty không thể theo dõi đáng tin cậy chip sau khi khách hàng bán lại chúng, đồng thời quy việc tuồn chip cho những khâu thất thoát trong chuỗi cung ứng.",
-        "why": "",
+        "titleVi": "CEO Nvidia điều trần trước Thượng viện về tình trạng buôn lậu chip",
+        "summary": "CEO Jensen Huang của Nvidia điều trần trước Thượng viện rằng công ty không thể theo dõi vi xử lý sau khi đã bán cho khách hàng. Ông cho biết sự rò rỉ trong chuỗi cung ứng là nguyên nhân dẫn đến tình trạng buôn lậu chip.",
+        "why": "CEO Jensen Huang thừa nhận Nvidia không thể theo dõi vi xử lý sau khi giao cho khách hàng.",
         "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
         "source": "TechCrunch",
         "publishedAt": "Thu, 03 Dec 2026 19:52:11 +0000"
       },
       {
         "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-        "titleVi": "CEO Jensen Huang giải thích lý do rời Nvidia",
-        "summary": "CEO Jensen Huang điều tra và xác nhận ông tự nguyện từ chức tại Nvidia do vi phạm quy tắc ứng xử khi có mối quan hệ tình cảm với một nhân viên cấp cao. Hội đồng quản trị không đưa ra yêu cầu buộc ông phải rời ghế lãnh đạo.",
+        "titleVi": "CEO Jensen Huang điều trần về quyết định rời khỏi Nvidia",
+        "summary": "CEO Jensen Huang cho biết ông đã tự nguyện từ chức tại Nvidia do vi phạm quy tắc ứng xử vì quan hệ với một nhân viên cấp cao. Ông khẳng định hội đồng quản trị không yêu cầu mình phải rời đi.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
         "source": "TechCrunch",
         "publishedAt": "Thu, 03 Dec 2026 17:36:34 +0000"
       },
       {
-        "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-        "titleVi": "Định giá Aikido tăng gấp bốn, lên 4 tỷ USD",
-        "summary": "Aikido tăng định giá gấp bốn, lên 4 tỷ USD, trở thành startup an ninh mạng có giá trị cao nhất châu Âu. Doanh thu công ty tăng 400% trong 10 tháng, lên khoảng 100 triệu USD.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-        "source": "TechCrunch",
-        "publishedAt": "Thu, 03 Dec 2026 16:27:49 +0000"
-      },
-      {
-        "title": "The Download: A renewables power couple and encryption alarm bells",
-        "titleVi": "Kết hợp các nguồn năng lượng tái tạo giúp hạ giá điện",
-        "summary": "Việc phối hợp giữa các nguồn năng lượng tái tạo bổ trợ lẫn nhau giúp hệ thống điện hoạt động ổn định với chi phí thấp hơn. Ngoài ra, bản tin của MIT Tech Review cũng phát đi cảnh báo về các mối lo ngại xung quanh công nghệ mã hóa.",
-        "why": "Nhà báo Casey Crownhart phân tích phương án kết hợp các nguồn năng lượng tái tạo để tối ưu hóa chi phí sản xuất điện.",
-        "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "titleVi": "Các nhóm nghiên cứu đua phát triển động cơ hít khí quyển cho vệ tinh",
+        "summary": "Nhiều nhóm quốc tế đang phát triển động cơ thu lấy khí quyển loãng để giúp vệ tinh duy trì hoạt động lâu hơn ở quỹ đạo rất thấp, gần khí quyển Trái Đất.",
+        "why": "Các động cơ được thiết kế để thu khí quyển loãng làm nhiên liệu đẩy vệ tinh.",
+        "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
         "source": "MIT Tech Review",
-        "publishedAt": "Thu, 03 Dec 2026 13:10:00 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "Jensen Huang’s Story Keeps Changing",
-        "titleVi": "Jensen Huang đối mặt câu hỏi về những lời khai thay đổi",
-        "summary": "Jensen Huang dành ba giờ trước các thượng nghị sĩ Mỹ hôm thứ Năm để bác bỏ nghi ngờ rằng ông thiếu trung thực hoặc quá ngây thơ trước những rủi ro.",
-        "why": "",
-        "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+        "title": "Jensen Huang’s Testimony Was an Embarrassment",
+        "titleVi": "CEO Jensen Huang của Nvidia gây tranh cãi trong buổi điều trần trước Quốc hội Mỹ",
+        "summary": "Giám đốc điều hành Jensen Huang của Nvidia đối mặt với làn sóng chỉ trích sau buổi làm việc tại Quốc hội Mỹ tuần này. Lời khai và thái độ của ông bị đánh giá là thiếu hợp tác trong suốt phiên điều trần.",
+        "why": "Jensen Huang tham gia phiên điều trần tại Quốc hội Mỹ tuần này và nhận về nhiều phản ứng gay gắt.",
+        "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
         "source": "Wired",
-        "publishedAt": "Thu, 03 Dec 2026 22:13:08 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 16:00:00 +0000"
       },
       {
-        "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-        "titleVi": "Sáu điểm đáng chú ý tại phiên điều trần Thượng viện của Jensen Huang",
-        "summary": "Các thượng nghị sĩ thuộc cả hai đảng chỉ trích Jensen Huang tại phiên điều trần. Donald Trump lên Truth Social ca ngợi CEO Nvidia và phản đối các nghị sĩ Dân chủ.",
+        "title": "Uncrustables Is the Nvidia of Snacks",
+        "titleVi": "Thương hiệu bánh Uncrustables được nhắc tới trong điều trần của Nvidia",
+        "summary": "Sản phẩm bánh kẹp Uncrustables của Smucker bất ngờ thu hút sự chú ý khi xuất hiện trong phiên điều trần trước Quốc hội Mỹ của Jensen Huang. Sự việc dẫn đến những so sánh bất ngờ giữa thương hiệu đồ ăn này và Nvidia.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+        "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+        "source": "Wired",
+        "publishedAt": "Fri, 04 Dec 2026 15:39:27 +0000"
+      },
+      {
+        "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+        "titleVi": "Nhà nghiên cứu giả làm thiếu niên trên TikTok, nhận nhiều nội dung looksmaxxing",
+        "summary": "Nhà nghiên cứu giả làm các cậu bé 13 tuổi lo lắng về ngoại hình trên TikTok và nhận dồn dập nội dung looksmaxxing. Báo cáo cho biết các em có thể bị dẫn tới nội dung tự tử và tự làm hại bản thân.",
+        "why": "",
+        "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+        "source": "Wired",
+        "publishedAt": "Fri, 04 Dec 2026 12:00:00 +0000"
+      },
+      {
+        "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+        "titleVi": "",
+        "summary": "John Bolton, cựu cố vấn Nhà Trắng của Donald Trump và cựu đại sứ Mỹ tại Liên Hợp Quốc, bị tuyên án 6 tháng tù vì lưu giữ thông tin quốc phòng. Công tố viên đề nghị mức án 5 năm.",
+        "why": "Công tố viên đề nghị phạt John Bolton 5 năm tù.",
+        "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 03 Dec 2026 22:08:09 GMT"
+        "publishedAt": "Fri, 04 Dec 2026 19:25:08 GMT"
       },
       {
-        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "titleVi": "Trump nói đã điện đàm với Warsh trước cuộc họp Fed",
-        "summary": "Trump cho biết ông đã trao đổi qua điện thoại với Warsh về kinh tế và thị trường lao động trước cuộc họp của Fed.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "titleVi": "Khả năng Jensen Huang rời Nvidia tăng sau phiên điều trần",
+        "summary": "Jensen Huang bị nghị sĩ hai đảng chất vấn về mối quan hệ với Alice Huang, cựu lãnh đạo Megaspeed, trong phiên điều trần trước Quốc hội Mỹ.",
+        "why": "Alice Huang từng là lãnh đạo tại Megaspeed.",
+        "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 03 Dec 2026 22:50:01 GMT"
+        "publishedAt": "Fri, 04 Dec 2026 18:58:12 GMT"
       },
       {
-        "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-        "titleVi": "Tesla chưa đạt thỏa thuận sáp nhập với SpaceX",
-        "summary": "Chủ tịch Tesla Robyn Denholm cho biết hãng xe chưa đạt thỏa thuận với SpaceX về một thương vụ, tại cuộc họp cổ đông thường niên.",
+        "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+        "titleVi": "Hạ nghị sĩ Meeks nói Jensen Huang có quyền miễn trừ an ninh đến tháng 11",
+        "summary": "Hạ nghị sĩ Meeks cho biết Jensen Huang có quyền miễn trừ an ninh cấp cao đến tháng 11. Tại phiên điều trần của Ủy ban Ngân hàng Thượng viện, Huang nhiều lần bị hỏi về vấn đề này.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+        "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 03 Dec 2026 21:37:14 GMT"
+        "publishedAt": "Fri, 04 Dec 2026 19:08:18 GMT"
       },
       {
-        "title": "The big November jobs report will be released Friday. Here's what to expect",
-        "titleVi": "Báo cáo việc làm tháng 11 dự kiến ghi nhận 86.000 việc làm mới",
-        "summary": "Báo cáo việc làm tháng 11 của Mỹ sẽ được công bố vào thứ Sáu. Số việc làm phi nông nghiệp dự kiến tăng 86.000, sau khi tăng 165.000 trong tháng 10.",
+        "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+        "titleVi": "Tim Cook và Lisa Su dự lễ khởi công giai đoạn mới của khu chip TSMC tại Arizona",
+        "summary": "Tim Cook, Lisa Su, Tổng thống Donald Trump và Bộ trưởng Thương mại Howard Lutnick dự kiến phát biểu tại lễ khởi công giai đoạn tiếp theo của khu sản xuất chip TSMC ở Arizona.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+        "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 03 Dec 2026 21:28:10 GMT"
+        "publishedAt": "Fri, 04 Dec 2026 19:08:29 GMT"
       },
       {
-        "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-        "titleVi": "Tài sản 1,8 triệu USD của cha mẹ bị con gái rút sạch suốt 8 năm",
-        "summary": "Một người phụ nữ đã rút sạch khối tài sản trị giá 1,8 triệu USD của cha mẹ trong 8 năm nhờ quyền truy cập không bị kiểm soát. Dù bị phát hiện, người này vẫn phủ nhận việc chiếm đoạt số tiền trên.",
-        "why": "Khối tài sản 1,8 triệu USD bị thâu tóm hoàn toàn do người quản lý có toàn quyền truy cập tài khoản mà không ai giám sát.",
-        "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 03 Dec 2026 23:15:00 GMT"
-      },
-      {
-        "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-        "titleVi": "Tranh cãi chi phí du lịch khi mua vé máy bay bằng dặm thưởng tích lũy",
-        "summary": "Một người dùng dặm bay tích lũy để mua vé cho cả hai, nhưng bạn đời lại xem đó là khoản tiền miễn phí. Người này yêu cầu chia đều các chi phí còn lại của chuyến đi thay vì tính giá trị vé.",
-        "why": "Người bạn đời đòi chia 50/50 chi phí chuyến đi vì coi vé máy bay đổi bằng dặm tích lũy là không tốn tiền.",
-        "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 03 Dec 2026 23:00:00 GMT"
-      },
-      {
-        "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-        "titleVi": "CFTC đề xuất bảo vệ nhà đầu tư cá nhân trong thị trường dự đoán",
-        "summary": "Cơ quan quản lý phái sinh Mỹ đề xuất biện pháp bảo vệ người dân trước rủi ro tài chính trực tiếp, khi mở rộng cách tiếp cận với thị trường dự đoán.",
+        "title": "CFTC sets out public-interest test for prediction markets",
+        "titleVi": "CFTC đề xuất tiêu chí lợi ích công cho thị trường dự đoán",
+        "summary": "CFTC đưa ra phép thử về lợi ích công cho thị trường dự đoán, trong lúc Thượng viện Mỹ thúc đẩy các đề cử nhằm khôi phục đại diện lưỡng đảng tại SEC và CFTC.",
         "why": "",
-        "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+        "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Fri, 04 Dec 2026 17:48:49 +0000"
+      },
+      {
+        "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+        "titleVi": "CFTC ban hành quy định về lợi ích công cho thị trường dự đoán",
+        "summary": "CFTC ban hành quy định cuối cùng về hợp đồng sự kiện, nêu rõ trường hợp nào có thể cấm các cược liên quan đến chiến tranh, khủng bố hoặc trò chơi.",
+        "why": "",
+        "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
         "source": "CoinDesk",
-        "publishedAt": "Thu, 03 Dec 2026 18:27:37 +0000"
+        "publishedAt": "Fri, 04 Dec 2026 17:11:04 +0000"
       }
     ]
   }

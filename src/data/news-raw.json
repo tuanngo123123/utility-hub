@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:22:12.778Z",
+  "updatedAt": "2026-12-04T19:49:36.453Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,22 @@
   ],
   "items": [
     {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 18:52:15 +0000",
+      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect."
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    },
+    {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
@@ -97,212 +113,165 @@
       "description": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
     },
     {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 16:40:08 +0000",
-      "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
-    },
-    {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 16:27:49 +0000",
-      "description": "Aikido's revenue has grown 400% in 10 months to about $100 million."
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…"
+      "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…"
     },
     {
-      "title": "Building for two complementary modes of AI work",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…"
-    },
-    {
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "source": "MIT Tech Review",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…"
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 22:13:08 +0000",
-      "description": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive."
-    },
-    {
-      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
-      "source": "Wired",
-      "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 21:35:43 +0000",
-      "description": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA."
-    },
-    {
-      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
-      "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
-      "source": "Wired",
-      "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 19:07:46 +0000",
-      "description": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption."
-    },
-    {
-      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 22:08:09 GMT",
-      "description": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats."
-    },
-    {
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 22:50:01 GMT",
-      "description": "Trump said the pair discussed the economy and the labor market."
-    },
-    {
-      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 23:47:56 GMT",
-      "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration"
-    },
-    {
-      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-      "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 21:37:14 GMT",
-      "description": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal."
-    },
-    {
-      "title": "Anthropic rises 8%, closing above $111.50 debut price",
-      "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-      "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Thu, 03 Dec 2026 21:40:08 GMT",
-      "description": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start."
+      "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…"
     },
     {
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "source": "MIT Tech Review",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "description": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…"
+    },
+    {
+      "title": "Jensen Huang’s Testimony Was an Embarrassment",
+      "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "description": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go."
+    },
+    {
+      "title": "Uncrustables Is the Nvidia of Snacks",
+      "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 15:39:27 +0000",
+      "description": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think."
+    },
+    {
+      "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+      "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "description": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm."
+    },
+    {
+      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 21:28:10 GMT",
-      "description": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000."
+      "publishedAt": "Fri, 04 Dec 2026 19:25:08 GMT",
+      "description": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations."
     },
     {
-      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 18:58:12 GMT",
+      "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
+    },
+    {
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 19:08:18 GMT",
+      "description": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions."
+    },
+    {
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "source": "CNBC",
+      "group": "crypto",
+      "publishedAt": "Fri, 04 Dec 2026 19:12:11 GMT",
+      "description": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say."
+    },
+    {
+      "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 19:08:29 GMT",
+      "description": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick are also expected to speak at the TSMC groundbreaking."
+    },
+    {
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "source": "CNBC",
+      "group": "crypto",
+      "publishedAt": "Fri, 04 Dec 2026 18:42:58 GMT",
+      "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action."
+    },
+    {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 04 Dec 2026 17:48:49 +0000",
+      "description": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC."
+    },
+    {
+      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
       "group": "chung-khoan",
-      "publishedAt": "Fri, 04 Dec 2026 00:17:00 GMT",
-      "description": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate"
+      "publishedAt": "Fri, 04 Dec 2026 17:18:57 +0000",
+      "description": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high."
     },
     {
-      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-      "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 23:23:00 GMT",
-      "description": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects."
-    },
-    {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 23:15:00 GMT",
-      "description": "“She had unmonitored access to their entire estate but denied taking anything.”"
-    },
-    {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 23:00:00 GMT",
-      "description": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”"
-    },
-    {
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 04 Dec 2026 00:37:19 +0000",
-      "description": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands."
+      "publishedAt": "Fri, 04 Dec 2026 17:02:57 +0000",
+      "description": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI."
     },
     {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Thu, 03 Dec 2026 22:27:13 +0000",
-      "description": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Thu, 03 Dec 2026 22:21:25 +0000",
-      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Thu, 03 Dec 2026 21:42:27 +0000",
-      "description": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers."
-    },
-    {
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
       "source": "CoinDesk",
       "group": "thoi-su",
-      "publishedAt": "Thu, 03 Dec 2026 18:27:37 +0000",
-      "description": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure."
+      "publishedAt": "Fri, 04 Dec 2026 17:11:04 +0000",
+      "description": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned."
     },
     {
-      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-      "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Thu, 03 Dec 2026 17:03:38 +0000",
-      "description": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction."
+      "publishedAt": "Fri, 04 Dec 2026 16:40:07 +0000",
+      "description": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday."
     },
     {
-      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-      "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-      "source": "Decrypt",
-      "group": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 22:06:03 +0000",
-      "description": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact."
+      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Fri, 04 Dec 2026 15:10:31 +0000",
+      "description": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March."
     },
     {
-      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Thu, 03 Dec 2026 21:16:02 +0000",
-      "description": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries."
+      "publishedAt": "Fri, 04 Dec 2026 18:44:59 +0000",
+      "description": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter."
+    },
+    {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "source": "Decrypt",
+      "group": "crypto",
+      "publishedAt": "Fri, 04 Dec 2026 18:15:47 +0000",
+      "description": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years."
     }
-  ]
+  ],
+  "error": "MarketWatch: HTTP 400"
 }

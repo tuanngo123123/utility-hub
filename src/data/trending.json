@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:22:11.764Z",
+  "updatedAt": "2026-12-04T19:49:35.958Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,50 +8,51 @@
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 5170,
+      "stars": 7418,
       "language": "Rust",
-      "purpose": ""
+      "purpose": "Động cơ dựng mô hình 3D dạng B-rep chạy không giao diện, kèm CLI và máy chủ MCP cho AI agent."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 2218,
+      "stars": 3071,
       "language": "C++",
-      "purpose": ""
+      "purpose": "Chạy ứng dụng macOS trên máy tính Windows, với cửa sổ ứng dụng tích hợp."
     },
     {
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 2034,
+      "stars": 2275,
       "language": "Go",
-      "purpose": ""
+      "purpose": "Công cụ chạy máy ảo macOS có tăng tốc GPU trên Windows."
     },
     {
       "name": "lobomfz/VIctory-xmem",
       "url": "https://github.com/lobomfz/VIctory-xmem",
       "description": "",
-      "stars": 1868,
+      "stars": 2054,
       "language": "Rust",
       "purpose": ""
     },
     {
-      "name": "Wangdev0/ebti",
-      "url": "https://github.com/Wangdev0/ebti",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "stars": 1160,
-      "language": "TypeScript",
-      "purpose": ""
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1323,
+      "language": "Python",
+      "purpose": "Mô hình Transformer 326 triệu tham số cùng quy trình huấn luyện, tinh chỉnh và suy luận."
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": 1097,
+      "stars": 1209,
       "language": "HTML",
-      "purpose": ""
+      "purpose": "Trang tổng hợp công cụ AI tạo ảnh, video NSFW và hướng dẫn dùng một số mô hình."
     }
   ],
-  "purposeSummarized": false
+  "purposeSummarized": true,
+  "purposeModel": "pollinations-openai"
 }
