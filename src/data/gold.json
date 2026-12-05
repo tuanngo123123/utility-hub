@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T19:29:49.381Z",
+  "updatedAt": "2026-12-05T01:59:05.454Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-04T19:00:04.000Z",
+  "sourceTime": "2026-12-05T01:30:03.000Z",
   "world": {
-    "priceUsdPerOz": 3766.9,
-    "changeUsd": 14.340000000000146
+    "priceUsdPerOz": 3794.59,
+    "changeUsd": 42.0300000000002
   },
   "items": [
     {
@@ -65,37 +65,37 @@
     {
       "code": "PQHNVM",
       "name": "PNJ Hà Nội",
-      "buy": 130000000,
-      "sell": 135500000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 132500000,
+      "sell": 138000000,
+      "changeBuy": 2500000,
+      "changeSell": 2500000,
       "unit": "đồng/lượng"
     },
     {
       "code": "PQHN24NTT",
       "name": "PNJ 24K",
-      "buy": 130000000,
-      "sell": 134000000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 132500000,
+      "sell": 136500000,
+      "changeBuy": 2500000,
+      "changeSell": 2500000,
       "unit": "đồng/lượng"
     },
     {
       "code": "SJ9999",
       "name": "Nhẫn SJC 9999",
-      "buy": 131300000,
-      "sell": 135300000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 133800000,
+      "sell": 137800000,
+      "changeBuy": 2500000,
+      "changeSell": 2500000,
       "unit": "đồng/lượng"
     },
     {
       "code": "SJL1L10",
       "name": "SJC 9999 (vàng miếng)",
-      "buy": 131500000,
-      "sell": 135500000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 134000000,
+      "sell": 138000000,
+      "changeBuy": 2500000,
+      "changeSell": 2500000,
       "unit": "đồng/lượng"
     },
     {
