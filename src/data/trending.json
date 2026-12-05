@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:49:35.958Z",
+  "updatedAt": "2026-12-05T08:15:40.567Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,51 +8,51 @@
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 7418,
+      "stars": 8228,
       "language": "Rust",
-      "purpose": "Động cơ dựng mô hình 3D dạng B-rep chạy không giao diện, kèm CLI và máy chủ MCP cho AI agent."
+      "purpose": "Công cụ dựng hình 3D cho AI agent viết bằng Rust nhẹ 1.2 MB, thay thế Blender headless."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 3071,
+      "stars": 3397,
       "language": "C++",
-      "purpose": "Chạy ứng dụng macOS trên máy tính Windows, với cửa sổ ứng dụng tích hợp."
-    },
-    {
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "stars": 2275,
-      "language": "Go",
-      "purpose": "Công cụ chạy máy ảo macOS có tăng tốc GPU trên Windows."
-    },
-    {
-      "name": "lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/VIctory-xmem",
-      "description": "",
-      "stars": 2054,
-      "language": "Rust",
-      "purpose": ""
+      "purpose": "Công cụ chạy trực tiếp ứng dụng macOS ngay trên màn hình máy tính Windows."
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "stars": 1323,
+      "stars": 1504,
       "language": "Python",
-      "purpose": "Mô hình Transformer 326 triệu tham số cùng quy trình huấn luyện, tinh chỉnh và suy luận."
+      "purpose": "Mô hình AI Transformer 326M tham số kèm toàn bộ quy trình tiền huấn luyện, tinh chỉnh và suy luận."
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": 1209,
+      "stars": 1233,
       "language": "HTML",
-      "purpose": "Trang tổng hợp công cụ AI tạo ảnh, video NSFW và hướng dẫn dùng một số mô hình."
+      "purpose": "Trang tổng hợp các công cụ và hướng dẫn tạo hình ảnh, video AI không kiểm duyệt (NSFW)."
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "stars": 1162,
+      "language": "TypeScript",
+      "purpose": "Engine xử lý sự kiện thị trường giúp chuẩn hóa dữ liệu giao dịch từ nhiều nguồn thành một bản ghi."
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "description": "",
+      "stars": 1127,
+      "language": "C",
+      "purpose": ""
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "pollinations-openai"
+  "purposeModel": "gemini-3.5-flash"
 }
