@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:25:46.479Z",
+  "updatedAt": "2026-12-06T07:59:42.769Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 9406,
+      "stars": 10344,
       "language": "Rust",
-      "purpose": "Engine dựng hình 3D thuần Rust nhỏ gọn dành cho agent AI, hỗ trợ CLI và MCP server."
+      "purpose": "Công cụ dựng hình 3D B-rep siêu nhẹ viết bằng Rust dành cho AI agent, kèm CLI và MCP server."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 3644,
+      "stars": 3898,
       "language": "C++",
-      "purpose": "Công cụ hỗ trợ chạy trực tiếp các ứng dụng macOS ngay trên máy tính Windows."
+      "purpose": "Công cụ hỗ trợ chạy các ứng dụng macOS trực tiếp trên máy tính Windows."
     },
     {
-      "name": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "stars": 1625,
-      "language": "Python",
-      "purpose": "Mô hình Transformer 326M tham số kèm trọn bộ quy trình huấn luyện, tinh chỉnh và suy luận."
-    },
-    {
-      "name": "paipiange/uncensored-nsfw-ai-zh",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": 1252,
-      "language": "HTML",
-      "purpose": "Trang tổng hợp danh mục công cụ và hướng dẫn tạo hình ảnh, video AI không kiểm duyệt."
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 3194,
+      "language": "HLSL",
+      "purpose": "Lớp tương thích D3D12 giúp chạy ứng dụng từ Xbox Series trên Windows."
     },
     {
       "name": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
       "description": "MCP Filesystem Tools",
-      "stars": 1232,
+      "stars": 2020,
       "language": "Rust",
-      "purpose": "Bộ công cụ làm việc với hệ thống tập tin dành cho giao thức MCP."
+      "purpose": "Bộ công cụ thao tác với hệ thống tệp cho MCP (Model Context Protocol)."
     },
     {
-      "name": "Wangdev0/ebti",
-      "url": "https://github.com/Wangdev0/ebti",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "stars": 1162,
-      "language": "TypeScript",
-      "purpose": "Engine mã nguồn mở giúp gom và chuẩn hóa dữ liệu sự kiện thị trường từ nhiều nguồn."
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1661,
+      "language": "Python",
+      "purpose": "Mô hình Transformer 326M tham số kèm đầy đủ quy trình huấn luyện, SFT và suy luận."
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "stars": 1271,
+      "language": "HTML",
+      "purpose": "Trang tổng hợp danh mục các công cụ và hướng dẫn tạo ảnh, video AI không kiểm duyệt."
     }
   ],
   "purposeSummarized": true,

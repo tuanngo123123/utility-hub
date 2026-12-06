@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:25:47.609Z",
+  "updatedAt": "2026-12-06T08:00:08.827Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -48,6 +48,14 @@
     }
   ],
   "items": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
     {
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -105,14 +113,6 @@
       "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
     },
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
-    },
-    {
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
       "source": "MIT Tech Review",
@@ -161,6 +161,14 @@
       "description": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars."
     },
     {
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Sat, 05 Dec 2026 12:00:01 GMT",
+      "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future."
+    },
+    {
       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
       "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
       "source": "CNBC",
@@ -169,12 +177,20 @@
       "description": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend."
     },
     {
-      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-      "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 05 Dec 2026 13:52:30 GMT",
-      "description": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript."
+      "group": "ai",
+      "publishedAt": "Sun, 06 Dec 2026 06:00:01 GMT",
+      "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running."
+    },
+    {
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Sun, 06 Dec 2026 06:00:01 GMT",
+      "description": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession."
     },
     {
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -185,28 +201,52 @@
       "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it."
     },
     {
-      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
       "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 05 Dec 2026 21:33:46 GMT",
+      "description": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution."
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "ai",
-      "publishedAt": "Sat, 05 Dec 2026 12:00:01 GMT",
-      "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future."
+      "publishedAt": "Sat, 05 Dec 2026 22:00:00 GMT",
+      "description": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
     },
     {
-      "title": "Trump names Michael Waltz as White House press secretary",
-      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-      "source": "CNBC",
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 05 Dec 2026 15:01:02 GMT",
-      "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary."
+      "publishedAt": "Sat, 05 Dec 2026 20:00:00 GMT",
+      "description": "“I’ve read that this strategy is not always as successful as it sounds.”"
     },
     {
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "source": "CNBC",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Fri, 04 Dec 2026 22:49:18 GMT",
-      "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
+      "publishedAt": "Sat, 05 Dec 2026 19:00:00 GMT",
+      "description": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 05 Dec 2026 18:00:00 GMT",
+      "description": "“She had unmonitored access to their entire estate but denied taking anything.”"
+    },
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "ai",
+      "publishedAt": "Sun, 06 Dec 2026 07:40:00 +0000",
+      "description": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -223,14 +263,6 @@
       "group": "crypto",
       "publishedAt": "Sat, 05 Dec 2026 14:23:00 +0000",
       "description": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
-    },
-    {
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Sat, 05 Dec 2026 10:23:00 +0000",
-      "description": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
     },
     {
       "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
@@ -255,23 +287,7 @@
       "group": "crypto",
       "publishedAt": "Sat, 05 Dec 2026 14:28:51 +0000",
       "description": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years."
-    },
-    {
-      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-      "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Sat, 05 Dec 2026 17:01:02 +0000",
-      "description": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027."
-    },
-    {
-      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-      "source": "Decrypt",
-      "group": "ai",
-      "publishedAt": "Sat, 05 Dec 2026 16:01:02 +0000",
-      "description": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
     }
   ],
-  "error": "MarketWatch: HTTP 400"
+  "error": "Decrypt: The operation was aborted due to timeout"
 }
