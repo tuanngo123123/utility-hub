@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-06T19:54:26.805Z",
+  "updatedAt": "2026-12-07T09:01:13.312Z",
   "summarized": true,
-  "model": "gemini-3.5-flash",
+  "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "titleVi": "Anything đóng cửa công cụ tạo ứng dụng bằng AI",
+        "summary": "Startup Anything ngừng hoạt động công cụ tạo ứng dụng bằng AI, một năm sau khi đạt định giá 100 triệu USD. Công ty khuyên khách hàng chuyển sang dùng Replit.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "source": "TechCrunch",
+        "publishedAt": "Sun, 06 Dec 2026 21:42:49 +0000"
+      },
+      {
         "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
         "titleVi": "CEO Pangram cảnh báo không nên xem công cụ phát hiện AI là tuyệt đối chính xác",
-        "summary": "Max Spero, CEO Pangram, cho rằng không nên coi công cụ phát hiện nội dung AI của startup là không thể sai.",
+        "summary": "CEO Pangram Max Spero cho rằng không nên xem công cụ phát hiện nội dung do AI tạo ra của startup là chính xác tuyệt đối.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
         "source": "TechCrunch",
@@ -15,8 +24,8 @@
       },
       {
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "titleVi": "OpenAI và Anthropic nói lỗ hổng mật mã mới chưa gây nguy cơ tức thời",
-        "summary": "OpenAI và Anthropic ra tuyên bố chung về nghiên cứu mới phát hiện các lỗ hổng mật mã, sau khi thông tin này khiến một số cơ quan an ninh liên bang báo động.",
+        "titleVi": "OpenAI và Anthropic nói lỗ hổng mật mã mới chưa đe dọa tức thời",
+        "summary": "OpenAI và Anthropic ra tuyên bố chung về nghiên cứu mới phát hiện lỗ hổng mật mã, sau khi thông tin này khiến các cơ quan an ninh liên bang chú ý. Hai công ty nói các lỗ hổng chưa phải mối đe dọa tức thời.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
         "source": "TechCrunch",
@@ -24,8 +33,8 @@
       },
       {
         "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "titleVi": "YouTube ngừng chia tiền thuê bao cho nhạc hoàn toàn do AI tạo",
-        "summary": "YouTube sẽ không chia doanh thu thuê bao cho các bản nhạc được tạo hoàn toàn bằng AI, nhưng chưa gỡ bỏ hay tắt kiếm tiền hoàn toàn với nhạc do AI tạo.",
+        "titleVi": "YouTube ngừng chia tiền đăng ký cho nhạc hoàn toàn do AI tạo",
+        "summary": "YouTube ngừng chi trả doanh thu đăng ký cho các bản nhạc hoàn toàn do AI tạo, nhưng không xóa bỏ hay chặn kiếm tiền hoàn toàn với nhạc do AI tạo ra.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
         "source": "TechCrunch",
@@ -33,21 +42,12 @@
       },
       {
         "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "titleVi": "Doanh thu quy năm của OpenAI duy trì quanh mức 50 tỷ USD",
-        "summary": "Doanh thu quy năm của OpenAI chững lại quanh mốc 50 tỷ USD trong quý vừa qua. Công ty gặp sự cố thanh toán với hai mô hình tiên tiến mới, trong khi nguồn thu từ quảng cáo có dấu hiệu cải thiện.",
+        "titleVi": "Doanh thu thường niên của OpenAI được cho là quanh mức 50 tỷ USD",
+        "summary": "Doanh thu theo tốc độ thường niên của OpenAI được cho là quanh mức 50 tỷ USD và gần như đi ngang trong quý. Công ty cũng cho biết gặp lỗi tính phí ở hai mô hình mới; doanh thu quảng cáo có thể đang cải thiện.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
         "source": "TechCrunch",
         "publishedAt": "Sat, 05 Dec 2026 00:14:47 +0000"
-      },
-      {
-        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-        "titleVi": "OpenAI bị tố hạn chế các chuyên gia đánh giá độc lập",
-        "summary": "Lãnh đạo Apollo Research phản ánh OpenAI đang siết chặt hoạt động của các bên kiểm định độc lập. Chương trình thí điểm tiếp nhận chuyên gia đánh giá tại phòng thí nghiệm này đang vấp phải nhiều phàn nàn.",
-        "why": "Đại diện Apollo Research cho biết chương trình đánh giá an toàn độc lập tại OpenAI đang gặp trở ngại.",
-        "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-        "source": "TechCrunch",
-        "publishedAt": "Fri, 04 Dec 2026 21:02:42 +0000"
       },
       {
         "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -60,129 +60,129 @@
       },
       {
         "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-        "titleVi": "Tidal xóa 29 triệu bài nhạc do AI tạo và cấm tải lên mới",
-        "summary": "Tidal sắp gỡ 29 triệu bài nhạc do AI tạo khỏi nền tảng và cấm tải lên các bài tương tự trong tương lai, nhằm đáp ứng mong muốn của nghệ sĩ và người nghe.",
-        "why": "Tidal dự kiến xóa 29 triệu bài nhạc do AI tạo.",
+        "titleVi": "Tidal loại bỏ 29 triệu bài hát do AI tạo ra và cấm tải lên trong tương lai",
+        "summary": "Nền tảng phát nhạc trực tuyến Tidal chuẩn bị gỡ bỏ 29 triệu ca khúc do trí tuệ nhân tạo tạo ra khỏi hệ thống. Nền tảng này cũng ban hành lệnh cấm vĩnh viễn các bản nhạc AI mới nhằm bảo vệ nghệ sĩ và người nghe.",
+        "why": "",
         "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
         "source": "Wired",
         "publishedAt": "Sun, 06 Dec 2026 12:00:00 +0000"
       },
       {
-        "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-        "titleVi": "OpenAI và Anthropic đẩy nhanh nỗ lực ngăn tấn công mật mã",
-        "summary": "OpenAI và Anthropic cho biết đang đẩy nhanh các biện pháp ngăn chặn tấn công vào hệ thống mật mã. Khi thử nghiệm những mô hình AI chưa phát hành, nhóm nghiên cứu của hai công ty phát hiện riêng các điểm yếu trong một số công nghệ bảo vệ internet.",
+        "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+        "titleVi": "Mỹ cân nhắc hạn chế nghiên cứu mật mã học dùng AI",
+        "summary": "Cơ quan An ninh Quốc gia Mỹ đang xem xét áp đặt các hạn chế đối với hoạt động nghiên cứu mật mã dựa trên trí tuệ nhân tạo. Trước yêu cầu từ cơ quan này, các công ty như Google, OpenAI và Anthropic đã tạm dừng một số dự án liên quan.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-        "source": "CNBC",
-        "publishedAt": "Sun, 06 Dec 2026 10:24:14 GMT"
-      },
-      {
-        "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-        "titleVi": "Tấn công mạng đe dọa dữ liệu bệnh nhân từ hãng dược đến phòng khám IVF",
-        "summary": "Nhiều vụ vi phạm an ninh mạng y tế năm nay khiến hồ sơ nhạy cảm của người bệnh rơi vào tay hacker. Ngay cả khi các hãng dược phẩm hay phòng khám IVF tiếp tục vận hành, thông tin cá nhân vẫn đối mặt nguy cơ rò rỉ.",
-        "why": "Hacker vẫn lấy được hồ sơ bệnh nhân ngay cả khi các cơ sở y tế tiếp tục hoạt động bình thường.",
-        "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-        "source": "CNBC",
-        "publishedAt": "Sun, 06 Dec 2026 06:00:01 GMT"
-      },
-      {
-        "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-        "titleVi": "AI và công nghệ mới đang thay đổi công việc kỹ thuật",
-        "summary": "AI, máy bay không người lái và bản sao số ngày càng được sử dụng, làm thay đổi nghề kỹ thuật. Bài viết đặt vấn đề liệu những công nghệ này có thể góp phần giải quyết tình trạng thiếu hụt nhân lực có kỹ năng hay không.",
-        "why": "AI, máy bay không người lái và bản sao số đang được ứng dụng ngày càng nhiều trong ngành kỹ thuật.",
-        "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-        "source": "CNBC",
-        "publishedAt": "Sun, 06 Dec 2026 06:00:01 GMT"
-      },
-      {
-        "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-        "titleVi": "Jensen Huang xuất hiện bình dị tại phiên điều trần ở Thượng viện",
-        "summary": "Tại phiên điều trần ở Thượng viện Mỹ, Jensen Huang gây chú ý với vẻ ngoài trầm lắng, bình dị và khiêm nhường, thay vì những câu trả lời của ông.",
-        "why": "Jensen Huang từng được xem là nhân vật quyền lực hàng đầu trong lĩnh vực AI.",
-        "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sun, 06 Dec 2026 19:15:00 GMT"
+        "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Mon, 07 Dec 2026 00:57:00 +0000"
       }
     ],
     "chung-khoan": [
       {
         "title": "Here’s how AI is hijacking the drug industry from the inside",
-        "titleVi": "Anthropic thâm nhập sâu vào ngành công nghiệp dược phẩm",
-        "summary": "Phòng nghiên cứu AI Anthropic do Dario Amodei điều hành đang gia tăng sự hiện diện trong lĩnh vực dược phẩm sau khi hoàn tất đợt chào bán cổ phiếu quy mô lớn.",
-        "why": "Anthropic mở rộng phạm vi hoạt động sang ngành dược sau đợt chào bán cổ phiếu quy mô kỷ lục.",
+        "titleVi": "Anthropic mở rộng ảnh hưởng trong ngành dược bằng AI",
+        "summary": "Bài viết mô tả cách Anthropic, phòng thí nghiệm AI do Dario Amodei lãnh đạo, đang tìm cách nắm vai trò lớn hơn trong ngành dược.",
+        "why": "Dario Amodei là CEO của Anthropic, công ty AI vừa thực hiện đợt phát hành cổ phiếu lớn nhất lịch sử.",
         "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000"
       },
       {
+        "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+        "titleVi": "Các sàn chứng khoán Mỹ kéo dài giờ giao dịch để tiếp cận nhà đầu tư toàn cầu",
+        "summary": "Các sàn chứng khoán Mỹ đang kéo dài giờ giao dịch, khiến cuộc cạnh tranh thu hút vốn toàn cầu diễn ra ngoài khung giờ thị trường truyền thống.",
+        "why": "Các sàn chứng khoán Mỹ đang mở rộng giờ giao dịch để tiếp cận nhà đầu tư ở nhiều múi giờ.",
+        "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+        "source": "CNBC",
+        "publishedAt": "Mon, 07 Dec 2026 04:36:05 GMT"
+      },
+      {
         "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-        "titleVi": "Nasdaq và NYSE Arca bắt đầu giao dịch cổ phiếu 23 giờ mỗi ngày",
-        "summary": "Nasdaq và NYSE Arca bắt đầu các phiên giao dịch qua đêm lúc 21 giờ Chủ nhật theo giờ miền Đông Mỹ, tiến tới lịch giao dịch 23 giờ mỗi ngày.",
-        "why": "",
+        "titleVi": "Các sàn chứng khoán Mỹ bắt đầu giao dịch 23/5",
+        "summary": "Nasdaq và NYSE Arca chính thức triển khai các phiên giao dịch qua đêm từ tối Chủ nhật theo giờ địa phương. Động thái này giúp thị trường chứng khoán Mỹ tiến gần hơn tới mô hình hoạt động liên tục nhằm cạnh tranh nguồn thanh khoản.",
+        "why": "Nasdaq và NYSE Arca bắt đầu mở phiên qua đêm từ 21 giờ tối Chủ nhật theo giờ ET.",
         "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
         "source": "CNBC",
         "publishedAt": "Sun, 06 Dec 2026 14:19:33 GMT"
+      },
+      {
+        "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+        "titleVi": "Cổ phiếu Micron đứng trước nguy cơ giảm giá theo cảnh báo từ Bernstein",
+        "summary": "Công ty phân tích Bernstein cảnh báo lợi thế của Micron ở mảng chip nhớ DRAM truyền thống có thể sớm biến thành bất lợi. Điều này khiến giá cổ phiếu của công ty đứng trước nguy cơ sụt giảm.",
+        "why": "Bernstein nhận định tỷ trọng chip nhớ DRAM truyền thống cao của Micron sắp chuyển từ lợi thế sang bất lợi.",
+        "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Mon, 07 Dec 2026 02:37:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Here’s what happened in crypto today",
-        "titleVi": "Điểm tin tiền mã hóa hôm nay",
-        "summary": "Bản tin tổng hợp các diễn biến hằng ngày về Bitcoin, blockchain, tài chính phi tập trung, Web3 và quy định tiền mã hóa.",
+        "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+        "titleVi": "Bitcoin phục hồi vượt mốc 48.000 USD",
+        "summary": "Giá Bitcoin phục hồi trở lại vượt mốc 48.000 USD nhờ nỗi lo ngại về mã hóa được xoa dịu. Giới phân tích đánh giá đây là đợt tăng ngắn hạn sau khi thị trường rơi vào trạng thái quá bán kỷ lục trong tuần trước.",
+        "why": "Bitcoin vừa trải qua đợt rơi vào trạng thái quá bán kỷ lục trong tuần trước.",
+        "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+        "source": "CNBC",
+        "publishedAt": "Mon, 07 Dec 2026 07:26:07 GMT"
+      },
+      {
+        "title": "BN254 explained: What Ethereum’s warning means for crypto",
+        "titleVi": "Ethereum phát cảnh báo liên quan đến chuẩn mật mã BN254",
+        "summary": "Ethereum vừa đưa ra cảnh báo liên quan đến đường cong mật mã BN254. Hàng loạt giao thức, mạng lưới và công cụ lập trình trong ngành tiền mã hóa từng hoặc đang phụ thuộc vào tiêu chuẩn mật mã này.",
         "why": "",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Sun, 06 Dec 2026 14:20:00 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 06:00:11 +0000"
       },
       {
-        "title": "France’s DeFi liability proposal could leave platforms paying",
-        "titleVi": "Đề xuất DeFi của Pháp có thể buộc sàn tiền số chịu trách nhiệm",
-        "summary": "Đề xuất quy định DeFi của Pháp có thể khiến các nền tảng tiền số được cấp phép phải chịu trách nhiệm khi giao thức gặp sự cố, đẩy người dùng châu Âu sang các kênh ít được quản lý hơn.",
+        "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+        "titleVi": "Ethereum Foundation cảnh báo về độ an toàn của Tornado Cash",
+        "summary": "Ethereum Foundation cho rằng công nghệ mật mã phía sau Tornado Cash không còn đáng tin cậy. Dù vậy, nhiều chuyên gia mật mã học đã lên tiếng nghi ngờ tính chính xác của thông tin cảnh báo này.",
         "why": "",
-        "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Sun, 06 Dec 2026 14:00:00 +0000"
+        "publishedAt": "Sun, 06 Dec 2026 23:49:31 +0000"
       },
       {
-        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-        "titleVi": "Chỉ số sợ hãi Bitcoin lập đỉnh, vượt thời điểm FTX sụp đổ",
-        "summary": "BVIV, thước đo nỗi sợ với Bitcoin, lập đỉnh lịch sử khi lo ngại về an ninh trước máy tính lượng tử kích hoạt bán tháo; các lệnh bán cưỡng bức khiến đà giảm sâu hơn.",
-        "why": "BVIV đã lên mức cao nhất từ trước đến nay.",
-        "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+        "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+        "titleVi": "Bitcoin tăng 2% sau tuần sụt giảm mạnh nhất kể từ sự cố Three Arrows",
+        "summary": "Đồng Bitcoin đã tăng giá 2% sau khi trải qua mức sụt giảm 22% trong tuần trước. Sự phục hồi xuất hiện khi các công ty AI làm rõ mối lo ngại về mã hóa và thị trường cho thấy dấu hiệu bị bán quá mức.",
+        "why": "Giá Bitcoin tăng 2% ngay sau tuần giảm tới 22%.",
+        "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
         "source": "CoinDesk",
-        "publishedAt": "Sun, 06 Dec 2026 16:31:23 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 05:27:16 +0000"
       },
       {
-        "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-        "titleVi": "Bitcoin phục hồi sau khi OpenAI và Anthropic hạ nhẹ lo ngại mã hóa",
-        "summary": "Bitcoin phục hồi sau khi OpenAI và Anthropic nói rằng những điểm yếu toán học nền tảng trong mã hóa internet không phải vấn đề mới. Thông tin được nhà nghiên cứu Dan Roberts và Giám đốc nghiên cứu Mark Chen xác nhận.",
+        "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+        "titleVi": "Lloyds Bank gia nhập danh sách đăng ký tài sản mã hóa của FCA",
+        "summary": "Lloyds Bank, ngân hàng lớn thứ ba tại Anh, đã chính thức ghi tên vào danh sách đăng ký tài sản mã hóa của FCA vào ngày 4 tháng 12.",
         "why": "",
-        "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+        "link": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
         "source": "CoinDesk",
-        "publishedAt": "Sat, 05 Dec 2026 17:56:00 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 05:15:43 +0000"
       },
       {
-        "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-        "titleVi": "Iran hạn chế rút tiền tại 8 sàn tiền số khi đồng rial suy yếu",
-        "summary": "Iran hạn chế rút tiền ngân hàng tại 8 sàn tiền số khi lạm phát hằng năm lên 80% và đồng rial suy yếu, vượt mức 3 triệu rial đổi 1 USD.",
-        "why": "Lạm phát hằng năm tại Iran lên 80%.",
-        "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+        "title": "XRP Ledger tests quantum-safe security without restarting its network",
+        "titleVi": "XRP Ledger thử nghiệm thành công bảo mật kháng lượng tử",
+        "summary": "XRP Ledger Foundation đã thử nghiệm thành công các chữ ký kháng lượng tử trên mạng thực nghiệm mà không làm gián đoạn thanh toán. Công nghệ mới cho phép đổi khóa an toàn và đang được đánh giá trước khi nâng cấp lên mạng chính thức.",
+        "why": "",
+        "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
         "source": "CoinDesk",
-        "publishedAt": "Sat, 05 Dec 2026 16:10:48 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 05:02:08 +0000"
       },
       {
         "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-        "titleVi": "Espresso Systems công bố giải pháp bảo vệ Bitcoin trước máy tính lượng tử",
-        "summary": "Espresso Systems vừa giới thiệu phương pháp thử nghiệm giúp người sở hữu Bitcoin khóa tài sản trước nguy cơ bị máy tính lượng tử tấn công. Giải pháp này chỉ cần sử dụng máy tính xách tay và không yêu cầu nâng cấp toàn bộ mạng lưới.",
-        "why": "Espresso Systems triển khai giải pháp khóa Bitcoin chống máy tính lượng tử chỉ bằng một máy tính xách tay.",
+        "titleVi": "Espresso Systems tuyên bố có thể bảo vệ Bitcoin trước tấn công lượng tử",
+        "summary": "Espresso Systems công bố phương pháp thử nghiệm giúp người nắm giữ Bitcoin khóa tài sản để phòng tấn công lượng tử trong tương lai mà không cần nâng cấp mạng lưới.",
+        "why": "Phương pháp được Espresso Systems giới thiệu không yêu cầu nâng cấp mạng Bitcoin.",
         "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
         "source": "Decrypt",
         "publishedAt": "Sun, 06 Dec 2026 16:01:03 +0000"
       },
       {
         "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-        "titleVi": "Ethereum Foundation cảnh báo lỗ hổng BN254 liên quan Tornado Cash",
-        "summary": "Ethereum Foundation cho biết đường cong mật mã BN254 do Tornado Cash cùng các ứng dụng riêng tư sử dụng không an toàn trước kẻ tấn công thông thường. Tổ chức này đề nghị người dùng thực hiện rút tiền khỏi hệ thống.",
+        "titleVi": "Ethereum Foundation cảnh báo lỗ hổng BN254, khuyên người dùng Tornado Cash rút tiền",
+        "summary": "Ethereum Foundation cảnh báo đường cong BN254 được Tornado Cash và các công cụ bảo mật khác sử dụng không an toàn, kể cả trước các cuộc tấn công không dùng máy tính lượng tử.",
         "why": "",
         "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
         "source": "Decrypt",
@@ -190,6 +190,15 @@
       }
     ],
     "thoi-su": [
+      {
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "titleVi": "Tổng chưởng lý Mỹ nói Nvidia không phạm tội",
+        "summary": "Tổng chưởng lý Mỹ Todd Blanche nói ông không cho rằng Nvidia đã phạm tội. Ông xuất hiện trên nhiều chương trình truyền hình Chủ nhật để bảo vệ công ty.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "source": "TechCrunch",
+        "publishedAt": "Sun, 06 Dec 2026 20:29:22 +0000"
+      },
       {
         "title": "Jensen Huang does not recall",
         "titleVi": "Jensen Huang nói “không nhớ” 138 lần trong phiên điều trần kín",
@@ -201,35 +210,26 @@
       },
       {
         "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "titleVi": "Nvidia nêu vấn đề từ lãnh đạo khi giải trình việc nộp báo cáo trễ",
-        "summary": "Trong hồ sơ mới gửi SEC, Nvidia giải thích việc nộp báo cáo quý muộn và nêu vấn đề về “giọng điệu từ cấp lãnh đạo”, khi cuộc điều tra liên quan đến Jensen Huang tiếp diễn.",
+        "titleVi": "Nvidia nêu vấn đề về lãnh đạo khi giải thích việc nộp báo cáo trễ",
+        "summary": "Trong hồ sơ mới gửi SEC, Nvidia cho biết báo cáo quý bị trễ do vấn đề về “tone at the top”, khi cuộc điều tra liên quan đến Jensen Huang vẫn tiếp diễn.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
         "source": "TechCrunch",
         "publishedAt": "Sat, 05 Dec 2026 01:29:08 +0000"
       },
       {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "titleVi": "TSMC rót thêm 100 tỷ USD vào nhà máy bán dẫn tại Arizona",
-        "summary": "TSMC dự kiến đầu tư thêm 100 tỷ USD vào tổ hợp sản xuất chip ở bang Arizona nhằm đáp ứng nhu cầu vi mạch toàn cầu đang tăng vọt.",
-        "why": "TSMC quyết định rót thêm 100 tỷ USD vào dự án chế tạo chip bán dẫn tại bang Arizona.",
-        "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-        "source": "TechCrunch",
-        "publishedAt": "Fri, 04 Dec 2026 22:07:35 +0000"
-      },
-      {
         "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-        "titleVi": "Các nhóm đua phát triển động cơ hút khí quyển cho vệ tinh quỹ đạo thấp",
-        "summary": "Nhiều nhóm quốc tế đang phát triển hệ thống đẩy hút khí quyển loãng để giúp vệ tinh hoạt động lâu hơn ở quỹ đạo rất thấp, gần khí quyển Trái Đất.",
-        "why": "Hệ thống đẩy được thiết kế để thu khí quyển loãng quanh Trái Đất làm nhiên liệu.",
+        "titleVi": "Các động cơ hút khí quyển cạnh tranh để duy trì vệ tinh ở quỹ đạo rất thấp",
+        "summary": "Nhiều nhóm quốc tế đang phát triển động cơ thu khí quyển loãng của Trái Đất để vệ tinh có thể hoạt động lâu hơn ở quỹ đạo rất thấp, gần khí quyển nhất.",
+        "why": "Các nhóm đang thử công nghệ dùng khí quyển loãng làm nguồn đẩy cho vệ tinh.",
         "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000"
       },
       {
         "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
-        "titleVi": "8 máy sưởi không gian tốt nhất năm 2026",
-        "summary": "Wired thử nghiệm và đo lường 8 máy sưởi di động, đánh giá khả năng làm ấm phòng nhanh, vận hành êm và an toàn.",
+        "titleVi": "Tạp chí Wired công bố 8 mẫu máy sưởi di động tốt nhất năm 2026",
+        "summary": "Tạp chí Wired vừa thử nghiệm và đánh giá 8 mẫu máy sưởi di động hiệu quả nhất cho năm 2026. Các thiết bị này được lựa chọn nhờ khả năng làm ấm không gian nhanh chóng, vận hành êm ái và đảm bảo an toàn.",
         "why": "",
         "link": "https://www.wired.com/gallery/the-best-space-heaters/",
         "source": "Wired",
@@ -237,66 +237,66 @@
       },
       {
         "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-        "titleVi": "Đánh giá Akai MPC Sample: Tạo nhịp điệu trong 5 phút",
-        "summary": "Sau hai tháng sử dụng Akai MPC Sample, tác giả nhận xét thiết bị phù hợp với người muốn tạo nhịp điệu mà không cần dùng máy tính xách tay.",
-        "why": "Tác giả cho biết đã tạo được một đoạn nhịp điệu trong 5 phút.",
+        "titleVi": "Đánh giá thiết bị làm nhạc Akai MPC Sampler sau hai tháng sử dụng",
+        "summary": "Thiết bị Akai MPC Sampler hỗ trợ người dùng làm nhạc độc lập mà không cần tới máy tính cá nhân. Sản phẩm cho phép tạo ra các bản phối hoàn chỉnh chỉ trong 5 phút sau thời gian thử nghiệm thực tế.",
+        "why": "",
         "link": "https://www.wired.com/review/akai-mpc-sample/",
         "source": "Wired",
         "publishedAt": "Sun, 06 Dec 2026 11:05:00 +0000"
       },
       {
-        "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-        "titleVi": "Chuck Schumer không tái tranh cử Thượng viện năm 2028",
-        "summary": "Lãnh đạo phe Dân chủ tại Thượng viện Chuck Schumer sẽ không tái tranh cử năm 2028. Việc ông nghỉ hưu sẽ dẫn đến một cuộc bầu cử sơ bộ rộng mở hiếm thấy để chọn người kế nhiệm tại New York.",
+        "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+        "titleVi": "Trung Quốc vừa phát thải carbon nhiều nhất, vừa dẫn đầu xuất khẩu công nghệ xanh",
+        "summary": "Trung Quốc có lượng phát thải carbon cao nhất thế giới, đồng thời là nhà xuất khẩu công nghệ xanh lớn nhất, bỏ xa các nước khác.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+        "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
         "source": "CNBC",
-        "publishedAt": "Sun, 06 Dec 2026 17:21:36 GMT"
+        "publishedAt": "Mon, 07 Dec 2026 06:47:44 GMT"
       },
       {
-        "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-        "titleVi": "Jensen Huang nhiều lần nói không nhớ khi điều trần về Megaspeed",
-        "summary": "Biên bản phiên điều trần kín cho biết CEO Nvidia Jensen Huang nói không nhớ gần 140 lần và không biết hơn 120 lần khi trả lời các nghị sĩ Hạ viện về Megaspeed.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+        "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+        "titleVi": "Mỹ vô hiệu hóa tàu chở dầu vi phạm lệnh phong tỏa Iran",
+        "summary": "Quân đội Mỹ vừa vô hiệu hóa một tàu chở dầu thương mại khi phương tiện này cố vi phạm lệnh phong tỏa cảng biển Iran. Sự việc xảy ra trong bối cảnh các cuộc đàm phán hòa bình tại Vùng Vịnh đang gặp bế tắc.",
+        "why": "Mỹ đã ngăn chặn một tàu thương mại cố vượt qua lệnh phong tỏa các cảng biển của Iran.",
+        "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
         "source": "CNBC",
-        "publishedAt": "Sat, 05 Dec 2026 13:52:30 GMT"
+        "publishedAt": "Mon, 07 Dec 2026 02:47:29 GMT"
       },
       {
-        "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-        "titleVi": "Người uống rượu vừa phải sống lâu hơn do giàu có hay do chất cồn",
-        "summary": "Một nghiên cứu mới ghi nhận người uống rượu với lượng vừa phải có rủi ro tử vong thấp hơn. Tuy nhiên, kết quả này dường như liên quan tới yếu tố thu nhập cao thay vì lợi ích sức khỏe trực tiếp từ chất cồn.",
-        "why": "Nghiên cứu chỉ ra mối liên hệ giữa thói quen uống rượu vừa phải với mức sống giàu có thay vì tác động trực tiếp từ rượu.",
-        "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sun, 06 Dec 2026 18:41:00 GMT"
-      },
-      {
-        "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-        "titleVi": "Mỹ đề xuất định nghĩa thực phẩm siêu chế biến xếp bánh mì nguyên cám cùng nhóm nước ngọt",
-        "summary": "Mỹ lần đầu tiên đưa ra dự thảo định nghĩa về thực phẩm siêu chế biến nhằm giúp người tiêu dùng nhận biết đồ ăn có hại. Tuy nhiên, quy định này gây tranh cãi khi xếp đa số bánh mì ngũ cốc nguyên cám vào cùng nhóm với nước ngọt.",
+        "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+        "titleVi": "",
+        "summary": "Thế hệ doanh nhân đầu tiên của Trung Quốc hiện phải đối mặt với bài toán chuyển giao doanh nghiệp, liên quan khối tài sản trị giá 3.000 tỷ USD.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sun, 06 Dec 2026 18:39:00 GMT"
+        "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+        "source": "CNBC",
+        "publishedAt": "Mon, 07 Dec 2026 00:52:54 GMT"
       },
       {
-        "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-        "titleVi": "Băn khoăn khi chia đôi hóa đơn 6.000 USD du lịch Giáng sinh của cha mẹ",
-        "summary": "Một người gánh khoản nợ 3.000 USD vào thẻ tín dụng khi chia đều hóa đơn 6.000 USD cùng người anh giàu có. Số tiền này dùng để chi trả vé máy bay và khách sạn cho cha mẹ dịp Giáng sinh.",
+        "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+        "titleVi": "Ba nguyên tắc tích lũy tài sản dài hạn của Warren Buffett",
+        "summary": "Nhà đầu tư Warren Buffett áp dụng phương pháp quản lý tài chính chậm rãi thay vì tìm kiếm lợi nhuận nhanh chóng để gia tăng tài sản. Chiến lược này giúp ông tích lũy khối tài sản lớn trong nhiều thập kỷ qua.",
+        "why": "Warren Buffett nổi tiếng với thói quen ăn đồ ăn nhanh nhưng lại chọn cách tiếp cận tài chính chậm rãi.",
+        "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sun, 06 Dec 2026 23:30:00 GMT"
+      },
+      {
+        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+        "titleVi": "Hai vợ chồng sống bằng lương hưu nhưng ngại dùng khoản tiết kiệm",
+        "summary": "Một cặp vợ chồng cho biết họ sống bằng lương hưu và trợ cấp An sinh Xã hội, dù các tài khoản tạo ra khoảng 4.000 USD mỗi tháng từ lãi trái phiếu và quỹ thị trường tiền tệ.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sun, 06 Dec 2026 18:30:00 GMT"
+        "publishedAt": "Sun, 06 Dec 2026 23:15:00 GMT"
       },
       {
-        "title": "Payward wins conditional OCC approval for US national trust bank",
-        "titleVi": "Payward được OCC chấp thuận có điều kiện lập ngân hàng tín thác",
-        "summary": "OCC chấp thuận có điều kiện để Payward tiến tới thành lập ngân hàng tín thác cấp quốc gia tại Mỹ, chịu sự giám sát liên bang và cung cấp dịch vụ lưu ký tài sản.",
-        "why": "Ngân hàng tín thác dự kiến hoạt động dưới sự giám sát của OCC.",
-        "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Sun, 06 Dec 2026 14:08:00 +0000"
+        "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+        "titleVi": "Chủ tài khoản 700.000 USD được khuyên bán quỹ tương hỗ để bù lỗ thuế",
+        "summary": "Một người có tài khoản đầu tư 700.000 USD cho biết cố vấn đề nghị bán các quỹ tương hỗ để thực hiện chiến lược thu hoạch lỗ thuế; người này băn khoăn hiệu quả của cách làm.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sun, 06 Dec 2026 23:00:00 GMT"
       }
     ]
   }
