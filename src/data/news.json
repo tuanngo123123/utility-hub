@@ -1,302 +1,311 @@
 {
-  "updatedAt": "2026-12-07T09:01:13.312Z",
+  "updatedAt": "2026-12-08T00:43:01.715Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
-        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "titleVi": "Anything đóng cửa công cụ tạo ứng dụng bằng AI",
-        "summary": "Startup Anything ngừng hoạt động công cụ tạo ứng dụng bằng AI, một năm sau khi đạt định giá 100 triệu USD. Công ty khuyên khách hàng chuyển sang dùng Replit.",
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "titleVi": "Instinct hợp tác với DoorDash để tự động hóa khâu giao đồ ăn",
+        "summary": "Instinct và DoorDash bắt tay phát triển dịch vụ giao đồ ăn do tác nhân AI điều phối, có thể tự đặt món cho khách hàng.",
         "why": "",
+        "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+        "source": "TechCrunch",
+        "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000"
+      },
+      {
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "titleVi": "Thỏa thuận bí mật của Nvidia với Bắc Kinh giúp các phòng thí nghiệm AI Trung Quốc bắt kịp",
+        "summary": "DeepSeek cho biết đã dùng công nghệ thuộc thỏa thuận bí mật giữa Nvidia và chính phủ Trung Quốc để huấn luyện mô hình ngôn ngữ lớn tiên tiến vào năm 2024.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "source": "TechCrunch",
+        "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000"
+      },
+      {
+        "title": "Suno wants to redefine what counts as AI-generated music with new label",
+        "titleVi": "Suno ra nhãn mới để phân loại nhạc do AI tạo",
+        "summary": "Suno giới thiệu nhãn mới cho nhạc AI, nhưng nhãn này không có nghĩa quá trình sáng tác không dùng AI hoặc chỉ dùng AI ở mức tối thiểu.",
+        "why": "Nhãn mới không đồng nghĩa với việc tác phẩm ít hoặc không dùng AI.",
+        "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+        "source": "TechCrunch",
+        "publishedAt": "Mon, 07 Dec 2026 20:00:00 +0000"
+      },
+      {
+        "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "titleVi": "OpenAI muốn bác đơn kiện vụ xả súng ở trường học, sau khi tòa từ chối niêm phong hội thoại",
+        "summary": "OpenAI đề nghị bác các vụ kiện liên quan vụ xả súng tại trường học ở Tumbler Ridge và phủ nhận trách nhiệm pháp lý. Trước đó, thẩm phán liên bang bác yêu cầu giữ kín trích đoạn hội thoại ChatGPT.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "source": "TechCrunch",
+        "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000"
+      },
+      {
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "titleVi": "Startup Anything đóng cửa ứng dụng AI từng được định giá 100 triệu USD",
+        "summary": "Startup Anything quyết định ngừng vận hành công cụ tạo ứng dụng bằng AI chỉ sau một năm đạt mức định giá 100 triệu USD. Công ty đang đề xuất khách hàng chuyển sang sử dụng dịch vụ của đối thủ Replit.",
+        "why": "Anything thông báo đóng cửa và khuyên người dùng chuyển sang nền tảng đối thủ Replit.",
         "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
         "source": "TechCrunch",
         "publishedAt": "Sun, 06 Dec 2026 21:42:49 +0000"
       },
       {
-        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-        "titleVi": "CEO Pangram cảnh báo không nên xem công cụ phát hiện AI là tuyệt đối chính xác",
-        "summary": "CEO Pangram Max Spero cho rằng không nên xem công cụ phát hiện nội dung do AI tạo ra của startup là chính xác tuyệt đối.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-        "source": "TechCrunch",
-        "publishedAt": "Sun, 06 Dec 2026 16:32:36 +0000"
-      },
-      {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "titleVi": "OpenAI và Anthropic nói lỗ hổng mật mã mới chưa đe dọa tức thời",
-        "summary": "OpenAI và Anthropic ra tuyên bố chung về nghiên cứu mới phát hiện lỗ hổng mật mã, sau khi thông tin này khiến các cơ quan an ninh liên bang chú ý. Hai công ty nói các lỗ hổng chưa phải mối đe dọa tức thời.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "source": "TechCrunch",
-        "publishedAt": "Sat, 05 Dec 2026 20:22:40 +0000"
-      },
-      {
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "titleVi": "YouTube ngừng chia tiền đăng ký cho nhạc hoàn toàn do AI tạo",
-        "summary": "YouTube ngừng chi trả doanh thu đăng ký cho các bản nhạc hoàn toàn do AI tạo, nhưng không xóa bỏ hay chặn kiếm tiền hoàn toàn với nhạc do AI tạo ra.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "source": "TechCrunch",
-        "publishedAt": "Sat, 05 Dec 2026 18:51:03 +0000"
-      },
-      {
-        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "titleVi": "Doanh thu thường niên của OpenAI được cho là quanh mức 50 tỷ USD",
-        "summary": "Doanh thu theo tốc độ thường niên của OpenAI được cho là quanh mức 50 tỷ USD và gần như đi ngang trong quý. Công ty cũng cho biết gặp lỗi tính phí ở hai mô hình mới; doanh thu quảng cáo có thể đang cải thiện.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "source": "TechCrunch",
-        "publishedAt": "Sat, 05 Dec 2026 00:14:47 +0000"
-      },
-      {
-        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-        "titleVi": "Cuộc đua vệ tinh dùng động cơ hút không khí ở quỹ đạo thấp",
-        "summary": "Các quốc gia đang cạnh tranh để kiểm soát quỹ đạo Trái Đất rất thấp, nơi gần hành tinh nhất. Bài viết cũng đề cập AI và ngành công nghiệp dược phẩm.",
-        "why": "Các động cơ hút không khí đang được phát triển cho vệ tinh hoạt động ở quỹ đạo rất thấp.",
-        "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "titleVi": "Mối lo AI phá mã hé lộ thách thức truyền thông về công nghệ mật mã",
+        "summary": "Sự phát triển của AI dấy lên lo ngại về khả năng phá vỡ các hệ thống mật mã bảo vệ dữ liệu nhạy cảm. Sự cố gần đây cho thấy bài toán truyền thông thông tin phức tạp giữa giới nghiên cứu và công chúng.",
+        "why": "Lo ngại xung quanh AI và công nghệ mật mã hé lộ rào cản truyền thông thông tin kỹ thuật.",
+        "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
         "source": "MIT Tech Review",
-        "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000"
       },
       {
-        "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-        "titleVi": "Tidal loại bỏ 29 triệu bài hát do AI tạo ra và cấm tải lên trong tương lai",
-        "summary": "Nền tảng phát nhạc trực tuyến Tidal chuẩn bị gỡ bỏ 29 triệu ca khúc do trí tuệ nhân tạo tạo ra khỏi hệ thống. Nền tảng này cũng ban hành lệnh cấm vĩnh viễn các bản nhạc AI mới nhằm bảo vệ nghệ sĩ và người nghe.",
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "titleVi": "Nhà khoa học trưởng OpenAI đề xuất xác định điểm dừng phát triển AI",
+        "summary": "Jakub Pachocki, nhà khoa học trưởng OpenAI, lo ngại cuộc chạy đua AI và cho rằng cần thiết lập giới hạn để ngăn phát triển không kiểm soát.",
         "why": "",
-        "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-        "source": "Wired",
-        "publishedAt": "Sun, 06 Dec 2026 12:00:00 +0000"
+        "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+        "source": "MIT Tech Review",
+        "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000"
       },
       {
-        "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-        "titleVi": "Mỹ cân nhắc hạn chế nghiên cứu mật mã học dùng AI",
-        "summary": "Cơ quan An ninh Quốc gia Mỹ đang xem xét áp đặt các hạn chế đối với hoạt động nghiên cứu mật mã dựa trên trí tuệ nhân tạo. Trước yêu cầu từ cơ quan này, các công ty như Google, OpenAI và Anthropic đã tạm dừng một số dự án liên quan.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Mon, 07 Dec 2026 00:57:00 +0000"
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "titleVi": "Jakub Pachocki lo ngại cuộc chạy đua AI không kiểm soát",
+        "summary": "Nhà khoa học trưởng OpenAI Jakub Pachocki cảnh báo cuộc chạy đua AI có thể dẫn đến các hệ thống nguy hiểm nếu việc phát triển không được kiểm soát.",
+        "why": "Jakub Pachocki nói kịch bản ông lo nhất là một cuộc chạy đua AI.",
+        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "source": "MIT Tech Review",
+        "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000"
+      },
+      {
+        "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+        "titleVi": "Principal Financial Group ngắt hệ thống sau hoạt động đáng ngờ",
+        "summary": "Principal Financial Group ngắt một số hệ thống trong nhiều ngày sau khi phát hiện hoạt động đáng ngờ. Các chuyên gia nêu cách bảo vệ khoản tiết kiệm hưu trí trước nguy cơ an ninh mạng.",
+        "why": "Principal Financial Group đã ngắt một số hệ thống trong nhiều ngày.",
+        "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 08 Dec 2026 00:07:59 GMT"
       }
     ],
     "chung-khoan": [
       {
-        "title": "Here’s how AI is hijacking the drug industry from the inside",
-        "titleVi": "Anthropic mở rộng ảnh hưởng trong ngành dược bằng AI",
-        "summary": "Bài viết mô tả cách Anthropic, phòng thí nghiệm AI do Dario Amodei lãnh đạo, đang tìm cách nắm vai trò lớn hơn trong ngành dược.",
-        "why": "Dario Amodei là CEO của Anthropic, công ty AI vừa thực hiện đợt phát hành cổ phiếu lớn nhất lịch sử.",
-        "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-        "source": "MIT Tech Review",
-        "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000"
+        "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+        "titleVi": "QIZ Security gọi vốn thành công 19 triệu USD trong vòng Series A",
+        "summary": "Startup QIZ Security vừa huy động thành công 19 triệu USD tại vòng Series A nhằm tập trung cải thiện công nghệ mã hóa dữ liệu. Công ty muốn giải quyết khía cạnh an ninh mạng phổ biến nhưng thường bị bỏ qua này.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+        "source": "TechCrunch",
+        "publishedAt": "Mon, 07 Dec 2026 13:00:00 +0000"
       },
       {
-        "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-        "titleVi": "Các sàn chứng khoán Mỹ kéo dài giờ giao dịch để tiếp cận nhà đầu tư toàn cầu",
-        "summary": "Các sàn chứng khoán Mỹ đang kéo dài giờ giao dịch, khiến cuộc cạnh tranh thu hút vốn toàn cầu diễn ra ngoài khung giờ thị trường truyền thống.",
-        "why": "Các sàn chứng khoán Mỹ đang mở rộng giờ giao dịch để tiếp cận nhà đầu tư ở nhiều múi giờ.",
-        "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "titleVi": "Fed sắp tăng lãi suất nhưng các bước đi tiếp theo sẽ khó khăn hơn",
+        "summary": "Việc nâng lãi suất được dự báo là quyết định dễ dàng nhất mà Fed phải thực hiện trong thời gian tới. Tuy nhiên, những bước đi chính sách tiếp theo của cơ quan này sẽ đối mặt với nhiều thách thức phức tạp hơn.",
+        "why": "Quyết định tăng lãi suất sắp tới được xem là bước đi dễ dàng nhất của Fed.",
+        "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 04:36:05 GMT"
+        "publishedAt": "Mon, 07 Dec 2026 20:42:19 GMT"
       },
       {
-        "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-        "titleVi": "Các sàn chứng khoán Mỹ bắt đầu giao dịch 23/5",
-        "summary": "Nasdaq và NYSE Arca chính thức triển khai các phiên giao dịch qua đêm từ tối Chủ nhật theo giờ địa phương. Động thái này giúp thị trường chứng khoán Mỹ tiến gần hơn tới mô hình hoạt động liên tục nhằm cạnh tranh nguồn thanh khoản.",
-        "why": "Nasdaq và NYSE Arca bắt đầu mở phiên qua đêm từ 21 giờ tối Chủ nhật theo giờ ET.",
-        "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+        "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+        "titleVi": "Giao dịch chứng khoán tiến gần mô hình 24/7 và rủi ro với nhà đầu tư cá nhân",
+        "summary": "Thị trường chứng khoán đang tiến gần hơn tới mô hình giao dịch liên tục 24/7. Mặc dù gia tăng tính linh hoạt, hình thức này cũng kèm theo những rủi ro đối với nhà đầu tư cá nhân.",
+        "why": "Mô hình giao dịch chứng khoán 24/7 đang tiến gần hơn tới việc triển khai thực tế.",
+        "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
         "source": "CNBC",
-        "publishedAt": "Sun, 06 Dec 2026 14:19:33 GMT"
+        "publishedAt": "Mon, 07 Dec 2026 14:51:53 GMT"
       },
       {
-        "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-        "titleVi": "Cổ phiếu Micron đứng trước nguy cơ giảm giá theo cảnh báo từ Bernstein",
-        "summary": "Công ty phân tích Bernstein cảnh báo lợi thế của Micron ở mảng chip nhớ DRAM truyền thống có thể sớm biến thành bất lợi. Điều này khiến giá cổ phiếu của công ty đứng trước nguy cơ sụt giảm.",
-        "why": "Bernstein nhận định tỷ trọng chip nhớ DRAM truyền thống cao của Micron sắp chuyển từ lợi thế sang bất lợi.",
-        "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+        "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+        "titleVi": "Nasdaq và NYSE Arca bắt đầu giao dịch cổ phiếu qua đêm",
+        "summary": "Nasdaq và NYSE Arca triển khai giao dịch cổ phiếu qua đêm, tiến tới khung giờ 23/5. Chứng khoán Mỹ tiếp tục giảm trong phiên thứ Hai, nối tiếp khởi đầu khó khăn của tháng 12.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Mon, 07 Dec 2026 02:37:00 GMT"
+        "publishedAt": "Tue, 08 Dec 2026 00:27:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-        "titleVi": "Bitcoin phục hồi vượt mốc 48.000 USD",
-        "summary": "Giá Bitcoin phục hồi trở lại vượt mốc 48.000 USD nhờ nỗi lo ngại về mã hóa được xoa dịu. Giới phân tích đánh giá đây là đợt tăng ngắn hạn sau khi thị trường rơi vào trạng thái quá bán kỷ lục trong tuần trước.",
-        "why": "Bitcoin vừa trải qua đợt rơi vào trạng thái quá bán kỷ lục trong tuần trước.",
-        "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+        "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+        "titleVi": "Biến động giá Bitcoin vượt mức thời điểm sàn FTX sụp đổ",
+        "summary": "Mức độ biến động của Bitcoin hiện đã vượt qua khoảng thời gian diễn ra vụ sụp đổ của sàn FTX. Các nhà giao dịch lớn đang theo dõi diễn biến này để xác định hướng đi tiếp theo.",
+        "why": "Độ biến động của Bitcoin đã vượt mức đỉnh từng ghi nhận trong khủng hoảng FTX.",
+        "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 07:26:07 GMT"
+        "publishedAt": "Mon, 07 Dec 2026 19:53:26 GMT"
       },
       {
-        "title": "BN254 explained: What Ethereum’s warning means for crypto",
-        "titleVi": "Ethereum phát cảnh báo liên quan đến chuẩn mật mã BN254",
-        "summary": "Ethereum vừa đưa ra cảnh báo liên quan đến đường cong mật mã BN254. Hàng loạt giao thức, mạng lưới và công cụ lập trình trong ngành tiền mã hóa từng hoặc đang phụ thuộc vào tiêu chuẩn mật mã này.",
+        "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+        "titleVi": "Bitcoin xuất hiện tín hiệu tạo đáy dựa trên các đợt sụt giảm trước đây",
+        "summary": "Dựa trên dữ liệu từ các đợt sụt giảm trong quá khứ, giá Bitcoin đang xuất hiện dấu hiệu tạo đáy. Chuyên gia Mike Khouw đã đưa ra các phân tích về xu hướng của thị trường.",
         "why": "",
-        "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+        "source": "CNBC",
+        "publishedAt": "Mon, 07 Dec 2026 22:19:46 GMT"
+      },
+      {
+        "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+        "titleVi": "Nỗi lo AI phá mã hóa làm dấy lên cảnh báo mới về Bitcoin",
+        "summary": "Ngành tiền mã hóa lại đối mặt cảnh báo về tương lai Bitcoin, lần này liên quan đến nguy cơ AI phá mã hóa. Bitcoin từng phục hồi sau các đợt siết quản lý và những vụ sụp đổ lớn trong ngành.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Mon, 07 Dec 2026 21:51:00 GMT"
+      },
+      {
+        "title": "Bitcoin treasury firms split on strategy amid market downturn",
+        "titleVi": "Các công ty nắm Bitcoin chia rẽ chiến lược giữa đợt giảm giá",
+        "summary": "Strive và Strategy tiếp tục mua Bitcoin, trong khi Smarter Web bán BTC để trả nợ; Metaplanet hủy mục tiêu tích lũy đến cuối năm.",
+        "why": "",
+        "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 07 Dec 2026 06:00:11 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 22:18:21 +0000"
       },
       {
-        "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-        "titleVi": "Ethereum Foundation cảnh báo về độ an toàn của Tornado Cash",
-        "summary": "Ethereum Foundation cho rằng công nghệ mật mã phía sau Tornado Cash không còn đáng tin cậy. Dù vậy, nhiều chuyên gia mật mã học đã lên tiếng nghi ngờ tính chính xác của thông tin cảnh báo này.",
+        "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+        "titleVi": "Giới ngân hàng ủng hộ Maxine Waters trở lại ghế chủ tịch ủy ban Hạ viện",
+        "summary": "Theo Bloomberg, các ngân hàng ủng hộ nỗ lực giành lại ghế chủ tịch ủy ban Hạ viện của Maxine Waters, sau nhiều tháng vận động hạn chế phần thưởng stablecoin cạnh tranh với tiền gửi truyền thống.",
         "why": "",
-        "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Sun, 06 Dec 2026 23:49:31 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 22:05:31 +0000"
       },
       {
-        "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-        "titleVi": "Bitcoin tăng 2% sau tuần sụt giảm mạnh nhất kể từ sự cố Three Arrows",
-        "summary": "Đồng Bitcoin đã tăng giá 2% sau khi trải qua mức sụt giảm 22% trong tuần trước. Sự phục hồi xuất hiện khi các công ty AI làm rõ mối lo ngại về mã hóa và thị trường cho thấy dấu hiệu bị bán quá mức.",
-        "why": "Giá Bitcoin tăng 2% ngay sau tuần giảm tới 22%.",
-        "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
-        "source": "CoinDesk",
-        "publishedAt": "Mon, 07 Dec 2026 05:27:16 +0000"
+        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+        "titleVi": "Bitcoin phục hồi khi nhà đầu tư cân nhắc rủi ro lượng tử và quyết định của Fed",
+        "summary": "Bitcoin lấy lại một phần giá trị khi nhà đầu tư theo dõi rủi ro lượng tử và quyết định lãi suất cuối năm của Fed; dòng tiền rút mạnh khỏi ETF cùng nhu cầu yếu phủ bóng lên đà hồi phục.",
+        "why": "Nhà đầu tư đang chờ quyết định lãi suất cuối năm của Fed.",
+        "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Mon, 07 Dec 2026 21:21:48 +0000"
       },
       {
-        "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
-        "titleVi": "Lloyds Bank gia nhập danh sách đăng ký tài sản mã hóa của FCA",
-        "summary": "Lloyds Bank, ngân hàng lớn thứ ba tại Anh, đã chính thức ghi tên vào danh sách đăng ký tài sản mã hóa của FCA vào ngày 4 tháng 12.",
+        "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
+        "titleVi": "Thượng viện Mỹ phê chuẩn các ủy viên mới của SEC và CFTC",
+        "summary": "Thượng viện Mỹ phê chuẩn 103 đề cử, trong đó SEC và CFTC mỗi cơ quan có hai ủy viên mới, gồm một người thuộc đảng Dân chủ.",
         "why": "",
-        "link": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+        "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
         "source": "CoinDesk",
-        "publishedAt": "Mon, 07 Dec 2026 05:15:43 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 23:21:40 +0000"
       },
       {
-        "title": "XRP Ledger tests quantum-safe security without restarting its network",
-        "titleVi": "XRP Ledger thử nghiệm thành công bảo mật kháng lượng tử",
-        "summary": "XRP Ledger Foundation đã thử nghiệm thành công các chữ ký kháng lượng tử trên mạng thực nghiệm mà không làm gián đoạn thanh toán. Công nghệ mới cho phép đổi khóa an toàn và đang được đánh giá trước khi nâng cấp lên mạng chính thức.",
+        "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
+        "titleVi": "Các thương vụ sáp nhập tiền mã hóa năm 2027 hướng tới mở rộng quy mô",
+        "summary": "Năm 2027, các công ty tiền mã hóa và tài chính truyền thống nhắm tới thương vụ trong lĩnh vực thanh toán, lưu ký và token hóa. Việc giám sát lợi nhuận chặt hơn khiến các công ty nhỏ tìm đối tác.",
         "why": "",
-        "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+        "link": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
         "source": "CoinDesk",
-        "publishedAt": "Mon, 07 Dec 2026 05:02:08 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 18:54:56 +0000"
       },
       {
-        "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-        "titleVi": "Espresso Systems tuyên bố có thể bảo vệ Bitcoin trước tấn công lượng tử",
-        "summary": "Espresso Systems công bố phương pháp thử nghiệm giúp người nắm giữ Bitcoin khóa tài sản để phòng tấn công lượng tử trong tương lai mà không cần nâng cấp mạng lưới.",
-        "why": "Phương pháp được Espresso Systems giới thiệu không yêu cầu nâng cấp mạng Bitcoin.",
-        "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+        "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+        "titleVi": "Thợ đào Bitcoin đời đầu chuyển 714 triệu USD sau nhiều năm đóng băng",
+        "summary": "Một thợ đào Bitcoin đời đầu vừa di chuyển lượng tiền mã hóa trị giá 714 triệu USD sau thời gian dài không hoạt động. Theo Galaxy, ví này có thể chuyển tổng cộng hơn 1 tỷ USD, trong khi nghiên cứu cho thấy chỉ 9,7% số coin được kích hoạt chảy về các sàn giao",
+        "why": "",
+        "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
         "source": "Decrypt",
-        "publishedAt": "Sun, 06 Dec 2026 16:01:03 +0000"
-      },
-      {
-        "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-        "titleVi": "Ethereum Foundation cảnh báo lỗ hổng BN254, khuyên người dùng Tornado Cash rút tiền",
-        "summary": "Ethereum Foundation cảnh báo đường cong BN254 được Tornado Cash và các công cụ bảo mật khác sử dụng không an toàn, kể cả trước các cuộc tấn công không dùng máy tính lượng tử.",
-        "why": "",
-        "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-        "source": "Decrypt",
-        "publishedAt": "Sun, 06 Dec 2026 15:18:20 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 22:31:03 +0000"
       }
     ],
     "thoi-su": [
       {
-        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-        "titleVi": "Tổng chưởng lý Mỹ nói Nvidia không phạm tội",
-        "summary": "Tổng chưởng lý Mỹ Todd Blanche nói ông không cho rằng Nvidia đã phạm tội. Ông xuất hiện trên nhiều chương trình truyền hình Chủ nhật để bảo vệ công ty.",
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "titleVi": "Tesla và SpaceX hủy kế hoạch sáp nhập vì bất đồng định giá",
+        "summary": "Tesla và SpaceX dừng kế hoạch sáp nhập do bất đồng về định giá. Tesla cũng giải thể ủy ban đặc biệt được lập để xử lý thương vụ.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
         "source": "TechCrunch",
-        "publishedAt": "Sun, 06 Dec 2026 20:29:22 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 14:09:15 +0000"
       },
       {
-        "title": "Jensen Huang does not recall",
-        "titleVi": "Jensen Huang nói “không nhớ” 138 lần trong phiên điều trần kín",
-        "summary": "Trong phiên điều trần kín trước Quốc hội, CEO Nvidia Jensen Huang nói “tôi không nhớ” 138 lần và “tôi không biết” 122 lần.",
+        "title": "Cohere updates its open source transcription model, launches a nano version",
+        "titleVi": "Cohere cập nhật mô hình chuyển thoại thành văn bản và ra mắt phiên bản nano",
+        "summary": "Cohere vừa nâng cấp mô hình chuyển đổi giọng nói mã nguồn mở, đồng thời phát hành thêm một phiên bản nano rút gọn. Mô hình mới bổ sung chế độ lọc sạch lời nói, rất thích hợp cho nhu cầu đọc chép văn bản.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
         "source": "TechCrunch",
-        "publishedAt": "Sat, 05 Dec 2026 16:45:11 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 14:00:00 +0000"
       },
       {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "titleVi": "Nvidia nêu vấn đề về lãnh đạo khi giải thích việc nộp báo cáo trễ",
-        "summary": "Trong hồ sơ mới gửi SEC, Nvidia cho biết báo cáo quý bị trễ do vấn đề về “tone at the top”, khi cuộc điều tra liên quan đến Jensen Huang vẫn tiếp diễn.",
+        "title": "A love letter to arcades: How I helped make Arcade Dreams",
+        "titleVi": "Arcade Dreams tái hiện lịch sử phát triển của trò chơi điện tử xèng",
+        "summary": "Dự án Arcade Dreams khai thác lịch sử trò chơi điện tử xèng, từ máy giải trí cơ khí thời kỳ đầu đến những tựa game hiện đại. Tác phẩm chia sẻ hành trình sản xuất cùng niềm đam mê dành cho dòng game này.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "source": "TechCrunch",
-        "publishedAt": "Sat, 05 Dec 2026 01:29:08 +0000"
+        "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+        "source": "Ars Technica",
+        "publishedAt": "Mon, 07 Dec 2026 14:37:31 +0000"
       },
       {
-        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-        "titleVi": "Các động cơ hút khí quyển cạnh tranh để duy trì vệ tinh ở quỹ đạo rất thấp",
-        "summary": "Nhiều nhóm quốc tế đang phát triển động cơ thu khí quyển loãng của Trái Đất để vệ tinh có thể hoạt động lâu hơn ở quỹ đạo rất thấp, gần khí quyển nhất.",
-        "why": "Các nhóm đang thử công nghệ dùng khí quyển loãng làm nguồn đẩy cho vệ tinh.",
-        "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-        "source": "MIT Tech Review",
-        "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
-        "titleVi": "Tạp chí Wired công bố 8 mẫu máy sưởi di động tốt nhất năm 2026",
-        "summary": "Tạp chí Wired vừa thử nghiệm và đánh giá 8 mẫu máy sưởi di động hiệu quả nhất cho năm 2026. Các thiết bị này được lựa chọn nhờ khả năng làm ấm không gian nhanh chóng, vận hành êm ái và đảm bảo an toàn.",
+        "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+        "titleVi": "Lời khai của luật sư Nvidia khác với lời kể của Jensen Huang",
+        "summary": "Trong lời khai trước Quốc hội được công bố hôm thứ Hai, Tim Teter trình bày thận trọng hơn Jensen Huang về nỗ lực tuân thủ các biện pháp kiểm soát xuất khẩu của Mỹ.",
         "why": "",
-        "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+        "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
         "source": "Wired",
-        "publishedAt": "Sun, 06 Dec 2026 11:30:00 +0000"
+        "publishedAt": "Tue, 08 Dec 2026 00:15:08 +0000"
       },
       {
-        "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-        "titleVi": "Đánh giá thiết bị làm nhạc Akai MPC Sampler sau hai tháng sử dụng",
-        "summary": "Thiết bị Akai MPC Sampler hỗ trợ người dùng làm nhạc độc lập mà không cần tới máy tính cá nhân. Sản phẩm cho phép tạo ra các bản phối hoàn chỉnh chỉ trong 5 phút sau thời gian thử nghiệm thực tế.",
+        "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
+        "titleVi": "Thức ăn The Farmer’s Dog khiến chú chó kén ăn hào hứng hơn",
+        "summary": "Tác giả Wired cho biết chú chó goldendoodle Howie vốn ít hào hứng với thức ăn, nhưng đã thích thú hơn sau khi dùng sản phẩm của The Farmer’s Dog.",
         "why": "",
-        "link": "https://www.wired.com/review/akai-mpc-sample/",
+        "link": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
         "source": "Wired",
-        "publishedAt": "Sun, 06 Dec 2026 11:05:00 +0000"
+        "publishedAt": "Mon, 07 Dec 2026 22:01:05 +0000"
       },
       {
-        "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-        "titleVi": "Trung Quốc vừa phát thải carbon nhiều nhất, vừa dẫn đầu xuất khẩu công nghệ xanh",
-        "summary": "Trung Quốc có lượng phát thải carbon cao nhất thế giới, đồng thời là nhà xuất khẩu công nghệ xanh lớn nhất, bỏ xa các nước khác.",
+        "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
+        "titleVi": "NASA công bố những hình ảnh đầu tiên từ kính thiên văn Roman",
+        "summary": "NASA công bố những hình ảnh đầu tiên từ kính thiên văn không gian Roman; một số nhà thiên văn xúc động trước khung cảnh vũ trụ trong ảnh.",
+        "why": "Một số nhà thiên văn cho biết những hình ảnh mới khiến họ rơi nước mắt.",
+        "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+        "source": "Wired",
+        "publishedAt": "Mon, 07 Dec 2026 21:50:54 +0000"
+      },
+      {
+        "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+        "titleVi": "Cố vấn pháp lý Nvidia mâu thuẫn lời nói với CEO Jensen Huang về Megaspeed",
+        "summary": "Hai ủy ban Hạ viện Mỹ đã công bố biên bản phỏng vấn với cố vấn pháp lý Tim Teter của Nvidia. Nội dung làm việc cho thấy phát biểu của ông Teter mâu thuẫn với CEO Jensen Huang về việc chặn bán hàng cho Megaspeed.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+        "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 06:47:44 GMT"
+        "publishedAt": "Tue, 08 Dec 2026 00:00:31 GMT"
       },
       {
-        "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-        "titleVi": "Mỹ vô hiệu hóa tàu chở dầu vi phạm lệnh phong tỏa Iran",
-        "summary": "Quân đội Mỹ vừa vô hiệu hóa một tàu chở dầu thương mại khi phương tiện này cố vi phạm lệnh phong tỏa cảng biển Iran. Sự việc xảy ra trong bối cảnh các cuộc đàm phán hòa bình tại Vùng Vịnh đang gặp bế tắc.",
-        "why": "Mỹ đã ngăn chặn một tàu thương mại cố vượt qua lệnh phong tỏa các cảng biển của Iran.",
-        "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 02:47:29 GMT"
-      },
-      {
-        "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-        "titleVi": "",
-        "summary": "Thế hệ doanh nhân đầu tiên của Trung Quốc hiện phải đối mặt với bài toán chuyển giao doanh nghiệp, liên quan khối tài sản trị giá 3.000 tỷ USD.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 00:52:54 GMT"
-      },
-      {
-        "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-        "titleVi": "Ba nguyên tắc tích lũy tài sản dài hạn của Warren Buffett",
-        "summary": "Nhà đầu tư Warren Buffett áp dụng phương pháp quản lý tài chính chậm rãi thay vì tìm kiếm lợi nhuận nhanh chóng để gia tăng tài sản. Chiến lược này giúp ông tích lũy khối tài sản lớn trong nhiều thập kỷ qua.",
-        "why": "Warren Buffett nổi tiếng với thói quen ăn đồ ăn nhanh nhưng lại chọn cách tiếp cận tài chính chậm rãi.",
-        "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+        "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+        "titleVi": "Gia đình chồng gạch tên cháu khỏi di chúc của bà rồi cắt đứt liên lạc",
+        "summary": "Một độc giả phản ánh việc gia đình người chú gạch tên vợ chồng cô khỏi di chúc của bà nội rồi cắt đứt liên lạc. Chuyên gia cố vấn hướng dẫn cách tra cứu hồ sơ di sản tại tòa án địa phương để xác minh quyền thừa kế hợp pháp.",
+        "why": "Người chú nắm quyền quản lý di sản từ chối phản hồi mọi thư điện tử và cuộc gọi từ cháu mình.",
+        "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sun, 06 Dec 2026 23:30:00 GMT"
+        "publishedAt": "Mon, 07 Dec 2026 23:15:00 GMT"
       },
       {
         "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-        "titleVi": "Hai vợ chồng sống bằng lương hưu nhưng ngại dùng khoản tiết kiệm",
-        "summary": "Một cặp vợ chồng cho biết họ sống bằng lương hưu và trợ cấp An sinh Xã hội, dù các tài khoản tạo ra khoảng 4.000 USD mỗi tháng từ lãi trái phiếu và quỹ thị trường tiền tệ.",
-        "why": "",
+        "titleVi": "Vợ chồng hưu trí nhận 4.000 USD tiền lãi hằng tháng vẫn sợ tiêu khoản tiết kiệm",
+        "summary": "Dù có thu nhập từ lương hưu và khoảng 4.000 USD tiền lãi hằng tháng từ trái phiếu, một cặp vợ chồng vẫn lo sợ không dám dùng tới tiền tiết kiệm tích lũy. Chuyên gia tư vấn cách điều chỉnh tâm lý để họ yên tâm sử dụng ngân sách hưu trí.",
+        "why": "Các tài khoản trái phiếu và thị trường tiền tệ của cặp vợ chồng tạo ra 4.000 USD tiền lãi hằng tháng.",
         "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sun, 06 Dec 2026 23:15:00 GMT"
+        "publishedAt": "Mon, 07 Dec 2026 21:45:00 GMT"
       },
       {
-        "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-        "titleVi": "Chủ tài khoản 700.000 USD được khuyên bán quỹ tương hỗ để bù lỗ thuế",
-        "summary": "Một người có tài khoản đầu tư 700.000 USD cho biết cố vấn đề nghị bán các quỹ tương hỗ để thực hiện chiến lược thu hoạch lỗ thuế; người này băn khoăn hiệu quả của cách làm.",
+        "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+        "titleVi": "Kalshi nói còn quá sớm để Tòa án Tối cao can thiệp vào thị trường dự đoán",
+        "summary": "Kalshi cho rằng các quy định mới và sắp ban hành của CFTC khiến Tòa án Tối cao chưa cần quyết định liệu thị trường dự đoán có vi phạm luật cờ bạc cấp bang hay không.",
+        "why": "Kalshi viện dẫn các quy định mới và sắp ban hành của CFTC.",
+        "link": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
+        "source": "CoinDesk",
+        "publishedAt": "Mon, 07 Dec 2026 19:09:10 +0000"
+      },
+      {
+        "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+        "titleVi": "Tivi thông minh Hisense bị phát hiện âm thầm thu thập dữ liệu màn hình",
+        "summary": "Chuyên gia nghiên cứu phát hiện tivi thông minh Hisense âm thầm gửi dữ liệu hình ảnh hiển thị trên màn hình, bao gồm trò chơi PS5 và nội dung trực tuyến, đến công ty quảng cáo. Tùy chọn tắt chia sẻ quyền riêng tư trong phần cài đặt vẫn không ngăn chặn được",
         "why": "",
-        "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sun, 06 Dec 2026 23:00:00 GMT"
+        "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+        "source": "Decrypt",
+        "publishedAt": "Mon, 07 Dec 2026 21:36:04 +0000"
       }
     ]
   }

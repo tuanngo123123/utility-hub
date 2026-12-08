@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-07T08:47:53.434Z",
+  "updatedAt": "2026-12-08T00:38:54.011Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
   "items": [
     {
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 11831,
+      "stars": 12718,
       "language": "Rust",
-      "purpose": "Công cụ dựng mô hình 3D dạng B-rep cho AI agent, có giao diện dòng lệnh và máy chủ MCP."
+      "purpose": "Công cụ dựng hình 3D siêu nhẹ viết bằng Rust dành cho các đại lý AI."
     },
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 7058,
+      "stars": 9301,
       "language": "HLSL",
-      "purpose": "Lớp tương thích giúp chạy trò chơi Xbox Series trên Windows qua D3D12."
+      "purpose": "Lớp tương thích hỗ trợ chạy các ứng dụng Xbox Series trên Windows Direct3D 12."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 4678,
+      "stars": 5071,
       "language": "C++",
-      "purpose": "Chạy ứng dụng macOS trên máy tính Windows với cửa sổ ứng dụng tích hợp."
+      "purpose": "Công cụ hỗ trợ chạy trực tiếp các ứng dụng macOS trên máy tính Windows."
     },
     {
-      "name": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "description": "MCP Filesystem Tools",
-      "stars": 2732,
-      "language": "Rust",
-      "purpose": "Công cụ MCP để làm việc với hệ thống tệp."
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 2365,
+      "language": "JavaScript",
+      "purpose": ""
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "stars": 1753,
+      "stars": 1814,
       "language": "Python",
-      "purpose": "Mô hình ngôn ngữ Transformer tự huấn luyện, kèm quy trình tiền huấn luyện, tinh chỉnh và suy luận."
+      "purpose": "Mô hình AI Transformer 326M tham số kèm đầy đủ quy trình huấn luyện và suy luận."
     },
     {
-      "name": "okimesem1983/blender-ai-mcp-addon",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": 1580,
-      "language": "",
-      "purpose": "Tiện ích Blender tích hợp trợ lý AI và máy chủ MCP để trò chuyện, thao tác cảnh 3D và viết script Python."
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": "",
+      "stars": 1494,
+      "language": "C++",
+      "purpose": ""
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "pollinations-openai"
+  "purposeModel": "gemini-3.5-flash"
 }
