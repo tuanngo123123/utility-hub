@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:09:45.763Z",
+  "updatedAt": "2026-12-08T22:30:48.729Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,76 +49,84 @@
   ],
   "items": [
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000",
-      "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000",
-      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
-    },
-    {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 07 Dec 2026 20:00:00 +0000",
-      "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
-    },
-    {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000",
-      "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
-    },
-    {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 07 Dec 2026 14:09:15 +0000",
-      "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
-    },
-    {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
-    },
-    {
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch",
       "group": "chung-khoan",
-      "publishedAt": "Mon, 07 Dec 2026 13:00:00 +0000",
-      "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+      "publishedAt": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
     },
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch",
+      "group": "chung-khoan",
+      "publishedAt": "Tue, 08 Dec 2026 20:08:46 +0000",
+      "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "source": "TechCrunch",
       "group": "ai",
-      "publishedAt": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "description": "Anything is recommending that its app-building customers migrate to rival Replit."
+      "publishedAt": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
     },
     {
-      "title": "A love letter to arcades: How I helped make Arcade Dreams",
-      "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-      "source": "Ars Technica",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 08 Dec 2026 18:04:02 +0000",
+      "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
       "group": "thoi-su",
-      "publishedAt": "Mon, 07 Dec 2026 14:37:31 +0000",
-      "description": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.]]>"
+      "publishedAt": "Tue, 08 Dec 2026 17:00:38 +0000",
+      "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review",
+      "group": "ai",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+    },
+    {
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "source": "MIT Tech Review",
+      "group": "ai",
+      "publishedAt": "Tue, 08 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…"
     },
     {
       "title": "Why nostalgia and retro tech went mainstream this year",
@@ -129,188 +137,157 @@
       "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…"
     },
     {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Tech Review",
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "source": "Wired",
       "group": "ai",
-      "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…"
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "description": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images."
     },
     {
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…"
-    },
-    {
-      "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
-      "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
+      "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+      "link": "https://www.wired.com/story/best-college-laptops/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "description": "Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home."
+      "publishedAt": "Tue, 08 Dec 2026 14:30:00 +0000",
+      "description": "Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks."
     },
     {
-      "title": "The Data Center Industry Promises It’s Going to Do Better",
-      "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+      "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
+      "link": "https://www.wired.com/review/commodore-callback-8020/",
       "source": "Wired",
       "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "description": "A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback."
+      "publishedAt": "Tue, 08 Dec 2026 13:00:00 +0000",
+      "description": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience."
     },
     {
-      "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
-      "link": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 10:30:00 +0000",
-      "description": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial."
-    },
-    {
-      "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-      "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 10:10:20 GMT",
-      "description": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down."
+      "publishedAt": "Tue, 08 Dec 2026 21:54:50 GMT",
+      "description": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China."
     },
     {
-      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
       "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Tue, 08 Dec 2026 11:00:01 GMT",
-      "description": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups."
+      "publishedAt": "Tue, 08 Dec 2026 20:29:54 GMT",
+      "description": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so."
     },
     {
-      "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 08 Dec 2026 22:01:48 GMT",
+      "description": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business."
+    },
+    {
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Tue, 08 Dec 2026 19:52:12 GMT",
+      "description": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet."
+    },
+    {
+      "title": "Congress scrambles to avoid government shutdown looming days away",
+      "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 08 Dec 2026 21:38:30 GMT",
+      "description": "The House and Senate are on different pages with the U.S. government just days away from shutting down."
+    },
+    {
+      "title": "Peterson: Why this could be the last boring Fed meeting",
       "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
       "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Tue, 08 Dec 2026 10:00:01 GMT",
+      "publishedAt": "Tue, 08 Dec 2026 16:05:05 GMT",
       "description": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
     },
     {
-      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-      "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 00:00:31 GMT",
-      "description": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang."
-    },
-    {
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Mon, 07 Dec 2026 20:42:19 GMT",
-      "description": "Raising rates might be the easiest decision the Fed will have to make for a while."
-    },
-    {
-      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 06:31:53 GMT",
-      "description": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict."
-    },
-    {
-      "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
-      "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 11:06:00 GMT",
-      "description": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S."
-    },
-    {
-      "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
-      "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+      "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Tue, 08 Dec 2026 10:18:00 GMT",
-      "description": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets"
+      "publishedAt": "Tue, 08 Dec 2026 22:26:00 GMT",
+      "description": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes."
     },
     {
-      "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
-      "link": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 10:04:00 GMT",
-      "description": "“Sister, Sister” star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she’s building a farm for her family."
+      "group": "chung-khoan",
+      "publishedAt": "Tue, 08 Dec 2026 22:24:00 GMT",
+      "description": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst."
     },
     {
-      "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
-      "link": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 10:02:00 GMT",
-      "description": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million."
+      "group": "chung-khoan",
+      "publishedAt": "Tue, 08 Dec 2026 22:20:00 GMT",
+      "description": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips."
     },
     {
-      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-      "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 11:00:47 +0000",
-      "description": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit."
+      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Tue, 08 Dec 2026 22:16:00 GMT",
+      "description": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows"
     },
     {
-      "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-      "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Tue, 08 Dec 2026 10:31:57 +0000",
-      "description": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore."
+      "publishedAt": "Tue, 08 Dec 2026 21:19:13 +0000",
+      "description": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry."
     },
     {
-      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-      "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Tue, 08 Dec 2026 10:03:06 +0000",
-      "description": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification."
+      "publishedAt": "Tue, 08 Dec 2026 19:36:24 +0000",
+      "description": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe."
     },
     {
-      "title": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
-      "link": "https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5",
-      "source": "CoinDesk",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 08 Dec 2026 10:06:51 +0000",
-      "description": "Major players are getting bullish on Treasury notes and that could influence broader financial markets, including cryptocurrencies."
+      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Tue, 08 Dec 2026 18:14:25 +0000",
+      "description": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them."
     },
     {
-      "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
-      "link": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
+      "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+      "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Tue, 08 Dec 2026 09:54:03 +0000",
-      "description": "Aptos chose hash-based digital signatures over the lattice-based approach favored by much of the tech industry, though hash-based signatures take longer to verify."
+      "publishedAt": "Tue, 08 Dec 2026 18:29:00 +0000",
+      "description": "Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and Uniswap."
     },
     {
-      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-      "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
       "source": "CoinDesk",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 08 Dec 2026 05:29:43 +0000",
-      "description": "With a December rate increase fully priced into futures markets, digital-asset desks and Wall Street are turning their focus to Chair Kevin Warsh’s press conference and the Summary of Economic Projections for signals on how far monetary tightening will go."
-    },
-    {
-      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-      "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-      "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Tue, 08 Dec 2026 10:52:16 +0000",
-      "description": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected."
+      "publishedAt": "Tue, 08 Dec 2026 17:07:13 +0000",
+      "description": "The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts."
     },
     {
-      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-      "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-      "source": "Decrypt",
-      "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 10:12:57 +0000",
-      "description": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear."
+      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+      "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Tue, 08 Dec 2026 16:30:22 +0000",
+      "description": "The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security."
     }
-  ]
+  ],
+  "error": "Decrypt: The operation was aborted due to timeout"
 }

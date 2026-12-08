@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:09:44.091Z",
+  "updatedAt": "2026-12-08T22:30:23.080Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -7,52 +7,52 @@
     {
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 13359,
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 13887,
       "language": "Rust",
-      "purpose": "Phiên bản Blender rút gọn bằng Rust dành cho các agent AI hỗ trợ dựng hình 3D."
+      "purpose": "Công cụ dựng hình 3D bằng Rust cho AI agent, có giao diện dòng lệnh và máy chủ MCP."
     },
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 10471,
+      "stars": 11854,
       "language": "HLSL",
-      "purpose": "Mã nguồn lớp tương thích cho phép chạy phần mềm Xbox Series trên Windows D3D12."
+      "purpose": "Lớp tương thích giúp chạy trò chơi Xbox Series trên Windows với D3D12."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 5434,
+      "stars": 5717,
       "language": "C++",
-      "purpose": "Công cụ hỗ trợ chạy trực tiếp các ứng dụng macOS ngay trên màn hình Windows."
+      "purpose": "Chạy ứng dụng macOS trên máy tính Windows với cửa sổ ứng dụng tích hợp."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 3152,
+      "stars": 3538,
       "language": "JavaScript",
-      "purpose": ""
+      "purpose": "Chơi game và học mọi thứ."
     },
     {
       "name": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "description": "",
-      "stars": 2096,
+      "stars": 2341,
       "language": "C++",
       "purpose": ""
     },
     {
-      "name": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "stars": 1848,
-      "language": "Python",
-      "purpose": "Mô hình Transformer 326M tham số đi kèm trọn bộ quy trình huấn luyện và suy luận."
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "stars": 1924,
+      "language": "JavaScript",
+      "purpose": "Kỹ năng cho AI agent tạo game và hoạt ảnh pixel art."
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "pollinations-openai"
 }
