@@ -1,6 +1,8 @@
 // Dữ liệu mục Sinh viên (/sinh-vien/) — NỘI DUNG LẤY TỪ BÁO CÁO NGHIÊN
 // CỨU ĐÃ KIỂM CHỨNG (~/workspace/nghien-cuu-sinh-vien/bao-cao.md,
 // 18/11/2026). KHÔNG tự thêm khóa học hay ưu đãi ngoài báo cáo.
+// Ngoại lệ: AI Engineering from Scratch do Tuấn chọn thêm 08/12/2026,
+// đã kiểm chứng trang chính thức cùng ngày (miễn phí, không đăng ký).
 // Ranh giới pháp lý (§2.5): chỉ link nguồn miễn phí CHÍNH THỨC + nội
 // dung gốc tự viết; TUYỆT ĐỐI KHÔNG: "Coursera audit toàn khóa" (đã bỏ
 // từ 8/8/2025), Google Digital Garage (đã đóng 2025), Canva for
@@ -18,6 +20,13 @@ export const COURSES = [
     learn: 'Lập trình: web, JavaScript, Python, khoa học dữ liệu, ML; tiếng Anh cho dev.',
     free: 'Miễn phí 100% cả chứng chỉ — tổ chức từ thiện, không có gói trả phí. Học tương tác + 5 dự án + thi miễn phí, chứng chỉ có URL công khai để đưa vào CV.',
     cond: 'Tài khoản miễn phí (email bất kỳ) để lưu tiến độ.',
+  },
+  {
+    name: 'AI Engineering from Scratch',
+    url: 'https://aiengineeringfromscratch.com',
+    learn: 'Học kỹ thuật AI từ nền tảng: 542 bài, 20 giai đoạn, tự viết thuật toán từ toán gốc trước khi dùng framework; code Python, TypeScript, Rust, Julia, Go.',
+    free: 'Miễn phí, không tường phí, không cần đăng ký; mã nguồn mở giấy phép MIT. Không cấp chứng chỉ.',
+    cond: 'Bài học bằng tiếng Anh, hợp người đã biết lập trình cơ bản.',
   },
   {
     name: 'MIT OpenCourseWare',
