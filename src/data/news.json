@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:43:01.715Z",
+  "updatedAt": "2026-12-08T11:15:09.282Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
@@ -42,169 +42,169 @@
       },
       {
         "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "titleVi": "Startup Anything đóng cửa ứng dụng AI từng được định giá 100 triệu USD",
-        "summary": "Startup Anything quyết định ngừng vận hành công cụ tạo ứng dụng bằng AI chỉ sau một năm đạt mức định giá 100 triệu USD. Công ty đang đề xuất khách hàng chuyển sang sử dụng dịch vụ của đối thủ Replit.",
-        "why": "Anything thông báo đóng cửa và khuyên người dùng chuyển sang nền tảng đối thủ Replit.",
+        "titleVi": "Anything đóng cửa công cụ tạo ứng dụng AI sau một năm đạt định giá 100 triệu USD",
+        "summary": "Startup Anything đóng cửa công cụ xây dựng ứng dụng AI, một năm sau khi đạt định giá 100 triệu USD; công ty khuyên khách hàng chuyển sang Replit.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
         "source": "TechCrunch",
         "publishedAt": "Sun, 06 Dec 2026 21:42:49 +0000"
       },
       {
         "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-        "titleVi": "Mối lo AI phá mã hé lộ thách thức truyền thông về công nghệ mật mã",
-        "summary": "Sự phát triển của AI dấy lên lo ngại về khả năng phá vỡ các hệ thống mật mã bảo vệ dữ liệu nhạy cảm. Sự cố gần đây cho thấy bài toán truyền thông thông tin phức tạp giữa giới nghiên cứu và công chúng.",
-        "why": "Lo ngại xung quanh AI và công nghệ mật mã hé lộ rào cản truyền thông thông tin kỹ thuật.",
+        "titleVi": "Lo ngại AI phá mã hóa tiết lộ lỗ hổng truyền thông giữa các ngành",
+        "summary": "Sự cố cảnh báo AI có thể phá vỡ các thuật toán mật mã đã bộc lộ sự thiếu kết nối giữa giới nghiên cứu trí tuệ nhân tạo và chuyên gia bảo mật. Vấn đề truyền thông này dự kiến sẽ còn tiếp diễn khi AI phát triển nhanh chóng.",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
         "source": "MIT Tech Review",
         "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000"
       },
       {
         "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-        "titleVi": "Nhà khoa học trưởng OpenAI đề xuất xác định điểm dừng phát triển AI",
-        "summary": "Jakub Pachocki, nhà khoa học trưởng OpenAI, lo ngại cuộc chạy đua AI và cho rằng cần thiết lập giới hạn để ngăn phát triển không kiểm soát.",
+        "titleVi": "Giám đốc khoa học OpenAI đề xuất kế hoạch làm chậm tiến trình phát triển AI",
+        "summary": "Giám đốc khoa học Jakub Pachocki của OpenAI cho rằng cần thiết lập một điểm dừng trong việc phát triển AI do lo ngại về những rủi ro trong tương lai. Ông đề xuất các kế hoạch cụ thể nhằm kiểm soát tốc độ tăng trưởng của công nghệ này.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
         "source": "MIT Tech Review",
         "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000"
       },
       {
-        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-        "titleVi": "Jakub Pachocki lo ngại cuộc chạy đua AI không kiểm soát",
-        "summary": "Nhà khoa học trưởng OpenAI Jakub Pachocki cảnh báo cuộc chạy đua AI có thể dẫn đến các hệ thống nguy hiểm nếu việc phát triển không được kiểm soát.",
-        "why": "Jakub Pachocki nói kịch bản ông lo nhất là một cuộc chạy đua AI.",
-        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-        "source": "MIT Tech Review",
-        "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000"
+        "title": "The Data Center Industry Promises It’s Going to Do Better",
+        "titleVi": "Ngành trung tâm dữ liệu cam kết sử dụng năng lượng và nước có trách nhiệm hơn",
+        "summary": "Một hiệp hội thương mại lớn yêu cầu các thành viên ký cam kết về sử dụng năng lượng và nước, trong lúc ngành trung tâm dữ liệu đối mặt với sự phản đối ngày càng tăng của công chúng.",
+        "why": "",
+        "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+        "source": "Wired",
+        "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000"
       },
       {
-        "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-        "titleVi": "Principal Financial Group ngắt hệ thống sau hoạt động đáng ngờ",
-        "summary": "Principal Financial Group ngắt một số hệ thống trong nhiều ngày sau khi phát hiện hoạt động đáng ngờ. Các chuyên gia nêu cách bảo vệ khoản tiết kiệm hưu trí trước nguy cơ an ninh mạng.",
-        "why": "Principal Financial Group đã ngắt một số hệ thống trong nhiều ngày.",
-        "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 08 Dec 2026 00:07:59 GMT"
+        "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+        "titleVi": "Mỹ đàm phán xây lò luyện đồng thứ ba với Glencore và công ty Canada",
+        "summary": "Mỹ được cho là đang đàm phán với Glencore và một công ty khai thác, thăm dò mỏ của Canada để xây dựng lò luyện đồng thứ ba tại nước này.",
+        "why": "Các bên được cho là đang thảo luận về lò luyện đồng thứ ba tại Mỹ.",
+        "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 08 Dec 2026 11:06:00 GMT"
+      },
+      {
+        "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+        "titleVi": "ApeChain chuẩn bị hoạt động trở lại sau sự cố mất 9,9 triệu USD",
+        "summary": "Yuga Labs cho biết bản vá lỗi của ApeChain đã vượt qua kiểm tra ban đầu và đang được đánh giá độc lập. Mạng lưới này dự kiến khởi động lại sau một tuần xảy ra vụ tấn công gây thiệt hại 9,9 triệu USD.",
+        "why": "",
+        "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Tue, 08 Dec 2026 11:00:47 +0000"
+      },
+      {
+        "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+        "titleVi": "Anthropic và OpenAI phát hiện lỗi ở phiên bản yếu hơn của mật mã đường cong elliptic",
+        "summary": "Theo một báo cáo, Anthropic và OpenAI phát hiện lỗi trong phiên bản yếu hơn của mật mã đường cong elliptic. Lỗi có thể bị khai thác mà không cần máy tính lượng tử, nhưng mức độ nghiêm trọng và các đường cong bị ảnh hưởng chưa rõ.",
+        "why": "Lỗi có thể bị khai thác mà không cần máy tính lượng tử.",
+        "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+        "source": "Decrypt",
+        "publishedAt": "Tue, 08 Dec 2026 10:12:57 +0000"
       }
     ],
     "chung-khoan": [
       {
         "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-        "titleVi": "QIZ Security gọi vốn thành công 19 triệu USD trong vòng Series A",
-        "summary": "Startup QIZ Security vừa huy động thành công 19 triệu USD tại vòng Series A nhằm tập trung cải thiện công nghệ mã hóa dữ liệu. Công ty muốn giải quyết khía cạnh an ninh mạng phổ biến nhưng thường bị bỏ qua này.",
+        "titleVi": "QIZ Security huy động 19 triệu USD ở vòng Series A",
+        "summary": "QIZ Security huy động 19 triệu USD trong vòng Series A để phát triển công nghệ mã hóa, một khâu bảo mật trực tuyến thường bị bỏ qua.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 07 Dec 2026 13:00:00 +0000"
       },
       {
+        "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+        "titleVi": "Donald Trump có thể lỗ tới 104 triệu USD từ cổ phiếu liên quan Nvidia",
+        "summary": "Phân tích từ CNBC chỉ ra Donald Trump có thể chịu khoản lỗ tới 104 triệu USD từ cổ phiếu liên quan Nvidia. Bên cạnh đó, các con trai ông cũng có liên kết tài chính với hãng chip này thông qua một số startup AI.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 08 Dec 2026 11:00:01 GMT"
+      },
+      {
+        "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+        "titleVi": "Kevin Warsh muốn cải tổ cách Fed tranh luận và giao tiếp",
+        "summary": "Tân Chủ tịch Kevin Warsh muốn thay đổi phương thức thảo luận nội bộ cũng như cách Fed truyền thông ra bên ngoài. Tuy nhiên, đề xuất cải tổ này đang gặp phải sự phản đối mạnh mẽ.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 08 Dec 2026 10:00:01 GMT"
+      },
+      {
         "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-        "titleVi": "Fed sắp tăng lãi suất nhưng các bước đi tiếp theo sẽ khó khăn hơn",
-        "summary": "Việc nâng lãi suất được dự báo là quyết định dễ dàng nhất mà Fed phải thực hiện trong thời gian tới. Tuy nhiên, những bước đi chính sách tiếp theo của cơ quan này sẽ đối mặt với nhiều thách thức phức tạp hơn.",
-        "why": "Quyết định tăng lãi suất sắp tới được xem là bước đi dễ dàng nhất của Fed.",
+        "titleVi": "Đợt tăng lãi suất sắp tới của Fed chỉ là quyết định dễ dàng nhất",
+        "summary": "Tăng lãi suất có thể là quyết định đơn giản nhất mà Fed phải thực hiện trong thời gian này. Những thách thức chính sách tiếp theo sau đợt điều chỉnh này sẽ phức tạp hơn rất nhiều.",
+        "why": "Fed sắp đưa ra quyết định tăng lãi suất trước khi giải quyết các bài toán chính sách khó hơn.",
         "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
         "source": "CNBC",
         "publishedAt": "Mon, 07 Dec 2026 20:42:19 GMT"
       },
       {
-        "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-        "titleVi": "Giao dịch chứng khoán tiến gần mô hình 24/7 và rủi ro với nhà đầu tư cá nhân",
-        "summary": "Thị trường chứng khoán đang tiến gần hơn tới mô hình giao dịch liên tục 24/7. Mặc dù gia tăng tính linh hoạt, hình thức này cũng kèm theo những rủi ro đối với nhà đầu tư cá nhân.",
-        "why": "Mô hình giao dịch chứng khoán 24/7 đang tiến gần hơn tới việc triển khai thực tế.",
-        "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 14:51:53 GMT"
+        "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+        "titleVi": "JPMorgan hạ mục tiêu cho thị trường chứng khoán từng tăng nóng nhất thế giới",
+        "summary": "Thị trường chứng khoán nóng nhất thế giới đã mất gần một nửa giá trị, khiến JPMorgan hạ mục tiêu. Ngân hàng vẫn lạc quan về chu kỳ AI toàn cầu nhưng lưu ý rủi ro và lo ngại chi tiêu vốn cho AI chậm lại.",
+        "why": "Thị trường chứng khoán này đã mất gần một nửa giá trị.",
+        "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 08 Dec 2026 10:18:00 GMT"
       },
       {
-        "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-        "titleVi": "Nasdaq và NYSE Arca bắt đầu giao dịch cổ phiếu qua đêm",
-        "summary": "Nasdaq và NYSE Arca triển khai giao dịch cổ phiếu qua đêm, tiến tới khung giờ 23/5. Chứng khoán Mỹ tiếp tục giảm trong phiên thứ Hai, nối tiếp khởi đầu khó khăn của tháng 12.",
+        "title": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
+        "titleVi": "Giới đầu tư ưu tiên mua trái phiếu Mỹ khi lợi suất 10 năm vượt mốc 5%",
+        "summary": "Các nhà đầu tư lớn đang tăng cường mua trái phiếu kho bạc Mỹ khi lợi suất kỳ hạn 10 năm vượt 5%. Hành động này có thể tác động đến thị trường tài chính rộng lớn và tiền mã hóa.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Tue, 08 Dec 2026 00:27:00 GMT"
+        "link": "https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 08 Dec 2026 10:06:51 +0000"
+      },
+      {
+        "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+        "titleVi": "Thị trường đã tính đến khả năng Fed tăng lãi suất trong tháng 12",
+        "summary": "Thị trường hợp đồng tương lai đã phản ánh đầy đủ khả năng Fed tăng lãi suất tháng 12. Giới tài chính chú ý họp báo của Chủ tịch Kevin Warsh và dự báo kinh tế để đánh giá lộ trình thắt chặt đến năm 2027.",
+        "why": "Dự báo kinh tế của Fed cho năm 2027 là trọng tâm được giới tài chính theo dõi.",
+        "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 08 Dec 2026 05:29:43 +0000"
       }
     ],
     "crypto": [
       {
-        "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-        "titleVi": "Biến động giá Bitcoin vượt mức thời điểm sàn FTX sụp đổ",
-        "summary": "Mức độ biến động của Bitcoin hiện đã vượt qua khoảng thời gian diễn ra vụ sụp đổ của sàn FTX. Các nhà giao dịch lớn đang theo dõi diễn biến này để xác định hướng đi tiếp theo.",
-        "why": "Độ biến động của Bitcoin đã vượt mức đỉnh từng ghi nhận trong khủng hoảng FTX.",
-        "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 19:53:26 GMT"
-      },
-      {
-        "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-        "titleVi": "Bitcoin xuất hiện tín hiệu tạo đáy dựa trên các đợt sụt giảm trước đây",
-        "summary": "Dựa trên dữ liệu từ các đợt sụt giảm trong quá khứ, giá Bitcoin đang xuất hiện dấu hiệu tạo đáy. Chuyên gia Mike Khouw đã đưa ra các phân tích về xu hướng của thị trường.",
+        "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+        "titleVi": "Ngân hàng lớn nhất Singapore ra mắt token vàng cho khách hàng bán lẻ",
+        "summary": "Khách hàng của DBS và POSB hiện có thể giao dịch token vàng qua ứng dụng digibank. Mỗi token được bảo chứng bằng một gram vàng thỏi cất giữ trong kho của DBS tại Singapore.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 22:19:46 GMT"
-      },
-      {
-        "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-        "titleVi": "Nỗi lo AI phá mã hóa làm dấy lên cảnh báo mới về Bitcoin",
-        "summary": "Ngành tiền mã hóa lại đối mặt cảnh báo về tương lai Bitcoin, lần này liên quan đến nguy cơ AI phá mã hóa. Bitcoin từng phục hồi sau các đợt siết quản lý và những vụ sụp đổ lớn trong ngành.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 07 Dec 2026 21:51:00 GMT"
-      },
-      {
-        "title": "Bitcoin treasury firms split on strategy amid market downturn",
-        "titleVi": "Các công ty nắm Bitcoin chia rẽ chiến lược giữa đợt giảm giá",
-        "summary": "Strive và Strategy tiếp tục mua Bitcoin, trong khi Smarter Web bán BTC để trả nợ; Metaplanet hủy mục tiêu tích lũy đến cuối năm.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 07 Dec 2026 22:18:21 +0000"
+        "publishedAt": "Tue, 08 Dec 2026 10:31:57 +0000"
       },
       {
-        "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-        "titleVi": "Giới ngân hàng ủng hộ Maxine Waters trở lại ghế chủ tịch ủy ban Hạ viện",
-        "summary": "Theo Bloomberg, các ngân hàng ủng hộ nỗ lực giành lại ghế chủ tịch ủy ban Hạ viện của Maxine Waters, sau nhiều tháng vận động hạn chế phần thưởng stablecoin cạnh tranh với tiền gửi truyền thống.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+        "titleVi": "Nhà sáng lập BitTorrent đề xuất giải pháp giảm 41% kích thước chữ ký Bitcoin",
+        "summary": "Bram Cohen ước tính thiết kế mới sẽ thu nhỏ kích thước chữ ký Bitcoin từ 5.777 xuống 3.429 byte. Giải pháp này không làm tăng chi phí tạo hoặc xác minh dữ liệu.",
+        "why": "Thiết kế mới giúp cắt giảm kích thước chữ ký Bitcoin từ 5.777 xuống còn 3.429 byte.",
+        "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 07 Dec 2026 22:05:31 +0000"
+        "publishedAt": "Tue, 08 Dec 2026 10:03:06 +0000"
       },
       {
-        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-        "titleVi": "Bitcoin phục hồi khi nhà đầu tư cân nhắc rủi ro lượng tử và quyết định của Fed",
-        "summary": "Bitcoin lấy lại một phần giá trị khi nhà đầu tư theo dõi rủi ro lượng tử và quyết định lãi suất cuối năm của Fed; dòng tiền rút mạnh khỏi ETF cùng nhu cầu yếu phủ bóng lên đà hồi phục.",
-        "why": "Nhà đầu tư đang chờ quyết định lãi suất cuối năm của Fed.",
-        "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Mon, 07 Dec 2026 21:21:48 +0000"
-      },
-      {
-        "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
-        "titleVi": "Thượng viện Mỹ phê chuẩn các ủy viên mới của SEC và CFTC",
-        "summary": "Thượng viện Mỹ phê chuẩn 103 đề cử, trong đó SEC và CFTC mỗi cơ quan có hai ủy viên mới, gồm một người thuộc đảng Dân chủ.",
+        "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
+        "titleVi": "Aptos phát triển ví kháng máy tính lượng tử trước cuối năm",
+        "summary": "Aptos lựa chọn chữ ký số dựa trên mã hóa băm thay vì phương pháp dựa trên lưới phổ biến. Dù thời gian xác minh lâu hơn, dự án vẫn dự kiến ra mắt ví chống máy tính lượng tử vào cuối năm.",
         "why": "",
-        "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+        "link": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
         "source": "CoinDesk",
-        "publishedAt": "Mon, 07 Dec 2026 23:21:40 +0000"
+        "publishedAt": "Tue, 08 Dec 2026 09:54:03 +0000"
       },
       {
-        "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-        "titleVi": "Các thương vụ sáp nhập tiền mã hóa năm 2027 hướng tới mở rộng quy mô",
-        "summary": "Năm 2027, các công ty tiền mã hóa và tài chính truyền thống nhắm tới thương vụ trong lĩnh vực thanh toán, lưu ký và token hóa. Việc giám sát lợi nhuận chặt hơn khiến các công ty nhỏ tìm đối tác.",
-        "why": "",
-        "link": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-        "source": "CoinDesk",
-        "publishedAt": "Mon, 07 Dec 2026 18:54:56 +0000"
-      },
-      {
-        "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-        "titleVi": "Thợ đào Bitcoin đời đầu chuyển 714 triệu USD sau nhiều năm đóng băng",
-        "summary": "Một thợ đào Bitcoin đời đầu vừa di chuyển lượng tiền mã hóa trị giá 714 triệu USD sau thời gian dài không hoạt động. Theo Galaxy, ví này có thể chuyển tổng cộng hơn 1 tỷ USD, trong khi nghiên cứu cho thấy chỉ 9,7% số coin được kích hoạt chảy về các sàn giao",
-        "why": "",
-        "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+        "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+        "titleVi": "Bitkey lộ gần 8.700 địa chỉ email sau sự cố tại đối tác vận chuyển",
+        "summary": "Bitkey, hãng sản xuất ví Bitcoin được Jack Dorsey hậu thuẫn, cho biết sự cố rò rỉ dữ liệu tại đối tác vận chuyển làm lộ gần 8.700 địa chỉ email. Ứng dụng, thiết bị và khóa của người dùng không bị ảnh hưởng.",
+        "why": "Sự cố làm lộ gần 8.700 địa chỉ email.",
+        "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
         "source": "Decrypt",
-        "publishedAt": "Mon, 07 Dec 2026 22:31:03 +0000"
+        "publishedAt": "Tue, 08 Dec 2026 10:52:16 +0000"
       }
     ],
     "thoi-su": [
@@ -219,8 +219,8 @@
       },
       {
         "title": "Cohere updates its open source transcription model, launches a nano version",
-        "titleVi": "Cohere cập nhật mô hình chuyển thoại thành văn bản và ra mắt phiên bản nano",
-        "summary": "Cohere vừa nâng cấp mô hình chuyển đổi giọng nói mã nguồn mở, đồng thời phát hành thêm một phiên bản nano rút gọn. Mô hình mới bổ sung chế độ lọc sạch lời nói, rất thích hợp cho nhu cầu đọc chép văn bản.",
+        "titleVi": "Cohere nâng cấp mô hình phiên âm và ra mắt bản nano",
+        "summary": "Cohere cập nhật mô hình phiên âm nguồn mở, bổ sung chế độ làm sạch lời nói phù hợp cho việc đọc chính tả và ra mắt phiên bản nano.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
         "source": "TechCrunch",
@@ -228,84 +228,84 @@
       },
       {
         "title": "A love letter to arcades: How I helped make Arcade Dreams",
-        "titleVi": "Arcade Dreams tái hiện lịch sử phát triển của trò chơi điện tử xèng",
-        "summary": "Dự án Arcade Dreams khai thác lịch sử trò chơi điện tử xèng, từ máy giải trí cơ khí thời kỳ đầu đến những tựa game hiện đại. Tác phẩm chia sẻ hành trình sản xuất cùng niềm đam mê dành cho dòng game này.",
+        "titleVi": "Arcade Dreams kể lịch sử trò chơi điện tử thùng",
+        "summary": "Arcade Dreams khám phá lịch sử trò chơi điện tử thùng, từ các trò giải trí cơ khí thời kỳ đầu đến trò chơi hiện đại.",
         "why": "",
         "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
         "source": "Ars Technica",
         "publishedAt": "Mon, 07 Dec 2026 14:37:31 +0000"
       },
       {
-        "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-        "titleVi": "Lời khai của luật sư Nvidia khác với lời kể của Jensen Huang",
-        "summary": "Trong lời khai trước Quốc hội được công bố hôm thứ Hai, Tim Teter trình bày thận trọng hơn Jensen Huang về nỗ lực tuân thủ các biện pháp kiểm soát xuất khẩu của Mỹ.",
-        "why": "",
-        "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
-        "source": "Wired",
-        "publishedAt": "Tue, 08 Dec 2026 00:15:08 +0000"
+        "title": "Why nostalgia and retro tech went mainstream this year",
+        "titleVi": "Công nghệ hoài cổ trở thành xu hướng phổ biến trong năm nay",
+        "summary": "YouTuber Kari Lawler thu hút 100.000 người theo dõi nhờ mày mò công nghệ cũ, từ máy Game Boy đến bộ tổng hợp giọng nói đầu thập niên 1980.",
+        "why": "Kari Lawler có 100.000 người theo dõi nhờ tìm hiểu các thiết bị công nghệ cũ.",
+        "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+        "source": "MIT Tech Review",
+        "publishedAt": "Tue, 08 Dec 2026 09:40:15 +0000"
       },
       {
-        "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
-        "titleVi": "Thức ăn The Farmer’s Dog khiến chú chó kén ăn hào hứng hơn",
-        "summary": "Tác giả Wired cho biết chú chó goldendoodle Howie vốn ít hào hứng với thức ăn, nhưng đã thích thú hơn sau khi dùng sản phẩm của The Farmer’s Dog.",
+        "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
+        "titleVi": "Yoto ra mắt loa thông minh thế hệ thứ tư dành cho trẻ em",
+        "summary": "Thương hiệu Yoto giới thiệu hai mẫu loa Yoto Player và Yoto Mini thế hệ thứ tư với nhiều cải tiến tiện lợi. Thiết bị giúp trẻ em truy cập nội dung âm thanh dễ dàng ngay cả khi không có thẻ nhớ vật lý.",
         "why": "",
-        "link": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
+        "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
         "source": "Wired",
-        "publishedAt": "Mon, 07 Dec 2026 22:01:05 +0000"
+        "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000"
       },
       {
-        "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-        "titleVi": "NASA công bố những hình ảnh đầu tiên từ kính thiên văn Roman",
-        "summary": "NASA công bố những hình ảnh đầu tiên từ kính thiên văn không gian Roman; một số nhà thiên văn xúc động trước khung cảnh vũ trụ trong ảnh.",
-        "why": "Một số nhà thiên văn cho biết những hình ảnh mới khiến họ rơi nước mắt.",
-        "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+        "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+        "titleVi": "Binh sĩ hầu tòa vì kiếm 400.000 USD từ cá cược quân sự trên Polymarket",
+        "summary": "Quân nhân lực lượng đặc nhiệm Gannon Ken Van Dyke phải ra tòa vì cá cược các chiến dịch quân sự trên nền tảng Polymarket và thu về 400.000 USD. Bồi thẩm đoàn sẽ phán quyết liệu hành vi này có vi phạm luật giao dịch nội bộ hay không.",
+        "why": "",
+        "link": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
         "source": "Wired",
-        "publishedAt": "Mon, 07 Dec 2026 21:50:54 +0000"
+        "publishedAt": "Tue, 08 Dec 2026 10:30:00 +0000"
+      },
+      {
+        "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+        "titleVi": "Donald Trump dọa cắt viện trợ Ukraine và rút quân nếu chính phủ Mỹ đóng cửa",
+        "summary": "Donald Trump đe dọa cắt viện trợ quân sự cho Ukraine và rút quân đội Mỹ ở nước ngoài nếu Quốc hội không đạt thỏa thuận ngân sách. Cảnh báo này được đưa ra trong bối cảnh chính phủ Mỹ đối mặt nguy cơ đóng cửa.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 08 Dec 2026 10:10:20 GMT"
       },
       {
         "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-        "titleVi": "Cố vấn pháp lý Nvidia mâu thuẫn lời nói với CEO Jensen Huang về Megaspeed",
-        "summary": "Hai ủy ban Hạ viện Mỹ đã công bố biên bản phỏng vấn với cố vấn pháp lý Tim Teter của Nvidia. Nội dung làm việc cho thấy phát biểu của ông Teter mâu thuẫn với CEO Jensen Huang về việc chặn bán hàng cho Megaspeed.",
+        "titleVi": "Luật sư của Nvidia đưa ra lời khai mâu thuẫn với CEO Jensen Huang",
+        "summary": "Hai ủy ban thuộc Hạ viện Mỹ đã công bố bản ghi âm cuộc phỏng vấn với Tim Teter, cố vấn pháp lý của Nvidia. Lời khai của ông Teter xuất hiện nhiều điểm mâu thuẫn với phát biểu từ CEO Jensen Huang về lệnh cấm bán Megaspeed.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
         "source": "CNBC",
         "publishedAt": "Tue, 08 Dec 2026 00:00:31 GMT"
       },
       {
-        "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-        "titleVi": "Gia đình chồng gạch tên cháu khỏi di chúc của bà rồi cắt đứt liên lạc",
-        "summary": "Một độc giả phản ánh việc gia đình người chú gạch tên vợ chồng cô khỏi di chúc của bà nội rồi cắt đứt liên lạc. Chuyên gia cố vấn hướng dẫn cách tra cứu hồ sơ di sản tại tòa án địa phương để xác minh quyền thừa kế hợp pháp.",
-        "why": "Người chú nắm quyền quản lý di sản từ chối phản hồi mọi thư điện tử và cuộc gọi từ cháu mình.",
-        "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 07 Dec 2026 23:15:00 GMT"
+        "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+        "titleVi": "Hải quân Mỹ ghi nhận 14 ca tự tử trên tàu sân bay từ khi chiến tranh Iran nổ ra",
+        "summary": "Hải quân Mỹ cho biết 14 quân nhân triển khai trên các tàu sân bay đã tự tử kể từ khi chiến tranh Iran bắt đầu; số người này nhiều hơn quân nhân Mỹ thiệt mạng do hỏa lực đối phương trong cuộc xung đột.",
+        "why": "Số quân nhân tự tử trên tàu sân bay được ghi nhận là 14 người.",
+        "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 08 Dec 2026 06:31:53 GMT"
       },
       {
-        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-        "titleVi": "Vợ chồng hưu trí nhận 4.000 USD tiền lãi hằng tháng vẫn sợ tiêu khoản tiết kiệm",
-        "summary": "Dù có thu nhập từ lương hưu và khoảng 4.000 USD tiền lãi hằng tháng từ trái phiếu, một cặp vợ chồng vẫn lo sợ không dám dùng tới tiền tiết kiệm tích lũy. Chuyên gia tư vấn cách điều chỉnh tâm lý để họ yên tâm sử dụng ngân sách hưu trí.",
-        "why": "Các tài khoản trái phiếu và thị trường tiền tệ của cặp vợ chồng tạo ra 4.000 USD tiền lãi hằng tháng.",
-        "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 07 Dec 2026 21:45:00 GMT"
-      },
-      {
-        "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-        "titleVi": "Kalshi nói còn quá sớm để Tòa án Tối cao can thiệp vào thị trường dự đoán",
-        "summary": "Kalshi cho rằng các quy định mới và sắp ban hành của CFTC khiến Tòa án Tối cao chưa cần quyết định liệu thị trường dự đoán có vi phạm luật cờ bạc cấp bang hay không.",
-        "why": "Kalshi viện dẫn các quy định mới và sắp ban hành của CFTC.",
-        "link": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-        "source": "CoinDesk",
-        "publishedAt": "Mon, 07 Dec 2026 19:09:10 +0000"
-      },
-      {
-        "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-        "titleVi": "Tivi thông minh Hisense bị phát hiện âm thầm thu thập dữ liệu màn hình",
-        "summary": "Chuyên gia nghiên cứu phát hiện tivi thông minh Hisense âm thầm gửi dữ liệu hình ảnh hiển thị trên màn hình, bao gồm trò chơi PS5 và nội dung trực tuyến, đến công ty quảng cáo. Tùy chọn tắt chia sẻ quyền riêng tư trong phần cài đặt vẫn không ngăn chặn được",
+        "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+        "titleVi": "Tamera Mowry-Housley xây trang trại cho gia đình tại Napa Valley",
+        "summary": "Tamera Mowry-Housley, ngôi sao phim Sister, Sister, đang thực hiện dự án nhà ở lớn tại Napa Valley, California, trong đó có xây dựng một trang trại cho gia đình.",
         "why": "",
-        "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-        "source": "Decrypt",
-        "publishedAt": "Mon, 07 Dec 2026 21:36:04 +0000"
+        "link": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 08 Dec 2026 10:04:00 GMT"
+      },
+      {
+        "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+        "titleVi": "Joe Jonas bán căn hộ cao cấp ở Brooklyn với giá 6,5 triệu USD",
+        "summary": "Joe Jonas đã bán căn hộ rộng 2.654 foot vuông trong tòa Olympia Dumbo ở Brooklyn với giá 6,5 triệu USD; nơi này có phong cách thiết kế lấy cảm hứng từ quán bar bí mật.",
+        "why": "Căn hộ Joe Jonas bán có diện tích 2.654 foot vuông.",
+        "link": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 08 Dec 2026 10:02:00 GMT"
       }
     ]
   }
