@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-08T22:30:23.080Z",
+  "updatedAt": "2026-12-09T11:52:37.896Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
   "items": [
     {
-      "name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 13887,
-      "language": "Rust",
-      "purpose": "Công cụ dựng hình 3D bằng Rust cho AI agent, có giao diện dòng lệnh và máy chủ MCP."
-    },
-    {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 11854,
+      "stars": 13149,
       "language": "HLSL",
-      "purpose": "Lớp tương thích giúp chạy trò chơi Xbox Series trên Windows với D3D12."
-    },
-    {
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 5717,
-      "language": "C++",
-      "purpose": "Chạy ứng dụng macOS trên máy tính Windows với cửa sổ ứng dụng tích hợp."
+      "purpose": "Mã nguồn lớp tương thích D3D12 từ Xbox Series sang Windows."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 3538,
+      "stars": 3936,
       "language": "JavaScript",
-      "purpose": "Chơi game và học mọi thứ."
+      "purpose": ""
     },
     {
       "name": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "description": "",
-      "stars": 2341,
+      "stars": 2528,
       "language": "C++",
       "purpose": ""
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "stars": 2369,
+      "language": "Python",
+      "purpose": "Danh sách tổng hợp các tài nguyên hỗ trợ trading bằng Claude."
     },
     {
       "name": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
-      "stars": 1924,
+      "stars": 2141,
       "language": "JavaScript",
-      "purpose": "Kỹ năng cho AI agent tạo game và hoạt ảnh pixel art."
+      "purpose": "Kỹ năng cho AI agent giúp tạo game và hoạt ảnh pixel art."
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": 1631,
+      "language": "Rust",
+      "purpose": "Công cụ dịch ngược dành cho AI agent giúp giải mã toàn bộ file nhị phân trong vài giây."
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "pollinations-openai"
+  "purposeModel": "gemini-3.5-flash"
 }
