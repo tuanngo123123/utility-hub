@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:37:37.683Z",
+  "updatedAt": "2026-12-10T14:45:34.176Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,15 +8,15 @@
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 14223,
+      "stars": 15256,
       "language": "HLSL",
-      "purpose": "Lớp tương thích D3D12 chuyển đổi từ Xbox Series sang Windows."
+      "purpose": "Mã nguồn lớp tương thích D3D12 từ Xbox Series sang Windows."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 4762,
+      "stars": 5632,
       "language": "JavaScript",
       "purpose": ""
     },
@@ -24,15 +24,23 @@
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 3702,
+      "stars": 4133,
       "language": "Python",
-      "purpose": "Danh sách tổng hợp các tài nguyên chất lượng về giao dịch bằng Claude AI."
+      "purpose": "Danh sách tổng hợp các tài nguyên giao dịch sử dụng Claude AI."
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "stars": 3849,
+      "language": "C++",
+      "purpose": ""
     },
     {
       "name": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "description": "",
-      "stars": 2658,
+      "stars": 2809,
       "language": "C++",
       "purpose": ""
     },
@@ -40,17 +48,9 @@
       "name": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
       "description": "",
-      "stars": 2394,
+      "stars": 2723,
       "language": "Python",
       "purpose": ""
-    },
-    {
-      "name": "xikhar/pixelcore",
-      "url": "https://github.com/xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "stars": 2263,
-      "language": "JavaScript",
-      "purpose": "Kỹ năng cho AI Agent hỗ trợ tạo game và hoạt ảnh phong cách pixel."
     }
   ],
   "purposeSummarized": true,

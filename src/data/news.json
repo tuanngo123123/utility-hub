@@ -1,226 +1,199 @@
 {
-  "updatedAt": "2026-12-10T01:41:52.277Z",
+  "updatedAt": "2026-12-10T14:49:10.200Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
+        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "titleVi": "Conduct đạt định giá 1,35 tỷ USD sau chưa đầy sáu tháng",
+        "summary": "Conduct, do các cựu nhân viên Palantir thành lập, được định giá 1,35 tỷ USD sau khi giá trị tăng gấp 4,5 lần trong chưa đầy sáu tháng. Công ty phát triển phần mềm hiện đại hóa cho doanh nghiệp bằng AI.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source": "TechCrunch",
+        "publishedAt": "Thu, 10 Dec 2026 13:00:00 +0000"
+      },
+      {
+        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "titleVi": "Carl Pei muốn Nothing đẩy nhanh phát triển thiết bị đeo AI",
+        "summary": "Carl Pei nói Nothing chưa vận hành theo hướng lấy AI làm cốt lõi và muốn công ty đẩy nhanh tiến độ. Nothing đặt mục tiêu vượt khỏi vai trò đối thủ thách thức trong thị trường thiết bị đeo AI.",
+        "why": "Carl Pei cho biết Nothing chưa phải công ty lấy AI làm cốt lõi trong quy trình hoạt động.",
+        "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+        "source": "TechCrunch",
+        "publishedAt": "Thu, 10 Dec 2026 02:00:00 +0000"
+      },
+      {
         "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-        "titleVi": "Startup AI phát triển thuốc Valkai được định giá 1,5 tỷ USD",
-        "summary": "Valkai, startup phát triển thuốc bằng AI do Vignesh Rajendran, 29 tuổi, điều hành, công bố vòng gọi vốn Series B hôm thứ Tư, đưa định giá công ty gần hai năm tuổi lên 1,5 tỷ USD.",
-        "why": "Vòng Series B đưa định giá Valkai lên 1,5 tỷ USD.",
+        "titleVi": "Valkai được định giá 1,5 tỷ USD sau vòng gọi vốn Series B",
+        "summary": "Startup khám phá thuốc bằng AI Valkai được định giá 1,5 tỷ USD sau vòng gọi vốn Series B công bố hôm thứ Tư. Công ty gần hai năm tuổi do Vignesh Rajendran, 29 tuổi, điều hành.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 09 Dec 2026 22:19:32 +0000"
       },
       {
         "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-        "titleVi": "World Mechanics huy động 30 triệu USD để nghiên cứu AI trong robot",
-        "summary": "World Mechanics ra mắt với 30 triệu USD vốn, hướng tới nghiên cứu sâu các mạng nơ-ron để tìm hiểu cách AI tạo sinh nhận biết thế giới vật lý.",
-        "why": "World Mechanics ra mắt với 30 triệu USD vốn.",
+        "titleVi": "World Mechanics ra mắt với 30 triệu USD vốn đầu tư cho AI robot",
+        "summary": "Phòng nghiên cứu World Mechanics vừa huy động 30 triệu USD nhằm phân tích cách mạng thần kinh của AI tạo sinh hiểu và tương tác với thế giới vật lý.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 09 Dec 2026 21:17:22 +0000"
       },
       {
         "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-        "titleVi": "Thượng nghị sĩ Mỹ đề xuất dự luật tạm dừng xây dựng trung tâm dữ liệu",
-        "summary": "Thượng nghị sĩ Josh Hawley vừa trở thành nghị sĩ Đảng Cộng hòa đầu tiên giới thiệu dự luật tạm dừng phát triển các trung tâm dữ liệu. Động thái này diễn ra trong bối cảnh cử tri phản đối mạnh mẽ sự bùng nổ của hạ tầng công nghệ.",
+        "titleVi": "Thượng nghị sĩ Mỹ đề xuất dự luật tạm ngưng xây trung tâm dữ liệu",
+        "summary": "Thượng nghị sĩ Josh Hawley trở thành đại diện đầu tiên của Đảng Cộng hòa trình dự luật tạm dừng mở rộng trung tâm dữ liệu do chịu áp lực từ phía cử tri.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 09 Dec 2026 20:53:13 +0000"
       },
       {
-        "title": "AI’s Jevons paradox may be losing steam",
-        "titleVi": "Nghiên cứu mới hoài nghi về hiệu ứng thúc đẩy chi tiêu hạ tầng AI",
-        "summary": "Báo cáo từ Citadel Securities và Ramp chỉ ra nghịch lý Jevons trong lĩnh vực trí tuệ nhân tạo đang xuất hiện các dấu hiệu suy giảm. Điều này có thể tác động đến làn sóng đầu tư quy mô lớn vào cơ sở hạ tầng công nghệ hiện nay.",
-        "why": "Nghiên cứu từ Citadel Securities và Ramp cho thấy đà tăng trưởng chi tiêu cho hạ tầng AI đang có dấu hiệu rạn nứt.",
-        "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-        "source": "TechCrunch",
-        "publishedAt": "Wed, 09 Dec 2026 20:04:30 +0000"
-      },
-      {
-        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-        "titleVi": "Anthropic ra mắt tính năng khám phá các sản phẩm sáng tạo trên Claude",
-        "summary": "Anthropic vừa bổ sung tính năng mới trên Claude cho phép người dùng tìm kiếm các sản phẩm do đồng nghiệp khởi tạo. Công ty này cũng ra mắt một trang tổng hợp các nội dung công khai đã qua tuyển chọn.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-        "source": "TechCrunch",
-        "publishedAt": "Wed, 09 Dec 2026 19:00:00 +0000"
+        "title": "The Download: An AI doomsday forecast and the end of gas stations",
+        "titleVi": "Báo cáo từ AI Futures Project cảnh báo thảm họa AI đến trước năm 2030",
+        "summary": "Bản tin The Download đánh giá lại báo cáo AI 2027 do dự án AI Futures Project công bố, trong đó đưa ra những dự báo về nguy cơ thảm họa từ trí tuệ nhân tạo.",
+        "why": "Báo cáo AI 2027 do AI Futures Project phát hành từng dự báo nguy cơ thảm họa từ trí tuệ nhân tạo có thể xảy ra trước năm 2030.",
+        "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+        "source": "MIT Tech Review",
+        "publishedAt": "Thu, 10 Dec 2026 13:10:00 +0000"
       },
       {
         "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-        "titleVi": "Đánh giá dự báo nguy cơ từ AI của cựu nghiên cứu viên OpenAI",
-        "summary": "MIT Tech Review kiểm tra mức độ chính xác từ báo cáo AI 2027 do AI Futures Project công bố. Tài liệu này do cựu nghiên cứu viên OpenAI Daniel Kokotajlo biên soạn nhằm đưa ra kịch bản chi tiết về sự phát triển công nghệ.",
-        "why": "",
+        "titleVi": "Dự báo AI 2027 cảnh báo nguy cơ AI vượt tầm kiểm soát",
+        "summary": "AI Futures Project công bố báo cáo “AI 2027” vào tháng 4/2025, dự đoán chi tiết quá trình phát triển của AI. MIT Technology Review kiểm tra tiến độ dự báo; tác giả chính là cựu nhà nghiên cứu OpenAI Daniel Kokotajlo.",
+        "why": "Báo cáo “AI 2027” do cựu nhà nghiên cứu OpenAI Daniel Kokotajlo chủ trì.",
         "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000"
       },
       {
-        "title": "The Download: AI maps the world, and reverse game theory",
-        "titleVi": "Niantic Spatial ra mắt AI lập bản đồ thế giới",
-        "summary": "Niantic Spatial giới thiệu Vega, mô hình AI có thể chuyển ảnh và dữ liệu cảm biến thành bản đồ thế giới thực. Bản tin cũng đề cập lý thuyết trò chơi ngược.",
+        "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+        "titleVi": "Flora phát triển trợ lý AI kết nối Photoshop và Figma",
+        "summary": "Flora giới thiệu trợ lý AI Ivy, thay khung nhập câu lệnh kiểu chatbot bằng bảng trắng kỹ thuật số, có thể kết nối với Photoshop và Figma.",
         "why": "",
-        "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-        "source": "MIT Tech Review",
-        "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000"
+        "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
+        "source": "Wired",
+        "publishedAt": "Thu, 10 Dec 2026 14:00:00 +0000"
       },
       {
-        "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-        "titleVi": "Tấn công đường cong elliptic có thể tiêu tốn tới hàng tỷ USD",
-        "summary": "Nhà mật mã học Nadim Kobeissi ước tính một cuộc tấn công vào đường cong elliptic có thể tốn từ hàng trăm triệu đến hàng tỷ USD, vượt khả năng của kẻ tấn công thông thường nhưng nằm trong tầm với của các quốc gia.",
-        "why": "Nadim Kobeissi ước tính chi phí có thể lên tới hàng tỷ USD.",
-        "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Thu, 10 Dec 2026 01:03:24 +0000"
-      },
-      {
-        "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
-        "titleVi": "Quan chức CISA kêu gọi doanh nghiệp chuẩn bị tuân thủ mật mã hậu lượng tử",
-        "summary": "Spencer Fisher, cố vấn pháp lý trưởng của CISA, nói mối đe dọa từ AI chưa cấp bách, nhưng doanh nghiệp và các mạng lưới cần bắt đầu tuân thủ mật mã hậu lượng tử, đồng thời phối hợp trao đổi thông tin để tăng khả năng chống chịu.",
-        "why": "Spencer Fisher kêu gọi các bên phối hợp khi chuyển sang mật mã hậu lượng tử.",
-        "link": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
-        "source": "CoinDesk",
-        "publishedAt": "Wed, 09 Dec 2026 22:19:59 +0000"
-      },
-      {
-        "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-        "titleVi": "Chủ tịch Fed nhận định mức tăng năng suất từ AI khó ngăn các đợt tăng lãi suất",
-        "summary": "Chủ tịch Fed Kevin Warsh đánh giá cao tiềm năng kinh tế dài hạn của AI, nhưng cảnh báo việc tăng năng suất từ công nghệ này ít tác động tới chính sách tiền tệ trong các quý tới. Điều này đồng nghĩa hiệu quả từ AI khó ngăn các đợt tăng lãi suất tiếp theo.",
+        "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+        "titleVi": "Kính thông minh của Warby Parker và Gentle Monster đưa Gemini lên mặt",
+        "summary": "Mẫu kính thông minh đầu tiên của Samsung và Google, mang thương hiệu Intelligent Eyewear, tích hợp trợ lý Gemini. Thiết bị cũng có camera, khiến người đeo phải lưu ý khi sử dụng ở nơi công cộng.",
         "why": "",
-        "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-        "source": "Decrypt",
-        "publishedAt": "Wed, 09 Dec 2026 21:36:02 +0000"
+        "link": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+        "source": "Wired",
+        "publishedAt": "Thu, 10 Dec 2026 14:00:00 +0000"
+      },
+      {
+        "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+        "titleVi": "AI có thể khiến kinh tế Mỹ mất 11 tỷ USD mỗi năm do giảm tuyển dụng cấp thấp",
+        "summary": "Implan ước tính việc giảm tuyển dụng ở các ngành chịu ảnh hưởng của AI có thể làm GDP Mỹ giảm khoảng 11 tỷ USD mỗi năm.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 10 Dec 2026 12:00:01 GMT"
       }
     ],
     "chung-khoan": [
       {
-        "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-        "titleVi": "Nvidia cảnh báo hệ lụy tài chính từ vụ bê bối của Jensen Huang",
-        "summary": "Trong hồ sơ công bố kết quả tài chính bị trì hoãn, Nvidia tiết lộ thêm về các cuộc điều tra của chính phủ và vai trò của Nhà Trắng trong việc đưa Jensen Huang trở lại vị trí CEO.",
+        "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+        "titleVi": "Giá tiêu dùng tại Mỹ giảm trong tháng 11 nhưng lạm phát năm vẫn đạt 3,7%",
+        "summary": "Chỉ số giá tiêu dùng tại Mỹ trong tháng 11 đã giảm 0,1% so với tháng trước đó. Tuy nhiên, tỷ lệ lạm phát hằng năm của quốc gia này vẫn duy trì ở mức 3,7% đúng như dự báo từ Dow Jones.",
         "why": "",
-        "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-        "source": "Wired",
-        "publishedAt": "Wed, 09 Dec 2026 22:45:59 +0000"
+        "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 10 Dec 2026 14:38:40 GMT"
+      },
+      {
+        "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+        "titleVi": "Nvidia nộp báo cáo tài chính muộn, Jensen Huang vẫn đối mặt phiên điều trần",
+        "summary": "Cổ phiếu Nvidia tăng sau khi công ty nộp báo cáo tài chính quý muộn, nhưng CEO Jensen Huang vẫn sẽ đến Đồi Capitol.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 10 Dec 2026 12:02:22 GMT"
       },
       {
         "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
         "titleVi": "",
-        "summary": "Cục Dự trữ Liên bang Mỹ (Fed) đã quyết định tăng lãi suất thêm 0,25 điểm phần trăm vào ngày thứ Tư. Cơ quan này cũng tổ chức họp báo nhằm làm rõ định hướng chính sách tiền tệ tiếp theo.",
-        "why": "Fed đã chính thức điều chỉnh tăng lãi suất thêm 0,25 điểm phần trăm.",
+        "summary": "Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 0,25 điểm phần trăm vào thứ Tư. Quyết định điều chỉnh này đi kèm 5 thông điệp then chốt được làm rõ tại cuộc họp báo của ông Warsh.",
+        "why": "Fed đã chính thức quyết định tăng lãi suất thêm 0,25 điểm phần trăm vào ngày thứ Tư.",
         "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
         "source": "CNBC",
         "publishedAt": "Wed, 09 Dec 2026 22:10:57 GMT"
       },
       {
-        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-        "titleVi": "Kevin Warsh bảo vệ quyết định tăng lãi suất, bất chấp thị trường chứng khoán biến động",
-        "summary": "Chủ tịch Fed Kevin Warsh bảo vệ quyết định tăng lãi suất thêm, bất chấp chứng khoán chao đảo và yêu cầu hạ lãi suất của Tổng thống Donald Trump.",
+        "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+        "titleVi": "",
+        "summary": "Fed và Warsh tăng lãi suất 0,25 điểm phần trăm tại cuộc họp FOMC hôm qua. Tâm điểm còn lại là biểu đồ dự báo lãi suất trong tương lai của Fed.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 09 Dec 2026 22:59:12 GMT"
-      },
-      {
-        "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-        "titleVi": "Broadcom vượt dự báo lợi nhuận, doanh số chip AI tăng 245%",
-        "summary": "Broadcom báo cáo lợi nhuận vượt dự báo và đưa ra triển vọng tích cực; doanh số chip AI tăng 245%. Kết quả được công bố khi lo ngại về đầu tư AI tiếp tục kéo dài đợt bán tháo.",
-        "why": "Doanh số chip AI của Broadcom tăng 245%.",
-        "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 09 Dec 2026 23:12:12 GMT"
-      },
-      {
-        "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-        "titleVi": "Nvidia nộp báo cáo quý, cảnh báo biến động cổ phiếu và kiện tụng",
-        "summary": "Nvidia nộp báo cáo 10-Q trước hạn gia hạn cuối cùng. Công ty cảnh báo về biến động cổ phiếu và các vụ kiện từ nhà đầu tư.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 10 Dec 2026 01:05:00 GMT"
-      },
-      {
-        "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-        "titleVi": "Cổ phiếu Broadcom tăng sau dự báo doanh thu gấp đôi",
-        "summary": "Broadcom dự báo doanh thu tăng gấp đôi, sau khi doanh thu chip AI trong quý gần nhất tăng 245%. Cổ phiếu hãng sản xuất chip đi lên.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 10 Dec 2026 01:04:00 GMT"
-      },
-      {
-        "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-        "titleVi": "Cổ phiếu Adobe giảm sau dự báo triển vọng yếu",
-        "summary": "Cổ phiếu Adobe giảm khi dự báo doanh thu và tốc độ tăng trưởng của hãng phần mềm yếu, làm gia tăng lo ngại trong lĩnh vực phần mềm.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 10 Dec 2026 01:03:00 GMT"
-      },
-      {
-        "title": "Broadridge pilots stock tokenization for employee shareholders",
-        "titleVi": "Broadridge thử nghiệm token hóa cổ phiếu cho cổ đông là nhân viên",
-        "summary": "Broadridge đang thử nghiệm token hóa cổ phiếu dành cho cổ đông là nhân viên. Công ty dự định mở rộng chương trình cho toàn bộ cổ đông đã đăng ký, vẫn bảo toàn quyền sở hữu và quyền biểu quyết.",
-        "why": "Người tham gia vẫn giữ quyền sở hữu và quyền biểu quyết đối với cổ phiếu.",
-        "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Wed, 09 Dec 2026 23:10:25 +0000"
+        "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+        "source": "Decrypt",
+        "publishedAt": "Thu, 10 Dec 2026 14:11:40 +0000"
       }
     ],
     "crypto": [
       {
-        "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-        "titleVi": "Giám đốc Coinbase nói phần lớn bitcoin lưu trữ đã kháng lượng tử",
-        "summary": "Giám đốc tài chính Alesia Haas nói phần lớn bitcoin Coinbase lưu trữ đã có khả năng chống lại rủi ro lượng tử; đợt bán tháo bitcoin bắt nguồn từ tin tức hơn là vấn đề thực tế.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Wed, 09 Dec 2026 23:24:00 GMT"
+        "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+        "titleVi": "Bitcoin giảm giá thử thách khả năng chịu lỗ của nhà đầu tư ETF tiền mã hóa",
+        "summary": "Đà giảm của Bitcoin, trong đó có các quỹ ETF, đang thử thách niềm tin của nhà đầu tư vào tài chính phi tập trung và hệ thống không dựa vào ngân hàng.",
+        "why": "Đà giảm giá Bitcoin đang tác động đến cả các quỹ ETF tiền mã hóa.",
+        "link": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 10 Dec 2026 12:01:45 GMT"
       },
       {
         "title": "Here’s what happened in crypto today",
-        "titleVi": "Điểm tin tiền mã hóa trong ngày",
-        "summary": "Bản tin tổng hợp diễn biến hằng ngày trong lĩnh vực tiền mã hóa, gồm xu hướng và sự kiện tác động đến giá Bitcoin, blockchain, DeFi, Web3 và quy định quản lý.",
-        "why": "Các chủ đề được điểm tin gồm giá Bitcoin, DeFi và quy định quản lý.",
+        "titleVi": "Những diễn biến mới trong thị trường tiền mã hóa",
+        "summary": "Bản tin tổng hợp các sự kiện và xu hướng hằng ngày liên quan đến giá Bitcoin, blockchain, DeFi, Web3 và quy định về tiền mã hóa.",
+        "why": "",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Wed, 09 Dec 2026 22:26:52 +0000"
+        "publishedAt": "Thu, 10 Dec 2026 13:30:36 +0000"
       },
       {
-        "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
-        "titleVi": "Một số nghị sĩ Dân chủ muốn tiếp tục thúc đẩy phiên bản mới của Clarity Act",
-        "summary": "Một số nghị sĩ Dân chủ ủng hộ tiền mã hóa cho rằng vẫn có hướng thúc đẩy phiên bản tiếp theo của Clarity Act, nhất là khi nhận được sự ủng hộ của các thành viên trẻ hơn và giải quyết vấn đề đạo đức trong chính phủ.",
-        "why": "Các nghị sĩ đề cập việc giải quyết vấn đề đạo đức trong chính phủ.",
-        "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-        "source": "CoinDesk",
-        "publishedAt": "Wed, 09 Dec 2026 23:37:07 +0000"
-      },
-      {
-        "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-        "titleVi": "",
-        "summary": "Fed tăng lãi suất thêm 0,25 điểm phần trăm và dự kiến có ít nhất hai đợt tăng nữa trong năm tới. Bitcoin giảm xuống dưới 50.000 USD, còn chứng khoán Mỹ đi xuống sau quyết định.",
+        "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+        "titleVi": "Ethereum Foundation dự kiến đánh giá khoản tài trợ Kernel đầu tiên vào quý II/2027",
+        "summary": "Ethereum Foundation lên lịch đợt đánh giá tài trợ đầu tiên cho Kernel vào quý II/2027. Dự án xác định công việc cần thiết để duy trì mạng lưới, chi phí và thứ tự ưu tiên cấp vốn.",
         "why": "",
-        "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-        "source": "CoinDesk",
-        "publishedAt": "Wed, 09 Dec 2026 18:59:39 +0000"
+        "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Thu, 10 Dec 2026 13:20:33 +0000"
       },
       {
-        "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-        "titleVi": "Ethereum Foundation nhắm nâng cấp Hegotá vào quý I/2027 để ứng phó máy tính lượng tử",
-        "summary": "Ethereum Foundation muốn đẩy sớm nâng cấp Hegotá lên quý I/2027, bổ sung công nghệ ví chống máy tính lượng tử cho người dùng; các nhà phát triển sẽ bảo vệ cơ chế đồng thuận của mạng lưới.",
-        "why": "Ethereum Foundation muốn đưa nâng cấp Hegotá lên quý I/2027.",
-        "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+        "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
+        "titleVi": "Nasdaq đặt mục tiêu ra mắt sàn giao dịch cổ phiếu token hóa vào năm 2027",
+        "summary": "Nasdaq dự kiến ra mắt sàn Latitude ATS vào năm 2027, với BNY và công ty mẹ của Kraken tham gia. Sàn hướng tới giao dịch cổ phiếu có tổ chức phát hành bảo chứng trên blockchain, với thời gian thanh toán nhanh hơn.",
+        "why": "Nasdaq dự kiến ra mắt sàn Latitude ATS vào năm 2027.",
+        "link": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+        "source": "CoinDesk",
+        "publishedAt": "Thu, 10 Dec 2026 13:55:11 +0000"
+      },
+      {
+        "title": "Dormant bitcoin address moves $28 million after 15 years",
+        "titleVi": "Ví bitcoin nằm yên 15 năm bất ngờ chuyển 28 triệu USD",
+        "summary": "Một địa chỉ chứa 568 BTC liên quan đến Braiins (trước đây là Slush Pool) đã chuyển toàn bộ 28 triệu USD tài sản sang ví đa chữ ký sau 15 năm không hoạt động.",
+        "why": "Lượng bitcoin chuyển đi trị giá 28 triệu USD và thuộc về một trong những nhóm khai thác tiền mã hóa lâu đời nhất.",
+        "link": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
+        "source": "CoinDesk",
+        "publishedAt": "Thu, 10 Dec 2026 11:48:21 +0000"
+      },
+      {
+        "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+        "titleVi": "Thêm 24 triệu USD bitcoin liên quan trùm ma túy Ireland chuyển lên Coinbase",
+        "summary": "Dữ liệu từ Arkham cho thấy một ví chứa 500 BTC trị giá 24 triệu USD liên quan tới Clifton Collins vừa chuyển tiền lên sàn Coinbase. Đây là ví thứ sáu thuộc sở hữu của đối tượng này dịch chuyển tài sản trong năm nay.",
+        "why": "",
+        "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
         "source": "Decrypt",
-        "publishedAt": "Wed, 09 Dec 2026 20:46:04 +0000"
+        "publishedAt": "Thu, 10 Dec 2026 14:02:20 +0000"
       }
     ],
     "thoi-su": [
       {
         "title": "Nvidia just issued a slew of new warnings about problems with its business",
-        "titleVi": "Nvidia cảnh báo về các vấn đề trong hoạt động kinh doanh",
-        "summary": "Báo cáo 10-Q của Nvidia nêu các vấn đề liên quan đến tuân thủ quy định xuất khẩu, doanh số tại Trung Quốc và hoạt động kinh doanh với các nhà cung cấp đám mây mới.",
+        "titleVi": "Nvidia nêu loạt rủi ro kinh doanh trong báo cáo 10-Q",
+        "summary": "Trong báo cáo 10-Q, Nvidia nêu nhiều vấn đề kinh doanh, gồm tuân thủ quy định xuất khẩu, doanh số tại Trung Quốc và khó khăn liên quan đến các nhà cung cấp dịch vụ điện toán đám mây mới.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
         "source": "TechCrunch",
@@ -228,17 +201,17 @@
       },
       {
         "title": "Former product chief at X launches trust infrastructure startup called Foil",
-        "titleVi": "Cựu lãnh đạo sản phẩm của X lập startup phân biệt bot tốt và xấu",
-        "summary": "Cựu lãnh đạo sản phẩm tại X ra mắt Foil, startup phát triển hạ tầng giúp doanh nghiệp phân biệt bot có ích với bot có hại khi các tác nhân AI ngày càng được tích hợp vào hoạt động số.",
-        "why": "Foil tập trung giúp doanh nghiệp nhận biết bot có ích và bot có hại.",
+        "titleVi": "Cựu giám đốc sản phẩm X lập startup xác thực bot Foil",
+        "summary": "Cựu giám đốc sản phẩm tại X ra mắt Foil, startup phát triển hạ tầng xác thực nhằm giúp doanh nghiệp phân biệt bot tốt với bot xấu, khi các tác nhân AI ngày càng tích hợp vào hoạt động trực tuyến.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 09 Dec 2026 22:26:39 +0000"
       },
       {
         "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-        "titleVi": "Nvidia giảm lương CEO Jensen Huang xuống còn 1 USD",
-        "summary": "Trong thông báo 8-K nộp sau khi thị trường đóng cửa hôm thứ Tư, Nvidia cho biết lương của CEO Jensen Huang sẽ giảm xuống còn 1 USD đến hết năm tài chính.",
+        "titleVi": "Nvidia hạ lương của CEO Jensen Huang xuống còn 1 USD",
+        "summary": "Trong hồ sơ 8-K nộp lên cơ quan quản lý vào thứ Tư, Nvidia thông báo mức lương của CEO Jensen Huang sẽ giảm xuống 1 USD từ nay đến hết năm tài chính.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
         "source": "TechCrunch",
@@ -246,66 +219,57 @@
       },
       {
         "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-        "titleVi": "Phim Spaceballs mới tung video giới thiệu giễu nhại các bom tấn viễn tưởng",
-        "summary": "Đoạn trailer ngắn của tác phẩm Spaceballs: The New One vừa xuất hiện với những tình tiết giễu nhại các thương hiệu điện ảnh lớn như Star Wars, Dune và Avatar.",
+        "titleVi": "Phim hài Spaceballs: The New One ra mắt teaser giễu nhái loạt bom tấn",
+        "summary": "Đoạn teaser đầu tiên của bộ phim Spaceballs: The New One vừa xuất hiện với nhiều tình tiết giễu nhái các tác phẩm điện ảnh như Star Wars, Dune và Avatar.",
         "why": "",
         "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
         "source": "Ars Technica",
         "publishedAt": "Wed, 09 Dec 2026 21:29:30 +0000"
       },
       {
-        "title": "Fraud prevention as a catalyst for growth",
-        "titleVi": "Fundwell dùng chống gian lận để thúc đẩy tăng trưởng",
-        "summary": "Nền tảng tài chính Fundwell muốn mở rộng từ cho vay sang bộ công cụ số và tài chính giúp doanh nghiệp quản lý tiền hiệu quả hơn. Quy trình nộp hồ sơ rườm rà khiến nhiều khách hàng bỏ dở, cản trở việc mở rộng.",
-        "why": "Fundwell muốn xây dựng bộ công cụ số và tài chính bên cạnh dịch vụ cho vay.",
-        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "title": "The EV transition is coming. What happens to gas stations?",
+        "titleVi": "Số phận các cây xăng khi xe điện dần chiếm ưu thế",
+        "summary": "Nghiên cứu mới cho thấy khi đa số người tiêu dùng chuyển sang xe điện, nhu cầu về trạm nhiên liệu truyền thống sẽ sụt giảm mạnh. Số lượng cây xăng đang hoạt động hiện tại sẽ trở nên dư thừa so với lượng xe chạy bằng xăng còn lại.",
+        "why": "Nghiên cứu cho thấy phần lớn cây xăng hiện nay sẽ trở nên dư thừa khi làn sóng xe điện phủ sóng.",
+        "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
         "source": "MIT Tech Review",
-        "publishedAt": "Wed, 09 Dec 2026 14:22:13 +0000"
+        "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000"
       },
       {
-        "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
-        "titleVi": "Phần ba 'Dune' mãn nhãn nhưng thiếu chiều sâu",
-        "summary": "Bài đánh giá nhận xét bộ phim cuối cùng về Dune của Denis Villeneuve có hình ảnh ấn tượng, nhưng nhân vật và cốt truyện chưa đủ chiều sâu để tạo nên một tác phẩm sử thi.",
-        "why": "Denis Villeneuve đạo diễn phần phim Dune cuối cùng.",
-        "link": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
+        "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
+        "titleVi": "Gợi ý quà tặng giao trong vài giờ qua Uber Eats",
+        "summary": "WIRED giới thiệu các món quà được tuyển chọn có thể đặt qua Uber Eats và giao trong vài phút, dành cho trường hợp không thể chờ dịch vụ giao hàng trong hai ngày.",
+        "why": "",
+        "link": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
         "source": "Wired",
-        "publishedAt": "Wed, 09 Dec 2026 22:00:00 +0000"
+        "publishedAt": "Thu, 10 Dec 2026 12:30:00 +0000"
       },
       {
-        "title": "Howard Lutnick Is About to Sit in the Hot Seat",
-        "titleVi": "Howard Lutnick sắp bị các nhà điều tra Quốc hội chất vấn",
-        "summary": "Các nhà điều tra Quốc hội muốn làm rõ liệu Bộ Thương mại có cung cấp thông tin nhạy cảm cho Nvidia hay không.",
+        "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+        "titleVi": "Dự luật giao hàng do Zohran Mamdani ủng hộ sẽ được bỏ phiếu tại New York",
+        "summary": "Dự luật về mạng lưới giao hàng của Amazon tại New York dự kiến được bỏ phiếu tuần tới. Amazon nói khách hàng có thể chịu phụ phí 5 USD hoặc công ty sẽ chuyển hoạt động khỏi thành phố nếu dự luật được thông qua.",
         "why": "",
-        "link": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
-        "source": "Wired",
-        "publishedAt": "Wed, 09 Dec 2026 22:00:00 +0000"
-      },
-      {
-        "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-        "titleVi": "Nvidia cho biết SEC, DOJ và Bộ Thương mại Mỹ đang điều tra các vấn đề liên quan Megaspeed",
-        "summary": "Trong hồ sơ 10-Q nộp muộn, Nvidia cho biết SEC, DOJ và Bộ Thương mại Mỹ đang điều tra các vấn đề liên quan đến Megaspeed và một số bên khác. Nhóm tài chính làm việc xuyên đêm để kịp hạn nộp.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+        "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
         "source": "CNBC",
-        "publishedAt": "Wed, 09 Dec 2026 23:53:13 GMT"
+        "publishedAt": "Thu, 10 Dec 2026 13:26:08 GMT"
       },
       {
-        "title": "Senate stumbles on funding proposal, as shutdown looms",
-        "titleVi": "Thượng viện Mỹ vướng mắc ngân sách trước thời điểm chính phủ có thể đóng cửa",
-        "summary": "Thượng viện Mỹ gặp vướng mắc về đề xuất tài chính khi nguồn cấp vốn cho chính phủ sẽ hết hiệu lực vào cuối ngày thứ Sáu. Quốc hội đang chạy đua thông qua dự luật gia hạn nhằm ngăn nguy cơ chính phủ dừng hoạt động.",
+        "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+        "titleVi": "Pool USD1 của Dolomite còn chưa tới một xu để rút",
+        "summary": "World Liberty Financial đã hoàn trả khoảng 88% khoản nợ USD1, nhưng người cho vay rút tiền chỉ trong vài giây sau mỗi lần hoàn trả, theo Bitquery.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 10 Dec 2026 00:08:43 GMT"
+        "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Thu, 10 Dec 2026 12:49:50 +0000"
       },
       {
-        "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-        "titleVi": "Hạ viện Mỹ thúc đẩy dự luật hạn chế nghị sĩ giao dịch chứng khoán",
-        "summary": "Các nghị sĩ Đảng Cộng hòa tại Hạ viện Mỹ đang đẩy nhanh việc thông qua dự luật hạn chế quan chức chính phủ cùng thành viên Quốc hội kiếm lợi từ thị trường chứng khoán. Động thái này diễn ra khi kỳ họp hiện tại chỉ còn ít ngày.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 09 Dec 2026 23:24:29 GMT"
+        "title": "Optimism developer OP Labs lays off roughly half its workforce, engineer says",
+        "titleVi": "Nhà phát triển Optimism OP Labs sa thải một nửa nhân sự",
+        "summary": "Công ty OP Labs vừa thực hiện đợt cắt giảm lao động thứ hai trong năm khi sa thải khoảng 50% nhân viên. Quyết định này diễn ra trong bối cảnh khách hàng rời đi và những lo ngại về bảo mật mật mã gia tăng.",
+        "why": "Đây là đợt cắt giảm lao động thứ hai trong năm nay của OP Labs khiến một nửa số nhân sự bị ảnh hưởng.",
+        "link": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
+        "source": "CoinDesk",
+        "publishedAt": "Thu, 10 Dec 2026 11:30:16 +0000"
       }
     ]
   }
