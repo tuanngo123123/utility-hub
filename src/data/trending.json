@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:52:37.896Z",
+  "updatedAt": "2026-12-10T01:37:37.683Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 13149,
+      "stars": 14223,
       "language": "HLSL",
-      "purpose": "Mã nguồn lớp tương thích D3D12 từ Xbox Series sang Windows."
+      "purpose": "Lớp tương thích D3D12 chuyển đổi từ Xbox Series sang Windows."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 3936,
+      "stars": 4762,
       "language": "JavaScript",
-      "purpose": ""
-    },
-    {
-      "name": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "description": "",
-      "stars": 2528,
-      "language": "C++",
       "purpose": ""
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 2369,
+      "stars": 3702,
       "language": "Python",
-      "purpose": "Danh sách tổng hợp các tài nguyên hỗ trợ trading bằng Claude."
+      "purpose": "Danh sách tổng hợp các tài nguyên chất lượng về giao dịch bằng Claude AI."
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": "",
+      "stars": 2658,
+      "language": "C++",
+      "purpose": ""
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "description": "",
+      "stars": 2394,
+      "language": "Python",
+      "purpose": ""
     },
     {
       "name": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
-      "stars": 2141,
+      "stars": 2263,
       "language": "JavaScript",
-      "purpose": "Kỹ năng cho AI agent giúp tạo game và hoạt ảnh pixel art."
-    },
-    {
-      "name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": 1631,
-      "language": "Rust",
-      "purpose": "Công cụ dịch ngược dành cho AI agent giúp giải mã toàn bộ file nhị phân trong vài giây."
+      "purpose": "Kỹ năng cho AI Agent hỗ trợ tạo game và hoạt ảnh phong cách pixel."
     }
   ],
   "purposeSummarized": true,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:52:39.062Z",
+  "updatedAt": "2026-12-10T01:37:39.101Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,229 +49,268 @@
   ],
   "items": [
     {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch",
       "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 23:54:44 +0000",
-      "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+      "publishedAt": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
     },
     {
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 23:06:51 +0000",
-      "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
-    },
-    {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "source": "TechCrunch",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 08 Dec 2026 20:32:13 +0000",
-      "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
-    },
-    {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "source": "TechCrunch",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 08 Dec 2026 20:08:46 +0000",
-      "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
-    },
-    {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 19:45:07 +0000",
-      "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
-    },
-    {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 18:04:02 +0000",
-      "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
-    },
-    {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 18:00:00 +0000",
-      "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
-    },
-    {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
       "source": "TechCrunch",
       "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 17:00:38 +0000",
-      "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+      "publishedAt": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
     },
     {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 22:19:32 +0000",
+      "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 09 Dec 2026 21:48:56 +0000",
+      "description": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+    },
+    {
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 20:53:13 +0000",
+      "description": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+    },
+    {
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 20:04:30 +0000",
+      "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+    },
+    {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 19:00:00 +0000",
+      "description": "Anthropic is also releasing a curated page of public artifacts."
+    },
+    {
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "source": "Ars Technica",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 09 Dec 2026 21:29:30 +0000",
+      "description": "Neuromancer , an adaptation of William Gibson's seminal novel.]]>"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+      "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000",
+      "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…"
     },
     {
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "title": "Fraud prevention as a catalyst for growth",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 09 Dec 2026 14:22:13 +0000",
+      "description": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…"
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…"
+      "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…"
     },
     {
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "source": "MIT Tech Review",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 09:40:15 +0000",
-      "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…"
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "source": "Wired",
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 09 Dec 2026 22:45:59 +0000",
+      "description": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO."
     },
     {
-      "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
-      "link": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
+      "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
+      "link": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Wed, 09 Dec 2026 11:45:00 +0000",
-      "description": "Cyber Monday is over, but these top-tier earbuds have quietly remained at $150, their lowest price ever."
+      "publishedAt": "Wed, 09 Dec 2026 22:00:00 +0000",
+      "description": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic."
     },
     {
-      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+      "link": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Wed, 09 Dec 2026 11:45:00 +0000",
-      "description": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?"
+      "publishedAt": "Wed, 09 Dec 2026 22:00:00 +0000",
+      "description": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information."
     },
     {
-      "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
-      "link": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
-      "description": "Maybe it’s an Antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future."
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-      "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 09 Dec 2026 03:01:08 GMT",
-      "description": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank."
+      "publishedAt": "Wed, 09 Dec 2026 23:53:13 GMT",
+      "description": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter."
     },
     {
-      "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-      "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 09 Dec 2026 11:06:49 GMT",
-      "description": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year."
-    },
-    {
-      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "link": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
       "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Wed, 09 Dec 2026 10:48:36 GMT",
-      "description": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet."
+      "publishedAt": "Wed, 09 Dec 2026 22:10:57 GMT",
+      "description": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase"
     },
     {
-      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-      "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 09 Dec 2026 06:00:01 GMT",
-      "description": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality."
+      "publishedAt": "Thu, 10 Dec 2026 00:08:43 GMT",
+      "description": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown."
     },
     {
-      "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-      "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 09 Dec 2026 22:59:12 GMT",
+      "description": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates."
+    },
+    {
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 09 Dec 2026 23:12:12 GMT",
+      "description": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff."
+    },
+    {
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 09 Dec 2026 10:27:38 GMT",
-      "description": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs."
+      "publishedAt": "Wed, 09 Dec 2026 23:24:29 GMT",
+      "description": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market."
     },
     {
-      "title": "Lululemon says it will exit footwear category, reports declining sales",
-      "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 08 Dec 2026 23:19:51 GMT",
-      "description": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business."
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Thu, 10 Dec 2026 01:05:00 GMT",
+      "description": "Nvidia was able to get the much-anticipated filing out by its extended deadline."
     },
     {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Thu, 10 Dec 2026 01:04:00 GMT",
+      "description": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter."
+    },
+    {
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Thu, 10 Dec 2026 01:03:00 GMT",
+      "description": "Software maker’s revenue projections, growth rate are red flags for investors."
+    },
+    {
+      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+      "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "crypto",
-      "publishedAt": "Wed, 09 Dec 2026 11:05:16 +0000",
-      "description": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years."
+      "publishedAt": "Wed, 09 Dec 2026 23:24:00 GMT",
+      "description": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said."
     },
     {
-      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Wed, 09 Dec 2026 10:51:03 +0000",
-      "description": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days."
+      "group": "ai",
+      "publishedAt": "Thu, 10 Dec 2026 01:03:24 +0000",
+      "description": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states."
     },
     {
-      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
+      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "chung-khoan",
-      "publishedAt": "Wed, 09 Dec 2026 10:01:29 +0000",
-      "description": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas."
+      "publishedAt": "Wed, 09 Dec 2026 23:10:25 +0000",
+      "description": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights."
     },
     {
-      "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
-      "link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Wed, 09 Dec 2026 22:26:52 +0000",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
+      "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Wed, 09 Dec 2026 11:09:22 +0000",
-      "description": "Bitcoin veteran Nicholas Gregory believes institutions could blacklist quantum-stolen bitcoin through regulated financial infrastructure rather than pursue a protocol-level freeze."
+      "publishedAt": "Wed, 09 Dec 2026 23:37:07 +0000",
+      "description": "Several crypto-supportive Democrats suggest a way forward, especially among younger members and if it addresses government ethics."
     },
     {
-      "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
-      "link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
+      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
+      "link": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
+      "source": "CoinDesk",
+      "group": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 22:19:59 +0000",
+      "description": "CISA Chief Counsel Spencer Fisher urged companies to get to work and to communicate with each other as they moved to make their networks more resilient."
+    },
+    {
+      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+      "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Wed, 09 Dec 2026 10:21:15 +0000",
-      "description": "A potential retest of $40,000 alongside declining implied volatility could mirror the conditions seen around the November 2022 bear market bottom."
+      "publishedAt": "Wed, 09 Dec 2026 18:59:39 +0000",
+      "description": "Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision."
     },
     {
-      "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
-      "link": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Wed, 09 Dec 2026 10:19:09 +0000",
-      "description": "Several prominent analysts say a Federal Reserve interest-rate increase is a big mistake. The central bank is expected to hike its borrowing cost by 25 basis points on Wednesday."
+      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "source": "Decrypt",
+      "group": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 21:36:02 +0000",
+      "description": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters."
     },
     {
-      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-      "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Wed, 09 Dec 2026 09:49:02 +0000",
-      "description": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025."
-    },
-    {
-      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-      "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Tue, 08 Dec 2026 21:46:03 +0000",
-      "description": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim."
+      "publishedAt": "Wed, 09 Dec 2026 20:46:04 +0000",
+      "description": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism."
     }
-  ],
-  "error": "MarketWatch: HTTP 400"
+  ]
 }
