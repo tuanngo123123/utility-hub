@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-09T14:07:29.043Z",
+  "updatedAt": "2026-12-10T05:07:34.774Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-09T14:00:05.000Z",
+  "sourceTime": "2026-12-10T05:00:04.000Z",
   "world": {
-    "priceUsdPerOz": 3778.51,
-    "changeUsd": -0.34999999999990905
+    "priceUsdPerOz": 3796.29,
+    "changeUsd": 11.989999999999782
   },
   "items": [
-    {
-      "code": "VNGSJC",
-      "name": "VN Gold SJC",
-      "buy": 132000000,
-      "sell": 136000000,
-      "changeBuy": -500000,
-      "changeSell": -500000,
-      "unit": "đồng/lượng"
-    },
     {
       "code": "BT9999NTT",
       "name": "Bảo Tín 9999",
@@ -24,33 +15,6 @@
       "sell": 136500000,
       "changeBuy": 0,
       "changeSell": 0,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "DOHNL",
-      "name": "DOJI Hà Nội",
-      "buy": 132000000,
-      "sell": 136000000,
-      "changeBuy": -500000,
-      "changeSell": -500000,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "DOHCML",
-      "name": "DOJI TP.HCM",
-      "buy": 132000000,
-      "sell": 136000000,
-      "changeBuy": -500000,
-      "changeSell": -500000,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "DOJINHTV",
-      "name": "DOJI nhẫn nữ trang",
-      "buy": 132000000,
-      "sell": 136000000,
-      "changeBuy": -500000,
-      "changeSell": -500000,
       "unit": "đồng/lượng"
     },
     {
@@ -105,6 +69,42 @@
       "sell": 136300000,
       "changeBuy": 0,
       "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "VNGSJC",
+      "name": "VN Gold SJC",
+      "buy": 132500000,
+      "sell": 136500000,
+      "changeBuy": 500000,
+      "changeSell": 500000,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "DOHNL",
+      "name": "DOJI Hà Nội",
+      "buy": 132500000,
+      "sell": 136500000,
+      "changeBuy": 500000,
+      "changeSell": 500000,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "DOHCML",
+      "name": "DOJI TP.HCM",
+      "buy": 132500000,
+      "sell": 136500000,
+      "changeBuy": 500000,
+      "changeSell": 500000,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "DOJINHTV",
+      "name": "DOJI nhẫn nữ trang",
+      "buy": 132500000,
+      "sell": 136500000,
+      "changeBuy": 500000,
+      "changeSell": 500000,
       "unit": "đồng/lượng"
     }
   ]
