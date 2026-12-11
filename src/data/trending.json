@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:33:38.059Z",
+  "updatedAt": "2026-12-11T15:36:26.178Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-      "stars": 15692,
+      "stars": 15947,
       "language": "HLSL",
       "purpose": ""
-    },
-    {
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 5899,
-      "language": "JavaScript",
-      "purpose": "Chơi game để học đủ thứ."
     },
     {
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
-      "stars": 5370,
+      "stars": 7250,
       "language": "C++",
-      "purpose": "Mở ứng dụng là biến thành iOS."
+      "purpose": "Mở ứng dụng iOS."
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 6141,
+      "language": "JavaScript",
+      "purpose": "Chơi game và học hỏi nhiều điều."
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4232,
+      "stars": 4309,
       "language": "Python",
-      "purpose": "Tổng hợp tài nguyên Claude về giao dịch."
+      "purpose": "Danh sách tài nguyên Claude về giao dịch được tuyển chọn."
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 3889,
+      "language": "Python",
+      "purpose": "Cài AI không kiểm duyệt chạy trên máy tính hoặc điện thoại."
     },
     {
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 3062,
+      "stars": 3271,
       "language": "Python",
-      "purpose": "Các công thức và hàm Python về toán học trong giao dịch định lượng."
-    },
-    {
-      "name": "Covex-Code/covex-neuron",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "stars": 2951,
-      "language": "Python",
-      "purpose": "Công cụ chạy mô hình ngôn ngữ lớn trên AWS Trainium."
+      "purpose": "Tổng hợp kiến thức toán học và mã Python cho hệ thống giao dịch định lượng."
     }
   ],
   "purposeSummarized": true,
