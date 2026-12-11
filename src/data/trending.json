@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:45:34.176Z",
+  "updatedAt": "2026-12-11T04:33:38.059Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -7,52 +7,52 @@
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 15256,
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "stars": 15692,
       "language": "HLSL",
-      "purpose": "Mã nguồn lớp tương thích D3D12 từ Xbox Series sang Windows."
+      "purpose": ""
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 5632,
+      "stars": 5899,
       "language": "JavaScript",
-      "purpose": ""
-    },
-    {
-      "name": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4133,
-      "language": "Python",
-      "purpose": "Danh sách tổng hợp các tài nguyên giao dịch sử dụng Claude AI."
+      "purpose": "Chơi game để học đủ thứ."
     },
     {
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
-      "stars": 3849,
+      "stars": 5370,
       "language": "C++",
-      "purpose": ""
+      "purpose": "Mở ứng dụng là biến thành iOS."
     },
     {
-      "name": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "description": "",
-      "stars": 2809,
-      "language": "C++",
-      "purpose": ""
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "stars": 4232,
+      "language": "Python",
+      "purpose": "Tổng hợp tài nguyên Claude về giao dịch."
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 3062,
+      "language": "Python",
+      "purpose": "Các công thức và hàm Python về toán học trong giao dịch định lượng."
     },
     {
       "name": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "description": "",
-      "stars": 2723,
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "stars": 2951,
       "language": "Python",
-      "purpose": ""
+      "purpose": "Công cụ chạy mô hình ngôn ngữ lớn trên AWS Trainium."
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "pollinations-openai"
 }
