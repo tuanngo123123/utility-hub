@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:23:54.872Z",
+  "updatedAt": "2026-12-12T14:59:50.872Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,51 +8,51 @@
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
-      "stars": 8405,
+      "stars": 9512,
       "language": "C++",
-      "purpose": ""
+      "purpose": "Mở ứng dụng iOS trên thiết bị."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 6258,
+      "stars": 6413,
       "language": "JavaScript",
-      "purpose": ""
+      "purpose": "Chơi game để học mọi thứ."
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 5158,
+      "stars": 5527,
       "language": "Python",
-      "purpose": "Tự động kiểm tra thiết bị, chọn và cài đặt mô hình AI không kiểm duyệt tốt nhất trên Ollama."
-    },
-    {
-      "name": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4360,
-      "language": "Python",
-      "purpose": "Danh sách tổng hợp các tài nguyên chất lượng phục vụ giao dịch bằng AI Claude."
+      "purpose": "Cài AI không kiểm duyệt chạy trên máy tính hoặc điện thoại, miễn phí và ngoại tuyến."
     },
     {
       "name": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "stars": 3770,
+      "stars": 4812,
       "language": "HLSL",
-      "purpose": "Lớp tương thích và trình khởi chạy hiệu năng cao cho game Xbox Series trên Windows D3D12."
+      "purpose": "Lớp tương thích Windows D3D12 cho Xbox Series, kèm trình khởi chạy trên máy tính."
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "stars": 4400,
+      "language": "Python",
+      "purpose": "Tuyển tập tài nguyên Claude về giao dịch."
     },
     {
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 3495,
+      "stars": 3611,
       "language": "Python",
-      "purpose": "Tổng hợp công thức toán và hàm Python phục vụ xây dựng bot giao dịch định lượng kèm câu hỏi phỏng vấn."
+      "purpose": "Tổng hợp kiến thức toán học, công thức và hàm Python cho bot giao dịch định lượng."
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "pollinations-openai"
 }

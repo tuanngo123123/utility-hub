@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:27:52.480Z",
+  "updatedAt": "2026-12-12T15:04:46.940Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
@@ -15,9 +15,9 @@
       },
       {
         "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "titleVi": "SpaceX xây tường cao 64 foot quanh trung tâm dữ liệu Colossus",
-        "summary": "SpaceX đang dựng bức tường cao 64 foot quanh trung tâm dữ liệu Colossus để giảm thiểu tiếng ồn. Động thái này xuất phát từ các vụ kiện của người dân địa phương về tình trạng ô nhiễm âm thanh.",
-        "why": "Trung tâm dữ liệu Colossus của SpaceX đang bị khởi kiện do gây ra tiếng ồn ảnh hưởng đến người dân.",
+        "titleVi": "",
+        "summary": "SpaceX đang xây bức tường cao 64 feet quanh các trung tâm dữ liệu Colossus, vốn bị kiện vì gây tiếng ồn.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000"
@@ -33,39 +33,39 @@
       },
       {
         "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "titleVi": "Startup Instinct ra mắt ứng dụng riêng trước khi bị gỡ khỏi WhatsApp",
-        "summary": "Startup Instinct vừa phát hành ứng dụng độc lập để chuẩn bị cho việc bị gỡ khỏi nền tảng WhatsApp. Nhiều công ty trí tuệ nhân tạo khác như Twin cũng đang rơi vào hoàn cảnh tương tự.",
-        "why": "",
+        "titleVi": "Instinct ra mắt ứng dụng riêng trước khi rời WhatsApp",
+        "summary": "AI agent Instinct tung ứng dụng riêng trong bối cảnh WhatsApp loại bỏ các trợ lý AI; startup Twin cũng bị ảnh hưởng.",
+        "why": "Startup Twin cũng nằm trong số các trợ lý AI bị đẩy khỏi WhatsApp.",
         "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 11 Dec 2026 07:41:20 +0000"
       },
       {
         "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-        "titleVi": "AI được thử nghiệm trong thụ tinh ống nghiệm, Nvidia lập kế hoạch chống buôn lậu",
-        "summary": "Bản tin đề cập AI đang được đưa vào quy trình thụ tinh ống nghiệm, nhưng chưa rõ công nghệ này có giúp ích hay không; bài cũng nêu kế hoạch chống buôn lậu của Nvidia.",
+        "titleVi": "AI trong thụ tinh ống nghiệm và kế hoạch chống buôn lậu chip Nvidia",
+        "summary": "Bản tin The Download đề cập AI đang được ứng dụng nhanh trong thụ tinh ống nghiệm, nhưng chưa rõ công nghệ này có giúp ích hay không, cùng kế hoạch chống buôn lậu chip Nvidia.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000"
       },
       {
-        "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-        "titleVi": "Sự cố mạng tại Principal Financial gây gián đoạn quỹ hưu trí của nhiều công ty",
-        "summary": "Nhiều tập đoàn lớn gồm American Express và McCormick đã phát thông báo tới nhân viên về đợt gián đoạn dịch vụ hưu trí. Nguyên nhân xuất phát từ sự cố kỹ thuật hệ thống tại nhà cung cấp Principal Financial Group.",
-        "why": "American Express và McCormick cùng đưa ra cảnh báo gián đoạn dịch vụ 401(k) tới nhân viên.",
-        "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-        "source": "CNBC",
-        "publishedAt": "Fri, 11 Dec 2026 21:41:41 GMT"
+        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+        "titleVi": "Cựu giám đốc CISA cảnh báo rủi ro an toàn từ trí tuệ nhân tạo",
+        "summary": "Cựu giám đốc CISA Jen Easterly chia sẻ quan điểm với tạp chí WIRED về tình trạng gia tăng các sự cố mạng và gián đoạn hệ thống. Bà nhận định rủi ro an ninh từ AI đang tạo ra khoảng thời gian nguy hiểm cần được xử lý gấp.",
+        "why": "Jen Easterly từng giữ chức giám đốc Cơ quan An ninh Mạng và Cơ sở Hạ tầng Mỹ CISA.",
+        "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "source": "Wired",
+        "publishedAt": "Sat, 12 Dec 2026 13:00:00 +0000"
       },
       {
-        "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-        "titleVi": "Hàng triệu khách hàng mất truy cập tài khoản hưu trí tại Principal Financial",
-        "summary": "Principal Financial Group đã chủ động ngắt kết nối hệ thống từ ngày 2 tháng 12 sau khi phát hiện hoạt động nghi vấn. Quyết định này khiến hàng triệu người dùng tạm thời không thể đăng nhập tài khoản 401(k).",
-        "why": "Principal Financial Group ngắt hệ thống từ ngày 2 tháng 12 do phát hiện dấu hiệu bất thường.",
-        "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+        "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+        "titleVi": "Fauna Robotics đặt mục tiêu đưa robot hình người vào mọi gia đình",
+        "summary": "Rob Cochran, Giám đốc điều hành của Fauna Robotics, tuyên bố mục tiêu dài hạn của công ty là hiện diện robot trong từng gia đình. Tuy nhiên, các mẫu robot nhân hình của họ vẫn cần thêm thời gian hoàn thiện.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
         "source": "CNBC",
-        "publishedAt": "Fri, 11 Dec 2026 21:42:31 GMT"
+        "publishedAt": "Sat, 12 Dec 2026 13:00:01 GMT"
       },
       {
         "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
@@ -89,68 +89,68 @@
       },
       {
         "title": "Nvidia’s stock gives back its Huang bump entirely",
-        "titleVi": "Cổ phiếu Nvidia mất toàn bộ mức tăng sau sự kiện của CEO Jensen Huang",
-        "summary": "Giá cổ phiếu Nvidia đã giảm trở lại mức cũ, xóa sạch đà tăng có được sau sự kiện xuất hiện của CEO Jensen Huang vào ngày 23 tháng 11. Sự sụt giảm này diễn ra chỉ trong chưa đầy ba tuần.",
+        "titleVi": "Cổ phiếu Nvidia mất gần hết đà tăng sau chuyến thăm của Jensen Huang",
+        "summary": "Jensen Huang được chào đón nồng nhiệt ngày 23/11. Chưa đầy ba tuần sau, cổ phiếu Nvidia gần như mất toàn bộ mức tăng ghi nhận cùng thời điểm đó.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 11 Dec 2026 00:55:42 +0000"
-      },
-      {
-        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-        "titleVi": "Người chồng hối tiếc vì mua nhà nghỉ biển ở Orange County",
-        "summary": "Một người đàn ông cho biết ông hối tiếc về căn nhà nghỉ biển ở Orange County mà vợ chồng đã mua 15 năm trước. Vợ ông yêu thích nơi này và gọi đó là chốn hạnh phúc của mình.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 01:31:00 GMT"
       }
     ],
     "crypto": [
       {
         "title": "Here’s what happened in crypto today",
-        "titleVi": "Tổng hợp diễn biến tiền mã hóa trong ngày",
-        "summary": "Bản tin tổng hợp các xu hướng và sự kiện trong ngày tác động đến giá Bitcoin, blockchain, DeFi, Web3 và quy định về tiền mã hóa.",
-        "why": "Bản tin đề cập đến các diễn biến liên quan đến Bitcoin, DeFi và Web3.",
+        "titleVi": "Điểm tin tiền mã hóa trong ngày",
+        "summary": "Bản tin tổng hợp các diễn biến và xu hướng tiền mã hóa trong ngày, gồm Bitcoin, blockchain, DeFi, Web3 và quy định về tiền mã hóa.",
+        "why": "",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Fri, 11 Dec 2026 21:57:21 +0000"
+        "publishedAt": "Sat, 12 Dec 2026 13:19:00 +0000"
       },
       {
-        "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-        "titleVi": "Mesh mở rộng sang Brazil thông qua thương vụ mua lại Aurex",
-        "summary": "Nhà cung cấp thanh toán tiền mã hóa Mesh của Mỹ vừa thâu tóm công ty Aurex để kết nối với mạng lưới Pix tại Brazil. Nền tảng này đang xin cấp phép quản lý nhằm hỗ trợ chuyển tiền xuyên biên giới và thanh toán thương mại.",
-        "why": "Mesh mua lại Aurex để tiếp cận mạng lưới thanh toán Pix và mở rộng dịch vụ chuyển tiền tại Brazil.",
-        "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "titleVi": "CEO Coinbase nhận định tiền mã hóa sẽ là phương tiện thanh toán ưu tiên của AI",
+        "summary": "CEO Brian Armstrong của Coinbase cho biết tiền mã hóa sẽ trở thành loại tiền ưu tiên của các tác nhân AI. Tài sản kỹ thuật số cung cấp những đảm bảo toán học mà tiền pháp định không thể có.",
+        "why": "",
+        "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Fri, 11 Dec 2026 21:32:38 +0000"
+        "publishedAt": "Sat, 12 Dec 2026 12:02:00 +0000"
+      },
+      {
+        "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+        "titleVi": "Anthony Scaramucci dự báo giá Bitcoin có thể giảm về vùng 30.000 USD",
+        "summary": "Nhà sáng lập Anthony Scaramucci cho rằng giá Bitcoin có rủi ro giảm xuống vùng 30.000 USD. Để ứng phó với khủng hoảng, các nhà phát triển đang tìm cách nâng cấp hệ thống hậu lượng tử và hậu AI.",
+        "why": "",
+        "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Sat, 12 Dec 2026 09:13:00 +0000"
+      },
+      {
+        "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+        "titleVi": "",
+        "summary": "Bitcoin phục hồi gần 48.000 USD, tiến sát chấm dứt đà giảm kéo dài 9 tuần. Giao dịch phái sinh bù đắp dòng vốn ròng 197,2 triệu USD rút khỏi các quỹ ETF Bitcoin giao ngay của Mỹ hôm thứ Sáu.",
+        "why": "",
+        "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+        "source": "CoinDesk",
+        "publishedAt": "Sat, 12 Dec 2026 13:38:00 +0000"
       },
       {
         "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-        "titleVi": "Ngành đầu tư mạo hiểm tiền mã hóa đối mặt nguy cơ sụt giảm vào năm 2027",
-        "summary": "Dòng vốn và nhân tài đang tập trung mạnh mẽ vào trí tuệ nhân tạo thay vì các dự án tiền mã hóa giai đoạn đầu. Xu hướng này có thể khiến thị trường đầu tư mạo hiểm tiền mã hóa phải thu hẹp và tái cấu trúc vào năm 2027.",
-        "why": "Nguồn vốn khởi nghiệp tiền mã hóa suy giảm do dòng tiền chuyển hướng sang lĩnh vực trí tuệ nhân tạo.",
+        "titleVi": "Các quỹ đầu tư mạo hiểm tiền mã hóa đối mặt nguy cơ sáp nhập vào năm 2027",
+        "summary": "Dòng vốn hạt giống và nhân tài đang tập trung mạnh vào trí tuệ nhân tạo. Sự dịch chuyển này có thể khiến ngành đầu tư mạo hiểm tiền mã hóa đối mặt với đợt thu hẹp quy mô vào năm 2027.",
+        "why": "Nguồn vốn hạt giống đang chuyển dịch sang lĩnh vực AI, đe dọa sự tồn tại của nhiều quỹ tiền mã hóa vào năm 2027.",
         "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
         "source": "CoinDesk",
         "publishedAt": "Fri, 11 Dec 2026 23:38:01 +0000"
       },
       {
         "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-        "titleVi": "Tác vụ AI chủ yếu chỉ dùng tiền mã hóa cho các khoản thanh toán nhỏ",
-        "summary": "Trong năm 2026, các tác vụ tự động AI phổ biến rộng rãi nhưng chỉ dùng tiền mã hóa cho giao dịch nhỏ lẻ. Đối với những thương vụ lớn, AI vẫn ưu tiên lựa chọn phương thức thanh toán truyền thống.",
+        "titleVi": "Tác nhân AI chủ yếu dùng tiền mã hóa cho các giao dịch siêu nhỏ",
+        "summary": "Dù bùng nổ trong năm 2026, các tác nhân AI chỉ dùng tiền mã hóa cho giao dịch siêu nhỏ. Khi thực hiện các khoản mua sắm lớn, các đại lý AI vẫn dùng phương thức thanh toán truyền thống.",
         "why": "",
         "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
         "source": "CoinDesk",
         "publishedAt": "Fri, 11 Dec 2026 19:29:53 +0000"
-      },
-      {
-        "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-        "titleVi": "Chủ sở hữu Kraken từng chào mua FalconX với giá khoảng 2 tỷ USD",
-        "summary": "Công ty Payward sở hữu sàn Kraken từng đề nghị mua lại môi giới FalconX với định giá khoảng 2 tỷ USD vào năm ngoái. Tuy nhiên, phía FalconX đã từ chối mức giá do Payward đưa ra.",
-        "why": "",
-        "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-        "source": "CoinDesk",
-        "publishedAt": "Fri, 11 Dec 2026 16:03:00 +0000"
       },
       {
         "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
@@ -174,8 +174,8 @@
       },
       {
         "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-        "titleVi": "CEO Jensen Huang điều trần tại Quốc hội Mỹ về kế hoạch chống buôn lậu chip Nvidia",
-        "summary": "CEO Jensen Huang của Nvidia vừa ra điều trần tại Quốc hội Mỹ lần thứ ba trong tháng này. Ông trình bày các giải pháp nhằm ngăn chặn tình trạng tuồn chip trái phép ra thị trường tự do.",
+        "titleVi": "Jensen Huang trình bày kế hoạch ngăn chip Nvidia bị chuyển hướng",
+        "summary": "CEO Nvidia Jensen Huang điều trần trước Quốc hội lần thứ ba trong tháng này, trình bày kế hoạch ngăn chip của công ty bị chuyển hướng.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
         "source": "TechCrunch",
@@ -183,53 +183,44 @@
       },
       {
         "title": "Why dim software factories are the way forward",
-        "titleVi": "Nhà máy phần mềm cần phát hiện lỗi ngay trong quá trình sản xuất",
-        "summary": "Bài viết so sánh cách sản xuất ô tô thập niên 1980 với hướng tiếp cận của các nhà máy phần mềm, nhấn mạnh việc xử lý lỗi ngay từ đầu thay vì sửa ở khâu cuối.",
-        "why": "Thập niên 1980, nhiều ô tô rời dây chuyền vẫn cần được sửa vì các bộ phận chưa khớp.",
+        "titleVi": "Vì sao nhà máy phần mềm cần học cách kiểm soát chất lượng từ đầu",
+        "summary": "Bài viết so sánh nhà máy ô tô thập niên 1980 với cách sản xuất hiện nay, khi xe thường phải sửa sau dây chuyền. Năm 1992, Lexus quảng cáo bằng hình ảnh một viên bi lăn…",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 18:23:07 +0000"
       },
       {
         "title": "Four not-quite-breakthroughs that will shape 2027",
-        "titleVi": "",
-        "summary": "MIT Technology Review cho biết bài viết điểm qua bốn công nghệ chưa tạo đột phá rõ rệt nhưng sẽ định hình năm 2027; danh sách 10 Công nghệ Đột phá năm 2027 sẽ được công bố riêng.",
+        "titleVi": "MIT Technology Review hé lộ bốn công nghệ chưa tạo đột phá định hình năm 2027",
+        "summary": "MIT Technology Review giới thiệu bốn công nghệ chưa tạo đột phá nhưng có thể định hình năm 2027; danh sách 10 công nghệ đột phá năm 2027 sẽ được công bố riêng.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
-        "titleVi": "Hướng dẫn quan sát thiên hà Andromeda vào cuối tuần này",
-        "summary": "Thời điểm hiện tại cung cấp điều kiện lý tưởng để quan sát thiên hà Andromeda trên bầu trời đêm. Vào những đêm tối cuối tuần này, thiên thể xóm giềng có thể hiện lên với kích thước to ngang trăng tròn.",
+        "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+        "titleVi": "Khí quyển của các hành tinh có thể đánh lừa việc tìm kiếm sự sống",
+        "summary": "Một nghiên cứu mới cho rằng các phép đo khí quyển hành tinh có thể gây hiểu lầm, dù một số loại khí được xem là dấu hiệu của hoạt động sinh học và được dùng để tìm kiếm sự sống ngoài Trái Đất.",
         "why": "",
-        "link": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+        "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
         "source": "Wired",
-        "publishedAt": "Fri, 11 Dec 2026 19:24:02 +0000"
+        "publishedAt": "Sat, 12 Dec 2026 12:00:00 +0000"
       },
       {
-        "title": "What Counts As a Measles Death?",
-        "titleVi": "CDC thay đổi quy trình thống kê ca tử vong do sởi",
-        "summary": "CDC vừa điều chỉnh cách thống kê các ca tử vong vì bệnh sởi sau khi RFK Jr. cho rằng hai trường hợp bị làm giả. Quyết định này đang gặp phải sự phản đối từ nhiều chuyên gia y tế cấp bang.",
-        "why": "CDC thay đổi phương pháp đếm ca tử vong do sởi sau phát ngôn của RFK Jr.",
-        "link": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+        "title": "The Arctic Gets a Failing Report Card for 2026",
+        "titleVi": "Tình trạng axit hóa và phủ xanh ở Bắc Cực đạt mức kỷ lục vào năm 2026",
+        "summary": "Dù dự án giám sát bị cắt hỗ trợ tài chính từ liên bang, các nhà khoa học vẫn ghi nhận mức độ phủ xanh kỷ lục tại Bắc Cực trong năm 2026. Tình trạng axit hóa đại dương tại khu vực này cũng biến động xấu với lưu vực biển đầu tiên bị ăn mòn diện rộng.",
+        "why": "Các nhà nghiên cứu phát hiện lưu vực đại dương đầu tiên bị ăn mòn diện rộng tại Bắc Cực.",
+        "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
         "source": "Wired",
-        "publishedAt": "Fri, 11 Dec 2026 17:23:37 +0000"
-      },
-      {
-        "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-        "titleVi": "Nvidia đối mặt chỉ trích vì quy trình nội bộ lạc hậu",
-        "summary": "Nhiều nhân viên và cựu nhân sự của Nvidia mô tả tập đoàn nghìn tỷ USD này đang vận hành bằng quy trình nội bộ hỗn loạn, lạc hậu. Hãng đứng trước áp lực phải cải tổ phương thức quản lý.",
-        "why": "",
-        "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-        "source": "Wired",
-        "publishedAt": "Fri, 11 Dec 2026 16:50:02 +0000"
+        "publishedAt": "Sat, 12 Dec 2026 11:30:00 +0000"
       },
       {
         "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-        "titleVi": "Nvidia hoãn nộp báo cáo quý khiến Donald Trump bị chú ý",
-        "summary": "Việc Nvidia chậm nộp báo cáo tài chính quý đã làm gia tăng chú ý đối với vai trò của Donald Trump trong việc Jensen Huang trở lại làm CEO. Sự cố này diễn ra trong bối cảnh khó khăn của công ty ngày càng trầm trọng.",
+        "titleVi": "Vai trò của Donald Trump trong vụ việc tại Nvidia tiếp tục bị soi xét",
+        "summary": "Việc Nvidia trì hoãn nộp báo cáo tài chính quý đã khiến dư luận tập trung sự chú ý vào Tổng thống Donald Trump. Cơ quan chức năng xem xét lại vai trò của ông đối với việc Jensen Huang quay trở lại ghế CEO công ty.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
         "source": "CNBC",
@@ -238,65 +229,74 @@
       {
         "title": "Senate passes funding bill, averting government shutdown with hours to spare",
         "titleVi": "Thượng viện Mỹ thông qua dự luật ngân sách giúp Chính phủ tránh đóng cửa",
-        "summary": "Thượng viện Mỹ vừa thông qua dự luật tài trợ ngân sách trước khi thời hạn kết thúc chỉ vài giờ. Đạo luật này duy trì mức chi tiêu hiện tại của Chính phủ tới tháng 3 năm 2027.",
+        "summary": "Thượng viện Mỹ vừa thông qua dự luật ngân sách tạm thời chỉ vài giờ trước hạn chót. Quyết định này giúp duy trì mức chi tiêu hiện tại cho các cơ quan chính phủ đến tháng 3 năm 2027.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
         "source": "CNBC",
         "publishedAt": "Sat, 12 Dec 2026 02:05:02 GMT"
       },
       {
-        "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-        "titleVi": "FDA phê duyệt thuốc Foundayo của Eli Lilly trong điều trị tiểu đường tuýp 2",
-        "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Mỹ vừa cho phép mở rộng công dụng viên uống Foundayo của Eli Lilly sang điều trị tiểu đường tuýp 2. Trước đó vào tháng 4, loại thuốc này đã được cấp phép phục vụ kiểm soát cân nặng.",
-        "why": "Thuốc Foundayo từng được chấp thuận cho mục đích kiểm soát cân nặng vào tháng 4.",
-        "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-        "source": "CNBC",
-        "publishedAt": "Fri, 11 Dec 2026 21:43:24 GMT"
-      },
-      {
-        "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-        "titleVi": "Tòa án Tối cao Mỹ xem xét tranh chấp về công tố viên do Donald Trump bổ nhiệm",
-        "summary": "Tòa án Tối cao Mỹ vừa tiếp nhận vụ tranh chấp liên quan tới lực lượng công tố viên ở New York và Nevada do Donald Trump chỉ định. Phán quyết sắp tới có thể ảnh hưởng đến nỗ lực duy trì nhân sự phòng công tố khi chưa có sự chấp thuận từ Thượng viện.",
+        "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+        "titleVi": "Tỷ lệ ủng hộ Donald Trump về xử lý lạm phát giảm xuống mức thấp kỷ lục",
+        "summary": "Khảo sát kinh tế toàn Mỹ của CNBC cho thấy mức độ hài lòng của cử cử gia về cách Donald Trump kiểm soát lạm phát và chi phí sinh hoạt đã rơi xuống điểm thấp nhất từ trước tới nay.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+        "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
         "source": "CNBC",
-        "publishedAt": "Sat, 12 Dec 2026 00:45:12 GMT"
+        "publishedAt": "Sat, 12 Dec 2026 13:01:01 GMT"
       },
       {
-        "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-        "titleVi": "Con trai ép người mẹ đang hấp hối ký giấy chiếm đoạt 550.000 USD tại bệnh viện",
-        "summary": "Một nam giới đã đưa luật sư vào bệnh viện ép người mẹ đang hấp hối ký giấy tờ nhằm chiếm đoạt 550.000 USD tài sản. Vụ việc cảnh báo nguy cơ lạm dụng tài chính đối với người cao tuổi khi thủ tục thừa kế không được chuẩn bị rõ ràng từ trước.",
-        "why": "Người mẹ bị ép ký giấy chuyển nhượng 550.000 USD ngay trên giường bệnh trước sự chứng kiến của người thân.",
-        "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 02:30:00 GMT"
+        "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+        "titleVi": "Các giao dịch lô lớn trên Kalshi tập trung mạnh vào hợp đồng thể thao",
+        "summary": "Phân tích của CNBC ghi nhận phần lớn giao dịch quy mô lớn trên nền tảng Kalshi thuộc về các hợp đồng sự kiện thể thao. Các tổ chức đang sử dụng những hợp đồng này nhằm phòng ngừa rủi ro.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+        "source": "CNBC",
+        "publishedAt": "Sat, 12 Dec 2026 11:05:01 GMT"
+      },
+      {
+        "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+        "titleVi": "Berkshire Hathaway lo ngại nguy cơ bị các nhà đầu tư chủ động tấn công",
+        "summary": "Báo cáo từ Wall Street Journal tiết lộ hội đồng quản trị Berkshire Hathaway đã thảo luận nội bộ về khả năng công ty trở thành mục tiêu của các nhà đầu tư chủ động sau khi Warren Buffett qua đời.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+        "source": "CNBC",
+        "publishedAt": "Sat, 12 Dec 2026 14:07:16 GMT"
       },
       {
         "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-        "titleVi": "69 tuổi, thu nhập 4.000 USD mỗi tháng nhưng nợ 146.000 USD",
-        "summary": "Một người 69 tuổi làm việc toàn thời gian, có thu nhập 4.000 USD mỗi tháng và khoản nợ 146.000 USD. Người này sở hữu căn nhà có vốn chủ sở hữu 164.000 USD cùng một mảnh đất trị giá 60.000 USD.",
+        "titleVi": "69 tuổi, thu nhập 4.000 USD mỗi tháng nhưng gánh khoản nợ 146.000 USD",
+        "summary": "Một người 69 tuổi làm việc toàn thời gian, thu nhập 4.000 USD mỗi tháng và nợ 146.000 USD. Người này có 164.000 USD vốn chủ sở hữu nhà cùng một lô đất trị giá 60.000 USD.",
         "why": "",
         "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 02:01:00 GMT"
+        "publishedAt": "Sat, 12 Dec 2026 14:45:00 GMT"
+      },
+      {
+        "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+        "titleVi": "Mua SUV có thể khiến phí bảo hiểm ô tô tăng gấp đôi",
+        "summary": "Một gia đình trả 1.700 USD phí bảo hiểm ô tô và đang được giữ mức phí theo thỏa thuận với một công ty bảo hiểm lớn trong vài năm. Họ lo mua SUV sẽ làm mất thỏa thuận này và khiến phí tăng gấp đôi.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 12 Dec 2026 14:30:00 GMT"
+      },
+      {
+        "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+        "titleVi": "Mỹ tránh đóng cửa chính phủ, nhưng tranh cãi ngân sách sẽ trở lại",
+        "summary": "Quốc hội Mỹ đã tránh được việc chính phủ đóng cửa. Năm tới, đảng Dân chủ sẽ nắm quyền tại Quốc hội và chuẩn bị tranh luận ngân sách với Tổng thống Donald Trump.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 12 Dec 2026 14:23:00 GMT"
       },
       {
         "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
         "titleVi": "Netflix chi ít nhất 3,5 tỷ USD mua bản quyền phát sóng World Cup",
-        "summary": "Netflix sẽ trả ít nhất 3,5 tỷ USD để sở hữu bản quyền phát sóng tại Mỹ các kỳ World Cup nam sắp tới. Một số nhà phân tích nghi ngờ khoản chi này quá lớn.",
+        "summary": "Netflix sẽ trả ít nhất 3,5 tỷ USD để mua bản quyền phát sóng tại Mỹ các kỳ World Cup nam sắp tới. Một số nhà phân tích đặt câu hỏi liệu khoản chi này có quá lớn hay không.",
         "why": "",
         "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 01:02:00 GMT"
-      },
-      {
-        "title": "US lawmaker moves to block CFTC’s prediction market framework",
-        "titleVi": "Nghị sĩ Mỹ muốn chặn quy định thị trường dự đoán của CFTC",
-        "summary": "Hạ nghị sĩ Mỹ Dina Titus đang tìm cách hủy bỏ toàn bộ quy định về hợp đồng sự kiện của CFTC. Bà cho rằng quy chế này làm suy yếu quyền lực của chính quyền các bang và bộ tộc đối với cá cược thể thao.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Fri, 11 Dec 2026 21:52:25 +0000"
+        "publishedAt": "Sat, 12 Dec 2026 14:22:00 GMT"
       }
     ]
   }

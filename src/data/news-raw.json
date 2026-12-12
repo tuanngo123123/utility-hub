@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:23:55.717Z",
+  "updatedAt": "2026-12-12T14:59:52.026Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -137,28 +137,28 @@
       "description": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…"
     },
     {
-      "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
-      "link": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 11 Dec 2026 19:24:02 +0000",
-      "description": "This time of year provides ideal conditions to observe our galactic neighbor, which on dark nights such as those this weekend, can appear in the sky as large as the full moon."
+      "group": "ai",
+      "publishedAt": "Sat, 12 Dec 2026 13:00:00 +0000",
+      "description": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear."
     },
     {
-      "title": "What Counts As a Measles Death?",
-      "link": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Fri, 11 Dec 2026 17:23:37 +0000",
-      "description": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back."
+      "publishedAt": "Sat, 12 Dec 2026 12:00:00 +0000",
+      "description": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving."
     },
     {
-      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-      "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+      "title": "The Arctic Gets a Failing Report Card for 2026",
+      "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Fri, 11 Dec 2026 16:50:02 +0000",
-      "description": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes."
+      "publishedAt": "Sat, 12 Dec 2026 11:30:00 +0000",
+      "description": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin."
     },
     {
       "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -177,67 +177,67 @@
       "description": "The government funding bill will extend funding at current levels through March 2027."
     },
     {
-      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+      "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 12 Dec 2026 13:01:01 GMT",
+      "description": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low."
+    },
+    {
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 12 Dec 2026 11:05:01 GMT",
+      "description": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks."
+    },
+    {
+      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "link": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 12 Dec 2026 14:07:16 GMT",
+      "description": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ."
+    },
+    {
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Fri, 11 Dec 2026 21:41:41 GMT",
-      "description": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group."
-    },
-    {
-      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-      "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Fri, 11 Dec 2026 21:42:31 GMT",
-      "description": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know."
-    },
-    {
-      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 11 Dec 2026 21:43:24 GMT",
-      "description": "The agency first cleared Foundayo for weight management in April."
-    },
-    {
-      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-      "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 00:45:12 GMT",
-      "description": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices."
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 02:30:00 GMT",
-      "description": "“He was with a man in a black suit, asking her to sign a document.”"
+      "publishedAt": "Sat, 12 Dec 2026 13:00:01 GMT",
+      "description": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home."
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 02:01:00 GMT",
+      "publishedAt": "Sat, 12 Dec 2026 14:45:00 GMT",
       "description": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Sat, 12 Dec 2026 01:31:00 GMT",
-      "description": "“My wife loves it and calls it her happy place.”"
+      "group": "thoi-su",
+      "publishedAt": "Sat, 12 Dec 2026 14:30:00 GMT",
+      "description": "“We have been under a rate lock with a major car-insurance company for a couple of years.”"
+    },
+    {
+      "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 12 Dec 2026 14:23:00 GMT",
+      "description": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump."
     },
     {
       "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
       "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 01:02:00 GMT",
+      "publishedAt": "Sat, 12 Dec 2026 14:22:00 GMT",
       "description": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much."
     },
     {
@@ -245,24 +245,32 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 11 Dec 2026 21:57:21 +0000",
+      "publishedAt": "Sat, 12 Dec 2026 13:19:00 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "US lawmaker moves to block CFTC’s prediction market framework",
-      "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 11 Dec 2026 21:52:25 +0000",
-      "description": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting."
-    },
-    {
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 11 Dec 2026 21:32:38 +0000",
-      "description": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments."
+      "publishedAt": "Sat, 12 Dec 2026 12:02:00 +0000",
+      "description": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said."
+    },
+    {
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Sat, 12 Dec 2026 09:13:00 +0000",
+      "description": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored."
+    },
+    {
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Sat, 12 Dec 2026 13:38:00 +0000",
+      "description": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday."
     },
     {
       "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
@@ -279,14 +287,6 @@
       "group": "crypto",
       "publishedAt": "Fri, 11 Dec 2026 19:29:53 +0000",
       "description": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods."
-    },
-    {
-      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-      "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Fri, 11 Dec 2026 16:03:00 +0000",
-      "description": "Sources say the crypto prime broker balked at Payward’s offer."
     },
     {
       "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
