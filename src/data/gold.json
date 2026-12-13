@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-13T08:00:32.642Z",
+  "updatedAt": "2026-12-13T23:57:03.203Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-12T17:00:03.000Z",
+  "sourceTime": "2026-12-13T23:30:03.000Z",
   "world": {
-    "priceUsdPerOz": 3728.96,
-    "changeUsd": 0
+    "priceUsdPerOz": 3736.6,
+    "changeUsd": 7.639999999999873
   },
   "items": [
+    {
+      "code": "SJ9999",
+      "name": "Nhẫn SJC 9999",
+      "buy": 131800000,
+      "sell": 135800000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "SJL1L10",
+      "name": "SJC 9999 (vàng miếng)",
+      "buy": 132000000,
+      "sell": 136000000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
     {
       "code": "BTSJC",
       "name": "Bảo Tín SJC",
@@ -36,15 +54,6 @@
       "unit": "đồng/lượng"
     },
     {
-      "code": "SJ9999",
-      "name": "Nhẫn SJC 9999",
-      "buy": 131800000,
-      "sell": 135800000,
-      "changeBuy": 0,
-      "changeSell": 0,
-      "unit": "đồng/lượng"
-    },
-    {
       "code": "DOHNL",
       "name": "DOJI Hà Nội",
       "buy": 132000000,
@@ -56,15 +65,6 @@
     {
       "code": "DOHCML",
       "name": "DOJI TP.HCM",
-      "buy": 132000000,
-      "sell": 136000000,
-      "changeBuy": 0,
-      "changeSell": 0,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "SJL1L10",
-      "name": "SJC 9999 (vàng miếng)",
       "buy": 132000000,
       "sell": 136000000,
       "changeBuy": 0,
