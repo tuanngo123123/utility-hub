@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:09:05.441Z",
+  "updatedAt": "2026-12-13T13:49:15.046Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
@@ -42,8 +42,8 @@
       },
       {
         "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "titleVi": "Mỹ gặp khó khi cấp phép an ninh cho nhà nghiên cứu AI",
-        "summary": "Giới chức Mỹ đang xem xét phương án quốc hữu hóa mềm lĩnh vực trí tuệ nhân tạo. Tuy nhiên, quốc tịch nước ngoài và lối sống riêng của nhiều nhà nghiên cứu hàng đầu tại Thung lũng Silicon đang gây trở ngại cho quá trình kiểm tra an ninh.",
+        "titleVi": "Quốc hữu hóa AI có thể làm vướng khâu xét duyệt an ninh",
+        "summary": "Quan chức Mỹ đang xem xét quốc hữu hóa AI theo hình thức mềm. Quốc tịch nước ngoài, việc sử dụng ma túy và lối sống khác thường có thể làm phức tạp quy trình cấp phép an ninh cho một số nhà nghiên cứu AI hàng đầu.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
         "source": "TechCrunch",
@@ -51,84 +51,93 @@
       },
       {
         "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-        "titleVi": "AI được đưa vào thụ tinh trong ống nghiệm, nhưng hiệu quả chưa rõ",
-        "summary": "Trí tuệ nhân tạo đang được ứng dụng trong thụ tinh trong ống nghiệm với kỳ vọng hỗ trợ quá trình sinh con, nhưng chưa rõ công nghệ này có thực sự cải thiện kết quả hay không.",
-        "why": "Bài viết cho biết AI đang được đưa vào quy trình thụ tinh trong ống nghiệm.",
+        "titleVi": "AI trong thụ tinh ống nghiệm và kế hoạch chống buôn lậu của Nvidia",
+        "summary": "Bản tin công nghệ đề cập AI đang được đưa vào lĩnh vực thụ tinh ống nghiệm, nhưng chưa rõ công nghệ này có giúp ích hay không; nội dung cũng nêu kế hoạch chống buôn lậu của Nvidia.",
+        "why": "Bài viết nêu AI đang được ứng dụng trong thụ tinh ống nghiệm, nhưng hiệu quả vẫn chưa rõ.",
         "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000"
       },
       {
-        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-        "titleVi": "Cựu giám đốc CISA cảnh báo rủi ro an ninh từ AI gia tăng",
-        "summary": "Cựu giám đốc CISA Jen Easterly nhận định nguy cơ an ninh từ trí tuệ nhân tạo đang tạo ra khoảng thời gian nguy hiểm ngắn trước khi vượt tầm kiểm soát. Bà cảnh báo làn sóng tấn công mạng và sự cố hạ tầng công nghệ đang diễn biến phức tạp.",
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "titleVi": "Google ra mắt mô hình chỉnh sửa hình ảnh Nano Banana 3",
+        "summary": "Google trình làng mô hình hình ảnh Nano Banana 3 hỗ trợ điều chỉnh ánh sáng, tách lớp và sửa văn bản với độ chính xác cao. Công cụ trí tuệ nhân tạo này giúp người dùng can thiệp chi tiết vào bức ảnh mà vẫn giữ nét tự nhiên.",
         "why": "",
-        "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
         "source": "Wired",
-        "publishedAt": "Sat, 12 Dec 2026 13:00:00 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 11:30:00 +0000"
       },
       {
-        "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-        "titleVi": "Fauna Robotics muốn đưa robot hình người vào mọi gia đình",
-        "summary": "CEO Rob Cochran cho biết mục tiêu dài hạn của Fauna Robotics là mỗi gia đình đều có một robot. Các robot hình người của công ty vẫn cần thêm thời gian phát triển.",
+        "title": "AI is changing how shoppers find gifts this holiday season",
+        "titleVi": "Trí tuệ nhân tạo thay đổi cách người tiêu dùng tìm quà tặng mùa lễ hội",
+        "summary": "Việc ngày càng nhiều người sử dụng trí tuệ nhân tạo khi mua sắm đang làm thay đổi cách họ tương tác với các nhà bán lẻ và sản phẩm. Công nghệ này hỗ trợ người mua tìm kiếm quà tặng dịp lễ nhanh chóng và phù hợp hơn.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+        "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
         "source": "CNBC",
-        "publishedAt": "Sat, 12 Dec 2026 13:00:01 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 13:00:01 GMT"
       }
     ],
     "chung-khoan": [
       {
         "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "titleVi": "Startup Karman gọi vốn 320 triệu USD làm mát trung tâm dữ liệu",
-        "summary": "Startup Karman đã huy động 320 triệu USD để phát triển hệ thống bơm nhiệt cho trung tâm dữ liệu. Thiết bị này có thể di chuyển 10 megawatt nhiệt, thay thế 5 máy làm lạnh truyền thống và tiết kiệm 10% điện năng.",
+        "titleVi": "Karman huy động 320 triệu USD để làm mát trung tâm dữ liệu",
+        "summary": "Startup Karman huy động 320 triệu USD phát triển hệ thống bơm nhiệt HPU, có thể chuyển 10 megawatt nhiệt, thay năm máy làm mát thông thường và tiêu thụ ít điện hơn 10%.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 11 Dec 2026 16:10:27 +0000"
       },
       {
+        "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+        "titleVi": "Cử tri Mỹ lo ngại về vấn đề tài chính của gia đình Donald Trump",
+        "summary": "Kết quả khảo sát từ CNBC chỉ ra rằng cử tri lo ngại về nguy cơ tham nhũng ở chính quyền Donald Trump hơn bất kỳ khu vực nào khác. Đảng Dân chủ đang tập trung vào các giao dịch tài chính cùng hoạt động mua bán cổ phiếu của gia đình ông.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+        "source": "CNBC",
+        "publishedAt": "Sun, 13 Dec 2026 13:00:01 GMT"
+      },
+      {
         "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-        "titleVi": "Janus Henderson cảnh báo Fed trước lo ngại tăng trưởng suy yếu",
-        "summary": "Michael Contopoulos của Janus Henderson Investors cảnh báo Cục Dự trữ Liên bang Mỹ có thể đối mặt với tình thế tiến thoái lưỡng nan khi lo ngại về tăng trưởng gia tăng.",
+        "titleVi": "Janus Henderson cảnh báo thị trường tăng giá giữa lo ngại tăng trưởng",
+        "summary": "Michael Contopoulos của Janus Henderson Investors cảnh báo Cục Dự trữ Liên bang có thể đối mặt tình thế khó xử khi lo ngại về tăng trưởng gia tăng.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
         "source": "CNBC",
         "publishedAt": "Sat, 12 Dec 2026 18:00:01 GMT"
+      },
+      {
+        "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+        "titleVi": "Động thái của quỹ đầu cơ hé lộ đợt định giá lại rủi ro trên thị trường",
+        "summary": "Bán tháo cổ phiếu kéo dài và biến động mạnh khiến giới chuyên gia chú ý hơn tới các động thái đồng loạt của quỹ đầu cơ như một yếu tố tác động đến thị trường năm 2026.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+        "source": "CNBC",
+        "publishedAt": "Sun, 13 Dec 2026 13:37:55 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Here’s what happened in crypto today",
-        "titleVi": "Điểm tin tiền mã hóa trong ngày",
-        "summary": "Bản tin tổng hợp các diễn biến tiền mã hóa trong ngày, gồm xu hướng và sự kiện ảnh hưởng tới giá Bitcoin, blockchain, DeFi, Web3 và quy định về tiền mã hóa.",
+        "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+        "titleVi": "Thủ tướng Úc sẽ thảo luận về an ninh mạng tại Hội nghị G-20",
+        "summary": "Thủ tướng Úc dự kiến bàn thảo về làn sóng tấn công mạng cùng các lãnh đạo AI tại Hội nghị G-20. Nền tảng an ninh Immunefi cho biết số vụ hack tiền mã hóa đã tăng gần gấp ba lần trong 11 tháng đầu năm 2026.",
         "why": "",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Sat, 12 Dec 2026 13:19:00 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 10:11:00 +0000"
       },
       {
-        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-        "titleVi": "CEO Coinbase nhận định tiền mã hóa sẽ thành tiền tệ ưa chuộng của AI",
-        "summary": "CEO Coinbase, Brian Armstrong cho rằng tiền mã hóa sẽ trở thành phương tiện thanh toán ưu tiên của trí tuệ nhân tạo. Ông giải thích tiền mã hóa mang lại các bằng chứng toán học và sự bảo đảm mà tiền pháp định không thể cung cấp.",
+        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+        "titleVi": "Hylo treo thưởng 10% sau vụ khai thác 9,86 triệu USD trên Solana",
+        "summary": "Giao thức Hylo yêu cầu hacker hoàn trả 90% số tiền bị đánh cắp trong vòng 48 giờ và hứa thưởng 10%. Vụ tấn công diễn ra sau khi kẻ gian thao túng giá hyloSOL để rút 9,86 triệu USD từ quỹ tiền gửi.",
         "why": "",
-        "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Sat, 12 Dec 2026 12:02:00 +0000"
-      },
-      {
-        "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-        "titleVi": "Scaramucci cảnh báo giá Bitcoin có thể giảm xuống vùng 30.000 USD",
-        "summary": "Nhà sáng lập SkyBridge Capital, Anthony Scaramucci nhận định giá Bitcoin có thể rớt xuống vùng 30.000 USD. Trong khi đó, cộng đồng đang nghiên cứu bản nâng cấp hậu lượng tử và hậu AI cho mạng lưới này.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Sat, 12 Dec 2026 09:13:00 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 07:07:00 +0000"
       },
       {
         "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-        "titleVi": "Tiền gửi trên Babylon giảm 92% sau khi Kraken rút 33.000 Bitcoin",
-        "summary": "Lượng Bitcoin khóa trên giao thức Babylon đã sụt giảm từ 41.600 xuống còn 5.400 coin trong 8 ngày. Nguyên nhân chính do sàn Kraken rút khoảng 33.000 Bitcoin trước khi ngừng cung cấp dịch vụ staking tại đây.",
+        "titleVi": "Tiền gửi trên Babylon giảm 92% sau khi Kraken ngừng dịch vụ",
+        "summary": "Lượng Bitcoin staking trên Babylon giảm từ khoảng 41.600 xuống 5.400 chỉ trong tám ngày. Nguyên nhân chính do sàn Kraken rút khoảng 33.000 Bitcoin trước khi ngừng cung cấp dịch vụ.",
         "why": "",
         "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
         "source": "CoinDesk",
@@ -136,18 +145,18 @@
       },
       {
         "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-        "titleVi": "Thợ đào Bitcoin thu về 1,1 triệu USD từ sự cố chuyển nhầm tiền",
-        "summary": "Một thợ đào Bitcoin đã nhận được 1,1 triệu USD tiền thưởng khối nhờ một giao dịch chuyển nhầm. Giám đốc nghiên cứu Alex Thorn của Galaxy Digital đã chú ý đến sự việc này trong bối cảnh lo ngại về an ninh mật mã gia tăng.",
-        "why": "Một thợ đào Bitcoin nhận được 1,1 triệu USD sau khi người dùng gặp lỗi trong quá trình chuyển khoản.",
+        "titleVi": "Thợ đào Bitcoin nhận được 1,1 triệu USD do sự cố chuyển nhầm",
+        "summary": "Một thợ đào Bitcoin đã thu về 1,1 triệu USD Bitcoin do người gửi mắc lỗi trong quá trình giao dịch. Alex Thorn thuộc Galaxy Digital đã phát hiện và chia sẻ thông tin về sự cố này.",
+        "why": "Alex Thorn từ Galaxy Digital đã phát hiện vụ chuyển nhầm Bitcoin trị giá 1,1 triệu USD.",
         "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
         "source": "CoinDesk",
         "publishedAt": "Sat, 12 Dec 2026 17:43:48 +0000"
       },
       {
         "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-        "titleVi": "Giao thức Hylo thu 2,68 triệu USD phí dù bị hacker chiếm đoạt 9,9 triệu USD",
-        "summary": "Giao thức tài chính phi tập trung Hylo đã thu về 2,68 triệu USD tiền phí trong bối cảnh một vụ tấn công mạng làm thất thoát 9,9 triệu USD tiền gửi. Kẻ tấn công đút túi 5,19 triệu USD, khiến người gửi tiền gánh chịu khoản thiệt hại lớn.",
-        "why": "Hacker đã chiếm đoạt 5,19 triệu USD từ Hylo, khiến người gửi tiền đối mặt khoản thâm hụt nhiều triệu USD.",
+        "titleVi": "Hylo thu 2,68 triệu USD phí dù người gửi mất 9,9 triệu USD",
+        "summary": "Sự cố khai thác khiến 9,9 triệu USD tiền gửi tại giao thức Hylo bị bốc hơi, trong đó hacker bỏ túi 5,19 triệu USD. Dù vậy, Hylo vẫn thu về 2,68 triệu USD phí giao dịch, khiến người gửi chịu thiệt hại lớn.",
+        "why": "Hacker đút túi 5,19 triệu USD còn Hylo vẫn thu về 2,68 triệu USD tiền phí trong vụ tấn công.",
         "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
         "source": "CoinDesk",
         "publishedAt": "Sat, 12 Dec 2026 17:16:39 +0000"
@@ -183,8 +192,8 @@
       },
       {
         "title": "Jensen Huang had another bad day in Congress",
-        "titleVi": "CEO Jensen Huang của Nvidia bị chỉ trích tại Quốc hội Mỹ",
-        "summary": "Hạ nghị sĩ Pat Fallon đã lên tiếng chỉ trích Jensen Huang sau phiên điều trần ở Quốc hội Mỹ. Ông Fallon nhận định các sai phạm liên quan có thể là hành vi phạm tội hoặc sự lơ là trách nhiệm nghiêm trọng.",
+        "titleVi": "Jensen Huang tiếp tục bị chất vấn tại Quốc hội Mỹ",
+        "summary": "Tại Quốc hội Mỹ, nghị sĩ Pat Fallon nói chưa rõ vụ việc liên quan đến Jensen Huang là hành vi phạm pháp hay sự tắc trách nghiêm trọng, đồng thời nhận định tình hình không có gì tốt đẹp.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
         "source": "TechCrunch",
@@ -192,80 +201,62 @@
       },
       {
         "title": "Why dim software factories are the way forward",
-        "titleVi": "Mô hình nhà máy phần mềm và bài học sản xuất từ Lexus",
-        "summary": "Trong thập niên 1980, các hãng xe hơi thường chú trọng sản lượng khiến ô tô xuất xưởng vẫn cần sửa chữa. Lexus đã thay đổi phương thức sản xuất từ năm 1992, đặt nền móng cho mô hình nhà máy phần mềm hiện đại.",
-        "why": "Lexus từng thay đổi phương thức sản xuất ô tô vào năm 1992 để tập trung nâng cao chất lượng sản phẩm.",
+        "titleVi": "Nhà máy phần mềm tối giản hướng tới chất lượng ngay từ đầu",
+        "summary": "Bài viết so sánh cách sản xuất ô tô trước đây, khi xe thường cần sửa sau dây chuyền, với quảng cáo năm 1992 của Lexus, thương hiệu hạng sang thuộc Toyota. Phần nội dung được cung cấp chưa nêu tiếp ví dụ này dẫn tới kết luận gì về nhà máy phần mềm.",
+        "why": "Năm 1992, Lexus thực hiện quảng cáo với hình ảnh một viên bi lăn.",
         "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 18:23:07 +0000"
       },
       {
         "title": "Four not-quite-breakthroughs that will shape 2027",
-        "titleVi": "MIT Technology Review hé lộ bốn công nghệ chưa tạo đột phá định hình năm 2027",
-        "summary": "MIT Technology Review giới thiệu bốn công nghệ chưa tạo đột phá nhưng có thể định hình năm 2027; danh sách 10 công nghệ đột phá năm 2027 sẽ được công bố riêng.",
+        "titleVi": "Bốn công nghệ tiềm năng sẽ định hình năm 2027",
+        "summary": "Tạp chí MIT Technology Review dự báo về bốn hướng công nghệ chưa đạt tầm đột phá hoàn toàn nhưng sẽ đóng vai trò quan trọng trong năm 2027. Những giải pháp này phản ánh xu hướng phát triển thực tế thay vì các kỳ vọng quá mức.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-        "titleVi": "Khí quyển của các hành tinh có thể đánh lừa việc tìm kiếm sự sống",
-        "summary": "Một nghiên cứu mới cho rằng các phép đo khí quyển hành tinh có thể gây hiểu lầm, dù một số loại khí được xem là dấu hiệu của hoạt động sinh học và được dùng để tìm kiếm sự sống ngoài Trái Đất.",
+        "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+        "titleVi": "Đánh giá tủ lạnh đồ uống Rocco Essential thế hệ mới",
+        "summary": "Mẫu tủ lạnh đồ uống Rocco Essential ra mắt với mức giá rẻ hơn cùng thiết kế cải tiến so với phiên bản trước. Tuy nhiên, tính năng thông minh theo dõi lượng đồ uống bên trong vẫn chưa đạt độ chính xác cao.",
         "why": "",
-        "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+        "link": "https://www.wired.com/review/rocco-essential-fridge/",
         "source": "Wired",
-        "publishedAt": "Sat, 12 Dec 2026 12:00:00 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 12:04:00 +0000"
       },
       {
-        "title": "The Arctic Gets a Failing Report Card for 2026",
-        "titleVi": "Bắc Cực nhận báo cáo tiêu cực năm 2026 do axit hóa đại dương",
-        "summary": "Báo cáo năm 2026 ghi nhận vùng Bắc Cực bị phủ xanh kỷ lục và tình trạng axit hóa đại dương diễn biến nghiêm trọng. Các nhà khoa học phát hiện khu vực đại dương đầu tiên bị ăn mòn trên diện rộng dù dự án giám sát bị cắt giảm kinh phí.",
-        "why": "Các nhà nghiên cứu lần đầu phát hiện một basin đại dương bị ăn mòn diện rộng tại Bắc Cực trong báo cáo 2026.",
-        "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+        "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+        "titleVi": "Cộng đồng người hâm mộ phim The Gilded Age trên Threads",
+        "summary": "Cộng đồng Da Gild trên mạng xã hội Threads do nhóm người dùng da đen thành lập để bàn luận về bộ phim The Gilded Age. Không gian này hiện trở thành một trong những điểm thảo luận phim ảnh có ảnh hưởng nhất trên nền tảng.",
+        "why": "",
+        "link": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
         "source": "Wired",
-        "publishedAt": "Sat, 12 Dec 2026 11:30:00 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 12:00:00 +0000"
       },
       {
-        "title": "Trump signs funding bill to avoid government shutdown",
-        "titleVi": "Tổng thống Donald Trump ký dự luật tài chính tạm thời tránh đóng cửa chính phủ",
-        "summary": "Tổng thống Donald Trump đã ký dự luật tài chính tạm thời nhằm cung cấp ngân sách cho các cơ quan chính phủ Mỹ đến giữa tháng 3. Động thái này giúp bộ máy liên bang tránh được nguy cơ đóng cửa do thiếu kinh phí hoạt động.",
+        "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+        "titleVi": "Iran nói ba tàu chở dầu trúng mìn, bốc cháy ở eo biển Hormuz",
+        "summary": "Hải quân Vệ binh Cách mạng Hồi giáo Iran cho biết ba tàu chở dầu trúng mìn và bốc cháy tại eo biển Hormuz, dù được quân đội Mỹ hộ tống.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
         "source": "CNBC",
-        "publishedAt": "Sat, 12 Dec 2026 22:01:53 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 13:40:54 GMT"
       },
       {
-        "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-        "titleVi": "Manheim đầu tư để cạnh tranh khi gần 12 triệu xe cũ qua đấu giá năm 2026",
-        "summary": "Gần 12 triệu xe cũ dự kiến được bán qua các phiên đấu giá tại Mỹ trong năm 2026. Manheim, đơn vị lớn nhất ngành, đang đầu tư để đối phó với các đối thủ như Carvana.",
+        "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+        "titleVi": "Nhà đầu tư chờ BP quyết định sử dụng khoản thu bất ngờ từ chiến tranh Iran",
+        "summary": "Sau khi vượt qua những đồn đoán về khả năng bị thâu tóm, BP đang được nhà đầu tư theo dõi về cách sử dụng khoản thu từ chiến tranh Iran: giảm nợ, đầu tư tăng trưởng hay mua lại cổ phiếu.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+        "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
         "source": "CNBC",
-        "publishedAt": "Sat, 12 Dec 2026 12:00:01 GMT"
-      },
-      {
-        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-        "titleVi": "Vai trò của Trump trong việc Jensen Huang trở lại Nvidia bị soi xét",
-        "summary": "Hồ sơ báo cáo quý của Nvidia bị nộp trễ, khiến vai trò của Tổng thống Donald Trump trong việc Jensen Huang trở lại vị trí CEO tiếp tục bị chú ý.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-        "source": "CNBC",
-        "publishedAt": "Fri, 11 Dec 2026 22:29:18 GMT"
-      },
-      {
-        "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-        "titleVi": "Vé xem 'Dunesday' được rao bán lại tới 300 USD trước ngày công chiếu",
-        "summary": "Trước khi 'Avengers: Doomsday' và 'Dune: Part Three' ra mắt, lượng tin rao bán lại vé xem phim tăng mạnh; một số vé được niêm yết ở mức 300 USD.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-        "source": "CNBC",
-        "publishedAt": "Sat, 12 Dec 2026 12:00:01 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 06:00:01 GMT"
       },
       {
         "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
         "titleVi": "69 tuổi, thu nhập 4.000 USD mỗi tháng nhưng nợ 146.000 USD",
-        "summary": "Một người 69 tuổi làm việc toàn thời gian, thu nhập 4.000 USD mỗi tháng và nợ 146.000 USD. Người này có 164.000 USD vốn chủ sở hữu trong nhà cùng một mảnh đất trị giá 60.000 USD.",
+        "summary": "Một người 69 tuổi có thu nhập 4.000 USD mỗi tháng và khoản nợ 146.000 USD. Người này sở hữu nhà có 164.000 USD vốn chủ sở hữu cùng một mảnh đất trị giá 60.000 USD.",
         "why": "",
         "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
         "source": "MarketWatch",
@@ -273,17 +264,17 @@
       },
       {
         "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-        "titleVi": "Thừa kế IRA 850.000 USD, người 55 tuổi cân nhắc trả khoản vay mua nhà",
-        "summary": "Một người 55 tuổi thừa kế tài khoản IRA trị giá 850.000 USD và còn nợ 300.000 USD tiền nhà với lãi suất 5,5%. Người này đang cân nhắc có nên trả hết khoản vay.",
-        "why": "Khoản nợ mua nhà còn 300.000 USD, với lãi suất 5,5%.",
+        "titleVi": "Thừa kế IRA 850.000 USD, người 55 tuổi cân nhắc trả nợ nhà",
+        "summary": "Một người 55 tuổi thừa kế tài khoản IRA trị giá 850.000 USD và còn nợ 300.000 USD tiền nhà với lãi suất 5,5%. Người này đang cân nhắc có nên trả hết khoản vay thế chấp.",
+        "why": "Khoản vay mua nhà còn 300.000 USD, với lãi suất 5,5%.",
         "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "publishedAt": "Sat, 12 Dec 2026 22:45:00 GMT"
       },
       {
         "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-        "titleVi": "Chia tiền cho cháu khi 25 tuổi và phần còn lại sau khi qua đời",
-        "summary": "Một người dự định trao tiền cho các cháu khi họ 25 tuổi, rồi để lại phần còn lại sau khi qua đời. Người này đã quyết định lập hai tài khoản môi giới riêng.",
+        "titleVi": "Ông bà định trao tiền cho cháu ở tuổi 25 và để lại phần còn lại",
+        "summary": "Một người dự định trao tiền cho các cháu khi họ tròn 25 tuổi, phần còn lại sẽ được chuyển cho họ sau khi người này qua đời. Người này đã lập hai tài khoản môi giới riêng.",
         "why": "",
         "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
         "source": "MarketWatch",
@@ -291,12 +282,21 @@
       },
       {
         "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-        "titleVi": "Chiến tranh Iran khiến mỗi gia đình Mỹ tốn thêm 2.340 USD",
-        "summary": "Chiến tranh Iran khiến các gia đình Mỹ tốn thêm 2.340 USD mỗi gia đình. Người dân cảm nhận lạm phát ở giá xăng, thực phẩm và nhiều mặt hàng khác; việc Fed tăng lãi suất có thể khiến tình hình tệ hơn.",
-        "why": "Chi phí chiến tranh Iran được ước tính ở mức 2.340 USD cho mỗi gia đình Mỹ.",
+        "titleVi": "Chiến sự Iran khiến mỗi gia đình Mỹ tốn thêm 2.340 USD",
+        "summary": "Chiến sự Iran khiến các gia đình Mỹ tốn thêm 2.340 USD mỗi gia đình. Người dân đã cảm nhận lạm phát ở trạm xăng, cửa hàng tạp hóa và nhiều nơi khác; các đợt tăng lãi suất của Fed có thể làm tình hình nặng thêm.",
+        "why": "Chi phí chiến sự Iran được ước tính ở mức 2.340 USD mỗi gia đình Mỹ.",
         "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "publishedAt": "Sat, 12 Dec 2026 19:50:00 GMT"
+      },
+      {
+        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+        "titleVi": "Cá cược thể thao trực tuyến làm tăng tỷ lệ phá sản và tự tử tại Mỹ",
+        "summary": "Một báo cáo mới công bố cho thấy hoạt động cá cược thể thao trực tuyến đang liên quan trực tiếp tới sự gia tăng tỷ lệ phá sản và tự tử ở Mỹ.",
+        "why": "Báo cáo nhận định cá cược thể thao trực tuyến hiện đã trở thành yếu tố khó tránh khỏi đối với đa số người dân Mỹ.",
+        "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Sun, 13 Dec 2026 12:15:00 +0000"
       }
     ]
   }
