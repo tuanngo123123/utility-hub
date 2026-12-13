@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:59:50.872Z",
+  "updatedAt": "2026-12-13T03:04:51.237Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
-      "stars": 9512,
+      "stars": 10236,
       "language": "C++",
-      "purpose": "Mở ứng dụng iOS trên thiết bị."
-    },
-    {
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 6413,
-      "language": "JavaScript",
-      "purpose": "Chơi game để học mọi thứ."
+      "purpose": "Giả lập giao diện iOS khi mở một ứng dụng."
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 5527,
+      "stars": 5831,
       "language": "Python",
-      "purpose": "Cài AI không kiểm duyệt chạy trên máy tính hoặc điện thoại, miễn phí và ngoại tuyến."
-    },
-    {
-      "name": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "stars": 4812,
-      "language": "HLSL",
-      "purpose": "Lớp tương thích Windows D3D12 cho Xbox Series, kèm trình khởi chạy trên máy tính."
+      "purpose": "Cài và tinh chỉnh mô hình AI không kiểm duyệt chạy riêng tư, ngoại tuyến trên máy tính hoặc điện thoại."
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4400,
+      "stars": 4449,
       "language": "Python",
-      "purpose": "Tuyển tập tài nguyên Claude về giao dịch."
+      "purpose": "Danh sách tài nguyên Claude về giao dịch."
     },
     {
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 3611,
+      "stars": 3671,
       "language": "Python",
-      "purpose": "Tổng hợp kiến thức toán học, công thức và hàm Python cho bot giao dịch định lượng."
+      "purpose": "Tổng hợp công thức, hàm Python và câu hỏi phỏng vấn về toán học trong giao dịch định lượng."
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": "",
+      "stars": 2956,
+      "language": "",
+      "purpose": ""
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 2919,
+      "language": "TypeScript",
+      "purpose": "Studio Live2D dùng WebGL2 cho LangCore, hỗ trợ theo dõi khuôn mặt ARKit chạy cục bộ."
     }
   ],
   "purposeSummarized": true,
