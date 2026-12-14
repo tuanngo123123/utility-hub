@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:34:21.256Z",
+  "updatedAt": "2026-12-14T14:44:54.480Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,51 +8,51 @@
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
-      "stars": 11655,
+      "stars": 12600,
       "language": "C++",
-      "purpose": "Mở ứng dụng trong môi trường giống iOS."
+      "purpose": ""
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 6300,
+      "stars": 6560,
       "language": "Python",
-      "purpose": "Cài đặt và tinh chỉnh mô hình AI không kiểm duyệt để chạy riêng tư, ngoại tuyến trên máy tính hoặc điện thoại."
+      "purpose": "Tự động chọn và cài đặt mô hình AI không kiểm duyệt phù hợp với thiết bị qua Ollama"
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4522,
+      "stars": 4550,
       "language": "Python",
-      "purpose": "Tổng hợp tài nguyên về giao dịch bằng Claude."
+      "purpose": "Tổng hợp các tài nguyên hữu ích về ứng dụng Claude trong giao dịch tài chính"
     },
     {
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 3785,
+      "stars": 3871,
       "language": "Python",
-      "purpose": "Tổng hợp công thức, hàm Python và câu hỏi phỏng vấn về toán học trong giao dịch định lượng."
+      "purpose": "Tổng hợp công thức toán học và hàm Python phục vụ xây dựng bot giao dịch định lượng"
     },
     {
       "name": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
       "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-      "stars": 3145,
+      "stars": 3287,
       "language": "Python",
-      "purpose": "Chạy trình mô phỏng iOS, iPadOS, watchOS và tvOS trên Linux để phát triển, kiểm thử ứng dụng Apple."
+      "purpose": "Chạy giả lập hệ điều hành và phát triển ứng dụng Apple trực tiếp trên Linux"
     },
     {
-      "name": "QwenLM/Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": "",
-      "stars": 3117,
-      "language": "",
-      "purpose": ""
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "stars": 3233,
+      "language": "TypeScript",
+      "purpose": "Công cụ mã nguồn mở tạo hoạt hình WebGL2 và bắt chuyển động khuôn mặt Live2D cục bộ"
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "pollinations-openai"
+  "purposeModel": "gemini-flash-latest"
 }

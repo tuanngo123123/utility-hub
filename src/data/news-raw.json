@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:34:22.551Z",
+  "updatedAt": "2026-12-14T14:44:55.561Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -113,6 +113,22 @@
       "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
     },
     {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source": "MIT Tech Review",
+      "group": "ai",
+      "publishedAt": "Mon, 14 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review",
+      "group": "ai",
+      "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
+    },
+    {
       "title": "Why dim software factories are the way forward",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "source": "MIT Tech Review",
@@ -121,188 +137,172 @@
       "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
     },
     {
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…"
-    },
-    {
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "source": "MIT Tech Review",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000",
-      "description": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…"
-    },
-    {
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "link": "https://www.wired.com/review/rocco-essential-fridge/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 12:04:00 +0000",
-      "description": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks."
-    },
-    {
-      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-      "link": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 12:00:00 +0000",
-      "description": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in."
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
       "source": "Wired",
       "group": "ai",
-      "publishedAt": "Sun, 13 Dec 2026 11:30:00 +0000",
-      "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing."
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000",
+      "description": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike."
     },
     {
-      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-      "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Sun, 13 Dec 2026 23:00:01 GMT",
-      "description": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”"
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "source": "Wired",
+      "group": "ai",
+      "publishedAt": "Mon, 14 Dec 2026 11:30:00 +0000",
+      "description": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation."
     },
     {
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Sun, 13 Dec 2026 22:47:31 GMT",
-      "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Mon, 14 Dec 2026 11:00:00 +0000",
+      "description": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in."
     },
     {
-      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-      "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 23:00:01 GMT",
-      "description": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG."
+      "publishedAt": "Mon, 14 Dec 2026 14:21:00 GMT",
+      "description": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her."
     },
     {
-      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-      "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
       "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Sun, 13 Dec 2026 17:39:45 GMT",
-      "description": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades."
+      "group": "thoi-su",
+      "publishedAt": "Mon, 14 Dec 2026 04:25:20 GMT",
+      "description": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill."
     },
     {
-      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Sun, 13 Dec 2026 15:46:31 GMT",
-      "description": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems."
+      "publishedAt": "Mon, 14 Dec 2026 13:08:19 GMT",
+      "description": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see."
     },
     {
-      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Sun, 13 Dec 2026 14:50:37 GMT",
-      "description": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese."
+      "publishedAt": "Mon, 14 Dec 2026 14:35:08 GMT",
+      "description": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in."
     },
     {
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 18:15:00 GMT",
-      "description": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Mon, 14 Dec 2026 08:57:27 GMT",
+      "description": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations."
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Mon, 14 Dec 2026 13:14:07 GMT",
+      "description": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage."
+    },
+    {
+      "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+      "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Sun, 13 Dec 2026 18:00:00 GMT",
-      "description": "“My wife loves it and calls it her happy place.”"
+      "publishedAt": "Mon, 14 Dec 2026 14:38:00 GMT",
+      "description": "The Nasdaq-100 has done this before — and it meant a selloff each time."
     },
     {
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 17:30:00 GMT",
-      "description": "“I finally decided on two separate brokerage accounts.”"
+      "group": "chung-khoan",
+      "publishedAt": "Mon, 14 Dec 2026 13:42:00 GMT",
+      "description": "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade."
     },
     {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
       "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Mon, 14 Dec 2026 13:11:00 GMT",
+      "description": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals."
+    },
+    {
+      "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+      "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Mon, 14 Dec 2026 12:15:00 GMT",
+      "description": "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off."
+    },
+    {
+      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+      "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Mon, 14 Dec 2026 13:22:54 +0000",
+      "description": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion."
+    },
+    {
+      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Mon, 14 Dec 2026 13:00:03 +0000",
+      "description": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027."
+    },
+    {
+      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+      "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Mon, 14 Dec 2026 11:49:54 +0000",
+      "description": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks."
+    },
+    {
+      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+      "link": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "description": "Weak returns for recent listings could give well-funded buyers an edge as payment companies and crypto platforms compete for licenses, customers and technology."
+    },
+    {
+      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+      "link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+      "source": "CoinDesk",
       "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 17:00:00 GMT",
-      "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
+      "publishedAt": "Mon, 14 Dec 2026 12:14:44 +0000",
+      "description": "The move halts BitMart's proposed restructuring plan following its July shutdown."
     },
     {
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Mon, 14 Dec 2026 02:25:13 +0000",
-      "description": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
-    },
-    {
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Mon, 14 Dec 2026 00:02:43 +0000",
-      "description": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
-    },
-    {
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Sun, 13 Dec 2026 23:16:27 +0000",
-      "description": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521."
-    },
-    {
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+      "link": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Sun, 13 Dec 2026 19:30:00 +0000",
-      "description": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in."
+      "publishedAt": "Mon, 14 Dec 2026 10:54:44 +0000",
+      "description": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong."
     },
     {
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Sun, 13 Dec 2026 17:56:09 +0000",
-      "description": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments."
-    },
-    {
-      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Sun, 13 Dec 2026 17:32:11 +0000",
-      "description": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge."
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+      "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Sun, 13 Dec 2026 15:01:03 +0000",
-      "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
+      "publishedAt": "Mon, 14 Dec 2026 13:28:36 +0000",
+      "description": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion."
     },
     {
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "title": "Morning Minute: Washington Turns AI on the Hackers",
+      "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Sat, 12 Dec 2026 15:01:03 +0000",
-      "description": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first."
+      "publishedAt": "Mon, 14 Dec 2026 13:03:28 +0000",
+      "description": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks."
     }
   ]
 }
