@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:44:52.802Z",
+  "updatedAt": "2026-12-14T02:34:22.551Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,38 @@
   ],
   "items": [
     {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
+    {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch",
@@ -79,38 +111,6 @@
       "group": "ai",
       "publishedAt": "Sat, 12 Dec 2026 00:11:21 +0000",
       "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000",
-      "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "source": "TechCrunch",
-      "group": "chung-khoan",
-      "publishedAt": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 11 Dec 2026 15:59:27 +0000",
-      "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     },
     {
       "title": "Why dim software factories are the way forward",
@@ -161,132 +161,140 @@
       "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing."
     },
     {
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 13 Dec 2026 23:00:01 GMT",
+      "description": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”"
+    },
+    {
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 13 Dec 2026 22:47:31 GMT",
+      "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
+    },
+    {
+      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+      "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 13 Dec 2026 23:00:01 GMT",
+      "description": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG."
+    },
+    {
       "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
       "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
       "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Sun, 13 Dec 2026 13:00:01 GMT",
+      "publishedAt": "Sun, 13 Dec 2026 17:39:45 GMT",
       "description": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades."
     },
     {
-      "title": "AI is changing how shoppers find gifts this holiday season",
-      "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Sun, 13 Dec 2026 13:00:01 GMT",
-      "description": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products."
+      "publishedAt": "Sun, 13 Dec 2026 15:46:31 GMT",
+      "description": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems."
     },
     {
-      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-      "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 13:40:54 GMT",
-      "description": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait."
-    },
-    {
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Sat, 12 Dec 2026 18:00:01 GMT",
-      "description": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve."
-    },
-    {
-      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-      "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Sun, 13 Dec 2026 13:37:55 GMT",
-      "description": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor."
-    },
-    {
-      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 06:00:01 GMT",
-      "description": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks."
+      "group": "ai",
+      "publishedAt": "Sun, 13 Dec 2026 14:50:37 GMT",
+      "description": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese."
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 23:00:00 GMT",
+      "publishedAt": "Sun, 13 Dec 2026 18:15:00 GMT",
       "description": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
     },
     {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 22:45:00 GMT",
-      "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 13 Dec 2026 18:00:00 GMT",
+      "description": "“My wife loves it and calls it her happy place.”"
     },
     {
       "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
       "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 22:30:00 GMT",
+      "publishedAt": "Sun, 13 Dec 2026 17:30:00 GMT",
       "description": "“I finally decided on two separate brokerage accounts.”"
     },
     {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 12 Dec 2026 19:50:00 GMT",
-      "description": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began."
+      "publishedAt": "Sun, 13 Dec 2026 17:00:00 GMT",
+      "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
     },
     {
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 13 Dec 2026 12:15:00 +0000",
-      "description": "“For the average citizen, online sports betting is inescapable,” the report said."
-    },
-    {
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Sun, 13 Dec 2026 10:11:00 +0000",
-      "description": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026."
+      "publishedAt": "Mon, 14 Dec 2026 02:25:13 +0000",
+      "description": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
     },
     {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Sun, 13 Dec 2026 07:07:00 +0000",
-      "description": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool."
+      "publishedAt": "Mon, 14 Dec 2026 00:02:43 +0000",
+      "description": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
     },
     {
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "source": "CoinDesk",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Sat, 12 Dec 2026 18:55:27 +0000",
-      "description": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service."
+      "publishedAt": "Sun, 13 Dec 2026 23:16:27 +0000",
+      "description": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521."
     },
     {
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Sat, 12 Dec 2026 17:43:48 +0000",
-      "description": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats."
+      "publishedAt": "Sun, 13 Dec 2026 19:30:00 +0000",
+      "description": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in."
     },
     {
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Sat, 12 Dec 2026 17:16:39 +0000",
-      "description": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall."
+      "publishedAt": "Sun, 13 Dec 2026 17:56:09 +0000",
+      "description": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments."
+    },
+    {
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Sun, 13 Dec 2026 17:32:11 +0000",
+      "description": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge."
+    },
+    {
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "source": "Decrypt",
+      "group": "crypto",
+      "publishedAt": "Sun, 13 Dec 2026 15:01:03 +0000",
+      "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
     },
     {
       "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
@@ -295,14 +303,6 @@
       "group": "crypto",
       "publishedAt": "Sat, 12 Dec 2026 15:01:03 +0000",
       "description": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first."
-    },
-    {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Fri, 11 Dec 2026 15:03:37 +0000",
-      "description": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
     }
   ]
 }

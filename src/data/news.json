@@ -1,217 +1,244 @@
 {
-  "updatedAt": "2026-12-13T13:49:15.046Z",
+  "updatedAt": "2026-12-14T02:38:53.138Z",
   "summarized": true,
   "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "titleVi": "Apple có thể ra mắt kính thông minh và nhiều mẫu iPhone vào năm 2027",
+        "summary": "Apple có thể tung ra kính thông minh cùng nhiều sản phẩm mới vào năm 2027, dịp kỷ niệm 20 năm iPhone.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "source": "TechCrunch",
+        "publishedAt": "Sun, 13 Dec 2026 21:51:05 +0000"
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "titleVi": "Người dùng Claude mong muốn AI an toàn hơn",
+        "summary": "Anthropic khảo sát 490.074 người dùng Claude và Claude Code về tác động của AI đến cuộc sống và điều họ mong muốn từ công ty; an toàn AI là yêu cầu lớn nhất.",
+        "why": "Anthropic nhận ý kiến từ 490.074 người dùng Claude và Claude Code.",
+        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "source": "TechCrunch",
+        "publishedAt": "Sun, 13 Dec 2026 19:33:17 +0000"
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "titleVi": "Video AI về người Viking gắn với hình ảnh của các phong trào cực hữu",
+        "summary": "Một số video do AI tạo đang lan truyền trên mạng sử dụng hình ảnh lấy cảm hứng từ người Viking, vốn xuất hiện trong các phong trào chính trị cực hữu.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "source": "TechCrunch",
+        "publishedAt": "Sun, 13 Dec 2026 16:00:00 +0000"
+      },
+      {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "titleVi": "Trò chơi như Tetris có thể cản trở các cuộc tấn công mạng bằng AI",
+        "summary": "Các nhà nghiên cứu phát hiện trò chơi điện tử như Tetris có thể trở thành công cụ chống lại mối đe dọa ngày càng tăng từ các cuộc tấn công mạng do AI hỗ trợ.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "source": "TechCrunch",
+        "publishedAt": "Sun, 13 Dec 2026 15:00:00 +0000"
+      },
+      {
         "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "titleVi": "Cựu nhân viên an toàn OpenAI và Anthropic vận động lập pháp về AI",
-        "summary": "Các cựu nhân viên phụ trách an toàn của OpenAI và Anthropic đang vận động các nhà lập pháp ban hành luật nhằm làm chậm phát triển AI tiên tiến, vì lo cạnh tranh trong các phòng thí nghiệm làm suy yếu nỗ lực bảo đảm an toàn.",
-        "why": "Các cựu nhân viên muốn luật mới làm chậm phát triển AI tiên tiến.",
+        "titleVi": "Cựu nhân viên OpenAI và Anthropic kêu gọi ban hành luật kiểm soát AI",
+        "summary": "Các cựu nhân viên an toàn thuộc OpenAI và Anthropic đang thúc ép giới lập pháp ban hành quy định làm chậm tốc độ phát triển AI tiên tiến. Họ lo ngại áp lực cạnh tranh nội bộ giữa các phòng thí nghiệm đang làm suy yếu nỗ lực đảm bảo an toàn.",
+        "why": "Cựu nhân viên an toàn của OpenAI và Anthropic đã cùng nhau kiến nghị giới lập pháp can thiệp.",
         "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
         "source": "TechCrunch",
         "publishedAt": "Sat, 12 Dec 2026 18:00:00 +0000"
       },
       {
         "title": "OpenAI reportedly sees major revenue slowdown",
-        "titleVi": "OpenAI được cho là hụt phần lớn mục tiêu doanh thu tháng 11",
-        "summary": "OpenAI được cho là đã không đạt phần lớn các mục tiêu doanh thu trong tháng 11, trong bối cảnh tốc độ tăng doanh thu chậm lại đáng kể.",
-        "why": "",
+        "titleVi": "OpenAI không đạt hầu hết mục tiêu doanh thu trong tháng 11",
+        "summary": "OpenAI được cho là đã không đạt phần lớn mục tiêu doanh thu trong tháng 11. Thông tin này cho thấy tốc độ tăng trưởng tài chính của công ty đang có dấu hiệu chững lại.",
+        "why": "OpenAI không hoàn thành phần lớn chỉ tiêu doanh thu trong tháng 11 vừa qua.",
         "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
         "source": "TechCrunch",
         "publishedAt": "Sat, 12 Dec 2026 17:27:55 +0000"
       },
       {
         "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-        "titleVi": "Đồng sáng lập Zoox phát triển robot giao hàng có thể biến đổi hình dạng",
-        "summary": "Hyprlabs, công ty do Tim Kentley-Klay đồng sáng lập, giới thiệu dự án robot giao hàng có thể biến đổi hình dạng. Công ty cho biết mô hình kinh doanh sẽ không thu phí giao hàng từ khách.",
-        "why": "Hyprlabs cho biết sẽ không thu phí giao hàng từ khách.",
+        "titleVi": "Đồng sáng lập Zoox ra mắt robot giao hàng có khả năng biến hình",
+        "summary": "Nhà đồng sáng lập Zoox là Tim Kentley-Klay vừa thành lập Hyprlabs nhằm phát triển robot giao hàng biến hình. Công ty hướng tới mô hình kinh doanh giúp loại bỏ hoàn toàn phí giao hàng cho người tiêu dùng.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
         "source": "TechCrunch",
         "publishedAt": "Sat, 12 Dec 2026 00:11:21 +0000"
       },
       {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "titleVi": "",
-        "summary": "SpaceX đang xây bức tường cao 64 feet quanh các trung tâm dữ liệu Colossus, vốn bị kiện vì gây tiếng ồn.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-        "source": "TechCrunch",
-        "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000"
-      },
-      {
-        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "titleVi": "Quốc hữu hóa AI có thể làm vướng khâu xét duyệt an ninh",
-        "summary": "Quan chức Mỹ đang xem xét quốc hữu hóa AI theo hình thức mềm. Quốc tịch nước ngoài, việc sử dụng ma túy và lối sống khác thường có thể làm phức tạp quy trình cấp phép an ninh cho một số nhà nghiên cứu AI hàng đầu.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-        "source": "TechCrunch",
-        "publishedAt": "Fri, 11 Dec 2026 16:05:06 +0000"
-      },
-      {
         "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-        "titleVi": "AI trong thụ tinh ống nghiệm và kế hoạch chống buôn lậu của Nvidia",
-        "summary": "Bản tin công nghệ đề cập AI đang được đưa vào lĩnh vực thụ tinh ống nghiệm, nhưng chưa rõ công nghệ này có giúp ích hay không; nội dung cũng nêu kế hoạch chống buôn lậu của Nvidia.",
-        "why": "Bài viết nêu AI đang được ứng dụng trong thụ tinh ống nghiệm, nhưng hiệu quả vẫn chưa rõ.",
+        "titleVi": "Trí tuệ nhân tạo bắt đầu được áp dụng trong thụ tinh trong ống nghiệm",
+        "summary": "Trí tuệ nhân tạo đang thâm nhập nhanh chóng vào lĩnh vực y tế, đặc biệt là hỗ trợ thụ tinh trong ống nghiệm (IVF). Tuy nhiên, giới y khoa hiện vẫn chưa xác định được chính xác mức độ hiệu quả thực tế của AI trong việc trợ giúp sinh sản.",
+        "why": "Công nghệ AI đang được thử nghiệm áp dụng vào quy trình thụ tinh trong ống nghiệm IVF.",
         "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000"
       },
       {
         "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-        "titleVi": "Google ra mắt mô hình chỉnh sửa hình ảnh Nano Banana 3",
-        "summary": "Google trình làng mô hình hình ảnh Nano Banana 3 hỗ trợ điều chỉnh ánh sáng, tách lớp và sửa văn bản với độ chính xác cao. Công cụ trí tuệ nhân tạo này giúp người dùng can thiệp chi tiết vào bức ảnh mà vẫn giữ nét tự nhiên.",
+        "titleVi": "Google ra mắt công cụ chỉnh sửa ảnh Nano Banana 3",
+        "summary": "Mô hình xử lý hình ảnh Nano Banana 3 của Google cho phép điều chỉnh ánh sáng, tách lớp và sửa văn bản với độ chính xác cao. Công cụ này giúp các thao tác chỉnh sửa đạt sự tự nhiên giống như ảnh chụp thực tế.",
         "why": "",
         "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
         "source": "Wired",
         "publishedAt": "Sun, 13 Dec 2026 11:30:00 +0000"
       },
       {
-        "title": "AI is changing how shoppers find gifts this holiday season",
-        "titleVi": "Trí tuệ nhân tạo thay đổi cách người tiêu dùng tìm quà tặng mùa lễ hội",
-        "summary": "Việc ngày càng nhiều người sử dụng trí tuệ nhân tạo khi mua sắm đang làm thay đổi cách họ tương tác với các nhà bán lẻ và sản phẩm. Công nghệ này hỗ trợ người mua tìm kiếm quà tặng dịp lễ nhanh chóng và phù hợp hơn.",
+        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "titleVi": "CEO Anthropic cảnh báo AI khó dự đoán, lãnh đạo ngành cần quan tâm sâu sắc",
+        "summary": "CEO Anthropic Dario Amodei nói công nghệ AI khó dự đoán và lãnh đạo ngành cần quan tâm sâu sắc. Ông cho rằng những người như Jensen Huang và Mark Zuckerberg chưa hiểu bản chất của các hệ thống AI.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+        "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
         "source": "CNBC",
-        "publishedAt": "Sun, 13 Dec 2026 13:00:01 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 15:46:31 GMT"
+      },
+      {
+        "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "titleVi": "Microsoft cảnh báo về neuralese, ngôn ngữ AI có thể vượt hiểu biết của con người",
+        "summary": "Cảnh báo gần đây của Microsoft về rủi ro AI nhắc đến neuralese, thuật ngữ chỉ ngôn ngữ do AI tự tạo ra mà con người có thể không hiểu được.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+        "source": "CNBC",
+        "publishedAt": "Sun, 13 Dec 2026 14:50:37 GMT"
       }
     ],
     "chung-khoan": [
       {
-        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "titleVi": "Karman huy động 320 triệu USD để làm mát trung tâm dữ liệu",
-        "summary": "Startup Karman huy động 320 triệu USD phát triển hệ thống bơm nhiệt HPU, có thể chuyển 10 megawatt nhiệt, thay năm máy làm mát thông thường và tiêu thụ ít điện hơn 10%.",
+        "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+        "titleVi": "Tổng thống Hàn Quốc chia sẻ về thị trường chứng khoán",
+        "summary": "Trả lời phỏng vấn kênh CNBC, Tổng thống Hàn Quốc Lee Jae Myung nhận định thị trường cổ phiếu nước này đang ở mức giá tương đối thấp. Ông cũng đề cập tới những giải pháp nhằm cải thiện tình trạng định giá doanh nghiệp tại quốc gia này.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-        "source": "TechCrunch",
-        "publishedAt": "Fri, 11 Dec 2026 16:10:27 +0000"
+        "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+        "source": "CNBC",
+        "publishedAt": "Sun, 13 Dec 2026 23:00:01 GMT"
+      },
+      {
+        "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "titleVi": "Kevin Warsh sắp đối mặt vụ Lisa Cook từng thử thách Jerome Powell",
+        "summary": "Vụ việc liên quan đến Lisa Cook từng đặt Jerome Powell trước thử thách; Kevin Warsh có thể sớm phải đối mặt với vụ việc này.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+        "source": "CNBC",
+        "publishedAt": "Sun, 13 Dec 2026 22:47:31 GMT"
       },
       {
         "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-        "titleVi": "Cử tri Mỹ lo ngại về vấn đề tài chính của gia đình Donald Trump",
-        "summary": "Kết quả khảo sát từ CNBC chỉ ra rằng cử tri lo ngại về nguy cơ tham nhũng ở chính quyền Donald Trump hơn bất kỳ khu vực nào khác. Đảng Dân chủ đang tập trung vào các giao dịch tài chính cùng hoạt động mua bán cổ phiếu của gia đình ông.",
+        "titleVi": "Khảo sát CNBC: Cử tri lo ngại tham nhũng trong chính quyền Trump",
+        "summary": "Khảo sát CNBC cho thấy cử tri lo ngại tham nhũng trong chính quyền Trump hơn ở bất kỳ nơi nào khác. Đảng Dân chủ tập trung vào các giao dịch tài chính của Trump và gia đình, trong đó có số lượng giao dịch cổ phiếu chưa từng có của tổng thống.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
         "source": "CNBC",
-        "publishedAt": "Sun, 13 Dec 2026 13:00:01 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 17:39:45 GMT"
       },
       {
-        "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-        "titleVi": "Janus Henderson cảnh báo thị trường tăng giá giữa lo ngại tăng trưởng",
-        "summary": "Michael Contopoulos của Janus Henderson Investors cảnh báo Cục Dự trữ Liên bang có thể đối mặt tình thế khó xử khi lo ngại về tăng trưởng gia tăng.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-        "source": "CNBC",
-        "publishedAt": "Sat, 12 Dec 2026 18:00:01 GMT"
-      },
-      {
-        "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-        "titleVi": "Động thái của quỹ đầu cơ hé lộ đợt định giá lại rủi ro trên thị trường",
-        "summary": "Bán tháo cổ phiếu kéo dài và biến động mạnh khiến giới chuyên gia chú ý hơn tới các động thái đồng loạt của quỹ đầu cơ như một yếu tố tác động đến thị trường năm 2026.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-        "source": "CNBC",
-        "publishedAt": "Sun, 13 Dec 2026 13:37:55 GMT"
+        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+        "titleVi": "Hối hận sau 15 năm mua nhà ven biển tại Orange County",
+        "summary": "Một người đàn ông bày tỏ sự tiếc nuối sau 15 năm mua căn nhà ven biển ở Orange County vì những chi phí phát sinh. Trong khi đó, người vợ vẫn rất yêu thích bất động sản này và coi đây là nơi mang lại niềm vui hằng ngày.",
+        "why": "Bất động sản tại Orange County được mua từ 15 năm trước và tạo ra quan điểm trái ngược giữa hai vợ chồng.",
+        "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sun, 13 Dec 2026 18:00:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-        "titleVi": "Thủ tướng Úc sẽ thảo luận về an ninh mạng tại Hội nghị G-20",
-        "summary": "Thủ tướng Úc dự kiến bàn thảo về làn sóng tấn công mạng cùng các lãnh đạo AI tại Hội nghị G-20. Nền tảng an ninh Immunefi cho biết số vụ hack tiền mã hóa đã tăng gần gấp ba lần trong 11 tháng đầu năm 2026.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+        "titleVi": "Chuyển 30 tỷ USD Bitcoin khỏi các địa chỉ dễ bị tấn công lượng tử",
+        "summary": "Trong một tuần, các chủ sở hữu Bitcoin đã chuyển 30 tỷ USD ra khỏi những địa chỉ có nguy cơ bị điện toán lượng tử xâm nhập. Theo Chainalysis, gần 1 tỷ USD trong số đó đến từ các ví từng nằm yên suốt hơn một thập kỷ.",
+        "why": "Gần 1 tỷ USD Bitcoin từ các ví nằm yên hơn 10 năm đã được kích hoạt chuyển đi trong tổng số 30 tỷ USD dịch chuyển.",
+        "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Sun, 13 Dec 2026 10:11:00 +0000"
+        "publishedAt": "Mon, 14 Dec 2026 02:25:13 +0000"
       },
       {
-        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-        "titleVi": "Hylo treo thưởng 10% sau vụ khai thác 9,86 triệu USD trên Solana",
-        "summary": "Giao thức Hylo yêu cầu hacker hoàn trả 90% số tiền bị đánh cắp trong vòng 48 giờ và hứa thưởng 10%. Vụ tấn công diễn ra sau khi kẻ gian thao túng giá hyloSOL để rút 9,86 triệu USD từ quỹ tiền gửi.",
+        "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+        "titleVi": "Bitcoin chấm dứt chuỗi 9 tuần giảm liên tiếp với mức tăng gần 3%",
+        "summary": "Bitcoin tăng gần 3%, kết thúc chuỗi 9 tuần giảm liên tiếp. Lần duy nhất trước đó có chuỗi giảm dài như vậy là năm 2022; sau đó giá giảm thêm 40% trong chưa đầy hai tuần.",
         "why": "",
-        "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Sun, 13 Dec 2026 07:07:00 +0000"
+        "publishedAt": "Mon, 14 Dec 2026 00:02:43 +0000"
       },
       {
-        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-        "titleVi": "Tiền gửi trên Babylon giảm 92% sau khi Kraken ngừng dịch vụ",
-        "summary": "Lượng Bitcoin staking trên Babylon giảm từ khoảng 41.600 xuống 5.400 chỉ trong tám ngày. Nguyên nhân chính do sàn Kraken rút khoảng 33.000 Bitcoin trước khi ngừng cung cấp dịch vụ.",
+        "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+        "titleVi": "Vitalik Buterin nói không bán ETH; nhà phát triển Bitcoin thúc đẩy nâng cấp gấp",
+        "summary": "Vitalik Buterin sẵn sàng đặt toàn bộ tài sản ròng vào khả năng Ethereum vượt qua mối đe dọa từ AI. Hai nhà phát triển Bitcoin kỳ cựu nhấn mạnh cần nhanh chóng thực hiện đợt phân nhánh và áp dụng P-521.",
         "why": "",
-        "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-        "source": "CoinDesk",
-        "publishedAt": "Sat, 12 Dec 2026 18:55:27 +0000"
+        "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Sun, 13 Dec 2026 23:16:27 +0000"
       },
       {
-        "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-        "titleVi": "Thợ đào Bitcoin nhận được 1,1 triệu USD do sự cố chuyển nhầm",
-        "summary": "Một thợ đào Bitcoin đã thu về 1,1 triệu USD Bitcoin do người gửi mắc lỗi trong quá trình giao dịch. Alex Thorn thuộc Galaxy Digital đã phát hiện và chia sẻ thông tin về sự cố này.",
-        "why": "Alex Thorn từ Galaxy Digital đã phát hiện vụ chuyển nhầm Bitcoin trị giá 1,1 triệu USD.",
-        "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+        "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+        "titleVi": "Kalshi đề nghị Tòa án Tối cao Mỹ chưa can thiệp các vụ kiện",
+        "summary": "Kalshi cho rằng quy định mới của CFTC nên đưa một số vụ kiện liên quan trở lại các tòa phúc thẩm. Nhiều bang đã đề nghị Tòa án Tối cao Mỹ can thiệp.",
+        "why": "",
+        "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
         "source": "CoinDesk",
-        "publishedAt": "Sat, 12 Dec 2026 17:43:48 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 19:30:00 +0000"
       },
       {
-        "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-        "titleVi": "Hylo thu 2,68 triệu USD phí dù người gửi mất 9,9 triệu USD",
-        "summary": "Sự cố khai thác khiến 9,9 triệu USD tiền gửi tại giao thức Hylo bị bốc hơi, trong đó hacker bỏ túi 5,19 triệu USD. Dù vậy, Hylo vẫn thu về 2,68 triệu USD phí giao dịch, khiến người gửi chịu thiệt hại lớn.",
-        "why": "Hacker đút túi 5,19 triệu USD còn Hylo vẫn thu về 2,68 triệu USD tiền phí trong vụ tấn công.",
-        "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+        "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+        "titleVi": "Ngân hàng blockchain N3XT dựa vào dự trữ đầy đủ để ứng phó nguy cơ rút tiền",
+        "summary": "Ngân hàng N3XT tại Wyoming bảo đảm tiền gửi theo tỷ lệ 1:1 bằng tiền mặt và trái phiếu kho bạc Mỹ ngắn hạn, nhằm hỗ trợ thanh toán suốt ngày đêm khi AI có thể khiến các đợt rút tiền diễn ra nhanh hơn.",
+        "why": "",
+        "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
         "source": "CoinDesk",
-        "publishedAt": "Sat, 12 Dec 2026 17:16:39 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 17:56:09 +0000"
+      },
+      {
+        "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+        "titleVi": "Lo ngại an ninh Bitcoin đặt câu hỏi về cổ phiếu mã hóa trên blockchain",
+        "summary": "Tiến bộ của AI và máy tính lượng tử làm chao đảo giá tiền mã hóa, đồng thời đặt ra câu hỏi về việc các tổ chức sử dụng blockchain. Tuy nhiên, hệ thống tài chính hiện đại cũng dựa vào công nghệ tương tự, còn blockchain có thể có lợi thế.",
+        "why": "",
+        "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+        "source": "CoinDesk",
+        "publishedAt": "Sun, 13 Dec 2026 17:32:11 +0000"
+      },
+      {
+        "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+        "titleVi": "Chữ ký dựa trên băm giúp hệ thống tiền mã hóa kháng máy tính lượng tử",
+        "summary": "Chữ ký dựa trên hàm băm chỉ phụ thuộc vào các thuật toán băm nhằm chống lại nguy cơ tấn công từ máy tính lượng tử. Hiện các nhà phát triển của Bitcoin, Ethereum và Zcash đều đang tìm cách tích hợp giải pháp này để bảo vệ mạng lưới.",
+        "why": "",
+        "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+        "source": "Decrypt",
+        "publishedAt": "Sun, 13 Dec 2026 15:01:03 +0000"
       },
       {
         "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-        "titleVi": "AI phát hiện lỗi trong mã tiền mã hóa và thuật toán mật mã",
-        "summary": "Các mô hình AI đang tìm ra lỗi trong mã tiền mã hóa và thuật toán mật mã, hỗ trợ hoạt động kiểm toán nhưng cũng có thể giúp kẻ tấn công phát hiện điểm yếu trước.",
+        "titleVi": "AI tìm lỗi trong mã tiền mã hóa và hệ thống mật mã",
+        "summary": "Các mô hình AI đang phát hiện lỗi trong mã tiền mã hóa và hệ thống mật mã, hỗ trợ kiểm toán viên nhưng cũng có thể giúp kẻ tấn công tìm ra điểm yếu trước.",
         "why": "",
         "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
         "source": "Decrypt",
         "publishedAt": "Sat, 12 Dec 2026 15:01:03 +0000"
-      },
-      {
-        "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-        "titleVi": "Bitcoin giảm dưới 46.000 USD khi đồng USD mạnh lên",
-        "summary": "Bitcoin tiếp tục giảm hôm thứ Sáu khi đồng USD tiến gần ngưỡng kháng cự. CoinShares cho rằng lo ngại về máy tính lượng tử có thể đã khiến đợt bán tháo tiền mã hóa sâu hơn.",
-        "why": "",
-        "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-        "source": "Decrypt",
-        "publishedAt": "Fri, 11 Dec 2026 15:03:37 +0000"
       }
     ],
     "thoi-su": [
       {
         "title": "Google may have paused its work with data labeling startup Mercor",
-        "titleVi": "Google có thể đã tạm dừng hợp tác với startup gắn nhãn dữ liệu Mercor",
-        "summary": "Google được cho là đã tạm dừng công việc với Mercor, startup gắn nhãn dữ liệu. Động thái này được cho là không liên quan đến cáo buộc về hoạt động kinh doanh của Mercor tại Trung Quốc.",
-        "why": "Thông tin về việc Google có thể tạm dừng hợp tác với Mercor.",
+        "titleVi": "Google có thể đã tạm dừng hợp tác với startup gán nhãn dữ liệu Mercor",
+        "summary": "Google có thể đã tạm dừng công việc với Mercor, startup gán nhãn dữ liệu; thông tin này được cho là không liên quan đến cáo buộc về hoạt động kinh doanh của công ty tại Trung Quốc.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
         "source": "TechCrunch",
         "publishedAt": "Sat, 12 Dec 2026 20:50:56 +0000"
       },
       {
-        "title": "Jensen Huang had another bad day in Congress",
-        "titleVi": "Jensen Huang tiếp tục bị chất vấn tại Quốc hội Mỹ",
-        "summary": "Tại Quốc hội Mỹ, nghị sĩ Pat Fallon nói chưa rõ vụ việc liên quan đến Jensen Huang là hành vi phạm pháp hay sự tắc trách nghiêm trọng, đồng thời nhận định tình hình không có gì tốt đẹp.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-        "source": "TechCrunch",
-        "publishedAt": "Fri, 11 Dec 2026 15:59:27 +0000"
-      },
-      {
         "title": "Why dim software factories are the way forward",
-        "titleVi": "Nhà máy phần mềm tối giản hướng tới chất lượng ngay từ đầu",
-        "summary": "Bài viết so sánh cách sản xuất ô tô trước đây, khi xe thường cần sửa sau dây chuyền, với quảng cáo năm 1992 của Lexus, thương hiệu hạng sang thuộc Toyota. Phần nội dung được cung cấp chưa nêu tiếp ví dụ này dẫn tới kết luận gì về nhà máy phần mềm.",
-        "why": "Năm 1992, Lexus thực hiện quảng cáo với hình ảnh một viên bi lăn.",
+        "titleVi": "Vì sao cần xây dựng phần mềm theo mô hình nhà máy tinh gọn",
+        "summary": "Bài viết so sánh cách sản xuất ô tô thập niên 1980 với quy trình hiện đại, khi linh kiện thường không khớp và xe cần sửa sau khi rời dây chuyền. Năm 1992, Lexus quảng cáo bằng hình ảnh một viên bi lăn…",
+        "why": "Năm 1992, Lexus phát quảng cáo có hình ảnh một viên bi lăn.",
         "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 11 Dec 2026 18:23:07 +0000"
       },
       {
         "title": "Four not-quite-breakthroughs that will shape 2027",
-        "titleVi": "Bốn công nghệ tiềm năng sẽ định hình năm 2027",
-        "summary": "Tạp chí MIT Technology Review dự báo về bốn hướng công nghệ chưa đạt tầm đột phá hoàn toàn nhưng sẽ đóng vai trò quan trọng trong năm 2027. Những giải pháp này phản ánh xu hướng phát triển thực tế thay vì các kỳ vọng quá mức.",
+        "titleVi": "",
+        "summary": "MIT Technology Review cho biết bài viết điểm qua bốn công nghệ chưa tạo đột phá rõ rệt nhưng sẽ định hình năm 2027; danh sách 10 Công nghệ Đột phá năm 2027 sẽ được công bố riêng.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
         "source": "MIT Tech Review",
@@ -219,8 +246,8 @@
       },
       {
         "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-        "titleVi": "Đánh giá tủ lạnh đồ uống Rocco Essential thế hệ mới",
-        "summary": "Mẫu tủ lạnh đồ uống Rocco Essential ra mắt với mức giá rẻ hơn cùng thiết kế cải tiến so với phiên bản trước. Tuy nhiên, tính năng thông minh theo dõi lượng đồ uống bên trong vẫn chưa đạt độ chính xác cao.",
+        "titleVi": "Đánh giá tủ lạnh Rocco Essential thế hệ mới",
+        "summary": "Hãng Rocco ra mắt mẫu tủ lạnh đựng đồ uống Essential với mức giá rẻ hơn cùng kiểu dáng cải tiến. Tuy nhiên, tính năng thông minh dùng kiểm soát lượng đồ uống bên trong vẫn chưa đạt độ chính xác cao.",
         "why": "",
         "link": "https://www.wired.com/review/rocco-essential-fridge/",
         "source": "Wired",
@@ -228,75 +255,48 @@
       },
       {
         "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-        "titleVi": "Cộng đồng người hâm mộ phim The Gilded Age trên Threads",
-        "summary": "Cộng đồng Da Gild trên mạng xã hội Threads do nhóm người dùng da đen thành lập để bàn luận về bộ phim The Gilded Age. Không gian này hiện trở thành một trong những điểm thảo luận phim ảnh có ảnh hưởng nhất trên nền tảng.",
+        "titleVi": "Cộng đồng xem phim The Gilded Age trên mạng xã hội Threads",
+        "summary": "Nhóm người dùng da màu đã lập không gian Da Gild trên mạng xã hội Threads để thảo luận về phim The Gilded Age. Hiện tại nhóm đang thu hút sự chú ý và muốn tham gia của nhiều người dùng da trắng.",
         "why": "",
         "link": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
         "source": "Wired",
         "publishedAt": "Sun, 13 Dec 2026 12:00:00 +0000"
       },
       {
-        "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-        "titleVi": "Iran nói ba tàu chở dầu trúng mìn, bốc cháy ở eo biển Hormuz",
-        "summary": "Hải quân Vệ binh Cách mạng Hồi giáo Iran cho biết ba tàu chở dầu trúng mìn và bốc cháy tại eo biển Hormuz, dù được quân đội Mỹ hộ tống.",
+        "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+        "titleVi": "Tổng thống Hàn Quốc ủng hộ đàm phán hạt nhân với Triều Tiên",
+        "summary": "Trong cuộc phỏng vấn với CNBC, Tổng thống Lee Jae Myung ủng hộ đàm phán hạt nhân với Triều Tiên và tái khẳng định mục tiêu phi hạt nhân hóa; ông cũng đề cập khả năng Trump gặp Kim và khí hóa lỏng Alaska.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+        "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
         "source": "CNBC",
-        "publishedAt": "Sun, 13 Dec 2026 13:40:54 GMT"
-      },
-      {
-        "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-        "titleVi": "Nhà đầu tư chờ BP quyết định sử dụng khoản thu bất ngờ từ chiến tranh Iran",
-        "summary": "Sau khi vượt qua những đồn đoán về khả năng bị thâu tóm, BP đang được nhà đầu tư theo dõi về cách sử dụng khoản thu từ chiến tranh Iran: giảm nợ, đầu tư tăng trưởng hay mua lại cổ phiếu.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-        "source": "CNBC",
-        "publishedAt": "Sun, 13 Dec 2026 06:00:01 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 23:00:01 GMT"
       },
       {
         "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-        "titleVi": "69 tuổi, thu nhập 4.000 USD mỗi tháng nhưng nợ 146.000 USD",
-        "summary": "Một người 69 tuổi có thu nhập 4.000 USD mỗi tháng và khoản nợ 146.000 USD. Người này sở hữu nhà có 164.000 USD vốn chủ sở hữu cùng một mảnh đất trị giá 60.000 USD.",
+        "titleVi": "Gánh khoản nợ 146.000 USD ở tuổi 69 dù thu nhập hằng tháng 4.000 USD",
+        "summary": "Một người 69 tuổi vẫn làm việc toàn thời gian với thu nhập 4.000 USD hằng tháng nhưng đang phải đối mặt khoản nợ 146.000 USD. Người này hiện sở hữu 164.000 USD giá trị ròng từ nhà ở cùng một mảnh đất trị giá 60.000 USD.",
         "why": "",
         "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 23:00:00 GMT"
-      },
-      {
-        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-        "titleVi": "Thừa kế IRA 850.000 USD, người 55 tuổi cân nhắc trả nợ nhà",
-        "summary": "Một người 55 tuổi thừa kế tài khoản IRA trị giá 850.000 USD và còn nợ 300.000 USD tiền nhà với lãi suất 5,5%. Người này đang cân nhắc có nên trả hết khoản vay thế chấp.",
-        "why": "Khoản vay mua nhà còn 300.000 USD, với lãi suất 5,5%.",
-        "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 22:45:00 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 18:15:00 GMT"
       },
       {
         "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-        "titleVi": "Ông bà định trao tiền cho cháu ở tuổi 25 và để lại phần còn lại",
-        "summary": "Một người dự định trao tiền cho các cháu khi họ tròn 25 tuổi, phần còn lại sẽ được chuyển cho họ sau khi người này qua đời. Người này đã lập hai tài khoản môi giới riêng.",
+        "titleVi": "Lập hai tài khoản chứng khoán để chia tài sản cho cháu ở tuổi 25",
+        "summary": "Một người chủ tài sản quyết định mở hai tài khoản môi giới chứng khoán riêng biệt để lập kế hoạch thừa kế cho các cháu. Theo đó, các cháu sẽ nhận một phần tiền khi tròn 25 tuổi và nhận phần còn lại sau khi người này qua đời.",
         "why": "",
         "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 22:30:00 GMT"
+        "publishedAt": "Sun, 13 Dec 2026 17:30:00 GMT"
       },
       {
-        "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-        "titleVi": "Chiến sự Iran khiến mỗi gia đình Mỹ tốn thêm 2.340 USD",
-        "summary": "Chiến sự Iran khiến các gia đình Mỹ tốn thêm 2.340 USD mỗi gia đình. Người dân đã cảm nhận lạm phát ở trạm xăng, cửa hàng tạp hóa và nhiều nơi khác; các đợt tăng lãi suất của Fed có thể làm tình hình nặng thêm.",
-        "why": "Chi phí chiến sự Iran được ước tính ở mức 2.340 USD mỗi gia đình Mỹ.",
-        "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+        "titleVi": "Nhận thừa kế 850.000 USD khi đang nợ thế chấp nhà 300.000 USD",
+        "summary": "Một người 55 tuổi vừa nhận khoản thừa kế tài khoản hưu trí IRA trị giá 850.000 USD trong khi đang nợ thế chấp nhà 300.000 USD với lãi suất 5,5%. Người này đang tìm giải pháp quản lý tài chính hiệu quả cho bản thân.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 12 Dec 2026 19:50:00 GMT"
-      },
-      {
-        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-        "titleVi": "Cá cược thể thao trực tuyến làm tăng tỷ lệ phá sản và tự tử tại Mỹ",
-        "summary": "Một báo cáo mới công bố cho thấy hoạt động cá cược thể thao trực tuyến đang liên quan trực tiếp tới sự gia tăng tỷ lệ phá sản và tự tử ở Mỹ.",
-        "why": "Báo cáo nhận định cá cược thể thao trực tuyến hiện đã trở thành yếu tố khó tránh khỏi đối với đa số người dân Mỹ.",
-        "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Sun, 13 Dec 2026 12:15:00 +0000"
+        "publishedAt": "Sun, 13 Dec 2026 17:00:00 GMT"
       }
     ]
   }
