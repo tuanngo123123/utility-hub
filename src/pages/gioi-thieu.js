@@ -34,9 +34,14 @@ export function body() {
       <h2>Nguồn mở</h2>
       <p>Web dùng các thư viện nguồn mở dưới đây (đã tải về máy chủ của web, không nạp từ bên ngoài). Cảm ơn tác giả của từng thư viện.</p>
       <div class="about-lib">
-        <h3>pdf.js</h3>
-        <p>Trích văn bản từ file PDF (công cụ PDF sang Word).</p>
+        <h3>GenOffice</h3>
+        <p>Lõi chuyển PDF sang Word, Excel và PowerPoint giữ bố cục, bảng và hình (3 công cụ PDF sang Word / Excel / PowerPoint) — chỉ tải về khi bạn bấm chuyển file. Nguồn: github.com/genspark-ai/genoffice.</p>
         <span class="about-license">Apache-2.0</span>
+      </div>
+      <div class="about-lib">
+        <h3>PDFium</h3>
+        <p>Thư viện đọc file PDF đi kèm lõi chuyển đổi ở trên, chạy ngay trên trình duyệt — chỉ tải về khi bạn bấm chuyển file.</p>
+        <span class="about-license">BSD-3-Clause</span>
       </div>
       <div class="about-lib">
         <h3>pdf-lib</h3>

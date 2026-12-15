@@ -295,7 +295,7 @@ async function loadTools() {
 // dist/assets/vendor/). Chỉ trang công cụ liệt kê ở đây mới nạp thư viện;
 // trang chủ + các trang khác không nặng thêm.
 const TOOL_VENDOR_SCRIPTS = {
-  'pdf-sang-word': ['pdf.min.js'], // pdf.js — trích văn bản từ PDF
+  // pdf-sang-word/excel/powerpoint: lõi GenOffice nạp lười lúc bấm chuyển (xem copyFile genoffice).
   'gop-pdf': ['pdf-lib.min.js'], // pdf-lib — gộp PDF
   'tach-trang-pdf': ['pdf-lib.min.js'], // pdf-lib — tách trang PDF
   // 'anh-sang-pdf' không cần thư viện: canvas + trình ghi PDF viết tay.
@@ -403,7 +403,7 @@ const M2_SLUGS = new Set([
   // Nhóm B giữ nguyên nút bấm/logic/thư viện vendor/biến toàn cục.
   'chi-phi-cuoc-hop', 'dem-ngay-lam-viec', 'lich-hop-da-mui-gio',
   'ngay-thang-han-chot', 'anh-sang-pdf', 'gop-pdf', 'tach-trang-pdf',
-  'pdf-sang-word',
+  'pdf-sang-word', 'pdf-sang-excel', 'pdf-sang-powerpoint',
   // Đợt 11 chuyển M2 (01/12) — Dev-web + Văn phòng B còn lại (1):
   // 3A đầy đủ + 5B chỉ-wrapper; công thức/logic giữ trong init()
   // (không có trong M2_CALC, không thêm vào money-formulas.js).
@@ -1691,6 +1691,12 @@ async function main() {
   copyFile('vendor/tesseract/core/tesseract-core-simd-lstm.wasm.js', 'assets/vendor/tesseract/core/tesseract-core-simd-lstm.wasm.js');
   copyFile('vendor/tesseract/core/tesseract-core-relaxedsimd-lstm.wasm.js', 'assets/vendor/tesseract/core/tesseract-core-relaxedsimd-lstm.wasm.js');
   copyFile('vendor/tesseract/tessdata/vie.traineddata.gz', 'assets/vendor/tesseract/tessdata/vie.traineddata.gz');
+  // GenOffice pdf2docx (Apache-2.0) + PDFium WASM: lõi chuyển PDF sang
+  // Word/Excel/PowerPoint, KHÔNG nạp qua thẻ <script> — init() của 3 công
+  // cụ import() lười khi người dùng bấm chuyển, chỉ copy ra dist.
+  for (const f of fs.readdirSync(path.join(SRC, 'vendor/genoffice'))) {
+    copyFile(`vendor/genoffice/${f}`, `assets/vendor/genoffice/${f}`);
+  }
   for (const f of DATA_FILES) copyFile(`data/${f}`, `data/${f}`);
 
   // Chỉ mục tìm kiếm (sinh từ meta công cụ + bảng đồng nghĩa).
