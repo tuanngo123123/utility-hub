@@ -1,302 +1,302 @@
 {
-  "updatedAt": "2026-12-15T09:23:22.337Z",
+  "updatedAt": "2026-12-15T19:48:46.927Z",
   "summarized": true,
   "model": "gemini-3.5-flash",
   "groups": {
     "ai": [
       {
+        "title": "Nvidia reportedly pauses AI chip shipments to China",
+        "titleVi": "Nvidia tạm dừng giao một số dòng chip AI sang Trung Quốc",
+        "summary": "Nvidia quyết định tạm dừng cung cấp một số dòng chip AI cho thị trường Trung Quốc. Động thái này diễn ra dù các quy định kiểm soát xuất khẩu hiện tại của Mỹ vẫn cho phép công ty bán những sản phẩm đó.",
+        "why": "Các sản phẩm chip bị dừng giao vốn vẫn thuộc danh mục được luật pháp Mỹ cho phép xuất khẩu.",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 15:11:14 +0000"
+      },
+      {
+        "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "titleVi": "Anh yêu cầu WhatsApp mở đường cho các trợ lý AI đối thủ",
+        "summary": "Cơ quan Quản lý Cạnh tranh và Thị trường Anh (CMA) buộc Meta phải cho phép các trợ lý AI đối thủ hoạt động trên WhatsApp. Quyết định này được đưa ra trong khi cơ quan quản lý tiếp tục điều tra việc ứng dụng chặn công cụ Instinct.",
+        "why": "CMA yêu cầu Meta mở cửa cho đối thủ trên WhatsApp trong thời gian tiến hành điều tra.",
+        "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 12:41:58 +0000"
+      },
+      {
+        "title": "Claude now lets you create widgets on iOS and Android",
+        "titleVi": "Claude hỗ trợ tự tạo widget trên iOS và Android qua lời mô tả",
+        "summary": "Ứng dụng AI Claude vừa cập nhật tính năng cho phép tạo widget trên hệ điều hành iOS và Android. Người dùng chỉ cần mô tả yêu cầu thiết kế để Claude tự động lắp ghép tiện ích tương ứng.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 12:24:20 +0000"
+      },
+      {
+        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "titleVi": "Neuralwatt giúp trung tâm dữ liệu tăng gấp đôi khả năng xử lý AI",
+        "summary": "Neuralwatt phát triển phần mềm cho phép các trung tâm dữ liệu xử lý lượng tác vụ suy luận AI gấp hai lần hiện tại. Giải pháp này giúp nâng cao hiệu suất làm việc mà không cần tiêu thụ thêm điện năng hay xây mới nhà máy phát điện.",
+        "why": "Phần mềm của Neuralwatt giúp nhân đôi năng lực xử lý AI mà không cần bổ sung nguồn điện.",
+        "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
+      },
+      {
         "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-        "titleVi": "Oracle tuyên bố đủ nguồn vốn phát triển AI đến năm 2030",
-        "summary": "Oracle khẳng định đã chuẩn bị đủ ngân sách để mở rộng hạ tầng trí tuệ nhân tạo đến năm 2030. Dù vậy, dữ liệu nghĩa vụ thực hiện hợp đồng của hãng vẫn phản ánh khoảng cách đáng kể giữa chi phí đầu tư và doanh thu thu về.",
-        "why": "Oracle tuyên bố đã chuẩn bị xong nguồn vốn mở rộng hạ tầng AI cho đến năm 2030.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 15 Dec 2026 00:46:47 +0000"
       },
       {
         "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "titleVi": "Perplexity đạt định giá 35 tỷ USD với sự tham gia của Nvidia",
-        "summary": "Startup AI Perplexity vừa hoàn thành vòng gọi vốn mới với định giá lên tới 35 tỷ USD, trong đó có sự góp mặt của Nvidia. Kết quả này phản ánh định hướng chuyển dịch sang mảng AI doanh nghiệp của hãng đang mang lại hiệu quả.",
-        "why": "Perplexity gọi vốn thành công với định giá 35 tỷ USD và có sự tham gia của Nvidia.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 14 Dec 2026 20:41:52 +0000"
       },
       {
         "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-        "titleVi": "OpenAI ra mắt công cụ Skydive điều khiển máy tính bằng giọng nói",
-        "summary": "OpenAI giới thiệu công cụ Skydive cho phép người dùng điều khiển máy tính trực tiếp bằng giọng nói với tốc độ cao. Tính năng này tương tác trực tiếp với các mô hình AI của hãng để thực hiện thao tác trên thiết bị.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 14 Dec 2026 19:38:11 +0000"
       },
       {
-        "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-        "titleVi": "Apple hoãn phát hành tính năng Siri Recap và Live Rewind",
-        "summary": "Apple xác nhận hai tính năng Siri Recap và Live Rewind sẽ không xuất hiện trong bản cập nhật phần mềm mới nhất. Hãng cho biết vẫn đang tiếp tục hoàn thiện các công cụ xử lý âm thanh trước khi phát hành chính thức.",
+        "title": "The Download: Teaching robots to move and the AI clone economy",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 14 Dec 2026 19:32:28 +0000"
-      },
-      {
-        "title": "Google’s new Gemini agent takes on Muse and Instinct",
-        "titleVi": "Google ra mắt tác vụ Gemini mới cạnh tranh với Muse và Instinct",
-        "summary": "Google vừa mở rộng phạm vi tiếp cận tác vụ Gemini mới cho người dùng tại Mỹ, Canada, Australia và Hàn Quốc. Công cụ này được thiết kế để cạnh tranh trực tiếp với Muse và Instinct.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 14 Dec 2026 17:00:00 +0000"
-      },
-      {
-        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-        "titleVi": "Apple dự kiến trình làng kính thông minh và hàng loạt iPhone vào năm 2027",
-        "summary": "Apple kế hoạch ra mắt kính thông minh cùng nhiều phiên bản iPhone mới vào năm 2027. Đây là chuỗi sản phẩm đánh dấu kỷ niệm 20 năm dòng thiết bị này chính thức xuất hiện.",
-        "why": "Apple dự định tung ra nhiều sản phẩm mới nhân dịp kỷ niệm 20 năm iPhone ra đời vào năm 2027.",
-        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-        "source": "TechCrunch",
-        "publishedAt": "Sun, 13 Dec 2026 21:51:05 +0000"
-      },
-      {
-        "title": "Claude users’ biggest request is AI safety",
-        "titleVi": "Người dùng Claude ưu tiên hàng đầu yêu cầu về an toàn trí tuệ nhân tạo",
-        "summary": "Anthropic đã tiến hành khảo sát 490.074 người sử dụng Claude và Claude Code về tác động của công nghệ tới cuộc sống. Kết quả cho thấy an toàn trí tuệ nhân tạo là mong muốn lớn nhất của người dùng gửi tới công ty.",
-        "why": "Anthropic đã khảo sát ý kiến từ 490.074 người dùng Claude và Claude Code.",
-        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-        "source": "TechCrunch",
-        "publishedAt": "Sun, 13 Dec 2026 19:33:17 +0000"
+        "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+        "source": "MIT Tech Review",
+        "publishedAt": "Tue, 15 Dec 2026 13:10:00 +0000"
       },
       {
         "title": "AI taught robots to think. Now they need to learn to move.",
-        "titleVi": "AI giúp robot biết suy nghĩ nhưng chưa thể vận động hiệu quả",
-        "summary": "Các dòng robot hiện nay lập kế hoạch rất tốt nhờ AI nhưng chưa thể thực thi đủ nhanh hoặc đáng tin cậy. Việc xem video hay phân tích dữ liệu không thể thay thế quá trình chúng tự rèn luyện trên chính cơ thể mình.",
-        "why": "Robot không thể thực thi kế hoạch hiệu quả nếu không trực tiếp luyện tập trên chính cơ thể mình.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
         "source": "MIT Tech Review",
         "publishedAt": "Tue, 15 Dec 2026 08:24:23 +0000"
       },
       {
-        "title": "The AI clone economy",
-        "titleVi": "Sự phát triển của nền kinh tế tạo bản sao trí tuệ nhân tạo",
-        "summary": "Tạp chí MIT Technology Review ghi nhận hiện tượng tạo bản sao kỹ thuật số của con người đang hình thành một nền kinh tế mới. Bài viết dẫn trường hợp bác sĩ Brian Michel tại New Jersey tham gia vào trải nghiệm liên quan tới công nghệ này.",
-        "why": "Tác giả bài viết đã có cuộc trò chuyện trực tiếp với bác sĩ thận Brian Michel tại New Jersey.",
+        "title": "We might be easier to clone than we think",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "source": "MIT Tech Review",
         "publishedAt": "Mon, 14 Dec 2026 18:07:49 +0000"
       },
       {
-        "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-        "titleVi": "Bác sĩ được trả 500 USD mỗi giờ để tạo bản sao AI",
-        "summary": "Nhiều công ty khởi nghiệp trả cho bác sĩ 500 USD mỗi giờ nhằm tạo các bản sao AI của họ, thay đổi cách những hãng dược phẩm thực hiện khảo sát thị trường.",
-        "why": "Các hãng dược chi hàng tỷ USD hằng năm cho bác sĩ nhằm thu thập dữ liệu nghiên cứu thị trường.",
-        "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-        "source": "MIT Tech Review",
-        "publishedAt": "Mon, 14 Dec 2026 13:10:00 +0000"
+        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 15 Dec 2026 19:39:56 GMT"
       },
       {
-        "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
-        "titleVi": "MIT đề xuất giải pháp giảm lỗi vận hành cho máy tính lượng tử",
-        "summary": "Các nhà nghiên cứu tại MIT vừa đưa ra kỹ thuật mới giúp máy tính lượng tử xử lý hiện tượng nhiễu tín hiệu. Phương pháp này hỗ trợ cải thiện độ chính xác và thúc đẩy việc đưa công nghệ lượng tử vào ứng dụng thực tế.",
+        "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
-        "source": "CoinDesk",
-        "publishedAt": "Tue, 15 Dec 2026 07:53:16 +0000"
+        "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 15 Dec 2026 19:37:12 GMT"
       }
     ],
     "chung-khoan": [
       {
-        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-        "titleVi": "Kara gọi vốn 8,2 triệu USD làm mát chip AI bằng kim cương nhân tạo",
-        "summary": "Startup Kara vừa gọi vốn thành công 8,2 triệu USD nhằm phát triển giải pháp làm mát chip AI bằng kim cương nhân tạo. Việc tản nhiệt cho các bộ xử lý AI hiện là một trong những thách thức tốn kém nhất của ngành công nghệ.",
+        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "titleVi": "Freebuff gọi vốn 15 triệu USD để cung cấp công cụ AI miễn phí",
+        "summary": "Startup Freebuff huy động thành công 15 triệu USD nhằm phát triển mô hình kinh doanh dựa vào quảng cáo để cung cấp công cụ AI miễn phí. Công ty do Y Combinator hỗ trợ hiện sở hữu 1 triệu người dùng cùng doanh thu quy đổi hằng năm đạt 7,5 triệu USD.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
         "source": "TechCrunch",
-        "publishedAt": "Mon, 14 Dec 2026 17:00:00 +0000"
+        "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000"
       },
       {
-        "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-        "titleVi": "Cổ phiếu Nvidia rơi xuống mức thấp nhất kể từ tháng 5/2025",
-        "summary": "Cổ phiếu Nvidia giảm 3,1% xuống 123,62 USD, xóa sạch mức tăng kể từ thời điểm công ty thông báo Jensen Huang quay trở lại nắm quyền điều hành.",
-        "why": "Cổ phiếu Nvidia giảm 3,1% xuống 123,62 USD, mức chốt phiên thấp nhất kể từ tháng 5/2025.",
-        "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+        "title": "Oracle pops 10% as analysts applaud earnings momentum",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 05:37:05 GMT"
+        "publishedAt": "Tue, 15 Dec 2026 18:30:16 GMT"
       },
       {
-        "title": "Treasury yields steady as traders brace for wholesale inflation data",
-        "titleVi": "Lợi suất trái phiếu Mỹ ổn định khi thị trường chờ dữ liệu lạm phát bán buôn",
-        "summary": "Lợi suất trái phiếu Kho bạc Mỹ giữ ở mức ổn định khi giới giao dịch chờ đợi báo cáo lạm phát giá sản xuất tháng 11. Báo cáo này sẽ cung cấp thêm thông tin về tình hình giá bán buôn trước khi các quyết định chính sách mới được đưa ra.",
-        "why": "Mỹ chuẩn bị công bố dữ liệu chỉ số giá sản xuất (PPI) tháng 11.",
-        "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+        "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 07:26:04 GMT"
+        "publishedAt": "Tue, 15 Dec 2026 19:25:23 GMT"
       },
       {
-        "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-        "titleVi": "Doanh thu điện toán đám mây của Oracle tăng 80% trong quý vừa qua",
-        "summary": "Oracle đạt kết quả kinh doanh và đưa ra dự báo vượt kỳ vọng nhờ doanh thu mảng điện toán đám mây tăng 80%. Kết quả này tích cực dù doanh nghiệp phải đối mặt với chi phí vốn tăng cao trong thời gian qua.",
-        "why": "Doanh thu mảng điện toán đám mây của Oracle ghi nhận mức tăng trưởng 80% trong báo cáo quý.",
-        "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 14 Dec 2026 23:51:05 GMT"
-      },
-      {
-        "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-        "titleVi": "Kết quả kinh doanh quý II vượt dự báo của Oracle mang tín hiệu tích cực cho mảng AI",
-        "summary": "Oracle báo cáo kết quả kinh doanh quý II vượt dự báo nhờ tốc độ triển khai và vận hành các trung tâm dữ liệu nhanh chóng. Thành quả này giúp củng cố niềm tin của giới đầu tư vào triển vọng phát triển hạ tầng phục vụ trí tuệ nhân tạo.",
-        "why": "Oracle đẩy nhanh tiến độ xây dựng và đưa các trung tâm dữ liệu mới vào hoạt động trong quý II.",
-        "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+        "title": "Tesla’s stock gains as investors cheer a big milestone in Europe",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 00:07:00 GMT"
+        "publishedAt": "Tue, 15 Dec 2026 19:24:00 GMT"
+      },
+      {
+        "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+        "source": "Decrypt",
+        "publishedAt": "Tue, 15 Dec 2026 19:16:03 +0000"
       }
     ],
     "crypto": [
       {
-        "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-        "titleVi": "Giá Bitcoin giảm xuống dưới 45.000 USD khi làn sóng bán tháo lan sang Châu Á",
-        "summary": "Giá Bitcoin đã lùi xuống dưới mức 45.000 USD do áp lực từ làn sóng bán tháo cổ phiếu công nghệ lan rộng sang thị trường Châu Á. Giới phân tích nhận định mốc 40.000 USD có thể trở thành ngưỡng hỗ trợ tiếp theo của đồng tiền kỹ thuật số này.",
-        "why": "Bitcoin giảm xuống dưới 45.000 USD trong bối cảnh thị trường lo ngại về chi phí tài trợ cho lĩnh vực trí tuệ nhân tạo.",
-        "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Tue, 15 Dec 2026 07:49:13 +0000"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "titleVi": "Tổng hợp các sự kiện nổi bật trên thị trường tiền mã hóa",
-        "summary": "Thị trường tiền mã hóa ghi nhận nhiều biến động liên quan đến giá Bitcoin cùng các chính sách quản lý mới. Những sự kiện này trực tiếp tác động tới hệ sinh thái DeFi và Web3.",
-        "why": "Bài viết điểm lại các biến động hằng ngày về giá Bitcoin và quy định pháp lý đối với thị trường tiền mã hóa.",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Tue, 15 Dec 2026 05:43:28 +0000"
-      },
-      {
-        "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-        "titleVi": "Vitalik Buterin đề xuất nâng mức bảo mật của Ethereum lên 160 bit",
-        "summary": "Nhà sáng lập Vitalik Buterin đề xuất Ethereum cần đạt mức bảo mật tối thiểu 160 bit nhằm ứng phó với rủi ro từ trí tuệ nhân tạo. Ông cho rằng sự phát triển của AI sẽ khiến các tiêu chuẩn mật mã hiện tại dễ bị phá vỡ hơn.",
-        "why": "Vitalik Buterin nhận định sự phát triển của AI có thể làm suy giảm hiệu quả của các tiêu chuẩn mật mã hiện tại.",
-        "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Tue, 15 Dec 2026 05:38:11 +0000"
-      },
-      {
-        "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-        "titleVi": "Giá Bitcoin lùi về dưới mức 44.000 USD khi đồng USD tăng mạnh",
-        "summary": "Giá Bitcoin đã giảm xuống dưới mức 44.000 USD do đồng USD tiếp tục đà tăng giá làm thắt chặt điều kiện tài chính toàn cầu. Thị trường chịu thêm áp lực trước những thông tin bất lợi xuất hiện tại Trung Quốc.",
-        "why": "Giá Bitcoin rơi xuống dưới mốc 44.000 USD trong bối cảnh đồng USD tiếp tục tăng giá.",
-        "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-        "source": "CoinDesk",
-        "publishedAt": "Tue, 15 Dec 2026 04:42:43 +0000"
-      },
-      {
-        "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-        "titleVi": "Influencer Clavicular hủy kế hoạch tiết lộ danh tính người tạo ra Bitcoin",
-        "summary": "Streamer Clavicular tuyên bố giữ bí mật về người sáng lập Bitcoin sau khi người thân bày tỏ lo ngại bị quấy rối. Trước đó, KOL này từng cam kết sẽ công bố thông tin trên trong vòng hai tuần.",
-        "why": "Clavicular hủy cam kết công bố danh tính người sáng lập Bitcoin sau phản đối từ gia đình.",
-        "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-        "source": "Decrypt",
-        "publishedAt": "Mon, 14 Dec 2026 22:36:03 +0000"
-      },
-      {
-        "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-        "titleVi": "OCC nhận đơn cấp phép stablecoin trước thời hạn của Đạo luật GENIUS",
-        "summary": "Cơ quan Kiểm toán Tiền tệ Mỹ (OCC) đã bắt đầu tiếp nhận đơn đăng ký cấp phép và xin miễn trừ cho các đơn vị phát hành stablecoin. Doanh nghiệp còn khoảng 5 tuần để nộp hồ sơ trước hạn chót tuân thủ Đạo luật GENIUS ngày 18/01.",
+        "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+        "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Tue, 15 Dec 2026 19:10:43 +0000"
+      },
+      {
+        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Tue, 15 Dec 2026 18:19:39 +0000"
+      },
+      {
+        "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Tue, 15 Dec 2026 18:03:32 +0000"
+      },
+      {
+        "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 15 Dec 2026 17:43:48 +0000"
+      },
+      {
+        "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 15 Dec 2026 17:35:46 +0000"
+      },
+      {
+        "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 15 Dec 2026 17:03:53 +0000"
+      },
+      {
+        "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
         "source": "Decrypt",
-        "publishedAt": "Mon, 14 Dec 2026 22:09:44 +0000"
+        "publishedAt": "Tue, 15 Dec 2026 18:46:03 +0000"
       }
     ],
     "thoi-su": [
       {
-        "title": "Google Workspace Promo Codes: 14% Off for December 2026",
-        "titleVi": "Google Workspace giảm giá tới 14% cho các gói dịch vụ",
-        "summary": "Google Workspace áp dụng mã giảm giá lên tới 14% trong ba tháng cho các gói thuê bao Starter, Standard và Plus.",
-        "why": "Chương trình ưu đãi giảm 14% kéo dài trong thời hạn ba tháng cho ba gói dịch vụ chính.",
-        "link": "https://www.wired.com/story/google-workspace-promo-code/",
+        "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
         "source": "Wired",
-        "publishedAt": "Tue, 15 Dec 2026 06:00:00 +0000"
+        "publishedAt": "Tue, 15 Dec 2026 19:03:50 +0000"
       },
       {
-        "title": "TurboTax Full Service Coupons This December 2026",
-        "titleVi": "TurboTax giảm 10% cho dịch vụ hỗ trợ khai thuế liên bang",
-        "summary": "Dịch vụ khai thuế trọn gói có chuyên gia hỗ trợ của TurboTax đang áp dụng mức giảm giá 10% cho hồ sơ thuế liên bang cùng nhiều mã khuyến mại khác.",
+        "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.wired.com/story/turbotax-coupon/",
+        "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
         "source": "Wired",
-        "publishedAt": "Tue, 15 Dec 2026 06:00:00 +0000"
+        "publishedAt": "Tue, 15 Dec 2026 17:24:20 +0000"
       },
       {
-        "title": "Disney Plus Discount Codes: 52% Off December 2026",
-        "titleVi": "Disney+ tung gói ưu đãi giảm chi phí thuê bao tới 52%",
-        "summary": "Nền tảng Disney+ cung cấp các gói kết hợp cùng chương trình dành riêng cho sinh viên và đối tác, giúp giảm mức phí thuê bao tới 52%.",
-        "why": "Chương trình áp dụng mức giảm tối đa 52% thông qua các gói dịch vụ kết hợp và ưu đãi sinh viên.",
-        "link": "https://www.wired.com/story/disney-plus-discounts/",
+        "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
         "source": "Wired",
-        "publishedAt": "Tue, 15 Dec 2026 06:00:00 +0000"
+        "publishedAt": "Tue, 15 Dec 2026 16:42:22 +0000"
       },
       {
-        "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-        "titleVi": "Donald Trump công bố thỏa thuận thương mại 500 tỷ USD với Ấn Độ",
-        "summary": "Tổng thống Donald Trump thông báo Mỹ và Ấn Độ đạt thỏa thuận thương mại trị giá 500 tỷ USD. Mặc dù hai bên đưa ra các tuyên bố tích cực, thông tin chi tiết về các điều khoản trong thỏa thuận hiện vẫn rất hạn chế.",
+        "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 08:33:48 GMT"
+        "publishedAt": "Tue, 15 Dec 2026 18:04:42 GMT"
       },
       {
-        "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-        "titleVi": "Thỏa thuận đình chiến thương mại Mỹ - Trung sắp hết hạn trước thềm G20",
-        "summary": "Thỏa thuận tạm dừng căng thẳng thương mại giữa Mỹ và Trung Quốc dự kiến hết hạn vào ngày 10/1 tới. Hội nghị thượng đỉnh G20 sắp diễn ra được xem là phép thử đối với quan hệ song phương đang có nguy cơ xấu đi.",
-        "why": "Thời hạn tạm đình chiến thương mại giữa Mỹ và Trung Quốc sẽ chính thức kết thúc vào ngày 10/1.",
-        "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 05:34:32 GMT"
-      },
-      {
-        "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-        "titleVi": "Trump Media thông qua kế hoạch sáp nhập với công ty năng lượng TAE",
-        "summary": "Các cổ đông của Trump Media đã phê duyệt thương vụ sáp nhập với công ty phát triển năng lượng hạt nhân TAE. Doanh nghiệp TAE này hiện vẫn chưa sản xuất được lò phản ứng thương mại đạt hiệu quả kinh tế.",
+        "title": "The economy isn't doing Main Street many favors",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+        "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 14 Dec 2026 23:29:10 GMT"
+        "publishedAt": "Tue, 15 Dec 2026 17:00:32 GMT"
       },
       {
-        "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-        "titleVi": "Tranh chấp tài sản thừa kế từ hứa hẹn bằng lời của người mẹ đã mất",
-        "summary": "Một người rơi vào tranh chấp khi chị gái yêu cầu bằng chứng sở hữu bộ trang sức do người mẹ đã qua đời hứa tặng từ 10 năm trước. Lời hứa bằng miệng không có di chúc hay văn bản xác nhận thường rất khó được pháp luật công nhận.",
+        "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 02:15:00 GMT"
-      },
-      {
-        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-        "titleVi": "Vợ chồng bất đồng việc mua nhà 450.000 USD khi chỉ có 80.000 USD tiền mặt",
-        "summary": "Một gia đình tranh cãi về kế hoạch mua căn hộ trị giá 450.000 USD dù chỉ tích lũy được 80.000 USD tiền mặt. Người chồng có thu nhập gần 150.000 USD hằng năm lo ngại gánh nặng tài chính khi đang nuôi ba con nhỏ.",
-        "why": "Người chồng có thu nhập gần 150.000 USD hằng năm trong khi người vợ đạt 40.000 USD và gia đình đang nuôi ba con nhỏ.",
-        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 01:15:00 GMT"
-      },
-      {
-        "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-        "titleVi": "Warren Buffett dành 99% tài sản cho hoạt động từ thiện",
-        "summary": "Tỷ phú Warren Buffett quyết định dành 99% khối tài sản cá nhân để quyên góp cho các quỹ từ thiện. Bảng kê khai tài sản cuối cùng của ông phản ánh nhất quán các nguyên tắc đầu tư tích lũy suốt nhiều thập kỷ qua.",
-        "why": "Warren Buffett cam kết chuyển giao 99% khối tài sản cá nhân cho các quỹ từ thiện.",
         "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 01:00:00 GMT"
+        "publishedAt": "Tue, 15 Dec 2026 19:30:00 GMT"
       },
       {
-        "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+        "title": "A blood test that screens for several cancers could soon be covered by Medicare",
         "titleVi": "",
-        "summary": "24 bang tại Mỹ đã khởi kiện CFTC lên tòa án liên bang nhằm phản đối khung quy định mới của cơ quan quản lý này. Quy định mới thiết lập tiêu chí đánh giá liệu các hợp đồng sự kiện trên thị trường dự đoán có phục vụ lợi ích công cộng hay không.",
-        "why": "24 bang tại Mỹ đã đồng loạt nộp đơn kiện CFTC lên tòa án liên bang.",
-        "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
-        "source": "CoinDesk",
-        "publishedAt": "Mon, 14 Dec 2026 23:13:16 +0000"
+        "summary": "",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 15 Dec 2026 19:23:00 GMT"
+      },
+      {
+        "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 15 Dec 2026 18:51:00 GMT"
       }
     ]
   }
