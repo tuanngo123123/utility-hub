@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:07:29.364Z",
+  "updatedAt": "2026-12-16T11:52:53.824Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -113,6 +113,14 @@
       "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
     },
     {
+      "title": "Introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "source": "MIT Tech Review",
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…"
+    },
+    {
       "title": "The Download: Teaching robots to move and the AI clone economy",
       "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
       "source": "MIT Tech Review",
@@ -129,140 +137,148 @@
       "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…"
     },
     {
-      "title": "We might be easier to clone than we think",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Tech Review",
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "source": "Wired",
       "group": "ai",
-      "publishedAt": "Mon, 14 Dec 2026 18:07:49 +0000",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…"
+      "publishedAt": "Wed, 16 Dec 2026 11:45:00 +0000",
+      "description": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge."
     },
     {
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
+      "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Tue, 15 Dec 2026 20:01:22 +0000",
-      "description": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis."
+      "publishedAt": "Wed, 16 Dec 2026 11:33:00 +0000",
+      "description": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally."
     },
     {
-      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-      "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+      "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
       "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 15 Dec 2026 19:03:50 +0000",
-      "description": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe."
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 11:30:00 +0000",
+      "description": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina."
     },
     {
-      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-      "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 15 Dec 2026 17:24:20 +0000",
-      "description": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today."
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 16 Dec 2026 10:12:03 GMT",
+      "description": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks."
     },
     {
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
       "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 04:13:32 GMT",
+      "publishedAt": "Wed, 16 Dec 2026 07:25:17 GMT",
       "description": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said."
     },
     {
-      "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
-      "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 05:00:22 GMT",
-      "description": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong."
+      "group": "crypto",
+      "publishedAt": "Wed, 16 Dec 2026 11:00:02 GMT",
+      "description": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves."
     },
     {
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 02:54:29 GMT",
-      "description": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy."
+      "publishedAt": "Wed, 16 Dec 2026 07:58:06 GMT",
+      "description": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua."
     },
     {
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 01:30:39 GMT",
-      "description": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations."
+      "group": "ai",
+      "publishedAt": "Tue, 15 Dec 2026 20:34:26 GMT",
+      "description": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike."
     },
     {
-      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-      "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 01:16:48 GMT",
-      "description": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota."
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 10:21:11 GMT",
+      "description": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine."
     },
     {
-      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-      "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 15 Dec 2026 21:46:32 GMT",
-      "description": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know."
-    },
-    {
-      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 02:30:00 GMT",
-      "description": "‘I left the jewelry box at my father’s house for personal reasons’"
+      "publishedAt": "Wed, 16 Dec 2026 11:15:00 GMT",
+      "description": "“She makes $40,000 a year, and I make close to $150,000.”"
     },
     {
-      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+      "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 02:15:00 GMT",
-      "description": "“My career was in finance, so I am savvier than many about money.”"
+      "publishedAt": "Wed, 16 Dec 2026 10:49:00 GMT",
+      "description": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett."
     },
     {
-      "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 02:00:00 GMT",
-      "description": "The final tally of his estate reads much like his investment decisions."
+      "publishedAt": "Wed, 16 Dec 2026 10:30:00 GMT",
+      "description": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
     },
     {
-      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+      "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Wed, 16 Dec 2026 01:35:00 GMT",
-      "description": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals."
+      "publishedAt": "Wed, 16 Dec 2026 10:28:00 GMT",
+      "description": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research."
     },
     {
-      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Wed, 16 Dec 2026 04:32:00 +0000",
-      "description": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage."
-    },
-    {
-      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 03:29:45 +0000",
-      "description": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets."
+      "publishedAt": "Wed, 16 Dec 2026 10:26:07 +0000",
+      "description": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation."
     },
     {
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Wed, 16 Dec 2026 01:55:33 +0000",
-      "description": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts."
+      "publishedAt": "Wed, 16 Dec 2026 10:05:34 +0000",
+      "description": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026."
+    },
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Wed, 16 Dec 2026 08:43:09 +0000",
+      "description": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom."
+    },
+    {
+      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+      "link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+      "source": "CoinDesk",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 16 Dec 2026 11:05:11 +0000",
+      "description": "China's 10-year yield has hit a record low, sharply diverging from elevated U.S. yields. But that's not necessarily positive for markets."
+    },
+    {
+      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+      "source": "CoinDesk",
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 16 Dec 2026 10:45:46 +0000",
+      "description": "A classic Dow Theory sell signal just fired and the Fed's rate-hike plans could make it worse, according to one analyst."
     },
     {
       "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
@@ -271,22 +287,6 @@
       "group": "crypto",
       "publishedAt": "Wed, 16 Dec 2026 03:20:01 +0000",
       "description": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common share issuance."
-    },
-    {
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Tue, 15 Dec 2026 21:19:08 +0000",
-      "description": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity."
-    },
-    {
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Tue, 15 Dec 2026 17:43:48 +0000",
-      "description": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs."
     },
     {
       "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
