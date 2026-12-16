@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:52:53.824Z",
+  "updatedAt": "2026-12-16T20:22:30.318Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,12 +49,60 @@
   ],
   "items": [
     {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 16 Dec 2026 19:13:34 +0000",
+      "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 17:39:53 +0000",
+      "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 15:54:58 +0000",
+      "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "TechCrunch",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 16 Dec 2026 15:34:04 +0000",
+      "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+    },
+    {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "source": "TechCrunch",
       "group": "thoi-su",
       "publishedAt": "Wed, 16 Dec 2026 03:42:00 +0000",
-      "description": "Muse app will be available only on iOS in India at launch"
+      "description": "The Muse app will be available only on iOS in India at launch."
     },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -65,76 +113,44 @@
       "description": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 15 Dec 2026 23:35:00 +0000",
-      "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Tech Review",
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 14:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…"
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review",
       "group": "thoi-su",
-      "publishedAt": "Tue, 15 Dec 2026 21:34:10 +0000",
-      "description": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+      "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "description": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…"
     },
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 20:49:47 +0000",
-      "description": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
-    },
-    {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 20:28:45 +0000",
-      "description": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
-    },
-    {
-      "title": "AI agents are running into a busywork problem",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 19:48:51 +0000",
-      "description": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
-    },
-    {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 15:11:14 +0000",
-      "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
-    },
-    {
-      "title": "Introducing AI @ Work",
-      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…"
+      "publishedAt": "Wed, 16 Dec 2026 13:30:00 +0000",
+      "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…"
     },
     {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…"
+      "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+      "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 16 Dec 2026 13:57:42 +0000",
+      "description": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far."
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 08:24:23 +0000",
-      "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…"
+      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+      "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "description": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study."
     },
     {
       "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
@@ -142,167 +158,151 @@
       "source": "Wired",
       "group": "ai",
       "publishedAt": "Wed, 16 Dec 2026 11:45:00 +0000",
-      "description": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge."
+      "description": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track."
     },
     {
-      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
-      "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 11:33:00 +0000",
-      "description": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally."
-    },
-    {
-      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
-      "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
-      "source": "Wired",
-      "group": "ai",
-      "publishedAt": "Wed, 16 Dec 2026 11:30:00 +0000",
-      "description": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina."
-    },
-    {
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
       "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Wed, 16 Dec 2026 10:12:03 GMT",
-      "description": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks."
+      "publishedAt": "Wed, 16 Dec 2026 15:27:07 GMT",
+      "description": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs."
     },
     {
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 07:25:17 GMT",
-      "description": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said."
+      "group": "chung-khoan",
+      "publishedAt": "Wed, 16 Dec 2026 19:37:50 GMT",
+      "description": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks."
+    },
+    {
+      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+      "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Wed, 16 Dec 2026 20:17:21 GMT",
+      "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage."
     },
     {
       "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
       "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
       "source": "CNBC",
       "group": "crypto",
-      "publishedAt": "Wed, 16 Dec 2026 11:00:02 GMT",
+      "publishedAt": "Wed, 16 Dec 2026 18:01:41 GMT",
       "description": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves."
     },
     {
-      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-      "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 07:58:06 GMT",
-      "description": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua."
-    },
-    {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "title": "Options Action: A massive trade just happened in Anthropic",
+      "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 20:34:26 GMT",
-      "description": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike."
+      "publishedAt": "Wed, 16 Dec 2026 20:02:07 GMT",
+      "description": "One of the biggest options trade of the day involved a bullish roll on Anthropic"
     },
     {
-      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
       "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Wed, 16 Dec 2026 10:21:11 GMT",
-      "description": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine."
+      "group": "thoi-su",
+      "publishedAt": "Wed, 16 Dec 2026 20:13:36 GMT",
+      "description": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs."
     },
     {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off",
+      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 11:15:00 GMT",
-      "description": "“She makes $40,000 a year, and I make close to $150,000.”"
+      "publishedAt": "Wed, 16 Dec 2026 20:19:00 GMT",
+      "description": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time."
     },
     {
-      "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
-      "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+      "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 10:49:00 GMT",
-      "description": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett."
+      "publishedAt": "Wed, 16 Dec 2026 20:00:00 GMT",
+      "description": "It’s not cheap to live without a care in the world."
     },
     {
-      "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
+      "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 10:30:00 GMT",
-      "description": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
+      "publishedAt": "Wed, 16 Dec 2026 19:12:00 GMT",
+      "description": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided."
     },
     {
-      "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
-      "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+      "title": "Here’s how to get your spark back at work",
+      "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Wed, 16 Dec 2026 10:28:00 GMT",
-      "description": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research."
-    },
-    {
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
       "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 10:26:07 +0000",
-      "description": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation."
+      "publishedAt": "Wed, 16 Dec 2026 19:04:00 GMT",
+      "description": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011."
     },
     {
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Wed, 16 Dec 2026 10:05:34 +0000",
-      "description": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026."
+      "publishedAt": "Wed, 16 Dec 2026 18:54:11 +0000",
+      "description": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year."
     },
     {
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Wed, 16 Dec 2026 08:43:09 +0000",
-      "description": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom."
+      "publishedAt": "Wed, 16 Dec 2026 18:17:25 +0000",
+      "description": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation."
     },
     {
-      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-      "source": "CoinDesk",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 16 Dec 2026 11:05:11 +0000",
-      "description": "China's 10-year yield has hit a record low, sharply diverging from elevated U.S. yields. But that's not necessarily positive for markets."
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Wed, 16 Dec 2026 16:24:15 +0000",
+      "description": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027."
     },
     {
-      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
-      "source": "CoinDesk",
-      "group": "chung-khoan",
-      "publishedAt": "Wed, 16 Dec 2026 10:45:46 +0000",
-      "description": "A classic Dow Theory sell signal just fired and the Fed's rate-hike plans could make it worse, according to one analyst."
-    },
-    {
-      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-      "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Wed, 16 Dec 2026 03:20:01 +0000",
-      "description": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common share issuance."
+      "publishedAt": "Wed, 16 Dec 2026 18:50:08 +0000",
+      "description": "The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the CFTC's crypto and prediction market efforts."
     },
     {
-      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "title": "For the first time in three years, bitcoin is falling harder than other coins",
+      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Wed, 16 Dec 2026 18:22:25 +0000",
+      "description": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn."
+    },
+    {
+      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Wed, 16 Dec 2026 17:53:34 +0000",
+      "description": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses."
+    },
+    {
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
       "source": "Decrypt",
       "group": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 22:32:00 +0000",
-      "description": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding."
+      "publishedAt": "Wed, 16 Dec 2026 19:46:03 +0000",
+      "description": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors."
     },
     {
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Tue, 15 Dec 2026 20:46:03 +0000",
-      "description": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool."
+      "publishedAt": "Wed, 16 Dec 2026 19:17:12 +0000",
+      "description": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows."
     }
   ]
 }

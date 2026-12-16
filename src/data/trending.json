@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:52:52.758Z",
+  "updatedAt": "2026-12-16T20:22:29.554Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 13080,
+      "stars": 17352,
       "language": "Python",
-      "purpose": "Trợ lý AI điều khiển màn hình bằng giọng nói cho macOS, tương thích với nhiều mô hình AI."
+      "purpose": "Trợ lý AI điều khiển màn hình bằng giọng nói dành cho macOS, tương thích với mọi mô hình."
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 7075,
+      "stars": 7146,
       "language": "Python",
-      "purpose": "Công cụ tự động chọn, cài đặt và tối ưu mô hình AI không giới hạn chạy offline qua Ollama."
+      "purpose": "Công cụ tự động chọn, cài đặt và tối ưu các mô hình AI không rào cản trên Ollama."
     },
     {
       "name": "RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": 3018,
+      "stars": 3036,
       "language": "Python",
-      "purpose": "Danh sách tổng hợp các API AI miễn phí với hàng trăm mô hình và nhà cung cấp đã kiểm duyệt."
+      "purpose": "Danh sách tổng hợp các API AI miễn phí với hàng trăm mô hình và nhà cung cấp."
     },
     {
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 2835,
+      "stars": 2901,
       "language": "Python",
-      "purpose": "Mô hình AI tạo trọn vẹn bài hát từ văn bản ngay trên máy tính với tốc độ xử lý nhanh."
+      "purpose": "Mô hình AI tạo bài hát từ văn bản chạy trực tiếp trên máy tính cá nhân."
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "stars": 2520,
+      "language": "JavaScript",
+      "purpose": "Trợ lý điều khiển máy tính bằng giọng nói hoặc văn bản cho macOS, Windows và Linux."
     },
     {
       "name": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "stars": 2164,
+      "stars": 2238,
       "language": "",
-      "purpose": "Ngôn ngữ lập trình hệ thống an toàn không chứa mã unsafe và có trình biên dịch tự lưu trữ."
-    },
-    {
-      "name": "petergpt/cpp-3d-styles",
-      "url": "https://github.com/petergpt/cpp-3d-styles",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "stars": 2046,
-      "language": "C++",
-      "purpose": "Bộ sưu tập phong cách hoạt hình 3D kèm mã nguồn C++ để nghiên cứu và áp dụng vào cảnh mới."
+      "purpose": "Ngôn ngữ lập trình hệ thống an toàn tích hợp trình biên dịch tự lưu trữ."
     }
   ],
   "purposeSummarized": true,
