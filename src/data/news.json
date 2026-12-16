@@ -1,192 +1,147 @@
 {
-  "updatedAt": "2026-12-15T19:48:46.927Z",
+  "updatedAt": "2026-12-16T05:18:48.216Z",
   "summarized": true,
   "model": "gemini-3.5-flash",
   "groups": {
     "ai": [
       {
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "titleVi": "Allstate thừa nhận sự cố hệ thống bắt nguồn từ tấn công mạng dùng AI",
+        "summary": "Hãng bảo hiểm Allstate cho biết cuộc tấn công mạng ứng dụng AI là nguyên nhân gây ra sự cố gián đoạn kỹ thuật diện rộng. Doanh nghiệp này đang điều tra nhưng dự kiến không chịu tổn thất tài chính trọng yếu.",
+        "why": "Allstate xác nhận sự cố gián đoạn kỹ thuật do tin tặc ứng dụng AI gây ra nhưng ước tính không gặp rủi ro tài chính lớn.",
+        "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 23:48:41 +0000"
+      },
+      {
+        "title": "A new kind of cyberattack is targeting coding agents",
+        "titleVi": "Xuất hiện hình thức tấn công mạng mới nhắm vào tác tử AI viết mã",
+        "summary": "Tin tặc phát triển loại virus mới chuyên nhắm vào các tác tử lập trình AI. Mã độc này tấn công bằng cách chỉnh sửa tệp cấu hình vốn được hệ thống đọc mỗi khi khởi động phiên làm việc.",
+        "why": "Mã độc mới can thiệp trực tiếp vào tệp cấu hình mà tác tử AI buộc phải tải mỗi khi bắt đầu phiên làm việc.",
+        "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 20:49:47 +0000"
+      },
+      {
+        "title": "Will a cuter robot get physical AI into homes faster?",
+        "titleVi": "Tuesday Labs phát triển robot thân thiện để đưa AI vào gia đình",
+        "summary": "Startup Tuesday Labs đang đặt cược vào việc thiết kế robot với ngoại hình dễ thương và gần gũi sẽ giúp công nghệ AI vật lý nhanh chóng xuất hiện trong các hộ gia đình hơn so với những mẫu mang dáng dấp Terminator.",
+        "why": "Tuesday Labs hướng tới việc đưa AI vật lý vào gia đình bằng ngoại hình robot thân thiện.",
+        "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 20:28:45 +0000"
+      },
+      {
+        "title": "AI agents are running into a busywork problem",
+        "titleVi": "Thách thức đánh giá hiệu quả thực tế của các hệ thống agent AI",
+        "summary": "Dù các nhóm tác tử AI đạt được nhiều thành tựu đáng kinh ngạc, giới công nghệ vẫn gặp khó khăn trong việc đo lường khối lượng công việc thực sự được hoàn thành do tình trạng hoạt động không tạo ra giá trị cụ thể.",
+        "why": "Các nhóm tác tử AI đang đối mặt với bài toán đo lường hiệu quả thực tế thay vì chỉ tạo ra hoạt động bề nổi.",
+        "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 19:48:51 +0000"
+      },
+      {
         "title": "Nvidia reportedly pauses AI chip shipments to China",
         "titleVi": "Nvidia tạm dừng giao một số dòng chip AI sang Trung Quốc",
-        "summary": "Nvidia quyết định tạm dừng cung cấp một số dòng chip AI cho thị trường Trung Quốc. Động thái này diễn ra dù các quy định kiểm soát xuất khẩu hiện tại của Mỹ vẫn cho phép công ty bán những sản phẩm đó.",
-        "why": "Các sản phẩm chip bị dừng giao vốn vẫn thuộc danh mục được luật pháp Mỹ cho phép xuất khẩu.",
+        "summary": "Nvidia đã quyết định tạm ngưng phân phối một số dòng chip AI sang thị trường Trung Quốc. Quyết định này diễn ra ngay cả khi quy định kiểm soát xuất khẩu hiện hành của Mỹ vẫn cho phép công ty thực hiện những giao dịch này.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 15 Dec 2026 15:11:14 +0000"
       },
       {
-        "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-        "titleVi": "Anh yêu cầu WhatsApp mở đường cho các trợ lý AI đối thủ",
-        "summary": "Cơ quan Quản lý Cạnh tranh và Thị trường Anh (CMA) buộc Meta phải cho phép các trợ lý AI đối thủ hoạt động trên WhatsApp. Quyết định này được đưa ra trong khi cơ quan quản lý tiếp tục điều tra việc ứng dụng chặn công cụ Instinct.",
-        "why": "CMA yêu cầu Meta mở cửa cho đối thủ trên WhatsApp trong thời gian tiến hành điều tra.",
-        "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-        "source": "TechCrunch",
-        "publishedAt": "Tue, 15 Dec 2026 12:41:58 +0000"
-      },
-      {
-        "title": "Claude now lets you create widgets on iOS and Android",
-        "titleVi": "Claude hỗ trợ tự tạo widget trên iOS và Android qua lời mô tả",
-        "summary": "Ứng dụng AI Claude vừa cập nhật tính năng cho phép tạo widget trên hệ điều hành iOS và Android. Người dùng chỉ cần mô tả yêu cầu thiết kế để Claude tự động lắp ghép tiện ích tương ứng.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-        "source": "TechCrunch",
-        "publishedAt": "Tue, 15 Dec 2026 12:24:20 +0000"
-      },
-      {
-        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-        "titleVi": "Neuralwatt giúp trung tâm dữ liệu tăng gấp đôi khả năng xử lý AI",
-        "summary": "Neuralwatt phát triển phần mềm cho phép các trung tâm dữ liệu xử lý lượng tác vụ suy luận AI gấp hai lần hiện tại. Giải pháp này giúp nâng cao hiệu suất làm việc mà không cần tiêu thụ thêm điện năng hay xây mới nhà máy phát điện.",
-        "why": "Phần mềm của Neuralwatt giúp nhân đôi năng lực xử lý AI mà không cần bổ sung nguồn điện.",
-        "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-        "source": "TechCrunch",
-        "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
-      },
-      {
-        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-        "source": "TechCrunch",
-        "publishedAt": "Tue, 15 Dec 2026 00:46:47 +0000"
-      },
-      {
-        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 14 Dec 2026 20:41:52 +0000"
-      },
-      {
-        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 14 Dec 2026 19:38:11 +0000"
-      },
-      {
         "title": "The Download: Teaching robots to move and the AI clone economy",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
+        "titleVi": "Robot cần học cách vận động thực tế sau khi đã được AI dạy cách tư duy",
+        "summary": "Theo chuyên gia Pulkit Agrawal từ MIT CSAIL và Eka Robotics, các hệ thống AI đã giúp robot có khả năng suy nghĩ. Thách thức tiếp theo của ngành công nghệ là huấn luyện chúng chuyển động và vận hành hiệu quả trong thế giới thực.",
+        "why": "Pulkit Agrawal là giám đốc Improbable AI Lab tại MIT CSAIL và là đồng sáng lập Eka Robotics.",
         "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
         "source": "MIT Tech Review",
         "publishedAt": "Tue, 15 Dec 2026 13:10:00 +0000"
       },
       {
         "title": "AI taught robots to think. Now they need to learn to move.",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
+        "titleVi": "Robot phải tự thực hành thể chất thay vì chỉ học từ dữ liệu video",
+        "summary": "Dù robot hiện nay lập kế hoạch rất tốt, chúng vẫn thất bại khi triển khai hành động thực tế do thiếu tốc độ và độ tin cậy. Dữ liệu mạng hay video minh họa không thể giải quyết vấn đề nếu thiết bị không trực tiếp luyện tập bằng chính cơ thể mình.",
+        "why": "Dữ liệu video hay sự hiểu biết ngữ nghĩa không thể giúp robot thực thi hành động một cách đáng tin cậy.",
         "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
         "source": "MIT Tech Review",
         "publishedAt": "Tue, 15 Dec 2026 08:24:23 +0000"
       },
       {
         "title": "We might be easier to clone than we think",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
+        "titleVi": "Việc sao chép giọng nói và tính cách bằng AI dễ dàng hơn chúng ta nghĩ",
+        "summary": "Công nghệ AI hiện nay cho phép tạo bản sao kỹ thuật số về giọng nói và phong cách giao tiếp của con người dựa trên dữ liệu rất ít. Việc này làm dấy lên nhiều lo ngại về nguy cơ mạo danh và bảo mật thông tin cá nhân.",
+        "why": "Nhà báo của MIT Tech Review đã trải nghiệm việc một bản sao AI tái tạo lại giọng nói của bác sĩ Brian Michel ở bang New Jersey.",
         "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "source": "MIT Tech Review",
         "publishedAt": "Mon, 14 Dec 2026 18:07:49 +0000"
       },
       {
-        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 19:39:56 GMT"
-      },
-      {
-        "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 19:37:12 GMT"
+        "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+        "source": "Decrypt",
+        "publishedAt": "Tue, 15 Dec 2026 22:32:00 +0000"
       }
     ],
     "chung-khoan": [
       {
-        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-        "titleVi": "Freebuff gọi vốn 15 triệu USD để cung cấp công cụ AI miễn phí",
-        "summary": "Startup Freebuff huy động thành công 15 triệu USD nhằm phát triển mô hình kinh doanh dựa vào quảng cáo để cung cấp công cụ AI miễn phí. Công ty do Y Combinator hỗ trợ hiện sở hữu 1 triệu người dùng cùng doanh thu quy đổi hằng năm đạt 7,5 triệu USD.",
+        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "titleVi": "Đối tác kiểm định của OpenAI gọi vốn 200 triệu USD",
+        "summary": "Công ty kiểm tra an toàn AI Goodfire vừa huy động thành công 200 triệu USD, nâng mức định giá lên 2,1 tỷ USD. Startup thành lập năm 2024 này là một trong số đối tác được OpenAI thuê để giám sát các mô hình mới.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
         "source": "TechCrunch",
-        "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000"
+        "publishedAt": "Tue, 15 Dec 2026 23:35:00 +0000"
       },
       {
-        "title": "Oracle pops 10% as analysts applaud earnings momentum",
+        "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 18:30:16 GMT"
-      },
-      {
-        "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 19:25:23 GMT"
-      },
-      {
-        "title": "Tesla’s stock gains as investors cheer a big milestone in Europe",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 19:24:00 GMT"
-      },
-      {
-        "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-        "source": "Decrypt",
-        "publishedAt": "Tue, 15 Dec 2026 19:16:03 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 01:35:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+        "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Tue, 15 Dec 2026 19:10:43 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 04:32:00 +0000"
       },
       {
-        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+        "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Tue, 15 Dec 2026 18:19:39 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 01:55:33 +0000"
       },
       {
-        "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+        "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Tue, 15 Dec 2026 18:03:32 +0000"
+        "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+        "source": "CoinDesk",
+        "publishedAt": "Wed, 16 Dec 2026 03:20:01 +0000"
+      },
+      {
+        "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 15 Dec 2026 21:19:08 +0000"
       },
       {
         "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
@@ -198,78 +153,132 @@
         "publishedAt": "Tue, 15 Dec 2026 17:43:48 +0000"
       },
       {
-        "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+        "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-        "source": "CoinDesk",
-        "publishedAt": "Tue, 15 Dec 2026 17:35:46 +0000"
-      },
-      {
-        "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-        "source": "CoinDesk",
-        "publishedAt": "Tue, 15 Dec 2026 17:03:53 +0000"
-      },
-      {
-        "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+        "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
         "source": "Decrypt",
-        "publishedAt": "Tue, 15 Dec 2026 18:46:03 +0000"
+        "publishedAt": "Tue, 15 Dec 2026 20:46:03 +0000"
       }
     ],
     "thoi-su": [
       {
-        "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-        "titleVi": "",
-        "summary": "",
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "titleVi": "Meta đưa ứng dụng Muse sang Ấn Độ sau khi chặn Instinct trên WhatsApp",
+        "summary": "Meta vừa phát hành ứng dụng Muse tại thị trường Ấn Độ. Trong giai đoạn đầu ra mắt, nền tảng này chỉ hỗ trợ riêng cho hệ điều hành iOS.",
         "why": "",
+        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "source": "TechCrunch",
+        "publishedAt": "Wed, 16 Dec 2026 03:42:00 +0000"
+      },
+      {
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "titleVi": "Nvidia ra mắt mô hình ra quyết định dạng trọng số mở đầu tiên",
+        "summary": "Nvidia vừa phát hành mô hình ra quyết định đầu tiên theo hình thức trọng số mở nhằm cạnh tranh trên thị trường. Động thái này giúp doanh nghiệp tiếp tục mở rộng dải sản phẩm AI của mình.",
+        "why": "Nvidia lần đầu tiên công bố một mô hình ra quyết định dựa trên cơ chế trọng số mở.",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 15 Dec 2026 21:34:10 +0000"
+      },
+      {
+        "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+        "titleVi": "Nhân viên Tuần tra Biên giới Mỹ bị cáo buộc tội sát hại một y sĩ tại Minneapolis",
+        "summary": "Văn phòng Biện lý quận Hennepin tại bang Minnesota đã đưa ra cáo buộc đối với nhân viên Tuần tra Biên giới Jesus Ochoa. Quyết định này liên quan đến vụ nổ súng gây tử vong cho y sĩ Alex Pretti diễn ra gần một năm trước.",
+        "why": "Jesus Ochoa bị truy tố chính thức sau gần một năm xảy ra vụ nổ súng làm Alex Pretti tử vong ở Minneapolis.",
+        "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+        "source": "Wired",
+        "publishedAt": "Tue, 15 Dec 2026 20:01:22 +0000"
+      },
+      {
+        "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+        "titleVi": "Tesla đổi tên tính năng hỗ trợ lái xe thành Assisted Driving tại châu Âu",
+        "summary": "Tesla đã đổi tên tính năng Full Self-Driving thành Assisted Driving để được cơ quan quản lý châu Âu chấp thuận. Thay đổi này nhằm phản ánh đúng thực tế rằng hệ thống vẫn cần sự giám sát của người điều khiển.",
+        "why": "Tính năng hỗ trợ lái xe của Tesla bắt buộc đổi tên gọi tại thị trường châu Âu vì không thể tự vận hành hoàn toàn.",
         "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
         "source": "Wired",
         "publishedAt": "Tue, 15 Dec 2026 19:03:50 +0000"
       },
       {
         "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
+        "titleVi": "Hạ viện Mỹ bỏ phiếu về việc gia hạn chương trình giám sát không cần lệnh của FBI",
+        "summary": "Đảng Cộng hòa cần sự hỗ trợ từ các nghị sĩ Đảng Dân chủ để thông qua quy định gia hạn quyền giám sát truyền thông của FBI. Động thái này diễn ra trong bối cảnh Giám đốc FBI Kash Patel đang đối mặt với nhiều tranh cãi nội bộ.",
+        "why": "Giám đốc FBI Kash Patel từng gạt bỏ giới kiểm toán và nhắm vào một phóng viên từng đưa tin về ông.",
         "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
         "source": "Wired",
         "publishedAt": "Tue, 15 Dec 2026 17:24:20 +0000"
       },
       {
-        "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-        "titleVi": "",
-        "summary": "",
+        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "titleVi": "CEO Jensen Huang của Nvidia tiết lộ thêm các mối quan hệ cá nhân ngoài luồng",
+        "summary": "CEO Jensen Huang của Nvidia được cho là đã thừa nhận có quan hệ tình cảm với ít nhất hai người phụ nữ nước ngoài khác. Các thông tin này liên quan đến một người đến từ Slovenia và một người từ Đài Loan.",
         "why": "",
-        "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-        "source": "Wired",
-        "publishedAt": "Tue, 15 Dec 2026 16:42:22 +0000"
+        "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 16 Dec 2026 04:13:32 GMT"
       },
       {
-        "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+        "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+        "titleVi": "Donald Trump cho rằng ông Putin muốn đàm phán nhưng ông Zelenskyy thì không",
+        "summary": "Phát biểu sau thượng đỉnh G20 tại Florida, Donald Trump nhận định Vladimir Putin muốn đạt thỏa thuận chấm dứt chiến sự nhưng Volodymyr Zelenskyy có vẻ không đồng ý. Tổng thống Mỹ thừa nhận đây chỉ là cảm nhận cá nhân và bản thân có thể đánh giá sai.",
+        "why": "Donald Trump phát biểu cảm nhận về ý định đàm phán của hai nhà lãnh đạo Nga và Ukraine sau thượng đỉnh G20 tại Florida.",
+        "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 18:04:42 GMT"
+        "publishedAt": "Wed, 16 Dec 2026 05:00:22 GMT"
       },
       {
-        "title": "The economy isn't doing Main Street many favors",
+        "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+        "titleVi": "Donald Trump thảo luận với Tập Cận Bình về cáo buộc nhằm vào CEO Nvidia",
+        "summary": "Donald Trump cho biết đã trao đổi với Chủ tịch Tập Cận Bình về các cáo buộc nhằm vào CEO Jensen Huang của Nvidia. Tổng thống Mỹ cho rằng vụ lùm xùm này đang gây tổn hại cho nền kinh tế Hoa Kỳ.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 16 Dec 2026 02:54:29 GMT"
+      },
+      {
+        "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+        "titleVi": "Xuất khẩu tháng 11 của Nhật Bản tăng trưởng thấp hơn dự báo",
+        "summary": "Tốc độ tăng trưởng xuất khẩu tháng 11 của Nhật Bản chỉ đạt 11,5%, mức thấp nhất kể từ tháng 2 và không đạt kỳ vọng của thị trường. Trong khi đó, kim ngạch nhập khẩu của quốc gia này lại vượt dự báo.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 16 Dec 2026 01:30:39 GMT"
+      },
+      {
+        "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+        "titleVi": "Nhân viên Tuần tra Biên giới Mỹ bị cáo buộc sát hại Alex Pretti",
+        "summary": "Một nhân viên Tuần tra Biên giới Mỹ đã bị truy tố tội giết người sau vụ nổ súng làm Alex Pretti tử vong tại Minneapolis. Vụ việc diễn ra trong đợt siết chặt thực thi luật di trú của chính quyền Donald Trump ở Minnesota.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 16 Dec 2026 01:16:48 GMT"
+      },
+      {
+        "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+        "titleVi": "H&R Block phải hoàn trả 5 triệu USD do vi phạm dịch vụ khai thuế miễn phí",
+        "summary": "Công ty H&R Block chấp thuận chi 5 triệu USD để bồi thường cho khách hàng trong thỏa thuận dàn xếp với nhiều bang của Mỹ. Doanh nghiệp này bị cáo buộc đã cố tình ngăn người đủ điều kiện truy cập dịch vụ khai thuế miễn phí.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 15 Dec 2026 21:46:32 GMT"
+      },
+      {
+        "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 17:00:32 GMT"
+        "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Wed, 16 Dec 2026 02:30:00 GMT"
+      },
+      {
+        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Wed, 16 Dec 2026 02:15:00 GMT"
       },
       {
         "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
@@ -278,25 +287,16 @@
         "why": "",
         "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 19:30:00 GMT"
+        "publishedAt": "Wed, 16 Dec 2026 02:00:00 GMT"
       },
       {
-        "title": "A blood test that screens for several cancers could soon be covered by Medicare",
+        "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 19:23:00 GMT"
-      },
-      {
-        "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Tue, 15 Dec 2026 18:51:00 GMT"
+        "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Wed, 16 Dec 2026 03:29:45 +0000"
       }
     ]
   }

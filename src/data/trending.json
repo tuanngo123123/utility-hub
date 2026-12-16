@@ -1,58 +1,57 @@
 {
-  "updatedAt": "2026-12-15T19:46:25.289Z",
+  "updatedAt": "2026-12-16T05:07:28.087Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
   "items": [
     {
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "stars": 13865,
-      "language": "C++",
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 9245,
+      "language": "Python",
       "purpose": ""
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 6967,
+      "stars": 7029,
       "language": "Python",
-      "purpose": "Công cụ tự động kiểm tra thiết bị, cài đặt và tối ưu AI không kiểm duyệt qua Ollama."
-    },
-    {
-      "name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 5184,
-      "language": "Python",
-      "purpose": "Trợ lý điều khiển màn hình bằng giọng nói cho macOS, tương thích với nhiều mô hình AI."
-    },
-    {
-      "name": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 3975,
-      "language": "Python",
-      "purpose": "Bộ tổng hợp công thức toán và hàm Python phục vụ xây dựng bot giao dịch định lượng."
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "stars": 3426,
-      "language": "TypeScript",
-      "purpose": "Môi trường làm việc mã nguồn mở cho hoạt ảnh WebGL2 và bắt chuyển động khuôn mặt Live2D."
+      "purpose": ""
     },
     {
       "name": "RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": 2934,
+      "stars": 2993,
       "language": "Python",
-      "purpose": "Danh sách tổng hợp các API AI miễn phí từ nhiều nhà cung cấp đã được xác thực."
+      "purpose": ""
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 2748,
+      "language": "Python",
+      "purpose": ""
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "stars": 2120,
+      "language": "",
+      "purpose": ""
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "stars": 1995,
+      "language": "C++",
+      "purpose": ""
     }
   ],
-  "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeSummarized": false
 }
