@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-15T09:00:43.576Z",
+  "updatedAt": "2026-12-16T04:27:51.760Z",
   "source": "CoinGecko",
   "sourceUrl": "https://api.coingecko.com/api/v3/simple/price",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "priceUsd": 44554,
-      "priceVnd": 1160554376,
-      "change24h": -5.231369496142894
+      "priceUsd": 45033,
+      "priceVnd": 1173803461,
+      "change24h": 0.6238058268613058
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "priceUsd": 1367.51,
-      "priceVnd": 35621647,
-      "change24h": -7.057604688655017
+      "priceUsd": 1406.77,
+      "priceVnd": 36667930,
+      "change24h": 2.307756163715818
     },
     {
       "id": "solana",
       "symbol": "SOL",
-      "priceUsd": 55.42,
-      "priceVnd": 1443713,
-      "change24h": -3.29307428067738
+      "priceUsd": 55.92,
+      "priceVnd": 1457619,
+      "change24h": 1.6333929815115031
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
-      "priceUsd": 423.14,
-      "priceVnd": 11022079,
-      "change24h": -4.970823959296213
+      "priceUsd": 434.25,
+      "priceVnd": 11318997,
+      "change24h": 1.1943844888612907
     },
     {
       "id": "ripple",
       "symbol": "XRP",
-      "priceUsd": 0.737929,
-      "priceVnd": 19221.92,
-      "change24h": -5.04940649754424
+      "priceUsd": 0.746531,
+      "priceVnd": 19458.66,
+      "change24h": 1.0557838961187538
     }
   ]
 }
