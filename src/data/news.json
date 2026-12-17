@@ -1,174 +1,183 @@
 {
-  "updatedAt": "2026-12-16T20:36:01.786Z",
+  "updatedAt": "2026-12-17T06:35:42.904Z",
   "summarized": true,
   "model": "gemini-3.5-flash",
   "groups": {
     "ai": [
       {
-        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-        "titleVi": "Nhà phát triển Devin mua lại Zellic để mở rộng mảng bảo mật AI",
-        "summary": "Cognition, công ty phát triển tác tử lập trình AI mang tên Devin, vừa thâu tóm startup Zellic. Đây là thương vụ mua lại mảng an ninh mạng thứ hai của doanh nghiệp chỉ trong vòng hai tháng qua.",
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "titleVi": "Cách startup Higgsfield phát triển nhanh trong lĩnh vực video AI",
+        "summary": "Đồng sáng lập Higgsfield vừa chia sẻ về các yếu tố thúc đẩy sự tăng trưởng nhanh chóng của startup này trong mảng video AI. Công ty cũng đề ra những định hướng cụ thể nhằm duy trì lợi thế cạnh tranh trước các đối thủ trên thị trường.",
+        "why": "Higgsfield đang chứng kiến sự tăng trưởng nhanh chóng trong phân khúc sản xuất video bằng công nghệ AI.",
+        "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "source": "TechCrunch",
+        "publishedAt": "Thu, 17 Dec 2026 04:53:24 +0000"
+      },
+      {
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "titleVi": "Trợ lý Muse của Meta thêm tính năng tạo hình ảnh và video",
+        "summary": "Người dùng hiện có thể sử dụng công cụ Muse của Meta để tạo ra cả hình ảnh lẫn video trực tiếp. Các nội dung sáng tạo này sau đó được chia sẻ dễ dàng trên hệ sinh thái ứng dụng mạng xã hội của tập đoàn.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
         "source": "TechCrunch",
-        "publishedAt": "Wed, 16 Dec 2026 18:00:00 +0000"
+        "publishedAt": "Thu, 17 Dec 2026 01:09:22 +0000"
       },
       {
-        "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-        "titleVi": "Google cho phép trường học tắt tính năng AI trong Tìm kiếm sau thỏa thuận 1 tỷ USD",
-        "summary": "Sau thỏa thuận dàn xếp trị giá 1 tỷ USD với FTC, Google đồng ý để các trường học tắt tính năng AI trong công cụ Tìm kiếm. Trước đó, hãng từng khẳng định AI và hệ thống Tìm kiếm gắn kết quá sâu để có thể tách rời.",
-        "why": "Google phải chấp thuận phương án này sau thỏa thuận dàn xếp 1 tỷ USD với FTC.",
-        "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "titleVi": "OpenAI và Anthropic bị tố nới lỏng chuẩn an toàn AI để cạnh tranh",
+        "summary": "Tuyên bố tuyên thệ của các cựu nghiên cứu viên tại OpenAI và Anthropic cho thấy áp lực thương mại cùng ưu đãi tài chính đã ảnh hưởng tới quy trình kiểm soát AI. Cả hai công ty bị cáo buộc hạ thấp tiêu chuẩn nhằm duy trì lợi thế cạnh tranh.",
+        "why": "Các cựu nghiên cứu viên tại OpenAI và Anthropic đã đưa ra tuyên bố tuyên thệ về việc tiêu chuẩn an toàn bị lơ là.",
+        "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
         "source": "TechCrunch",
-        "publishedAt": "Wed, 16 Dec 2026 17:39:53 +0000"
+        "publishedAt": "Thu, 17 Dec 2026 00:21:58 +0000"
       },
       {
-        "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-        "titleVi": "Định giá của Ramp tăng gần gấp đôi lên 78 tỷ USD sau khi gọi vốn 3 tỷ USD",
-        "summary": "Ramp đang huy động 3 tỷ USD với mức định giá 78 tỷ USD, gần gấp đôi so với 6 tháng trước. Khoản tiền từ vòng gọi vốn thứ ba trong năm nay sẽ được dùng để phát triển nền tảng vận hành tài chính và các công cụ AI.",
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "titleVi": "Bốn tổng chưởng lý bang tại Mỹ dùng luật hiện hành để kiểm soát AI",
+        "summary": "Bốn tổng chưởng lý bang tại Mỹ đang áp dụng các luật hiện hành về sự bất cẩn và gây rối trật tự công cộng để ngăn chặn những dự án AI tiềm ẩn rủi ro. Họ quyết định hành động ngay thay vì chờ đợi các đạo luật an toàn mới được thông qua.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
         "source": "TechCrunch",
-        "publishedAt": "Wed, 16 Dec 2026 15:54:58 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 20:48:54 +0000"
       },
       {
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "titleVi": "Adobe cho phép người dùng Photoshop và Lightroom tắt các tính năng AI",
-        "summary": "Adobe vừa bổ sung tùy chọn cho phép người dùng Photoshop và Lightroom tắt các công cụ AI như Generative Fill. Quyết định này được đưa ra sau khi nhiều nhiếp ảnh gia phản ứng vì lo ngại tính chân thực của bức ảnh bị ảnh hưởng.",
-        "why": "Các nhiếp ảnh gia liên tục phàn nàn về công cụ chỉnh sửa AI và tính chân thực của bức ảnh.",
-        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-        "source": "TechCrunch",
-        "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000"
-      },
-      {
-        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "titleVi": "Allstate xác nhận sự cố gián đoạn hệ thống do cuộc tấn công mạng bằng AI",
-        "summary": "Hãng bảo hiểm Allstate thừa nhận sự cố gián đoạn công nghệ quy mô lớn vừa qua xuất phát từ các cuộc tấn công mạng do AI hỗ trợ. Công ty đang điều tra mức độ ảnh hưởng và cho biết chưa ghi nhận tác động đáng kể về mặt tài chính.",
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "titleVi": "Kính thông minh Meta AI tích hợp ứng dụng Muse tại Mỹ",
+        "summary": "Bản nâng cấp mới cho phép người dùng kính Meta AI tại Mỹ truy cập các ứng dụng của Muse, tiếp tục cuộc trò chuyện trên nhiều thiết bị và cài đặt từ kích hoạt riêng.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
         "source": "TechCrunch",
-        "publishedAt": "Tue, 15 Dec 2026 23:48:41 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 20:38:07 +0000"
       },
       {
         "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-        "titleVi": "Bản tin The Download cảnh báo về tình trạng bot chiếm lĩnh mạng internet",
-        "summary": "Bản tin thường nhật The Download của MIT Tech Review ghi nhận dữ liệu cho thấy các tài khoản tự động đang chiếm phần lớn lưu lượng internet. Tình trạng này khiến không gian mạng trở nên bận rộn hơn nhưng lại giảm bớt sự tương tác giữa con người.",
-        "why": "Dữ liệu từ bản tin khẳng định lượng bot trên internet đã vượt qua số lượng người dùng thật.",
+        "titleVi": "Bản tin The Download: Bot chiếm lĩnh Internet và chuyên mục AI @ Work",
+        "summary": "Bản tin The Download cập nhật dữ liệu về việc bot chiếm phần lớn lưu lượng Internet, đồng thời giới thiệu chuyên mục mới AI @ Work.",
+        "why": "Dữ liệu thống kê mới cho thấy số lượng bot trên Internet đã chính thức vượt qua con người.",
         "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 16 Dec 2026 14:10:00 +0000"
       },
       {
         "title": "Modernizing enterprise infrastructure for AI",
-        "titleVi": "Doanh nghiệp điều chỉnh chiến lược đám mây để phục vụ AI",
-        "summary": "Sau 15 năm ưu tiên điện toán đám mây, nhiều nhà lãnh đạo công nghệ đang đưa các hệ thống kinh doanh quan trọng về hạ tầng nội bộ để phục vụ AI. Gartner đánh giá máy tính hỗn hợp (hybrid computing) là xu hướng hàng đầu đang định hình lại ngành IT.",
+        "titleVi": "Doanh nghiệp điều chỉnh chiến lược đám mây để phục vụ trí tuệ nhân tạo",
+        "summary": "Sau 15 năm ưu tiên điện toán đám mây, nhiều lãnh đạo công nghệ đang đưa các hệ thống kinh doanh quan trọng về lưu trữ nội bộ nhằm tối ưu hóa hạ tầng cho AI. Theo Gartner, mô hình điện toán hỗn hợp hiện trở thành xu hướng hàng đầu tái định hình hạ tầng doanh",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 16 Dec 2026 13:30:00 +0000"
       },
       {
-        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-        "titleVi": "Meta đối mặt nguy cơ trễ mục tiêu hạ tầng dữ liệu năm 2026",
-        "summary": "Tài liệu nội bộ cho thấy Meta có thể không hoàn thành một mục tiêu về năng lực tính toán đề ra cho năm 2026. Việc tiếp nhận nhiều cựu lãnh đạo từ Amazon cũng khiến bộ máy nhân sự căng thẳng, dù công ty khẳng định dự án vẫn đúng tiến độ.",
-        "why": "Tài liệu nội bộ của Meta cảnh báo khả năng không đạt mục tiêu năng lực tính toán vào năm 2026.",
-        "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-        "source": "Wired",
-        "publishedAt": "Wed, 16 Dec 2026 11:45:00 +0000"
-      },
-      {
-        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-        "titleVi": "CEO Principal Financial xác nhận trí tuệ nhân tạo liên quan tới sự cố mạng",
-        "summary": "Tổng giám đốc Deanna Strable của Principal Financial Group cho biết một cuộc tấn công mạng có sự tham gia của trí tuệ nhân tạo đã khiến dịch vụ quản lý quỹ hưu trí 401(k) bị gián đoạn khoảng 12 ngày.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+        "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+        "titleVi": "Giới tài chính Phố Wall thận trọng với nợ mảng trí tuệ nhân tạo",
+        "summary": "Giới đầu tư Phố Wall bắt đầu dè chừng trước các khoản nợ phục vụ trí tuệ nhân tạo. Dù môi trường tài trợ vốn biến động, các doanh nghiệp vẫn tìm cách duy trì tiến độ xây dựng trung tâm dữ liệu.",
+        "why": "Nhu cầu trí tuệ nhân tạo vẫn tăng cao nhưng việc tiếp cận nguồn vốn xây trung tâm dữ liệu đang khó khăn hơn.",
+        "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
         "source": "CNBC",
-        "publishedAt": "Wed, 16 Dec 2026 20:17:21 GMT"
+        "publishedAt": "Thu, 17 Dec 2026 06:00:01 GMT"
       },
       {
-        "title": "Options Action: A massive trade just happened in Anthropic",
-        "titleVi": "Xuất hiện giao dịch quyền chọn quy mô lớn liên quan tới Anthropic",
-        "summary": "Thị trường vừa ghi nhận một trong những giao dịch quyền chọn lớn nhất trong ngày liên quan đến Anthropic. Các nhà đầu tư đã thực hiện gia hạn hợp đồng theo hướng tăng giá với quy mô lớn đối với công ty này.",
+        "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+        "titleVi": "Khách hàng Charles Schwab gặp khó vì nền tảng Thinkorswim gặp sự cố",
+        "summary": "Nền tảng giao dịch Thinkorswim trên máy tính của Charles Schwab bất ngờ gặp sự cố kỹ thuật, khiến nhiều nhà đầu tư quyền chọn không thể theo dõi và quản lý các lệnh giao dịch.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 16 Dec 2026 20:02:07 GMT"
+        "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Wed, 16 Dec 2026 23:27:00 GMT"
       },
       {
-        "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+        "title": "Major privacy coin debuts quantum defenses on its mainnet",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+        "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+        "source": "CoinDesk",
+        "publishedAt": "Thu, 17 Dec 2026 05:19:56 +0000"
+      },
+      {
+        "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+        "source": "CoinDesk",
+        "publishedAt": "Wed, 16 Dec 2026 21:13:58 +0000"
+      },
+      {
+        "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
         "source": "Decrypt",
-        "publishedAt": "Wed, 16 Dec 2026 19:46:03 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 22:15:02 +0000"
       }
     ],
     "chung-khoan": [
       {
         "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-        "titleVi": "Startup an ninh mạng Cyera gọi vốn 1 tỷ USD, định giá đạt 20 tỷ USD",
-        "summary": "Startup an ninh mạng Cyera vừa huy động thành công 1 tỷ USD, nâng định giá công ty lên 20 tỷ USD. Nền tảng của Cyera giúp các doanh nghiệp giám sát và phê duyệt hoạt động của các tác tử AI.",
-        "why": "Cyera đạt mức định giá 20 tỷ USD sau vòng gọi vốn mới trị giá 1 tỷ USD.",
+        "titleVi": "Startup an ninh mạng Cyera gọi vốn 1 tỷ USD",
+        "summary": "Startup an ninh mạng Cyera vừa gọi vốn thành công 1 tỷ USD, nâng định giá công ty lên 20 tỷ USD. Nền tảng này hỗ trợ doanh nghiệp giám sát và kiểm soát hành vi của các đại lý AI.",
+        "why": "Cyera được định giá 20 tỷ USD sau khi huy động thành công 1 tỷ USD tiền vốn.",
         "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 16 Dec 2026 19:13:34 +0000"
       },
       {
-        "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-        "titleVi": "Niềm tin doanh nghiệp xây nhà giảm xuống mức thấp nhất 15 năm",
-        "summary": "Ngành xây dựng nhà ở đối mặt áp lực khi chỉ số niềm tin của các doanh nghiệp trong tháng 12 rơi xuống mức thấp nhất 15 năm. Các đơn vị thi công cảnh báo tình trạng thị trường đóng băng có thể tác động đến nền kinh tế vào năm 2027.",
-        "why": "Chỉ số niềm tin của các doanh nghiệp xây nhà trong tháng 12 rớt xuống mức thấp nhất trong 15 năm.",
-        "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "titleVi": "Các ngân hàng trung ương châu Âu chuẩn bị tăng lãi suất theo Fed",
+        "summary": "Thị trường dự báo Ngân hàng Trung ương Anh và ECB sẽ cùng nâng lãi suất thêm 0,25 điểm phần trăm vào thứ Năm. Quyết định này đưa mức lãi suất điều hành của hai cơ quan trên lên tương ứng 4,25% và 2,75%.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
         "source": "CNBC",
-        "publishedAt": "Wed, 16 Dec 2026 15:27:07 GMT"
+        "publishedAt": "Thu, 17 Dec 2026 00:01:01 GMT"
       },
       {
-        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "titleVi": "Ngành ngân hàng Mỹ rơi vào thị trường gấu sau chuỗi giảm điểm kỷ lục",
-        "summary": "Hai quỹ ETF ngân hàng lớn vừa trải qua 12 phiên giảm giá liên tiếp tính đến phiên đóng cửa thứ Ba. Nguyên nhân chủ yếu đến từ lo ngại về đường cong lợi suất trái phiếu kho bạc Mỹ phẳng dần cùng rủi ro an ninh mạng.",
+        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+        "titleVi": "Nỗi hối hận sau 15 năm mua nhà ven biển tại Orange County",
+        "summary": "Dù người vợ rất yêu thích căn nhà ven biển mua từ 15 năm trước tại Orange County, người chồng lại hối hận vì những áp lực chi phí và bảo trì phát sinh trong quá trình sở hữu.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 16 Dec 2026 19:37:50 GMT"
+        "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Thu, 17 Dec 2026 01:16:00 GMT"
+      },
+      {
+        "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+        "titleVi": "Cổ phiếu Salesforce đối mặt nguy cơ tụt hậu trước làn sóng đầu tư AI",
+        "summary": "Chuyên gia phân tích cảnh báo các bộ phận công nghệ thông tin có thể chuyển bớt ngân sách từ Salesforce sang đầu tư vào AI và an ninh mạng, gây áp lực lên cổ phiếu công ty.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Wed, 16 Dec 2026 22:48:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-        "titleVi": "Khối tài sản tiền mã hóa của gia đình Donald Trump bị bốc hơi hàng tỷ USD",
-        "summary": "Công ty World Liberty Financial của gia đình Donald Trump đang chịu áp lực khi giá các token sụt giảm và lượng dự trữ stablecoin thu hẹp. Diễn biến này làm bốc hơi hàng tỷ USD tài sản gia đình ông.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 16 Dec 2026 18:01:41 GMT"
+        "title": "Here’s what happened in crypto today",
+        "titleVi": "Điểm tin thị trường tiền mã hóa và biến động giá Bitcoin trong ngày",
+        "summary": "Bản tin tổng hợp các sự kiện mới nhất tác động đến giá Bitcoin, xu hướng phát triển blockchain, DeFi, Web3 cùng các thay đổi về khung pháp lý tài sản mã hóa.",
+        "why": "Bản tin cập nhật diễn biến giá Bitcoin cùng các quy định pháp lý mới về thị trường tiền mã hóa.",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Thu, 17 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Wed, 16 Dec 2026 18:54:11 +0000"
+        "publishedAt": "Thu, 17 Dec 2026 05:14:29 +0000"
       },
       {
-        "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+        "title": "SEC staff says certain DeFi lending activities don’t require registration",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Wed, 16 Dec 2026 18:17:25 +0000"
-      },
-      {
-        "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Wed, 16 Dec 2026 16:24:15 +0000"
+        "publishedAt": "Thu, 17 Dec 2026 00:44:15 +0000"
       },
       {
         "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
@@ -180,123 +189,114 @@
         "publishedAt": "Wed, 16 Dec 2026 18:50:08 +0000"
       },
       {
-        "title": "For the first time in three years, bitcoin is falling harder than other coins",
+        "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
         "titleVi": "",
         "summary": "",
         "why": "",
-        "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-        "source": "CoinDesk",
-        "publishedAt": "Wed, 16 Dec 2026 18:22:25 +0000"
-      },
-      {
-        "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-        "source": "CoinDesk",
-        "publishedAt": "Wed, 16 Dec 2026 17:53:34 +0000"
-      },
-      {
-        "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+        "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
         "source": "Decrypt",
-        "publishedAt": "Wed, 16 Dec 2026 19:17:12 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 20:36:03 +0000"
       }
     ],
     "thoi-su": [
       {
-        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-        "titleVi": "Meta bổ sung tính năng bảo vệ thanh thiếu niên sau thỏa thuận dàn xếp 18 tỷ USD",
-        "summary": "Sau thỏa thuận hòa giải trị giá 18 tỷ USD, Meta bổ sung tính năng nhắc nghỉ sau mỗi 15 phút cho người dùng trẻ tuổi. Từ năm tới, công ty cũng sẽ giới hạn thời gian dùng Facebook và Instagram của thanh thiếu niên ở mức tối đa hai giờ.",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "titleVi": "Google ra mắt Titanium, mô hình AI chuyên về an ninh mạng đầu tiên",
+        "summary": "Google vừa giới thiệu Titanium, mô hình AI tiên phong được thiết kế riêng cho lĩnh vực an ninh mạng. Công ty cho biết công cụ này đã hỗ trợ các nhà nghiên cứu phát hiện các lỗ hổng zero-day trong những hệ thống quan trọng.",
         "why": "",
-        "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
         "source": "TechCrunch",
-        "publishedAt": "Wed, 16 Dec 2026 15:34:04 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 22:01:11 +0000"
       },
       {
-        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "titleVi": "Meta ra mắt ứng dụng Muse tại Ấn Độ dành riêng cho hệ điều hành iOS",
-        "summary": "Meta vừa chính thức phát hành ứng dụng Muse tại thị trường Ấn Độ nhưng chỉ giới hạn trên hệ điều hành iOS ở thời điểm ra mắt. Bước đi này diễn ra ngay sau khi tập đoàn rút ứng dụng Instinct khỏi nền tảng WhatsApp.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "titleVi": "Diễn biến bê bối liên quan tới Jensen Huang của Nvidia",
+        "summary": "Bài viết cập nhật chuỗi sự kiện diễn ra kể từ khi đồng sáng lập kiêm Tổng giám đốc Nvidia Jensen Huang từ chức rồi quay lại đương chức.",
+        "why": "Jensen Huang vừa trải qua quá trình từ chức rồi phục chức Tổng giám đốc Nvidia.",
+        "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
         "source": "TechCrunch",
-        "publishedAt": "Wed, 16 Dec 2026 03:42:00 +0000"
+        "publishedAt": "Wed, 16 Dec 2026 20:40:00 +0000"
       },
       {
         "title": "Bots have taken over the internet. The data confirms it",
-        "titleVi": "Báo cáo Cloudflare cho thấy số lượng bot trên internet vượt qua con người",
-        "summary": "Báo cáo thường niên mới nhất từ công ty Cloudflare xác nhận số lượng bot trên internet đã lần đầu tiên vượt qua số lượng người dùng thực tế. Phát hiện này giải thích lý do không gian mạng gia tăng hoạt động nhưng giảm tính kết nối trực tiếp.",
+        "titleVi": "Cloudflare xác nhận lượng bot trên Internet đã vượt người dùng",
+        "summary": "Báo cáo thường niên của Cloudflare xác nhận số lượng bot lần đầu tiên vượt qua số người dùng trên Internet. Dữ liệu cho thấy lưu lượng mạng tăng cao nhưng phần lớn đến từ các chương trình tự động.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000"
       },
       {
-        "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-        "titleVi": "Các gia đình mắc bệnh hiếm được chính quyền Donald Trump hỗ trợ bảo hiểm",
-        "summary": "Nhiều gia đình vận động chi trả bảo hiểm cho các bệnh hiếm gặp và khó chẩn đoán đang nhận được sự ủng hộ từ phong trào MAHA cùng chính quyền Donald Trump. Sự hỗ trợ từ các cơ quan lập pháp tiểu bang giúp nỗ lực này đạt được nhiều tiến triển.",
+        "title": "Home Depot Promo Codes: 30% Off in December 2026",
+        "titleVi": "Home Depot tung mã giảm giá tới 30% trong tháng 12 năm 2026",
+        "summary": "Chuỗi bán lẻ Home Depot phát hành các mã khuyến mại giảm tối đa 30% cho thiết bị gia dụng và dụng cụ điện trong tháng 12 năm 2026. Khách hàng có thể áp dụng mã để tiết kiệm chi phí khi mua sắm trực tuyến.",
         "why": "",
-        "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+        "link": "https://www.wired.com/story/home-depot-promo-code/",
         "source": "Wired",
-        "publishedAt": "Wed, 16 Dec 2026 13:57:42 +0000"
+        "publishedAt": "Thu, 17 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-        "titleVi": "Geneva thử nghiệm phát thuốc lá điện tử chứa cocaine cho người nghiện",
-        "summary": "Thành phố Geneva tại Thụy Sĩ chuẩn bị cho phép người nghiện crack sử dụng thuốc lá điện tử chứa cocaine cấp độ dược phẩm dưới sự giám sát y tế. Chương trình thử nghiệm kéo dài một năm nhằm nghiên cứu phương pháp hỗ trợ cai nghiện mới.",
+        "title": "Pura Promo Codes: $20 Off December 2026",
+        "titleVi": "Pura ưu đãi giảm 20 USD cho thiết bị khuếch tán tinh dầu thông minh",
+        "summary": "Hãng Pura triển khai các mã giảm giá 20 USD trong tháng 12 năm 2026 cho máy khuếch tán tinh dầu thông minh và tinh dầu độc quyền. Khách hàng cũng nhận thêm ưu đãi khi đăng ký mua hàng định kỳ.",
         "why": "",
-        "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+        "link": "https://www.wired.com/story/pura-promo-code/",
         "source": "Wired",
-        "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
+        "publishedAt": "Thu, 17 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-        "titleVi": "JPMorgan Chase và Capital One bị cáo buộc đóng tài khoản của Donald Trump",
-        "summary": "Công tố viên Mỹ Jeanine Pirro chỉ trích JPMorgan Chase và Capital One vì đóng tài khoản của Donald Trump cùng một số khách hàng do quan điểm chính trị và tôn giáo. Dù vậy, bà cho biết các tổ chức này không vi phạm pháp luật.",
+        "title": "Dermstore Coupons: 25% Off for December 2026",
+        "titleVi": "Dermstore giảm giá 25% cho các sản phẩm chăm sóc sắc đẹp cao cấp",
+        "summary": "Nền tảng Dermstore phát hành mã giảm giá 25% cho các dòng sản phẩm chăm sóc da, tóc và mỹ phẩm cao cấp trong tháng 12 năm 2026. Người dùng còn nhận được ưu đãi bổ sung từ chương trình thưởng thành viên.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+        "link": "https://www.wired.com/story/dermstore-promo-code/",
+        "source": "Wired",
+        "publishedAt": "Thu, 17 Dec 2026 06:00:00 +0000"
+      },
+      {
+        "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+        "titleVi": "Mỹ và Hàn Quốc bác tin Washington muốn sở hữu 15% cổ phần Samsung",
+        "summary": "Quan chức Mỹ và Hàn Quốc đã phủ nhận thông tin từ báo Financial Times cho rằng Washington từng muốn nắm 15% cổ phần của Samsung Electronics trước thượng đỉnh tháng 8 năm 2025. Hai bên khẳng định nội dung này hoàn toàn không chính xác.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
         "source": "CNBC",
-        "publishedAt": "Wed, 16 Dec 2026 20:13:36 GMT"
+        "publishedAt": "Thu, 17 Dec 2026 01:34:16 GMT"
       },
       {
-        "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off",
-        "titleVi": "",
-        "summary": "",
+        "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+        "titleVi": "Thượng viện Mỹ thông qua luật cấm hãng xe Trung Quốc tới năm 2042",
+        "summary": "Thượng viện Mỹ vừa thông qua dự luật hạn chế các phương tiện kết nối cùng công nghệ liên quan đến Trung Quốc. Quy định mới cấm các nhà sản xuất ô tô Trung Quốc hoạt động tại quốc gia này cho tới ít nhất năm 2042.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Wed, 16 Dec 2026 20:19:00 GMT"
+        "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 17 Dec 2026 00:52:38 GMT"
       },
       {
-        "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Wed, 16 Dec 2026 20:00:00 GMT"
+        "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+        "titleVi": "Doanh nghiệp nhỏ dùng thị trường dự đoán để phòng ngừa rủi ro vận hành",
+        "summary": "Nhiều doanh nghiệp nhỏ đang tăng cường sử dụng thị trường dự đoán nhằm bảo vệ hoạt động kinh doanh trước rủi ro thua lỗ. Dù vậy, tình trạng thanh khoản thấp và chênh lệch giá lớn đang làm giảm hiệu quả của công cụ này.",
+        "why": "Thanh khoản thấp và biên độ chênh lệch giá rộng làm hạn chế lợi ích phòng thủ của thị trường dự đoán.",
+        "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 17 Dec 2026 05:07:40 GMT"
       },
       {
-        "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
-        "titleVi": "",
-        "summary": "",
+        "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+        "titleVi": "Donald Trump muốn thúc đẩy doanh số Boeing tại thị trường Ấn Độ",
+        "summary": "Donald Trump kỳ vọng tạo nên đợt bùng nổ doanh số cho hãng Boeing ở Ấn Độ. Mặc dù là thị trường hàng không tăng trưởng hàng đầu thế giới, các hãng bay tại đây vẫn khó tạo lợi nhuận bền vững.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Wed, 16 Dec 2026 19:12:00 GMT"
+        "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 17 Dec 2026 01:14:18 GMT"
       },
       {
-        "title": "Here’s how to get your spark back at work",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+        "titleVi": "Bảo vệ khoản bồi thường vụ kiện 300.000 USD trước cơ quan thuế IRS",
+        "summary": "Theo quy định của cơ quan thuế IRS, tiền bồi thường tổn hại sức khỏe thể chất từ vụ kiện thường được miễn thuế thu nhập liên bang tại Mỹ. Tuy nhiên, tiền phạt trừng phạt hoặc khoản đền bù thiệt hại tinh thần không đi kèm chấn thương thể xác vẫn phải nộp thuế.",
+        "why": "Người con đang nợ 30.000 USD và chuẩn bị nhận 300.000 USD từ khoản bồi thường vụ kiện.",
+        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Wed, 16 Dec 2026 19:04:00 GMT"
+        "publishedAt": "Thu, 17 Dec 2026 01:15:00 GMT"
       }
     ]
   }
