@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-16T22:49:14.587Z",
+  "updatedAt": "2026-12-17T02:54:51.436Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-16T22:00:03.000Z",
+  "sourceTime": "2026-12-17T02:30:03.000Z",
   "world": {
-    "priceUsdPerOz": 3656.53,
-    "changeUsd": 39.26000000000022
+    "priceUsdPerOz": 3681.47,
+    "changeUsd": 64.19999999999982
   },
   "items": [
     {
       "code": "PQHNVM",
       "name": "PNJ Hà Nội",
-      "buy": 131000000,
+      "buy": 131500000,
       "sell": 135500000,
-      "changeBuy": 0,
+      "changeBuy": 500000,
       "changeSell": 0,
       "unit": "đồng/lượng"
     },
     {
       "code": "PQHN24NTT",
       "name": "PNJ 24K",
-      "buy": 131000000,
-      "sell": 134500000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 131500000,
+      "sell": 135000000,
+      "changeBuy": 500000,
+      "changeSell": 500000,
       "unit": "đồng/lượng"
     },
     {
       "code": "VIETTINMSJC",
       "name": "ViettinBank SJC",
-      "buy": 133000000,
-      "sell": 136000000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 131500000,
+      "sell": 135500000,
+      "changeBuy": -1500000,
+      "changeSell": -500000,
       "unit": "đồng/lượng"
     },
     {
