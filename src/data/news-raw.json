@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:46:07.935Z",
+  "updatedAt": "2026-12-18T16:51:50.885Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,7 +49,15 @@
   ],
   "items": [
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "description": "The feature is powered by a new model called GPT-Live-1.2"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
       "group": "ai",
@@ -105,164 +113,172 @@
       "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Thu, 17 Dec 2026 18:29:37 +0000",
-      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
-    },
-    {
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
       "source": "MIT Tech Review",
       "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 18:30:17 +0000",
-      "description": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty…"
+      "publishedAt": "Fri, 18 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…"
     },
     {
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "title": "Why people aren’t always onboard with longevity research",
+      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source": "MIT Tech Review",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "description": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Thu, 17 Dec 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…"
+      "publishedAt": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…"
     },
     {
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…"
-    },
-    {
-      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 23:18:08 +0000",
-      "description": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there."
-    },
-    {
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
       "source": "Wired",
       "group": "ai",
-      "publishedAt": "Thu, 17 Dec 2026 21:19:42 +0000",
-      "description": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "description": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea."
     },
     {
-      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-      "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+      "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
+      "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 20:47:10 +0000",
-      "description": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia."
+      "publishedAt": "Fri, 18 Dec 2026 14:34:03 +0000",
+      "description": "My least favorite chore is no longer a dreaded albatross thanks to this little machine."
     },
     {
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 21:15:30 GMT",
-      "description": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal."
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "source": "Wired",
+      "group": "ai",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "description": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow."
     },
     {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 18 Dec 2026 03:58:03 GMT",
-      "description": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
-    },
-    {
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Thu, 17 Dec 2026 23:21:06 GMT",
-      "description": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory."
+      "publishedAt": "Fri, 18 Dec 2026 15:02:49 GMT",
+      "description": "The central bank's famous \"dot plot\" faces an uncertain future."
     },
     {
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 23:15:12 GMT",
-      "description": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway."
-    },
-    {
-      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 19:15:04 GMT",
-      "description": "Trump vetoed a bill that would let Epstein survivors sue over withheld records."
-    },
-    {
-      "title": "How managers can coach their teams as AI changes the job",
-      "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Fri, 18 Dec 2026 05:01:01 GMT",
-      "description": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts."
+      "publishedAt": "Fri, 18 Dec 2026 14:43:00 GMT",
+      "description": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight."
     },
     {
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Fri, 18 Dec 2026 02:46:00 GMT",
-      "description": "Revenue drops again, with particular weakness in Greater China."
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Fri, 18 Dec 2026 14:48:16 GMT",
+      "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
     },
     {
-      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Fri, 18 Dec 2026 01:07:00 GMT",
-      "description": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant."
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Fri, 18 Dec 2026 16:35:38 GMT",
+      "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said."
     },
     {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 18 Dec 2026 10:34:01 GMT",
+      "description": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years."
+    },
+    {
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "source": "CNBC",
+      "group": "ai",
+      "publishedAt": "Fri, 18 Dec 2026 13:49:13 GMT",
+      "description": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC."
+    },
+    {
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "description": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
+      "publishedAt": "Fri, 18 Dec 2026 16:38:00 GMT",
+      "description": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it."
     },
     {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 23:18:00 GMT",
-      "description": "“He’s promised to pay me back in full by the end of March.”"
+      "publishedAt": "Fri, 18 Dec 2026 16:03:00 GMT",
+      "description": "‘I left the jewelry box at my father’s house for personal reasons’"
     },
     {
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Fri, 18 Dec 2026 04:43:46 +0000",
-      "description": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
+      "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Fri, 18 Dec 2026 15:51:00 GMT",
+      "description": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking."
     },
     {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Fri, 18 Dec 2026 01:45:14 +0000",
-      "description": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally."
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 18 Dec 2026 15:18:00 GMT",
+      "description": "“She makes $40,000 a year, and I make close to $150,000.”"
     },
     {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 18 Dec 2026 00:18:02 +0000",
-      "description": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
+      "publishedAt": "Fri, 18 Dec 2026 14:43:56 +0000",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Fri, 18 Dec 2026 14:35:31 +0000",
+      "description": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval."
+    },
+    {
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "thoi-su",
+      "publishedAt": "Fri, 18 Dec 2026 13:51:47 +0000",
+      "description": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE."
+    },
+    {
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Fri, 18 Dec 2026 10:37:46 +0000",
+      "description": "Micron is down 10% after earnings results last night, but gains in many of the Mag 7 are helping the Nasdaq to a small advance."
+    },
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Fri, 18 Dec 2026 07:52:10 +0000",
+      "description": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets."
     },
     {
       "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
@@ -273,36 +289,20 @@
       "description": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures."
     },
     {
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "source": "CoinDesk",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 17 Dec 2026 21:47:02 +0000",
-      "description": "Block didn’t maintain an effective anti-money laundering program, the DOJ said."
-    },
-    {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Thu, 17 Dec 2026 20:44:33 +0000",
-      "description": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January."
-    },
-    {
-      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
       "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Thu, 17 Dec 2026 22:59:41 +0000",
-      "description": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff."
+      "publishedAt": "Fri, 18 Dec 2026 13:18:36 +0000",
+      "description": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies."
     },
     {
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
       "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Thu, 17 Dec 2026 22:41:13 +0000",
-      "description": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years."
+      "group": "ai",
+      "publishedAt": "Fri, 18 Dec 2026 13:07:43 +0000",
+      "description": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite."
     }
   ]
 }

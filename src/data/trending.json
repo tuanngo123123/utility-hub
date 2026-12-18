@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:46:06.642Z",
+  "updatedAt": "2026-12-18T16:51:49.743Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,50 +8,51 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 27007,
+      "stars": 29597,
       "language": "Python",
-      "purpose": ""
+      "purpose": "Agent AI điều khiển màn hình bằng giọng nói cho macOS, hỗ trợ kết nối với nhiều mô hình"
     },
     {
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 5025,
+      "stars": 5502,
       "language": "JavaScript",
-      "purpose": ""
+      "purpose": "Công cụ điều khiển máy tính bằng giọng nói hoặc văn bản sử dụng AI trên Windows, macOS và Linux"
     },
     {
       "name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
       "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 2438,
+      "stars": 3007,
       "language": "Rust",
-      "purpose": ""
+      "purpose": "Ứng dụng điều khiển máy tính bằng AI siêu nhẹ viết bằng Rust, hỗ trợ đa nền tảng và nhiều mô hình"
     },
     {
       "name": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "stars": 2402,
+      "stars": 2452,
       "language": "",
-      "purpose": ""
+      "purpose": "Ngôn ngữ lập trình hệ thống an toàn không có mã unsafe, tích hợp trình biên dịch tự lưu trữ"
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 1749,
+      "stars": 2015,
       "language": "JavaScript",
-      "purpose": ""
+      "purpose": "Trình chỉnh sửa nhân vật 3D mã nguồn mở hỗ trợ tạo hình khuôn mặt, làm tóc, thiết kế trang phục và tạo hoạt ảnh"
     },
     {
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": 1727,
+      "stars": 1984,
       "language": "JavaScript",
-      "purpose": ""
+      "purpose": "Công cụ thay thế tính năng hỏi đáp và vẽ ảnh của Siri bằng mô hình AI của riêng bạn"
     }
   ],
-  "purposeSummarized": false
+  "purposeSummarized": true,
+  "purposeModel": "gemini-3.5-flash"
 }
