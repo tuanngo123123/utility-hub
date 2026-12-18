@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T09:00:26.603Z",
+  "updatedAt": "2026-12-18T15:52:44.263Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-18T09:00:05.000Z",
+  "sourceTime": "2026-12-18T15:30:03.000Z",
   "world": {
-    "priceUsdPerOz": 3665.23,
-    "changeUsd": -10.199999999999818
+    "priceUsdPerOz": 3633.5,
+    "changeUsd": -41.929999999999836
   },
   "items": [
     {
@@ -29,19 +29,19 @@
     {
       "code": "PQHNVM",
       "name": "PNJ Hà Nội",
-      "buy": 131500000,
-      "sell": 136000000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
+      "buy": 131000000,
+      "sell": 135500000,
+      "changeBuy": 0,
+      "changeSell": 0,
       "unit": "đồng/lượng"
     },
     {
       "code": "PQHN24NTT",
       "name": "PNJ 24K",
-      "buy": 131500000,
-      "sell": 135000000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
+      "buy": 131000000,
+      "sell": 134500000,
+      "changeBuy": 0,
+      "changeSell": 0,
       "unit": "đồng/lượng"
     },
     {
