@@ -1,31 +1,13 @@
 {
-  "updatedAt": "2026-12-18T15:52:44.263Z",
+  "updatedAt": "2026-12-18T20:12:03.994Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-18T15:30:03.000Z",
+  "sourceTime": "2026-12-18T20:00:06.000Z",
   "world": {
-    "priceUsdPerOz": 3633.5,
-    "changeUsd": -41.929999999999836
+    "priceUsdPerOz": 3654.22,
+    "changeUsd": 4.709999999999582
   },
   "items": [
-    {
-      "code": "BT9999NTT",
-      "name": "Bảo Tín 9999",
-      "buy": 130500000,
-      "sell": 134500000,
-      "changeBuy": 100000,
-      "changeSell": 100000,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "BTSJC",
-      "name": "Bảo Tín SJC",
-      "buy": 130500000,
-      "sell": 136000000,
-      "changeBuy": 100000,
-      "changeSell": 500000,
-      "unit": "đồng/lượng"
-    },
     {
       "code": "PQHNVM",
       "name": "PNJ Hà Nội",
@@ -45,30 +27,21 @@
       "unit": "đồng/lượng"
     },
     {
-      "code": "VIETTINMSJC",
-      "name": "ViettinBank SJC",
-      "buy": 132000000,
-      "sell": 136000000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
+      "code": "BT9999NTT",
+      "name": "Bảo Tín 9999",
+      "buy": 130500000,
+      "sell": 134500000,
+      "changeBuy": 0,
+      "changeSell": 0,
       "unit": "đồng/lượng"
     },
     {
-      "code": "SJ9999",
-      "name": "Nhẫn SJC 9999",
-      "buy": 131800000,
-      "sell": 135800000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "SJL1L10",
-      "name": "SJC 9999 (vàng miếng)",
-      "buy": 132000000,
+      "code": "BTSJC",
+      "name": "Bảo Tín SJC",
+      "buy": 130500000,
       "sell": 136000000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
+      "changeBuy": 0,
+      "changeSell": 0,
       "unit": "đồng/lượng"
     },
     {
@@ -81,12 +54,21 @@
       "unit": "đồng/lượng"
     },
     {
+      "code": "VIETTINMSJC",
+      "name": "ViettinBank SJC",
+      "buy": 132000000,
+      "sell": 136000000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
       "code": "DOHNL",
       "name": "DOJI Hà Nội",
       "buy": 132000000,
       "sell": 136000000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
+      "changeBuy": 0,
+      "changeSell": 0,
       "unit": "đồng/lượng"
     },
     {
@@ -94,8 +76,17 @@
       "name": "DOJI TP.HCM",
       "buy": 132000000,
       "sell": 136000000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "SJ9999",
+      "name": "Nhẫn SJC 9999",
+      "buy": 131800000,
+      "sell": 135800000,
+      "changeBuy": 0,
+      "changeSell": 0,
       "unit": "đồng/lượng"
     },
     {
@@ -103,8 +94,17 @@
       "name": "VN Gold SJC",
       "buy": 132000000,
       "sell": 136000000,
-      "changeBuy": 500000,
-      "changeSell": 500000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "SJL1L10",
+      "name": "SJC 9999 (vàng miếng)",
+      "buy": 132000000,
+      "sell": 136000000,
+      "changeBuy": 0,
+      "changeSell": 0,
       "unit": "đồng/lượng"
     }
   ]
