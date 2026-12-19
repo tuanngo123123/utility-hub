@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:37:04.112Z",
+  "updatedAt": "2026-12-19T15:58:02.484Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,15 +8,15 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 31288,
+      "stars": 32896,
       "language": "Python",
-      "purpose": ""
+      "purpose": "Trợ lý AI điều khiển màn hình bằng giọng nói cho macOS, thay thế nguồn mở cho OpenAI Skydive."
     },
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "description": "",
-      "stars": 11650,
+      "stars": 18000,
       "language": "Rust",
       "purpose": ""
     },
@@ -24,34 +24,35 @@
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 5789,
+      "stars": 6053,
       "language": "JavaScript",
-      "purpose": ""
-    },
-    {
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 3486,
-      "language": "Rust",
-      "purpose": ""
+      "purpose": "Công cụ nguồn mở điều khiển máy tính bằng giọng nói hoặc văn bản trên Windows, macOS và Linux."
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "stars": 2881,
+      "stars": 4218,
       "language": "C",
-      "purpose": ""
+      "purpose": "Biến chip ESP32-S3 thành thiết bị kết nối LTE bằng phần mềm, không cần chip modem hay SIM cứng."
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "stars": 3836,
+      "language": "Rust",
+      "purpose": "Ứng dụng nguồn mở siêu nhẹ thay thế OpenAI Skydive trên đa nền tảng, hỗ trợ nhiều mô hình AI."
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 2568,
+      "stars": 3693,
       "language": "JavaScript",
-      "purpose": ""
+      "purpose": "Trình chỉnh sửa nhân vật 3D nguồn mở giúp tạo hình gương mặt, cơ thể, làm tóc và thiết kế trang phục."
     }
   ],
-  "purposeSummarized": false
+  "purposeSummarized": true,
+  "purposeModel": "gemini-3.5-flash"
 }
