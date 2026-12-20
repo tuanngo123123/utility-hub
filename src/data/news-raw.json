@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:30:11.786Z",
+  "updatedAt": "2026-12-20T16:15:50.280Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -48,6 +48,14 @@
     }
   ],
   "items": [
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -105,14 +113,6 @@
       "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     },
     {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 18 Dec 2026 01:02:00 +0000",
-      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-    },
-    {
       "title": "The Download: Changing Hollywood’s longevity narrative",
       "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
       "source": "MIT Tech Review",
@@ -137,28 +137,28 @@
       "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…"
     },
     {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 19 Dec 2026 13:00:00 +0000",
-      "description": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks."
-    },
-    {
-      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-      "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 19 Dec 2026 12:30:00 +0000",
-      "description": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic."
-    },
-    {
-      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-      "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
       "source": "Wired",
       "group": "ai",
-      "publishedAt": "Sat, 19 Dec 2026 12:00:00 +0000",
-      "description": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS."
+      "publishedAt": "Sun, 20 Dec 2026 12:30:00 +0000",
+      "description": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone."
+    },
+    {
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "source": "Wired",
+      "group": "ai",
+      "publishedAt": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "description": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop."
+    },
+    {
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 20 Dec 2026 11:30:00 +0000",
+      "description": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste."
     },
     {
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -169,6 +169,38 @@
       "description": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?"
     },
     {
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 20 Dec 2026 13:26:34 GMT",
+      "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah."
+    },
+    {
+      "title": "Running shoes are booming. Wall Street isn't sold",
+      "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 20 Dec 2026 13:00:01 GMT",
+      "description": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year."
+    },
+    {
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 20 Dec 2026 12:45:45 GMT",
+      "description": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps."
+    },
+    {
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 20 Dec 2026 12:30:21 GMT",
+      "description": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30."
+    },
+    {
       "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
       "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
       "source": "CNBC",
@@ -177,92 +209,60 @@
       "description": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others."
     },
     {
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-      "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 19 Dec 2026 13:00:01 GMT",
-      "description": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats."
-    },
-    {
-      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-      "source": "CNBC",
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Sat, 19 Dec 2026 12:00:01 GMT",
-      "description": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine."
+      "publishedAt": "Sun, 20 Dec 2026 15:01:00 GMT",
+      "description": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year."
     },
     {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "source": "CNBC",
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+      "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Fri, 18 Dec 2026 22:13:40 GMT",
-      "description": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut."
-    },
-    {
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 19 Dec 2026 06:00:01 GMT",
-      "description": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors."
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 19 Dec 2026 23:00:00 GMT",
-      "description": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
-    },
-    {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "description": "“He’s promised to pay me back in full by the end of March.”"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+      "publishedAt": "Sun, 20 Dec 2026 14:59:00 GMT",
+      "description": "All investors want for Christmas is to break even in December."
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "ai",
-      "publishedAt": "Sat, 19 Dec 2026 21:30:00 GMT",
+      "publishedAt": "Sun, 20 Dec 2026 13:30:00 GMT",
       "description": "“I’m referring to banks and other institutions being cyber attacked.”"
     },
     {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+      "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Sun, 20 Dec 2026 13:00:00 GMT",
+      "description": "Contrarian analysts continue to believe the market’s trend is down"
+    },
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 18 Dec 2026 22:05:48 +0000",
-      "description": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions."
+      "publishedAt": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "description": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Fri, 18 Dec 2026 21:58:56 +0000",
+      "publishedAt": "Sun, 20 Dec 2026 12:15:00 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "ai",
-      "publishedAt": "Fri, 18 Dec 2026 21:31:21 +0000",
-      "description": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets."
+      "publishedAt": "Sun, 20 Dec 2026 11:53:00 +0000",
+      "description": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029."
     },
     {
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
@@ -289,20 +289,20 @@
       "description": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
     },
     {
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "source": "Decrypt",
+      "group": "crypto",
+      "publishedAt": "Sun, 20 Dec 2026 15:01:04 +0000",
+      "description": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul."
+    },
+    {
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
       "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
       "source": "Decrypt",
       "group": "crypto",
       "publishedAt": "Sat, 19 Dec 2026 15:01:03 +0000",
       "description": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it."
-    },
-    {
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Fri, 18 Dec 2026 21:36:02 +0000",
-      "description": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets."
     }
   ]
 }
