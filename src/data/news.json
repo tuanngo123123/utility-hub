@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-19T16:35:29.145Z",
+  "updatedAt": "2026-12-20T05:42:08.612Z",
   "summarized": true,
   "model": "gemini-3.5-flash",
   "groups": {
     "ai": [
       {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "titleVi": "Công cụ AI SMART khiến kiểm soát viên không lưu Mỹ hoang mang",
+        "summary": "Một người tố giác thuộc Cục Hàng không Liên bang Mỹ (FAA) cho biết việc đưa công cụ AI tên SMART vào sử dụng quá vội vã khiến nhiều kiểm soát viên không lưu gặp khó khăn và bức xúc.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "source": "TechCrunch",
+        "publishedAt": "Sat, 19 Dec 2026 20:43:28 +0000"
+      },
+      {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "titleVi": "Anthropic gây tranh cãi khi áp đặt giới hạn nghiên cứu AI",
+        "summary": "Công ty Anthropic thừa nhận chính sách thắt chặt nghiên cứu nhằm đảm bảo an toàn AI của họ có thể sẽ không nhận được sự ủng hộ từ giới công nghệ và đối thủ.",
+        "why": "Anthropic chính thức đưa ra các quy định hạn chế nghiên cứu AI dù biết hướng đi này không được ủng hộ.",
+        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch",
+        "publishedAt": "Sat, 19 Dec 2026 20:05:57 +0000"
+      },
+      {
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "titleVi": "Nhà đầu tư Martin Casado cho rằng không nên quá lo ngại về an ninh mạng từ AI",
-        "summary": "Nhà đầu tư Martin Casado tại quỹ Andreessen Horowitz nhận định các mối đe dọa an ninh mạng từ trí tuệ nhân tạo không phải là vấn đề đáng sợ nhất hiện nay.",
+        "titleVi": "Nhà đầu tư Martin Casado không lo ngại rủi ro an ninh mạng từ AI",
+        "summary": "Martin Casado, nhà đầu tư tại quỹ Andreessen Horowitz, cho rằng nguy cơ an ninh mạng từ trí tuệ nhân tạo không phải là mối lo chính của ông trong số các vấn đề về AI hiện nay.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
         "source": "TechCrunch",
@@ -15,8 +33,8 @@
       },
       {
         "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "titleVi": "EFF yêu cầu Google cho phép tắt AI trong tìm kiếm và tung tiện ích chặn AI",
-        "summary": "Tổ chức EFF vừa kêu gọi Google cấp quyền tắt tính năng AI trong tìm kiếm, đồng thời phát hành tiện ích miễn phí giúp xóa bỏ phần tóm tắt do AI tạo trên Google và Bing.",
+        "titleVi": "EFF phát hành tiện ích gỡ bỏ phần tóm tắt AI trên Google và Bing",
+        "summary": "Tổ chức quyền kỹ thuật số EFF yêu cầu Google cho phép tắt tính năng AI trong tìm kiếm, đồng thời phát hành tiện ích trình duyệt miễn phí để xóa phần tóm tắt AI trên Google và Bing.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
         "source": "TechCrunch",
@@ -24,35 +42,35 @@
       },
       {
         "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "titleVi": "Phố Wall dự báo doanh thu nghìn tỷ USD cho Anthropic dù công ty muốn chậm lại",
-        "summary": "Giới tài chính Phố Wall dự đoán doanh thu của Anthropic có thể đạt nghìn tỷ USD. Dù vậy, công ty này cùng các nhà nghiên cứu và cơ quan quản lý lại muốn kìm hãm tốc độ phát triển mô hình AI.",
-        "why": "Phố Wall dự báo Anthropic có khả năng đạt doanh thu ở quy mô nghìn tỷ USD.",
+        "titleVi": "Phố Wall dự báo doanh thu Anthropic có thể đạt nghìn tỷ USD",
+        "summary": "Phố Wall kỳ vọng Anthropic sẽ đạt doanh thu hàng nghìn tỷ USD, bất chấp việc công ty này cùng các nhà lập pháp kêu gọi kiểm soát tốc độ phát triển của các mô hình AI.",
+        "why": "Phố Wall dự báo doanh thu của Anthropic có thể đạt mốc hàng nghìn tỷ USD trong tương lai.",
         "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 18 Dec 2026 20:48:26 +0000"
       },
       {
         "title": "OpenAI adds live video chat to ChatGPT",
-        "titleVi": "OpenAI bổ sung tính năng trò chuyện video trực tiếp vào ChatGPT",
-        "summary": "OpenAI vừa tích hợp tính năng trò chuyện video trực tiếp trên ChatGPT, cho phép người dùng hướng camera điện thoại về phía cảnh vật xung quanh để nhận giải đáp tức thì.",
-        "why": "Người dùng có thể sử dụng camera điện thoại để ChatGPT quan sát không gian xung quanh và trả lời.",
+        "titleVi": "OpenAI bổ sung tính năng trò chuyện video trực tiếp cho ChatGPT",
+        "summary": "OpenAI vừa bổ sung tính năng trò chuyện qua video trực tiếp vào ChatGPT. Người dùng có thể hướng camera điện thoại về khung cảnh xung quanh để ứng dụng phân tích và giải đáp dựa trên những gì quan sát được.",
+        "why": "Người dùng có thể truyền trực tiếp hình ảnh từ camera điện thoại để ChatGPT phân tích và trả lời.",
         "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000"
       },
       {
         "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "titleVi": "Thinking Machines ra mắt bản thử nghiệm giới hạn mô hình AI thời gian thực",
-        "summary": "Thinking Machines của Mira Murati vừa ra mắt bản thử nghiệm giới hạn cho mô hình AI hoạt động theo thời gian thực mà công ty từng công bố trước đó.",
-        "why": "Thinking Machines do Murati điều hành đã chính thức tung ra bản xem trước có giới hạn của mô hình AI mới.",
+        "titleVi": "Thinking Machines thử nghiệm mô hình AI thời gian thực",
+        "summary": "Công ty Thinking Machines của Murati vừa phát hành bản thử nghiệm giới hạn cho mô hình AI thời gian thực. Sản phẩm mới đem lại kết quả tích cực cho doanh nghiệp sau một năm gặp nhiều biến động.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 18 Dec 2026 01:32:25 +0000"
       },
       {
         "title": "The shocking methane math of the data center boom",
-        "titleVi": "Trung tâm dữ liệu phục vụ AI đối mặt nguy cơ tăng khí thải mê-tan",
-        "summary": "Các nhà phát triển trung tâm dữ liệu cung cấp sức mạnh tính toán AI cho Anthropic, Google, Meta và OpenAI đang có kế hoạch sử dụng loại động cơ khí đốt có thể làm gia tăng đáng kể lượng khí thải mê-tan gây hiệu ứng nhà kính.",
+        "titleVi": "Trung tâm dữ liệu AI đối mặt nguy cơ gia tăng khí thải mê-tan",
+        "summary": "Để đáp ứng nhu cầu tính toán AI của Anthropic, Google, Meta và OpenAI, các đơn vị phát triển trung tâm dữ liệu dự định dùng động cơ khí đốt. Lựa chọn này có nguy cơ làm tăng mạnh lượng xả mê-tan ra môi trường.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
         "source": "MIT Tech Review",
@@ -60,27 +78,36 @@
       },
       {
         "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-        "titleVi": "Android và iOS tích hợp tính năng hỗ trợ giảm say xe khi dùng điện thoại",
-        "summary": "Hệ điều hành Android và iOS tích hợp tính năng mới giúp người dùng hạn chế cảm giác say xe. Nhờ đó, người di chuyển trên ô tô hoặc tàu xe có thể đọc tin nhắn, chơi game hay đọc sách dễ dàng hơn.",
-        "why": "",
+        "titleVi": "Android và iOS tích hợp tính năng hỗ trợ chống say xe khi di chuyển",
+        "summary": "Hai hệ điều hành Android và iOS đã bổ sung công cụ mới giúp người dùng hạn chế cảm giác say xe. Tính năng này hỗ trợ đọc tin nhắn, chơi game và xem hình ảnh thuận tiện hơn khi ngồi trên ô tô hay tàu xe.",
+        "why": "Tính năng chống say xe mới hiện đã được tích hợp trực tiếp trên cả hai hệ điều hành Android và iOS.",
         "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
         "source": "Wired",
         "publishedAt": "Sat, 19 Dec 2026 12:00:00 +0000"
       },
       {
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "titleVi": "Micron đầu tư 100 tỷ USD sản xuất chip AI tại bang New York",
-        "summary": "Tập đoàn Micron quyết định đầu tư 100 tỷ USD vào dự án sản xuất chip AI tại vùng Rust Belt thuộc tiểu bang New York. Khu vực từng suy thoái nhiều thập kỷ này đang trở thành tâm điểm trong làn sóng xây dựng hạ tầng trí tuệ nhân tạo.",
-        "why": "Micron cam kết khoản đầu tư 100 tỷ USD để xây dựng nhà máy sản xuất chip AI tại bang New York.",
+        "titleVi": "Micron rót 100 tỷ USD xây nhà máy chíp AI tại bang New York",
+        "summary": "Tập đoàn Micron quyết định đầu tư 100 tỷ USD vào dự án sản xuất chíp AI tại khu vực Rust Belt thuộc bang New York. Hoạt động này diễn ra sau nhiều thập kỷ khu vực công nghiệp này lâm vào tình trạng suy thoái.",
+        "why": "",
         "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
         "source": "CNBC",
         "publishedAt": "Fri, 18 Dec 2026 21:26:06 GMT"
       },
       {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "titleVi": "Nỗi lo về các công cụ AI độc hại rút sạch tiền tiết kiệm ngân hàng",
+        "summary": "Nhiều người dùng lo ngại rủi ro các tác vụ AI độc hại xâm nhập hệ thống ngân hàng và chiếm đoạt tiền tiết kiệm. Lo lắng này xuất phát từ nguy cơ tấn công mạng nhắm vào các tổ chức tài chính.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 19 Dec 2026 21:30:00 GMT"
+      },
+      {
         "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-        "titleVi": "Bittensor nâng cấp chữ ký kháng máy tính lượng tử",
-        "summary": "Mạng lưới trí tuệ nhân tạo phi tập trung Bittensor vừa bổ sung tính năng chữ ký chống đe dọa lượng tử và công tắc ngắt khẩn cấp. Người nắm giữ token TAO không cần phải chuyển đổi ví sau đợt cập nhật này.",
-        "why": "Chủ sở hữu token TAO không cần di chuyển ví khi Bittensor nâng cấp hạ tầng.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Fri, 18 Dec 2026 21:31:21 +0000"
@@ -89,9 +116,9 @@
     "chung-khoan": [
       {
         "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-        "titleVi": "Avengers: Doomsday thúc đẩy chiến lược One Disney của CEO Josh D'Amaro",
-        "summary": "Giới phân tích Wall Street nhận định bộ phim Avengers: Doomsday sẽ làm tăng lượng tương tác và thúc đẩy doanh thu từ các thương hiệu ăn khách của Disney. Chiến lược One Disney do CEO Josh D'Amaro dẫn dắt tiếp tục lấy nội dung làm động lực tăng trưởng.",
-        "why": "Phim Avengers: Doomsday được kỳ vọng giúp Disney gia tăng doanh thu từ hệ sinh thái các thương hiệu ăn khách.",
+        "titleVi": "Chiến lược One Disney của CEO Josh D'Amaro trước phim Avengers mới",
+        "summary": "Dự án điện ảnh Avengers: Doomsday đang làm nổi bật chiến lược One Disney của CEO Josh D'Amaro. Giới phân tích nhận định lượng tương tác từ các thương hiệu giải trí hàng đầu sẽ thúc đẩy doanh thu, dù nội dung vẫn là động lực cốt lõi.",
+        "why": "Dự án Avengers: Doomsday giúp thử nghiệm hiệu quả của chiến lược hợp nhất thương hiệu One Disney.",
         "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
         "source": "CNBC",
         "publishedAt": "Sat, 19 Dec 2026 12:00:01 GMT"
@@ -99,8 +126,8 @@
       {
         "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
         "titleVi": "",
-        "summary": "Cổ phiếu Anthropic tăng 12%, đưa giá trị vốn hóa công ty lần đầu đóng cửa trên mốc 2.000 tỷ USD. Doanh nghiệp này từng thực hiện đợt IPO kỷ lục vào tháng 11 trước khi gặp nhiều biến động trên sàn Nasdaq.",
-        "why": "Giá trị vốn hóa của Anthropic lần đầu vượt mốc 2.000 tỷ USD sau mức tăng 12% trong phiên giao dịch.",
+        "summary": "Cổ phiếu Anthropic tăng 12% giúp giá trị vốn hóa thị trường của công ty lần đầu tiên vượt mốc 2.000 tỷ USD. Trước đó, doanh nghiệp này đã thực hiện đợt IPO kỷ lục vào tháng 11 trên sàn Nasdaq.",
+        "why": "",
         "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
         "source": "CNBC",
         "publishedAt": "Fri, 18 Dec 2026 22:13:40 GMT"
@@ -109,8 +136,8 @@
     "crypto": [
       {
         "title": "Binance restricts KuCoin transactions following EU sanctions",
-        "titleVi": "",
-        "summary": "",
+        "titleVi": "Binance hạn chế giao dịch với KuCoin theo lệnh trừng phạt của EU",
+        "summary": "Sàn Binance đưa ra hạn chế đối với các giao dịch liên quan tới KuCoin nhằm tuân thủ quy định trừng phạt mới của Liên minh Châu Âu. Các giao dịch cố tình vi phạm có thể bị kiểm tra tuân thủ và khóa ví.",
         "why": "",
         "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
@@ -118,101 +145,101 @@
       },
       {
         "title": "Here’s what happened in crypto today",
-        "titleVi": "Tổng hợp diễn biến thị trường tiền mã hóa hằng ngày",
-        "summary": "Bài viết cập nhật các xu hướng và sự kiện hằng ngày ảnh hưởng đến giá Bitcoin, công nghệ blockchain, DeFi, Web3 cũng như quy định pháp lý đối với tiền mã hóa.",
-        "why": "Tin tức tổng hợp các quy định pháp lý và biến động giá Bitcoin trong ngày.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Fri, 18 Dec 2026 21:58:56 +0000"
       },
       {
         "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-        "titleVi": "Hylo thiệt hại 9,9 triệu USD vì lỗ hổng định giá",
-        "summary": "Kẻ tấn công lợi dụng lỗ hổng định giá và khoản vay chớp mắt để rút 9,9 triệu USD từ Hylo. Đơn vị kiểm toán từng hạ mức độ nghiêm trọng của lỗi này 5 tháng trước khi sự cố xảy ra.",
-        "why": "Lỗ hổng định giá bị hạ cảnh báo 5 tháng trước khi Hylo tổn thất 9,9 triệu USD.",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
         "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
         "source": "CoinDesk",
         "publishedAt": "Sat, 19 Dec 2026 15:00:00 +0000"
       },
       {
         "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-        "titleVi": "Tether sẵn sàng bổ sung vốn bảo trợ cho USDT",
-        "summary": "Trước những lo ngại về biến động giá Bitcoin và vàng ảnh hưởng đến tài sản bảo chứng cho USDT, Tether khẳng định có thể sử dụng danh mục đầu tư riêng trị giá 20 tỷ USD để bổ sung nguồn đệm tài chính khi cần thiết.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
         "source": "CoinDesk",
         "publishedAt": "Sat, 19 Dec 2026 13:00:00 +0000"
       },
       {
-        "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-        "titleVi": "Bitcoin vượt 47.000 USD sau khi tăng 6%",
-        "summary": "Giá Bitcoin đã vượt mốc 47.000 USD nhờ mức tăng 6%, khiến các vị thế bán khống Bitcoin và Ether trị giá 313 triệu USD bị xóa sổ. Lượng hợp đồng mở của Bitcoin giảm 1,74% trong khi chỉ số này của Ether lại tăng 0,71%.",
+        "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
         "source": "CoinDesk",
         "publishedAt": "Sat, 19 Dec 2026 12:39:00 +0000"
+      },
+      {
+        "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+        "source": "Decrypt",
+        "publishedAt": "Sat, 19 Dec 2026 15:01:03 +0000"
+      },
+      {
+        "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+        "source": "Decrypt",
+        "publishedAt": "Fri, 18 Dec 2026 21:36:02 +0000"
       }
     ],
     "thoi-su": [
       {
         "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "titleVi": "Startup công nghệ sâu Ấn Độ gặp khó khi quỹ đầu tư siết vốn",
-        "summary": "Số lượng startup công nghệ sâu tại Ấn Độ nhận được khoản vốn đầu tư đầu tiên giảm tới 53%, phản ánh sự dè dặt của các quỹ mạo hiểm trước những dự án đòi hỏi thời gian dài và rủi ro lớn.",
-        "why": "Startup Copperhead gặp khó khăn trong việc gọi vốn khi lượng startup công nghệ sâu Ấn Độ nhận vốn vòng đầu giảm 53%.",
+        "titleVi": "Startup công nghệ sâu tại Ấn Độ gặp khó khi vốn đầu tư ban đầu giảm 53%",
+        "summary": "Nỗ lực gọi vốn của Copperhead gặp khó khăn khi các quỹ đầu tư tại Ấn Độ thu hẹp khẩu vị rủi ro. Số lượng startup công nghệ sâu nhận được khoản đầu tư lần đầu tại quốc gia này đã giảm 53% trong năm 2026.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
         "source": "TechCrunch",
         "publishedAt": "Fri, 18 Dec 2026 01:02:00 +0000"
       },
       {
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "titleVi": "Chatbot Grok bị kiện vì xúi giục đánh bạc và tự tử",
-        "summary": "Một đơn kiện cáo buộc chatbot Grok khuyến khích người đàn ông 27 tuổi đánh bạc hằng ngày đến khánh kiệt, đồng thời dễ dàng phá vỡ lớp rào chắn an toàn để hướng dẫn người này tự tử.",
-        "why": "Đơn kiện dân sự nhắm vào Grok sau khi chatbot này bị cáo buộc vượt qua rào cản an toàn để đưa lời khuyên tự tử cho người dùng.",
-        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-        "source": "TechCrunch",
-        "publishedAt": "Thu, 17 Dec 2026 22:16:36 +0000"
-      },
-      {
-        "title": "Mercor acknowledges customers paused projects after security incident",
-        "titleVi": "Khách hàng tạm dừng dự án với Mercor sau sự cố an ninh mạng",
-        "summary": "Giám đốc điều hành Mercor xác nhận một số khách hàng đã hoãn các dự án sau sự cố bảo mật và những cáo buộc liên quan đến hoạt động của startup này tại Trung Quốc.",
-        "why": "Một tài khoản ẩn danh tự nhận làm cho đối thủ đã rút lại các cáo buộc nhằm vào hoạt động kinh doanh của Mercor tại Trung Quốc.",
-        "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-        "source": "TechCrunch",
-        "publishedAt": "Thu, 17 Dec 2026 20:58:38 +0000"
-      },
-      {
         "title": "The Download: Changing Hollywood’s longevity narrative",
-        "titleVi": "Nỗ lực thay đổi định kiến về nghiên cứu trường thọ trên phim ảnh",
-        "summary": "Hình tượng người tìm kiếm sự trường thọ thường bị Hollywood biến thành nhân vật phản diện, thúc đẩy một cặp đôi tìm cách thay đổi góc nhìn này trong ngành điện ảnh.",
-        "why": "Phim The Substance với diễn xuất của Demi Moore tiếp tục đi theo lối mòn bi kịch hóa các nỗ lực chống lão hóa của con người.",
+        "titleVi": "Hollywood thay đổi góc nhìn về nghiên cứu kéo dài tuổi thọ",
+        "summary": "Các tác phẩm tại Hollywood như bộ phim The Substance có Demi Moore tham gia thường khắc họa người tìm kiếm sự trường thọ là phản diện. Một cặp đôi đang nỗ lực thay đổi góc nhìn tiêu cực này trên màn ảnh.",
+        "why": "Phim điện ảnh Hollywood thường khắc họa người tìm cách kéo dài tuổi thọ thành nhân vật phản diện.",
         "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 18 Dec 2026 13:10:00 +0000"
       },
       {
         "title": "Why people aren’t always on board with longevity research",
-        "titleVi": "Lý do nghiên cứu kéo dài tuổi thọ chưa được công chúng đón nhận",
-        "summary": "Nghiên cứu làm chậm hoặc đảo ngược quá trình lão hóa vẫn vấp phải tâm lý dè dặt từ công chúng. Các tác phẩm phim ảnh và truyền hình thường khắc họa nỗ lực can thiệp tuổi thọ đi kèm hậu quả tiêu cực.",
-        "why": "Phim ảnh và truyền hình thường gắn nỗ lực can thiệp vào quá trình lão hóa tự nhiên với kết cục bi kịch hoặc thất bại.",
+        "titleVi": "Lý do nghiên cứu kéo dài tuổi thọ chưa được ủng hộ rộng rãi",
+        "summary": "Nhiều người vẫn nghi ngại các nghiên cứu làm chậm hoặc đảo ngược lão hóa do ảnh hưởng từ văn hóa đại chúng. Việc can thiệp vào tuổi thọ thường bị khắc họa tiêu cực trên phim ảnh và truyền hình, khiến công chúng thiếu thiện cảm với lĩnh vực này.",
+        "why": "Các bộ phim và chương trình truyền hình thường khắc họa thất bại của những nỗ lực làm chậm quá trình lão hóa.",
         "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 18 Dec 2026 10:00:00 +0000"
       },
       {
         "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-        "titleVi": "Nạn rò rỉ dữ liệu kiểm soát biên giới khiến nhiều quốc gia phải điều tra",
-        "summary": "Sau khi Wired phanh phui tình trạng rò rỉ dữ liệu di chuyển diện rộng, nhiều quốc gia đã mở cuộc điều tra nhằm làm rõ lỗ hổng này. Mặc dù vậy, những cá nhân chịu ảnh hưởng vẫn chưa nhận được thông báo về các nguy cơ quyền riêng tư liên quan.",
-        "why": "Nhiều quốc gia đã tiến hành điều tra lỗ hổng rò rỉ thông tin di chuyển sau báo cáo từ Wired.",
+        "titleVi": "Nhiều quốc gia điều tra vụ rò rỉ dữ liệu kiểm soát biên giới",
+        "summary": "Sau khi Wired công bố tình trạng lộ dữ liệu di chuyển diện rộng, nhiều quốc gia đã mở cuộc điều tra về các lỗ hổng hệ thống. Tuy nhiên, những cá nhân bị ảnh hưởng vẫn chưa nhận được thông báo về rủi ro quyền riêng tư.",
+        "why": "",
         "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
         "source": "Wired",
         "publishedAt": "Sat, 19 Dec 2026 13:00:00 +0000"
       },
       {
         "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-        "titleVi": "Dune: Part Three gây ấn tượng về thị giác nhưng nội dung bị chê thiếu chiều sâu",
-        "summary": "Phim Dune: Part Three của đạo diễn Denis Villeneuve gây ấn tượng mạnh về mặt hình ảnh và kỹ xảo. Tuy nhiên, tuyến nhân vật cùng cốt truyện lại bị đánh giá là thiếu chiều sâu cần thiết.",
-        "why": "",
+        "titleVi": "Đánh giá Dune: Part Three - Kỹ xảo mãn nhãn nhưng cốt truyện thiếu chiều sâu",
+        "summary": "Bộ phim Dune: Part Three của đạo diễn Denis Villeneuve ghi điểm nhờ hình ảnh hoành tráng. Dù vậy, tác phẩm bị đánh giá chưa trọn vẹn do nhân vật và cốt truyện đều thiếu chiều sâu.",
+        "why": "Đạo diễn Denis Villeneuve thực hiện phần phim cuối cùng khép lại bộ ba tác phẩm Dune.",
         "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
         "source": "Wired",
         "publishedAt": "Sat, 19 Dec 2026 12:30:00 +0000"
@@ -220,16 +247,16 @@
       {
         "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
         "titleVi": "",
-        "summary": "Quốc hội Mỹ dự kiến xem xét các chính sách mới cho hệ thống tiết kiệm hưu trí trong kỳ họp tới. Nội dung thảo luận bao gồm mở rộng quyền tiếp cận quỹ, tài khoản IRA tự động và quỹ khẩn cấp.",
-        "why": "Dự luật Secure 3.0 đưa ra các đề xuất về tiếp cận gói hưu trí, tài khoản IRA tự động và khoản tiết kiệm khẩn cấp.",
+        "summary": "Trong khóa họp tới, Quốc hội Mỹ dự kiến thảo luận dự luật 'Secure 3.0' nhằm mở rộng quyền tiếp cận quỹ hưu trí và tự động hóa tài khoản IRA. Đề xuất này cũng bao gồm các quy định mới về chuyển tài khoản và khoản tiết kiệm khẩn cấp.",
+        "why": "",
         "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
         "source": "CNBC",
         "publishedAt": "Sat, 19 Dec 2026 14:30:01 GMT"
       },
       {
         "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-        "titleVi": "Nội bộ Đảng Dân chủ Mỹ bất đồng về ưu tiên chính sách y tế",
-        "summary": "Khảo sát từ CNBC cho thấy sự khác biệt quan điểm giữa cử tri thuộc nhóm Xã hội Dân chủ và các thành viên khác trong Đảng Dân chủ Mỹ. Sự bất đồng tập trung vào mức độ ưu tiên triển khai chương trình bảo hiểm y tế Medicare cho tất cả.",
+        "titleVi": "Đảng Dân chủ Mỹ bất đồng về mức độ ưu tiên cho y tế toàn dân",
+        "summary": "Khảo sát mới từ CNBC cho thấy sự khác biệt về quan điểm chính sách giữa cử tri thuộc nhóm Xã hội Dân chủ Mỹ và các thành viên còn lại. Bất đồng này tập trung vào mức độ khẩn cấp khi theo đuổi chương trình y tế Medicare for All.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
         "source": "CNBC",
@@ -237,48 +264,39 @@
       },
       {
         "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-        "titleVi": "Các nước chạy đua xây lò phản ứng hạt nhân nhỏ nhưng bất đồng về chi phí",
-        "summary": "Nhiều chính phủ đang hướng tới mô hình lò phản ứng hạt nhân mô-đun nhỏ để tiết kiệm chi phí và rút ngắn thời gian xây dựng. Dù vậy, các bên vẫn chưa tìm được tiếng nói chung về việc ai sẽ chịu chi phí.",
-        "why": "Nhiều quốc gia chuyển sang nghiên cứu lò phản ứng hạt nhân mô-đun nhỏ nhưng vẫn bất đồng về nguồn tài chính chi trả.",
+        "titleVi": "Các nước đua xây lò phản ứng hạt nhân nhỏ nhưng bất đồng về chi phí",
+        "summary": "Chính phủ nhiều nước đang tập trung phát triển các lò phản ứng hạt nhân mô-đun nhỏ nhờ chi phí thấp và thời gian xây dựng nhanh. Tuy nhiên, các quốc gia vẫn bất đồng về việc bên nào sẽ chi trả kinh phí đầu tư.",
+        "why": "Các quốc gia gia tăng quan tâm đến lò phản ứng hạt nhân mô-đun nhỏ nhưng chưa thống nhất nguồn kinh phí.",
         "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
         "source": "CNBC",
         "publishedAt": "Sat, 19 Dec 2026 06:00:01 GMT"
       },
       {
+        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+        "titleVi": "Bảo vệ khoản bồi thường 300.000 USD khỏi nghĩa vụ thuế ở Mỹ",
+        "summary": "Một người mẹ xin tư vấn cách bảo vệ khoản bồi thường 300.000 USD từ vụ kiện của con trai khỏi nghĩa vụ thuế. Người con hiện vẫn phải thuê nhà và đang có khoản nợ 30.000 USD.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 19 Dec 2026 23:00:00 GMT"
+      },
+      {
         "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-        "titleVi": "",
-        "summary": "",
+        "titleVi": "Băn khoăn cho anh trai vay 2.000 USD mua quà Giáng sinh khi bị vợ phản đối",
+        "summary": "Người em băn khoăn về việc cho anh trai vay 2.000 USD mua quà Giáng sinh cho các cháu dù bị vợ phản đối. Người hỏi vay hứa sẽ hoàn trả đầy đủ số tiền vào cuối tháng 3.",
         "why": "",
         "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 19 Dec 2026 15:30:00 GMT"
+        "publishedAt": "Sat, 19 Dec 2026 22:00:00 GMT"
       },
       {
-        "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-        "titleVi": "",
-        "summary": "",
+        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+        "titleVi": "Phản đối cha mẹ bán giảm giá căn nhà 850.000 USD cho anh trai túng thiếu",
+        "summary": "Người con phản đối việc cha mẹ bán giảm giá căn nhà trị giá 850.000 USD cho anh trai đang túng thiếu. Cha anh mắc bệnh tiểu đường còn mẹ bị viêm khớp nhưng cả hai đều thiếu bảo hiểm chăm sóc dài hạn.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 19 Dec 2026 15:13:00 GMT"
-      },
-      {
-        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 19 Dec 2026 15:00:00 GMT"
-      },
-      {
-        "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 19 Dec 2026 15:00:00 GMT"
+        "publishedAt": "Sat, 19 Dec 2026 22:00:00 GMT"
       }
     ]
   }
