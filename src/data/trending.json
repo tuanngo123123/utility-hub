@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:04:43.680Z",
+  "updatedAt": "2026-12-21T20:21:45.272Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,15 +8,15 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 36759,
+      "stars": 38314,
       "language": "Python",
-      "purpose": "Trợ lý AI điều khiển màn hình bằng giọng nói mã nguồn mở trên macOS, làm việc với mọi mô hình."
+      "purpose": "Agent điều khiển macOS bằng giọng nói và thao tác màn hình với các mô hình AI"
     },
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "description": "",
-      "stars": 26770,
+      "stars": 29075,
       "language": "Rust",
       "purpose": ""
     },
@@ -24,35 +24,35 @@
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "stars": 14991,
+      "stars": 19172,
       "language": "",
-      "purpose": "Giấy phép mã nguồn mở kiểu MIT cho phép tất cả mọi người sử dụng trừ Anthropic."
+      "purpose": "Giấy phép mã nguồn mở dạng MIT nhưng cấm riêng công ty Anthropic sử dụng"
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "stars": 8031,
+      "stars": 9323,
       "language": "C",
-      "purpose": "Biến chip ESP32-S3 thành thiết bị kết nối LTE mà không cần chip modem hay thẻ SIM."
+      "purpose": "Biến ESP32-S3 thành thiết bị LTE bằng phần mềm mà không cần chip modem hay SIM"
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 5620,
+      "stars": 6154,
       "language": "JavaScript",
-      "purpose": "Công cụ chỉnh sửa nhân vật 3D mã nguồn mở hỗ trợ tạo hình, thiết kế tóc, trang phục và hoạt ảnh."
+      "purpose": "Trình chỉnh sửa nhân vật 3D mã nguồn mở hỗ trợ nặn tượng, làm tóc và trang phục"
     },
     {
       "name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
       "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 4623,
+      "stars": 4922,
       "language": "Rust",
-      "purpose": "Trợ lý AI màn hình siêu nhẹ bằng Rust dành cho Linux, Windows và macOS, hỗ trợ nhiều mô hình AI."
+      "purpose": "Ứng dụng AI tương tác màn hình siêu nhẹ viết bằng Rust cho Windows, Mac và Linux"
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "gemini-3.8-flash"
 }
