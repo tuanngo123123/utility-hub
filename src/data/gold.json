@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T01:40:35.148Z",
+  "updatedAt": "2026-12-21T07:59:52.082Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-21T01:30:02.000Z",
+  "sourceTime": "2026-12-21T07:30:03.000Z",
   "world": {
-    "priceUsdPerOz": 3670.58,
-    "changeUsd": 13.049999999999727
+    "priceUsdPerOz": 3651.62,
+    "changeUsd": -5.910000000000309
   },
   "items": [
     {
@@ -29,9 +29,9 @@
     {
       "code": "BTSJC",
       "name": "Bảo Tín SJC",
-      "buy": 130500000,
+      "buy": 130600000,
       "sell": 135500000,
-      "changeBuy": 0,
+      "changeBuy": 100000,
       "changeSell": 0,
       "unit": "đồng/lượng"
     },
@@ -92,19 +92,19 @@
     {
       "code": "BT9999NTT",
       "name": "Bảo Tín 9999",
-      "buy": 130500000,
-      "sell": 134500000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 130600000,
+      "sell": 134600000,
+      "changeBuy": 100000,
+      "changeSell": 100000,
       "unit": "đồng/lượng"
     },
     {
       "code": "VIETTINMSJC",
       "name": "ViettinBank SJC",
-      "buy": 132000000,
-      "sell": 136000000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 131500000,
+      "sell": 135500000,
+      "changeBuy": -500000,
+      "changeSell": -500000,
       "unit": "đồng/lượng"
     }
   ]
