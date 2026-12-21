@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:15:49.534Z",
+  "updatedAt": "2026-12-21T06:04:43.680Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,15 +8,15 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 35544,
+      "stars": 36759,
       "language": "Python",
-      "purpose": "Trợ lý điều khiển máy tính bằng giọng nói và màn hình cho macOS, hỗ trợ nhiều mô hình AI."
+      "purpose": "Trợ lý AI điều khiển màn hình bằng giọng nói mã nguồn mở trên macOS, làm việc với mọi mô hình."
     },
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "description": "",
-      "stars": 24427,
+      "stars": 26770,
       "language": "Rust",
       "purpose": ""
     },
@@ -24,33 +24,33 @@
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "stars": 9691,
+      "stars": 14991,
       "language": "",
-      "purpose": "Giấy phép mã nguồn mở kiểu MIT nhưng không cho phép Anthropic sử dụng."
+      "purpose": "Giấy phép mã nguồn mở kiểu MIT cho phép tất cả mọi người sử dụng trừ Anthropic."
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "stars": 7032,
+      "stars": 8031,
       "language": "C",
-      "purpose": "Biến Wi-Fi trên ESP32-S3 thành kết nối LTE bằng phần mềm mà không cần chip modem hay SIM."
-    },
-    {
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 6480,
-      "language": "JavaScript",
-      "purpose": "Công cụ điều khiển máy tính bằng giọng nói hoặc văn bản qua AI trên Windows, macOS và Linux."
+      "purpose": "Biến chip ESP32-S3 thành thiết bị kết nối LTE mà không cần chip modem hay thẻ SIM."
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 5132,
+      "stars": 5620,
       "language": "JavaScript",
-      "purpose": "Trình chỉnh sửa nhân vật 3D mã nguồn mở giúp tạo hình, làm tóc, thiết kế trang phục và làm hoạt họa."
+      "purpose": "Công cụ chỉnh sửa nhân vật 3D mã nguồn mở hỗ trợ tạo hình, thiết kế tóc, trang phục và hoạt ảnh."
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "stars": 4623,
+      "language": "Rust",
+      "purpose": "Trợ lý AI màn hình siêu nhẹ bằng Rust dành cho Linux, Windows và macOS, hỗ trợ nhiều mô hình AI."
     }
   ],
   "purposeSummarized": true,
