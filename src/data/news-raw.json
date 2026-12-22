@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:21:45.921Z",
+  "updatedAt": "2026-12-22T06:56:40.902Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,22 @@
   ],
   "items": [
     {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    },
+    {
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "source": "TechCrunch",
@@ -94,23 +110,7 @@
       "source": "TechCrunch",
       "group": "chung-khoan",
       "publishedAt": "Mon, 21 Dec 2026 17:00:00 +0000",
-      "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 16:42:11 +0000",
-      "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
-    },
-    {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
+      "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
     },
     {
       "title": "Why biologists sense an AI reckoning ahead",
@@ -137,6 +137,14 @@
       "description": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…"
     },
     {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired",
+      "group": "ai",
+      "publishedAt": "Mon, 21 Dec 2026 21:52:38 +0000",
+      "description": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
+    },
+    {
       "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
       "link": "https://www.wired.com/story/best-tech-gifts-2026/",
       "source": "Wired",
@@ -153,140 +161,132 @@
       "description": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028."
     },
     {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "source": "Wired",
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 16:23:31 +0000",
-      "description": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers."
+      "publishedAt": "Mon, 21 Dec 2026 20:09:14 GMT",
+      "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter."
     },
     {
-      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
       "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 19:56:26 GMT",
-      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips."
+      "publishedAt": "Mon, 21 Dec 2026 22:08:11 GMT",
+      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips."
     },
     {
-      "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
       "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 19:31:01 GMT",
-      "description": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week."
-    },
-    {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 12:26:24 GMT",
-      "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
-    },
-    {
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Mon, 21 Dec 2026 19:53:42 GMT",
-      "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares."
-    },
-    {
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "source": "CNBC",
-      "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 14:37:49 GMT",
-      "description": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager."
-    },
-    {
-      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Mon, 21 Dec 2026 19:17:13 GMT",
-      "description": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week."
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 20:15:00 GMT",
-      "description": "“If they can afford a $1,000 dog, they don’t need my help.”"
+      "publishedAt": "Tue, 22 Dec 2026 04:04:18 GMT",
+      "description": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran."
     },
     {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 20:00:00 GMT",
-      "description": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”"
+      "publishedAt": "Tue, 22 Dec 2026 03:10:35 GMT",
+      "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades."
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 20:00:00 GMT",
-      "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+      "publishedAt": "Tue, 22 Dec 2026 06:00:01 GMT",
+      "description": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation."
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 22 Dec 2026 02:48:32 GMT",
+      "description": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 19:30:00 GMT",
+      "publishedAt": "Tue, 22 Dec 2026 05:35:00 GMT",
       "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
     },
     {
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 22 Dec 2026 01:35:00 GMT",
+      "description": "“I participate in a 12-step program and enabling is something we don’t do.”"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Mon, 21 Dec 2026 23:45:00 GMT",
+      "description": "“If they can afford a $1,000 dog, they don’t need my help.”"
+    },
+    {
+      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Mon, 21 Dec 2026 23:25:00 GMT",
+      "description": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 19:25:26 +0000",
-      "description": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
+      "publishedAt": "Tue, 22 Dec 2026 06:00:00 +0000",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 22 Dec 2026 03:36:21 +0000",
+      "description": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance."
+    },
+    {
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 18:26:41 +0000",
-      "description": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025."
+      "publishedAt": "Tue, 22 Dec 2026 00:25:54 +0000",
+      "description": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
     },
     {
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 17:42:56 +0000",
-      "description": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
-    },
-    {
-      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+      "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 16:45:59 +0000",
-      "description": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk."
+      "publishedAt": "Tue, 22 Dec 2026 06:27:57 +0000",
+      "description": "Industry leaders argue speculation is a permanent market fixture simply moving into more mature and sophisticated corners of the crypto market."
     },
     {
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 13:59:30 +0000",
-      "description": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say could leave funds vulnerable."
+      "publishedAt": "Tue, 22 Dec 2026 05:28:05 +0000",
+      "description": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet."
     },
     {
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 12:49:28 +0000",
-      "description": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once."
+      "publishedAt": "Tue, 22 Dec 2026 05:21:53 +0000",
+      "description": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
     },
     {
       "title": "Top 10 Best-Performing Crypto Assets of 2026",
