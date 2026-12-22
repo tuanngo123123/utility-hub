@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:56:40.902Z",
+  "updatedAt": "2026-12-22T18:05:07.134Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,38 @@
   ],
   "items": [
     {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 22 Dec 2026 15:45:15 +0000",
+      "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "group": "crypto",
+      "publishedAt": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 22 Dec 2026 13:33:18 +0000",
+      "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+    },
+    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch",
@@ -81,228 +113,196 @@
       "description": "Pricing will remain the same for both models."
     },
     {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 18:13:37 +0000",
-      "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+      "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…"
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch",
-      "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "source": "TechCrunch",
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Tech Review",
       "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 17:42:29 +0000",
-      "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+      "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…"
     },
     {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "source": "TechCrunch",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "source": "MIT Tech Review",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "description": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…"
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open Source Patch Report",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "source": "Wired",
+      "group": "ai",
+      "publishedAt": "Tue, 22 Dec 2026 18:00:43 +0000",
+      "description": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws."
+    },
+    {
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 22 Dec 2026 17:27:10 +0000",
+      "description": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED."
+    },
+    {
+      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "link": "https://www.wired.com/story/the-best-android-tablets/",
+      "source": "Wired",
+      "group": "ai",
+      "publishedAt": "Tue, 22 Dec 2026 12:30:00 +0000",
+      "description": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets."
+    },
+    {
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "source": "CNBC",
       "group": "chung-khoan",
-      "publishedAt": "Mon, 21 Dec 2026 17:00:00 +0000",
-      "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+      "publishedAt": "Tue, 22 Dec 2026 18:02:07 GMT",
+      "description": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said."
     },
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 19:26:41 +0000",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…"
-    },
-    {
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 13:10:00 +0000",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…"
-    },
-    {
-      "title": "The six worst technologies of 2026",
-      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "source": "MIT Tech Review",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "description": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…"
-    },
-    {
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "source": "Wired",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 21:52:38 +0000",
-      "description": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
-    },
-    {
-      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 20:15:00 +0000",
-      "description": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year."
-    },
-    {
-      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 18:11:26 +0000",
-      "description": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 20:09:14 GMT",
-      "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter."
+      "publishedAt": "Tue, 22 Dec 2026 13:12:44 GMT",
+      "description": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country."
     },
     {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 22:08:11 GMT",
-      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips."
-    },
-    {
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Tue, 22 Dec 2026 04:04:18 GMT",
-      "description": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran."
+      "publishedAt": "Tue, 22 Dec 2026 17:55:44 GMT",
+      "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January."
     },
     {
-      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-      "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+      "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Tue, 22 Dec 2026 03:10:35 GMT",
-      "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades."
+      "publishedAt": "Tue, 22 Dec 2026 17:03:30 GMT",
+      "description": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor."
     },
     {
       "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
       "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Tue, 22 Dec 2026 06:00:01 GMT",
-      "description": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation."
+      "publishedAt": "Tue, 22 Dec 2026 17:22:19 GMT",
+      "description": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation."
     },
     {
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+      "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Tue, 22 Dec 2026 02:48:32 GMT",
-      "description": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
+      "publishedAt": "Tue, 22 Dec 2026 17:30:01 GMT",
+      "description": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed."
     },
     {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 22 Dec 2026 05:35:00 GMT",
-      "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 22 Dec 2026 01:35:00 GMT",
-      "description": "“I participate in a 12-step program and enabling is something we don’t do.”"
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 21 Dec 2026 23:45:00 GMT",
-      "description": "“If they can afford a $1,000 dog, they don’t need my help.”"
-    },
-    {
-      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Mon, 21 Dec 2026 23:25:00 GMT",
-      "description": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed"
+      "publishedAt": "Tue, 22 Dec 2026 17:30:00 GMT",
+      "description": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
+    },
+    {
+      "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 22 Dec 2026 17:29:00 GMT",
+      "description": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers"
+    },
+    {
+      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Tue, 22 Dec 2026 17:12:00 GMT",
+      "description": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?"
+    },
+    {
+      "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+      "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Tue, 22 Dec 2026 17:02:00 GMT",
+      "description": "Protect yourself — and your family members — and limit any damage."
+    },
+    {
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Tue, 22 Dec 2026 17:15:35 +0000",
+      "description": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
+    },
+    {
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Tue, 22 Dec 2026 14:04:58 +0000",
+      "description": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform."
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Tue, 22 Dec 2026 06:00:00 +0000",
+      "publishedAt": "Tue, 22 Dec 2026 13:37:09 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "source": "CoinDesk",
       "group": "thoi-su",
-      "publishedAt": "Tue, 22 Dec 2026 03:36:21 +0000",
-      "description": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance."
+      "publishedAt": "Tue, 22 Dec 2026 16:39:20 +0000",
+      "description": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets."
     },
     {
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Tue, 22 Dec 2026 00:25:54 +0000",
-      "description": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
-    },
-    {
-      "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
-      "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Tue, 22 Dec 2026 06:27:57 +0000",
-      "description": "Industry leaders argue speculation is a permanent market fixture simply moving into more mature and sophisticated corners of the crypto market."
+      "publishedAt": "Tue, 22 Dec 2026 16:28:39 +0000",
+      "description": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC."
     },
     {
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Tue, 22 Dec 2026 05:28:05 +0000",
-      "description": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet."
+      "publishedAt": "Tue, 22 Dec 2026 13:42:49 +0000",
+      "description": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January."
     },
     {
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Tue, 22 Dec 2026 05:21:53 +0000",
-      "description": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
-    },
-    {
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-      "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Mon, 21 Dec 2026 19:01:03 +0000",
-      "description": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains."
-    },
-    {
-      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+      "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
       "source": "Decrypt",
       "group": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 17:01:03 +0000",
-      "description": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket."
+      "publishedAt": "Tue, 22 Dec 2026 17:01:03 +0000",
+      "description": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money."
+    },
+    {
+      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+      "source": "Decrypt",
+      "group": "crypto",
+      "publishedAt": "Tue, 22 Dec 2026 16:01:02 +0000",
+      "description": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed."
     }
   ]
 }
