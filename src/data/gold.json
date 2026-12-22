@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-22T04:37:41.696Z",
+  "updatedAt": "2026-12-22T12:14:51.687Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-22T04:30:04.000Z",
+  "sourceTime": "2026-12-22T12:00:03.000Z",
   "world": {
-    "priceUsdPerOz": 3601.36,
-    "changeUsd": -26.079999999999927
+    "priceUsdPerOz": 3590.2,
+    "changeUsd": -37.24000000000024
   },
   "items": [
     {
       "code": "DOJINHTV",
       "name": "DOJI nhẫn nữ trang",
-      "buy": 130000000,
-      "sell": 134000000,
-      "changeBuy": -300000,
-      "changeSell": -300000,
+      "buy": 129800000,
+      "sell": 133800000,
+      "changeBuy": -500000,
+      "changeSell": -500000,
       "unit": "đồng/lượng"
     },
     {
