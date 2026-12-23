@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T03:52:24.589Z",
+  "updatedAt": "2026-12-23T11:00:34.486Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-23T03:30:04.000Z",
+  "sourceTime": "2026-12-23T11:00:04.000Z",
   "world": {
-    "priceUsdPerOz": 3600.56,
-    "changeUsd": 6.9099999999998545
+    "priceUsdPerOz": 3606.27,
+    "changeUsd": 12.61999999999989
   },
   "items": [
     {
@@ -56,10 +56,10 @@
     {
       "code": "VIETTINMSJC",
       "name": "ViettinBank SJC",
-      "buy": 130500000,
-      "sell": 134500000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 133700000,
+      "sell": 135700000,
+      "changeBuy": 3200000,
+      "changeSell": 1200000,
       "unit": "đồng/lượng"
     },
     {
