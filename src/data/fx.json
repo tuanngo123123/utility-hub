@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-23T23:19:53.696Z",
+  "updatedAt": "2026-12-24T03:31:24.814Z",
   "source": "open.er-api.com",
   "sourceUrl": "https://open.er-api.com/v6/latest/USD",
   "base": "USD",
-  "timeLastUpdateUtc": "Wed, 23 Dec 2026 00:02:31 +0000",
+  "timeLastUpdateUtc": "Thu, 24 Dec 2026 00:02:31 +0000",
   "rates": {
     "USD": 1,
-    "EUR": 0.934368,
-    "JPY": 161.641948,
-    "KRW": 1337.544435,
-    "CNY": 6.712404,
-    "GBP": 0.781844,
-    "AUD": 1.538218,
-    "SGD": 1.300751,
-    "THB": 34.071202,
-    "VND": 26071.876599
+    "EUR": 0.936496,
+    "JPY": 161.81486,
+    "KRW": 1338.187166,
+    "CNY": 6.711443,
+    "GBP": 0.784152,
+    "AUD": 1.538821,
+    "SGD": 1.301187,
+    "THB": 34.065076,
+    "VND": 26045.30962
   }
 }
