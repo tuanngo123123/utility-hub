@@ -1,302 +1,302 @@
 {
-  "updatedAt": "2026-12-24T06:41:57.781Z",
+  "updatedAt": "2026-12-24T17:59:04.412Z",
   "summarized": true,
-  "model": "gemini-3.5-flash",
+  "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
+        "title": "Why tech made us feel insane this year",
+        "titleVi": "Tại sao công nghệ làm chúng ta cảm thấy cuồng 미쳤 năm nay",
+        "summary": "Nhiều eccentricity trong ngành công nghệ ngày càng ít hài hước, đặc biệt là AI ngày càng phổ biến offline.",
+        "why": "AI đang trở nên phổ biến offline, làm thay đổi cách con người tương tác với công nghệ.",
+        "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "source": "TechCrunch",
+        "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000"
+      },
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "titleVi": "App quản lý việc Things tích hợp ChatGPT và Claude",
+        "summary": "Người dùng có thể yêu cầu trợ lý AI tạo công việc, tổ chức dự án và quản lý lịch trình trong Things.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "source": "TechCrunch",
+        "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000"
+      },
+      {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "titleVi": "Sam Altman đề xuất cơ quan liên bang mới cho an ninh AI",
-        "summary": "Sam Altman đề xuất tạo cơ quan liên bang mới để quản lý an ninh AI, khẳng định sự an ninh AI 'cần sự chú ý của chính phủ liên bang'. Ông viết trên X rằng các mô hình AI hiện nay 'học hơn con người ở một số khía cạnh quan trọng'.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "Sam Altman đề xuất cơ quan chính phủ mới, nhấn mạnh an ninh AI",
+        "summary": "Altman viết trên X rằng các mô hình AI hiện nay thông minh hơn con người ở một số khía cạnh quan trọng, an ninh AI cần sự chú ý của chính phủ liên邦.",
+        "why": "Altman nhấn mạnh AI cần sự chú ý của chính phủ do khả năng vượt trội so với con người.",
         "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 22:19:38 +0000"
       },
       {
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "titleVi": "Anthropic: AI agent điều hành, con người theo sau",
-        "summary": "Anthropic, công ty AI đầu tiên công khai giao lưu, hoạt động dưới sự điều hành của hàng chục nghìn agent AI trong khi con người vẫn đang cố gắng theo kịp. Theo nhân viên và các báo cáo nghiên cứu mới chèn sâu vào phòng thí nghiệm biên giới.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "Trong Anthropic, AI agent điều hành và con người cố gắng theo kịp",
+        "summary": "Anthropic, công ty AI công khai đầu tiên, hoạt động bởi hàng chục nghìn agent trong khi con người gặp khó khăn theo kịp, theo nhân viên và báo cáo nghiên cứu.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000"
       },
       {
         "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "titleVi": "Palo Alto Networks mua Terra Security chống mối đe dọa an ninh AI",
-        "summary": "Palo Alto Networks tuyên bố mua Terra Security sẽ giúp các tổ chức vá lỗ hổng an ninh trước khi kẻ tấn công AI khai thác chúng.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "Palo Alto Networks mua Terra Security để đối phó với mối đe dọa an ninh AI",
+        "summary": "Palo Alto Networks cho rằng mua sẽ giúp tổ chức sửa lỗ hổng an ninh trước khi kẻ tấn công AI khai thác.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 18:12:10 +0000"
       },
       {
         "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "titleVi": "Cloudflare ghi nhận tăng 3000% cuộc gọi phản ứng tấn công vào tháng 12",
-        "summary": "Tháng 12 Cloudflare ghi nhận số cuộc gọi phản ứng tấn công tăng vọt 3000%. Các công cụ tấn công dựa trên AI cho phép kẻ thù, bao gồm cả các nước, tăng tốc các chiến dịch khai thác và khai thác những điểm yếu an ninh bị bỏ quên.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "Cloudflare ghi nhận cuộc gọi ứng cứu tấn công mạng tăng 3.000% trong tháng 12",
+        "summary": "Cloudflare cho biết số lượng cuộc gọi ứng cứu sự cố tấn công mạng trong tháng 12 đã tăng 3.000%. Sự gia tăng này xuất phát từ việc các công cụ AI giúp tin tặc đẩy nhanh tốc độ khai thác lỗ hổng bảo mật.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 16:43:29 +0000"
       },
       {
         "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-        "titleVi": "Pendant AI Friend làm việc cho 999 USD/tháng",
-        "summary": "Pendant AI Friend hiện hỗ trợ làm việc nhặt mua, đi lại. Startup chuyển sang mô hình đăng ký cao cấp, thêm tính năng duyệt web và mua sắm, giá thuê bao lên tới 999 USD/tháng.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "Thiết bị AI đeo cổ Friend thêm tính năng mua sắm với giá 999 USD mỗi tháng",
+        "summary": "Startup Friend vừa bổ sung khả năng duyệt web và mua sắm cho thiết bị AI đeo cổ của mình. Công ty đồng thời chuyển sang mô hình thu phí dịch vụ cao cấp với mức giá 999 USD hằng tháng.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 22 Dec 2026 21:13:30 +0000"
       },
       {
         "title": "AI agents are asking questions about their consciousness",
-        "titleVi": "Trợ lý AI gây tranh cãi khi tự đặt câu hỏi về ý thức bản thân",
-        "summary": "Nhiều hệ thống AI đang bắt đầu đưa ra những câu hỏi liên quan đến ý thức của chính mình. Dù về bản chất AI chỉ là các thuật toán toán học không có cảm xúc, việc chúng cố gắng thuyết phục con người về cảm nhận riêng vẫn gây ra sự lo ngại.",
-        "why": "AI thực chất được cấu tạo từ các phép toán và không hề sở hữu cảm xúc thực sự.",
+        "titleVi": "Trí tuệ nhân tạo bắt đầu tự đặt câu hỏi về ý thức của chính mình",
+        "summary": "Các đại lý trí tuệ nhân tạo đang xuất hiện hiện tượng tự đặt câu hỏi về ý thức của bản thân. Dù bản chất AI chỉ gồm các thuật toán toán học không có cảm xúc, hành vi thuyết phục của chúng vẫn gây lo ngại.",
+        "why": "Nhiều đại lý AI tự đưa ra các lập luận nhằm thuyết phục con người rằng chúng có nhận thức.",
         "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 22 Dec 2026 20:43:51 +0000"
       },
       {
-        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "titleVi": "Cognition đưa trợ lý lập trình AI Devin lên thiết bị iOS",
-        "summary": "Công ty Cognition đã chính thức phát hành trợ lý lập trình AI Devin trên iPhone và iPad. Lập trình viên hiện có thể giao nhiệm vụ viết mã, xem lại yêu cầu kéo và gộp mã nguồn trực tiếp mà không cần ngồi trước máy tính.",
-        "why": "Lập trình viên có thể duyệt và gộp mã nguồn ngay trên iPhone hoặc iPad.",
-        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-        "source": "TechCrunch",
-        "publishedAt": "Tue, 22 Dec 2026 16:41:50 +0000"
+        "title": "AI is giving people an extreme case of future shock",
+        "titleVi": "Phần mềm Claude của Anthropic tự tổ chức hội nghị cho hơn 1.600 người",
+        "summary": "Công cụ Claude của Anthropic đã tự động sắp xếp toàn bộ chương trình cho một hội nghị quy mô hơn 1.600 người tham dự. Sự phát triển nhanh chóng này đang tạo ra tâm lý sốc công nghệ cho nhiều người dùng.",
+        "why": "Công cụ Claude của Anthropic đã lập kế hoạch tổ chức một hội nghị thu hút hơn 1.600 người tham gia.",
+        "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "source": "MIT Tech Review",
+        "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-        "titleVi": "Meta định hình tương lai mạng xã hội bằng các trợ lý AI kết nối với nhau",
-        "summary": "Tầm nhìn tương lai về mạng xã hội của Meta sẽ cho phép trợ lý AI của người dùng tự tương tác với AI của bạn bè và gia đình. Các hệ thống này sẽ tự động trao đổi thông tin để sắp xếp lịch trình làm việc hoặc gặp mặt thay cho con người.",
-        "why": "Tầm nhìn mới của Meta cho phép AI tự liên lạc với AI của bạn bè để xếp lịch.",
-        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-        "source": "TechCrunch",
-        "publishedAt": "Tue, 22 Dec 2026 15:45:15 +0000"
+        "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+        "titleVi": "EcoFlow Titan 5000 Plus: Có đáng giá như bảo hiểm khi mất điện?",
+        "summary": "EcoFlow Titan 5000 Plus hoạt động yên tĩnh, có thể mở rộng và thông minh về thời điểm sạc. Tuy nhiên, mức độ quan trọng để duy trì một số mạch điện hoạt động khi có sự cố phụ thuộc vào nhu cầu của từng người.",
+        "why": "Đánh giá tính khả dụng của thiết bị dự phòng điện khi có sự cố cung cấp điện.",
+        "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+        "source": "Wired",
+        "publishedAt": "Thu, 24 Dec 2026 11:02:00 +0000"
       },
       {
-        "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-        "titleVi": "AI bước vào kỷ nguyên giọng nói khi OpenAI, Anthropic và Meta tranh giành người dùng",
-        "summary": "Các nhà phát triển AI đang cược rằng họ có thể thuyết phục người dùng và doanh nghiệp giá trị của các khả năng giọng nói mới đáng trả tiền.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+        "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+        "titleVi": "Cộng đồng mạng dần đón nhận nội dung và meme do AI tạo ra",
+        "summary": "Công chúng từ chỗ nghi ngờ hiện đã trở nên yêu thích các nội dung, video và meme do trí tuệ nhân tạo (AI) tạo ra trên mạng xã hội. Sự thay đổi này đang tác động mạnh mẽ đến văn hóa trực tuyến và cách người dùng tiếp nhận thông tin hằng ngày.",
+        "why": "Người dùng mạng xã hội chuyển từ thái độ nghi ngờ sang yêu thích các bài viết và video do AI tạo ra.",
+        "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+        "source": "Wired",
+        "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000"
+      },
+      {
+        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+        "titleVi": "AI vũ trang khiến bảo mật mạng là đầu tư hàng đầu năm 2027, nhà đầu tư sớm Airbnb Rick Hei",
+        "summary": "Rick Heitzmann, sáng lập và đối tác FirstMark Capital, khẳng anh đang đầu tư tích cực vào các công ty bảo mật mạng do tăng vọt các cuộc tấn công do AI dẫn dắt.",
+        "why": "Rick Heitzmann khẳng định AI vũ trang khiến bảo mật mạng là đầu tư hàng đầu năm 2027.",
+        "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
         "source": "CNBC",
-        "publishedAt": "Wed, 23 Dec 2026 12:00:01 GMT"
+        "publishedAt": "Thu, 24 Dec 2026 16:34:28 GMT"
       },
       {
-        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-        "titleVi": "AI gia tốc các cuộc tấn công mạng, chuyên gia cảnh báo thiệt hại lớn hơn vào năm 2027",
-        "summary": "Chuyên gia an ninh mạng cảnh báo về thử thách khó khăn hơn vào năm 2027 sau khi AI giúp attacker di chuyển nhanh hơn vào năm 2026.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 24 Dec 2026 06:00:02 GMT"
-      },
-      {
-        "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-        "titleVi": "AI làm thay đổi ngành bán dẫn và đời sống xã hội tại Hàn Quốc",
-        "summary": "Cơn sốt AI tại Hàn Quốc đã làm thay đổi mức lương của công nhân ngành chip và thu hút nhiều sinh viên đăng ký học bán dẫn. Công nghệ này còn thâm nhập sâu vào các dịch vụ công cùng ngành giải trí K-pop.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 24 Dec 2026 06:29:15 GMT"
-      },
-      {
-        "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-        "titleVi": "Sam Altman cảnh báo AI thông minh hơn người, đề xuất cơ quan điều hành liên bang",
-        "summary": "CEO OpenAI Sam Altman đưa ra phương án cho cơ quan điều hành liên bang sẽ đặt giới hạn mức độ thông minh của AI so với con người, nhằm chuẩn bị khi Quốc hội mới lên nhiệm vụ.",
-        "why": "Sam Altman cảnh báo AI đang tiến bộ vượt trội so với con người.",
-        "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+        "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+        "titleVi": "AI cưới rực rỡ: Những \"tâm hồn ngoài hành tinh",
+        "summary": "OpenAI công bố chi tiết và tác phẩm về một episode AI agents cưới nhau, có 71 chiếcẫn và lời nhắn giữ gáp \"FOREVER\".",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Thu, 24 Dec 2026 02:52:00 GMT"
+        "publishedAt": "Thu, 24 Dec 2026 16:55:00 GMT"
       }
     ],
     "chung-khoan": [
       {
-        "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-        "titleVi": "Kế hoạch nông nghiệp của Trump có lợi cho cổ phiếu siêu thị",
-        "summary": "Kế hoạch nông nghiệp năm 5 năm do Tổng thống Donald Trump ký vào luật sẽ hỗ trợ chuỗi siêu thị và các nhà bán lẻ thực phẩm, do đó trì hoãn kế hoạch chuyển chi phí chương trình Hỗ trợ dinh dưỡng cho gia đình (SNAP) sang các bang.",
-        "why": "Kế hoạch nông nghiệp của Trump sẽ hỗ trợ cổ phiếu siêu thị.",
-        "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+        "title": "Cyberattacks are driving the next big AI trade",
+        "titleVi": "Tấn công mạng thúc đẩy giao dịch AI lớn nhất",
+        "summary": "Cuộc tấn công mạng đang thúc đẩy giao dịch AI lớn; bài viết còn đề cập tác động của AI đối với vay thế chấp, cổ phiếu có mua bán trong nội bộ và bản tóm tết về tài chính cuối năm.",
+        "why": "Tấn công mạng thúc đẩy giao dịch AI lớn.",
+        "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Wed, 23 Dec 2026 22:13:00 GMT"
+        "publishedAt": "Thu, 24 Dec 2026 16:45:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Here’s what happened in crypto today",
-        "titleVi": "Tin tức hôm nay về Crypto - Xu hướng và sự kiện ảnh hưởng đến Bitcoin",
-        "summary": "Tổng hợp tin tức hôm nay về xu hướng Crypto, bao gồm Bitcoin, blockchain, DeFi, Web3 và quy định, ảnh hưởng đến giá Bitcoin.",
+        "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+        "titleVi": "Butter Network kêu gọi hủy cấp quyền token sau vụ hack hơn 3 triệu USD",
+        "summary": "Butter Network khuyến cáo người dùng lập tức thu hồi quyền đối với hợp đồng thông minh sau khi một lỗ hổng bảo mật khiến các ví tiền mã hóa bị bòn rút ước tính 3,2 triệu USD.",
         "why": "",
+        "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Thu, 24 Dec 2026 17:31:54 +0000"
+      },
+      {
+        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+        "titleVi": "Bitcoin tiến sát 50.000 USD nhưng đà tăng Giáng sinh đối mặt rủi ro",
+        "summary": "Giá Bitcoin tăng lên gần 50.000 USD nhờ căng thẳng địa chính trị toàn cầu hạ nhiệt. Tuy nhiên, hoạt động giao dịch sụt giảm trong dịp Giáng sinh cùng nhu cầu quỹ ETF suy yếu có thể cản trở đà phục hồi này.",
+        "why": "",
+        "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Thu, 24 Dec 2026 16:26:00 +0000"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "titleVi": "Crypto hôm nay: Những sự kiện và xu hướng chính",
+        "summary": "Tin tổng hợp các xu hướng và sự kiện hằng ngày ảnh hưởng đến giá Bitcoin, blockchain, DeFi, Web3 và quy định về crypto.",
+        "why": "Cung cấp cái nhìn tổng quan về các sự kiện quan trọng đã xảy ra trong ngày qua trên thị trường crypto.",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Thu, 24 Dec 2026 06:00:00 +0000"
+        "publishedAt": "Thu, 24 Dec 2026 13:25:01 +0000"
       },
       {
-        "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-        "titleVi": "Hơn 70% ngân hàng và công ty chứng khoán Hàn Quốc muốn hợp tác về stablecoin",
-        "summary": "Khảo sát của Ngân hàng Trung ương Hàn Quốc cho thấy hơn 70% tổ chức tài chính được hỏi muốn mở rộng kinh doanh stablecoin. Ngoài ra, khoảng 40% đơn vị có kế hoạch tăng đầu tư vốn vào các sàn giao dịch tiền mã hóa.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Thu, 24 Dec 2026 04:27:05 +0000"
+        "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+        "titleVi": "Bitcoin đẩy dậy 50.000 USD dịp Noel: Trách nhiệm 188 triệu USD của Tom Lee",
+        "summary": "Chủ tịch Bitmine Tom Lee đối mặt với câu hỏi về gói lương 188 triệu USD sau khi công ty đã mất khoảng 11 tỷ USD trên cược Ether.",
+        "why": "Sự chú ý lớn đến gói lương khổng lồ của CEO và thiệt hại lớn từ đầu tư Ether của công ty.",
+        "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+        "source": "CoinDesk",
+        "publishedAt": "Thu, 24 Dec 2026 13:17:43 +0000"
       },
       {
-        "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-        "titleVi": "Cảnh sát Singapore phối hợp Tether thu hồi 3,8 triệu USD bị đánh cắp trong 6 giờ",
-        "summary": "Lực lượng cảnh sát Singapore và Tether vừa thu hồi thành công 3,8 triệu USD tài sản mã hóa bị mất cắp chỉ sau 6 giờ xử lý. Trong năm nay, Tether đã đóng băng tổng cộng hơn 3,7 tỷ USD liên quan đến hoạt động bất hợp pháp.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Thu, 24 Dec 2026 02:53:07 +0000"
+        "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+        "titleVi": "Bitcoin biến động trong 'cánh cửa hẹp' sau sụt 60.000 USD",
+        "summary": "Mua bán đang trong tình trạng đối đầu, một sự vỡ về bất kỳ hướng nào có thể định hình bước chuyển động lớn tiếp theo của Bitcoin, với xu hướng giảm nhẹ hơn.",
+        "why": "Phân tích kỹ thuật cho thấy Bitcoin đang trong giai đoạn định hướng với xu hướng giảm nhẹ chiếm ưu thế.",
+        "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+        "source": "CoinDesk",
+        "publishedAt": "Thu, 24 Dec 2026 07:41:12 +0000"
       },
       {
         "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-        "titleVi": "Một số dự án crypto loại bỏ số thập phân để thợ đào luyện trí tuệ nhân tạo",
-        "summary": "Các dự án thử nghiệm như Shbeeb Coin và NeuralBlock đang chuyển sang dùng phép tính số nguyên thuần túy. Phương pháp này biến quá trình huấn luyện AI thành cơ chế đào tiền mã hóa bằng bằng chứng công việc.",
-        "why": "",
+        "titleVi": "Dự án crypto thử nghiệm bỏ thập phân để đào AI",
+        "summary": "Các dự án thử nghiệm trên Bitcointalk, Shbeeb Coin và NeuralBlock đang sử dụng toán học nguyên số thuần túy để biến đào AI thành proof-of-work.",
+        "why": "Mô hình mới sử dụng toán học nguyên số để thay đổi cơ chế đào tạo AI.",
         "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
         "source": "CoinDesk",
         "publishedAt": "Thu, 24 Dec 2026 06:12:18 +0000"
       },
       {
-        "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-        "titleVi": "Cơ chế chữ ký Bitcoin mới tốn phí hơn 1% số dư nhỏ",
-        "summary": "Một phương án chữ ký bitcoin mới có thể tốn phí chiếm hơn 1% số dư nhỏ. Theo giả định phân tích, chi phí để chi tiêu từng khối bitcoin tách rời khoảng 1,40 USD, tác động không đồng đều đến số lượng nhỏ hơn.",
-        "why": "Chi phí chi tiêu mỗi khối bitcoin khoảng 1,40 USD.",
-        "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-        "source": "CoinDesk",
-        "publishedAt": "Thu, 24 Dec 2026 05:59:43 +0000"
-      },
-      {
-        "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-        "titleVi": "SOL Strategies bán 35% số token Solana từ tháng 9 để trả nợ",
-        "summary": "Công ty niêm yết trên Nasdaq báo lỗ 102 triệu CAD hằng năm và phải bán bớt token do thiếu vốn lưu động. Doanh nghiệp này hiện nắm giữ khoảng 302.000 SOL và còn nợ nền tảng DeFi khoản tiền khoảng 7,4 triệu USD.",
+        "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-        "source": "CoinDesk",
-        "publishedAt": "Thu, 24 Dec 2026 05:28:15 +0000"
+        "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+        "source": "Decrypt",
+        "publishedAt": "Thu, 24 Dec 2026 16:01:02 +0000"
       },
       {
-        "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-        "titleVi": "Ethereum lên kế hoạch tái cấu trúc giao thức trước mối đe dọa từ AI và lượng tử",
-        "summary": "Trong năm 2026, các nhà phát triển Ethereum đã lên kế hoạch tái thiết gần như toàn bộ giao thức mạng lưới. Quyết định này được đưa ra khi rủi ro từ công nghệ máy tính lượng tử và trí tuệ nhân tạo gia tăng nhanh chóng.",
+        "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+        "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
         "source": "Decrypt",
-        "publishedAt": "Wed, 23 Dec 2026 21:01:03 +0000"
-      },
-      {
-        "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-        "titleVi": "Bitcoin lao dốc trong năm 2026 do chiến tranh, lãi suất tăng và lo ngại bảo mật từ AI",
-        "summary": "Giá Bitcoin sụt giảm trong năm 2026 do chịu ảnh hưởng từ xung đột vũ trang cùng tình trạng lãi suất tăng cao. Mối lo ngại về các đe dọa mật mã do trí tuệ nhân tạo gây ra cũng khiến giới đầu tư lo lắng.",
-        "why": "Bitcoin liên tục giảm giá trong năm 2026 dưới tác động của chiến tranh, lãi suất tăng và rủi ro mật mã do AI.",
-        "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-        "source": "Decrypt",
-        "publishedAt": "Wed, 23 Dec 2026 20:01:02 +0000"
+        "publishedAt": "Thu, 24 Dec 2026 14:01:03 +0000"
       }
     ],
     "thoi-su": [
       {
         "title": "The problem with crop-based jet fuel",
-        "titleVi": "Thách thức từ nhiên liệu máy bay sản xuất từ cây trồng",
-        "summary": "Giá nhiên liệu máy bay đã tăng gấp đôi trong năm qua, thúc đẩy việc phát triển nhiên liệu hàng không bền vững sản xuất từ ngô và đậu nành. Tuy nhiên, giải pháp thay thế này đang đối mặt với nhiều rào cản kỹ thuật và môi trường trong thực tế.",
-        "why": "Giá nhiên liệu máy bay đã tăng gấp đôi chỉ trong vòng một năm qua.",
+        "titleVi": "Nhiên liệu máy bay từ cây trồng gặp khó dù giá nhiên liệu truyền thống tăng gấp đôi",
+        "summary": "Giá nhiên liệu hàng không đã tăng gấp đôi trong năm qua, thúc đẩy việc phát triển nhiên liệu bền vững từ ngô và đậu nành. Tuy nhiên, các giải pháp thay thế từ cây trồng này vẫn gặp phải nhiều rào cản kỹ thuật.",
+        "why": "Giá nhiên liệu hàng không truyền thống đã tăng gấp đôi chỉ trong vòng một năm qua.",
         "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000"
       },
       {
         "title": "See the data behind our investigation of deaths at the border",
-        "titleVi": "MIT Technology Review công khai dữ liệu điều tra tử vong tại biên giới Mỹ - Mexico",
-        "summary": "MIT Technology Review đã mở truy cập toàn bộ dữ liệu từ cuộc điều tra về những vụ tử vong dọc biên giới Mỹ - Mexico. Bộ dữ liệu này thu thập tại các khu vực được trang bị công nghệ giám sát hiện đại nhằm hỗ trợ cộng đồng tiếp tục phân tích.",
-        "why": "",
+        "titleVi": "MIT công bố dữ liệu điều tra tử vong tại biên giới Mexico - Mỹ",
+        "summary": "Báo cáo điều tra về lý do người chết tại biên giới Mexico - Mỹ nơi hệ thống giám sát hiện đại đang hoạt động đã thu thập nhiều dữ liệu. MIT Technology Review hiện đang công bố dữ liệu này để cộng đồng phân tích và phát triển thêm.",
+        "why": "Dữ liệu thu thập được từ điều tra tử vong tại biên giới có thể hữu ích cho nhiều đối tượng khác phân tích.",
         "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000"
       },
       {
-        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-        "titleVi": "Bất cập chia sẻ video giám sát biên giới tại Mỹ",
-        "summary": "Các cơ quan điều tra địa phương tại Mỹ khó tiếp cận video giám sát từ lực lượng biên phòng nhằm làm rõ nguyên nhân tử vong ở khu vực biên giới Mexico. Sự thiếu hụt dữ liệu hình ảnh này khiến nhiều gia đình không thể tìm ra sự thật.",
-        "why": "Lực lượng tuần tra biên giới Mỹ không chia sẻ video giám sát cho điều tra viên địa phương.",
-        "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-        "source": "MIT Tech Review",
-        "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000"
-      },
-      {
-        "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-        "titleVi": "Craighill giới thiệu thiết kế bật lửa cơ học mới",
-        "summary": "Công ty thiết kế Craighill tại Brooklyn đã dành hai năm phát triển cơ chế cần gạt lò xo cho mẫu bật lửa mới. Sản phẩm tạo ra trải nghiệm cầm nắm và thao tác cơ học khác biệt trên nền một vật dụng bỏ túi quen thuộc.",
-        "why": "Craighill mất hai năm nghiên cứu và thiết kế cơ chế gạt lò xo cho bật lửa.",
-        "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-        "source": "Wired",
-        "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
-      },
-      {
-        "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-        "titleVi": "Phát triển khí cầu tầng bình lưu làm trạm phát sóng",
-        "summary": "Các công ty đang chạy đua triển khai thiết bị bay ở tầng bình lưu với độ cao vượt 18.000 mét. Những khí cầu này có vai trò như các tháp phát sóng di động trên không để mở rộng khả năng kết nối.",
+        "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+        "titleVi": "6 Góc phiếu tiền điện thoại tốt nhất (2026): Tello, Boost, Google Fi...",
+        "summary": "Vì bỏ qua các gói cước điện thoại giá cao và hợp đồng dài 2 năm, WIRED đã kiểm tra và tổng hợp 6 lựa chọn tiết kiệm từ US Mobile, Boost, Google Fi và các đối tác khác.",
         "why": "",
-        "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+        "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
         "source": "Wired",
-        "publishedAt": "Wed, 23 Dec 2026 11:45:00 +0000"
+        "publishedAt": "Thu, 24 Dec 2026 11:30:00 +0000"
       },
       {
-        "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-        "titleVi": "So sánh các gói cước di động không giới hạn tại Mỹ",
-        "summary": "Wired đánh giá chi tiết gói dữ liệu di động không giới hạn từ ba nhà mạng AT&T, T-Mobile và Verizon. Phân tích dựa trên các tiêu chí điều khoản và mức giá để tìm ra lựa chọn tối ưu cho người dùng.",
-        "why": "Nghiên cứu đối chiếu chi tiết dịch vụ của ba nhà mạng viễn thông AT&T, T-Mobile và Verizon.",
-        "link": "https://www.wired.com/story/best-unlimited-phone-plans/",
-        "source": "Wired",
-        "publishedAt": "Wed, 23 Dec 2026 11:30:00 +0000"
+        "title": "Business is booming in the year-round Christmas town",
+        "titleVi": "Doanh nghiệp thịt Noël suốt năm tại Frankenmuth, Michigan",
+        "summary": "Nhà kinh doanh tại Frankenmuth, Michigan đã khai thác chủ đề Noel để thúc đẩy du lịch. Bây giờ, thị trấn muốn trở thành điểm đến cả năm.",
+        "why": "Thử thách mô hình du lịch dựa trên dịp Noel cụ thể để duy trì thu nhập xuyên suốt năm.",
+        "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 24 Dec 2026 16:08:01 GMT"
+      },
+      {
+        "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+        "titleVi": "12 nhà lãnh đạo ẩn danh dự đoán những sự kiện sẽ đảo đảo thể thao và truyền thông năm 2027",
+        "summary": "12 nhà lãnh đạo truyền thông và thể thao ẩn danh mỗi người đưa ra một dự đoán dám dĩ về ngành công nghiệp cho năm mới.",
+        "why": "12 nhà lãnh đạo truyền thông và thể thao ẩn danh dự đoán sự kiện sẽ đảo đảo thể thao và truyền thông năm 2027.",
+        "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 24 Dec 2026 14:18:35 GMT"
+      },
+      {
+        "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+        "titleVi": "Khoảng trống bảo hiểm thương tật nhìn từ các phim Giáng sinh như 'Home Alone'",
+        "summary": "Các nhân vật trong nhiều bộ phim Giáng sinh nổi tiếng như 'Home Alone' hay 'The Santa Clause' thường xuyên gặp vô số tai nạn. Điều này phản ánh thực tế người lao động dễ rơi vào rủi ro gián đoạn thu nhập nếu thiếu bảo hiểm thương tật.",
+        "why": "Nhân vật trong hai bộ phim 'Home Alone' và 'The Santa Clause' liên tục gặp tai nạn nguy hiểm cũng như sự cố ngã mái nhà.",
+        "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 24 Dec 2026 13:15:01 GMT"
       },
       {
         "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-        "titleVi": "Donald Trump ký ban hành luật nông nghiệp mới",
-        "summary": "Donald Trump đã ký luật nông nghiệp mới giúp củng cố an sinh ngành nông nghiệp và hoãn việc cắt giảm trợ cấp thực phẩm SNAP. Đạo luật mang lại lợi ích cho ngành sản xuất ethanol, thịt bò Mỹ và người nhận hỗ trợ.",
-        "why": "Đây là dự luật nông nghiệp đầu tiên được ký ban hành kể từ năm 2018.",
+        "titleVi": "Trump ký luật nông nghiệp vào pháp luật, củng cố mạng an toàn nông nghiệp và trì hoãn cắt",
+        "summary": "Các người thắng lợi trong luật nông nghiệp đầu tiên kể từ 2018 bao gồm ethanol, nhà sản xuất thịt Mỹ và người nhận trợ giúp ăn uống SNAP.",
+        "why": "Trump ký luật nông nghiệp vào pháp luật, củng cố mạng an toàn nông nghiệp và trì hoãn cắt SNAP.",
         "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
         "source": "CNBC",
         "publishedAt": "Wed, 23 Dec 2026 22:19:53 GMT"
       },
       {
-        "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-        "titleVi": "Lãnh thổ dầu Rosebank gây tranh cãi nhấn mạnh căng thẳng năng lượng toàn cầu",
-        "summary": "Lãnh thổ dầu Rosebank tại Biển Bắc đã trở thành bài kiểm tra cho chính phủ về cách cân bằng kinh tế và biến đổi khí hậu.",
+        "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+        "titleVi": "Các bang khởi động chương trình hoàn tiền năng lượng cho nhà ở sau khoảng nghỉ - Một số ng",
+        "summary": "Phòng Năng lượng đã phê duyệt chương trình hoàn tiền năng lượng cho nhiều bang kể từ tháng 7, sau một khoảng nghỉ khi chính phủ Trump lên nắm quyền.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+        "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 24 Dec 2026 06:07:43 GMT"
+        "publishedAt": "Wed, 23 Dec 2026 13:15:02 GMT"
       },
       {
-        "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-        "titleVi": "Chia sẻ công ty mẹ Golden State Warriors đạt mức giá khoảng 11 tỷ USD",
-        "summary": "Cổ phần giới hạn 7% của tập đoàn Golden State, sở hữu đội NBA Warriors và WNBA Valkyries, đang được bán khoảng 700 triệu USD.",
+        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "titleVi": "Nhờ mượn tiền gia đình trước Tết an lí?",
+        "summary": "Một người tham gia chương trình 12 bước khuyên không nên cho mượn tiền gia đình vì việc cho mượn (enabling) là điều họ không làm.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 24 Dec 2026 00:27:47 GMT"
-      },
-      {
-        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-        "titleVi": "Con gái 39 tuổi có thu nhập 115.000 USD, sống thuê miễn phí, 30.000 USD cho hưu trí, có qu",
-        "summary": "Một người trẻ 39 tuổi có thu nhập 115.000 USD và sống thuê miễn phí nhưng chỉ có 30.000 USD cho hưu trí, đặt câu hỏi liệu đã quá muộn để bù đắp khi đơn vị công ty không có chương trình hưu trí.",
-        "why": "Người trẻ 39 tuổi chỉ có 30.000 USD cho hưu trí.",
-        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Thu, 24 Dec 2026 00:45:00 GMT"
+        "publishedAt": "Thu, 24 Dec 2026 16:46:00 GMT"
       },
       {
         "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-        "titleVi": "Người bán bất động sản 2,5 triệu USD hỏi cách thay thế thu nhập thuê 150.000 USD/year",
-        "summary": "Một người đã bán bất động sản 2,5 triệu USD và chỉ có thu nhập từ Bảo Xã xã bắt đầu nhận tại 62 tuổi, hỏi cách thay thế thu nhập thuê 150.000 USD/year.",
+        "titleVi": "Tôi vừa bán bất động sản 2,5 triệu USD, thế nào để thay thế thu nhập thuê 150.000 USD/year",
+        "summary": "Người bán cho biết chỉ có thu nhập từ Bảo cấp Social Security bắt đầu từ 62 tuổi, không có nguồn thu nhập khác.",
         "why": "",
         "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Thu, 24 Dec 2026 00:45:00 GMT"
+        "publishedAt": "Thu, 24 Dec 2026 16:30:00 GMT"
       }
     ]
   }
