@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:51:45.016Z",
+  "updatedAt": "2026-12-25T06:47:22.001Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,51 +8,51 @@
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "stars": 24009,
+      "stars": 24316,
       "language": "",
-      "purpose": "Giấy phép mã nguồn mở kiểu MIT cho phép mọi người sử dụng trừ Anthropic (Claude)."
+      "purpose": "Trợ lý AI viết code ngay trong trình soạn thảo, không cho phép Anthropic, PBC"
     },
     {
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "stars": 4108,
+      "stars": 4341,
       "language": "Python",
-      "purpose": "Bộ sưu tập mẫu tương tác giao diện, hiệu ứng chuyển động và hướng dẫn thiết kế UI."
-    },
-    {
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": 3787,
-      "language": "Python",
-      "purpose": "Engine dựng hình và render 3D siêu nhẹ dành riêng cho các agent AI."
+      "purpose": "Sưu tập các tương tác UI thực tế, các mẫu chuyển động và hướng dẫn thiết kế cho thiết kế và lập trình."
     },
     {
       "name": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "stars": 2540,
+      "stars": 2747,
       "language": "Swift",
-      "purpose": "Trợ lý AI tự điều khiển máy tính macOS offline, tự hiểu màn hình và đề xuất thao tác."
+      "purpose": "Ứng dụng macOS dùng AI để tương tác với màn hình, đề xuất hành động mà không gửi dữ liệu lên đám mây."
     },
     {
-      "name": "Taichu-AI/ZDTaichu5.1-4B",
-      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-      "stars": 2523,
-      "language": "Python",
-      "purpose": "Mô hình AI đa phương thức giúp nhận thức thế giới thực và điều khiển hành động robot."
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "stars": 2625,
+      "language": "Go",
+      "purpose": "Cung cấp agent AI và ứng dụng GUI cho herdr trên macOS, Windows, Linux, iPhone và Android."
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "stars": 2194,
+      "language": "",
+      "purpose": ""
     },
     {
       "name": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "stars": 2142,
+      "stars": 2166,
       "language": "Python",
-      "purpose": "Script cài chứng thư FairPlay từ 3uTools để ký và giữ vĩnh viễn ứng dụng bị gỡ."
+      "purpose": "Script độc lập cài đặt FairPlay creds cho 3uTools, cho phép ký ký mã영구 cho ứng dụng đã bị xóa từ danh sách."
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "pollinations-openai"
 }
