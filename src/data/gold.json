@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T22:16:55.848Z",
+  "updatedAt": "2026-12-25T02:40:38.488Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-24T18:30:03.000Z",
+  "sourceTime": "2026-12-25T02:00:03.000Z",
   "world": {
     "priceUsdPerOz": 3636.08,
     "changeUsd": 1.6300000000001091
@@ -20,9 +20,9 @@
     {
       "code": "PQHNVM",
       "name": "PNJ Hà Nội",
-      "buy": 131000000,
+      "buy": 131500000,
       "sell": 135500000,
-      "changeBuy": 0,
+      "changeBuy": 500000,
       "changeSell": 0,
       "unit": "đồng/lượng"
     },
