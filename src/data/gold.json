@@ -1,40 +1,13 @@
 {
-  "updatedAt": "2026-12-26T14:31:01.675Z",
+  "updatedAt": "2026-12-26T19:11:01.294Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-25T17:00:05.000Z",
+  "sourceTime": "2026-12-26T17:00:05.000Z",
   "world": {
     "priceUsdPerOz": 3636.08,
     "changeUsd": 0
   },
   "items": [
-    {
-      "code": "PQHN24NTT",
-      "name": "PNJ 24K",
-      "buy": 130500000,
-      "sell": 134000000,
-      "changeBuy": 0,
-      "changeSell": 0,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "PQHNVM",
-      "name": "PNJ Hà Nội",
-      "buy": 130500000,
-      "sell": 135500000,
-      "changeBuy": 0,
-      "changeSell": 0,
-      "unit": "đồng/lượng"
-    },
-    {
-      "code": "VIETTINMSJC",
-      "name": "ViettinBank SJC",
-      "buy": 134300000,
-      "sell": 136300000,
-      "changeBuy": 0,
-      "changeSell": 0,
-      "unit": "đồng/lượng"
-    },
     {
       "code": "SJL1L10",
       "name": "SJC 9999 (vàng miếng)",
@@ -54,6 +27,15 @@
       "unit": "đồng/lượng"
     },
     {
+      "code": "VIETTINMSJC",
+      "name": "ViettinBank SJC",
+      "buy": 134300000,
+      "sell": 136300000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
       "code": "BTSJC",
       "name": "Bảo Tín SJC",
       "buy": 130400000,
@@ -67,6 +49,24 @@
       "name": "Bảo Tín 9999",
       "buy": 130400000,
       "sell": 134400000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "PQHN24NTT",
+      "name": "PNJ 24K",
+      "buy": 130500000,
+      "sell": 134000000,
+      "changeBuy": 0,
+      "changeSell": 0,
+      "unit": "đồng/lượng"
+    },
+    {
+      "code": "PQHNVM",
+      "name": "PNJ Hà Nội",
+      "buy": 130500000,
+      "sell": 135500000,
       "changeBuy": 0,
       "changeSell": 0,
       "unit": "đồng/lượng"
