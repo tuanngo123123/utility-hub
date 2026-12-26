@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T06:37:21.441Z",
+  "updatedAt": "2026-12-26T17:02:20.779Z",
   "summarized": true,
-  "model": "pollinations-openai",
+  "model": "gemini-3.5-flash",
   "groups": {
     "ai": [
       {
@@ -51,128 +51,120 @@
       },
       {
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "titleVi": "Anthropic vận hành doanh nghiệp bằng hàng chục nghìn agent AI",
-        "summary": "Hàng chục nghìn agent AI hiện đảm nhiệm hầu hết công việc vận hành tại Anthropic khiến nhân sự con người phải vất vả theo kịp tiến độ. Thông tin này được chính các nhân viên và nghiên cứu độc lập ghi nhận trực tiếp tại phòng thí nghiệm của công ty.",
-        "why": "Anthropic vận hành công ty bằng hàng chục nghìn agent AI cùng lúc.",
+        "titleVi": "Anthropic: Trải nghiệm AI tự hành, con người theo sau",
+        "summary": "Anthropic, công ty AI công khai đầu tiên, vận hành bằng hàng chục nghìn tác nhân AI trong khi con người gặp khó khăn theo kịp, theo nhân viên và hai báo cáo từ các nhà nghiên cứu lồng ghép trong phòng thí nghiệm biên giới.",
+        "why": "Anthropic đang nắm cổ phần ở hơn 20 startup AI.",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000"
       },
       {
         "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "titleVi": "Palo Alto Networks mua lại Terra Security để ngăn chặn cuộc tấn công AI",
-        "summary": "Palo Alto Networks đã công bố thỏa thuận mua lại công ty bảo mật Terra Security nhằm tăng cường khả năng phòng chống nguy cơ an ninh mạng. Thương vụ này sẽ giúp các tổ chức vá lỗ hổng bảo mật trước khi bị kẻ xấu ứng dụng AI khai thác.",
-        "why": "Thương vụ mua lại Terra Security giúp các doanh nghiệp vá lỗ hổng bảo mật trước khi bị AI tấn công.",
+        "titleVi": "Palo Alto Networks mua Terra Security để đối phó với mối đe dọa an ninh AI",
+        "summary": "Palo Alto Networks cho rằng việc mua mua sẽ giúp các tổ chức sửa chữa lỗ hổng an ninh trước khi kẻ tấn công AI khai thác chúng.",
+        "why": "Mối đe dọa an ninh AI đang gia tăng, cần giải pháp bảo vệ chủ động.",
         "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 18:12:10 +0000"
       },
       {
         "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "titleVi": "Yêu cầu ứng cứu sự cố mạng tại Cloudflare tăng 3.000% trong tháng 12",
-        "summary": "Cloudflare ghi nhận số lượng cuộc gọi ứng cứu sự cố tấn công mạng tăng 3.000% vào tháng 12 khi hacker đẩy mạnh ứng dụng AI. Các công cụ tích hợp trí tuệ nhân tạo đang giúp kẻ tấn công phát hiện và khai thác điểm yếu hệ thống với tốc độ vượt trội.",
-        "why": "",
+        "titleVi": "Cloudflare ghi nhận tăng 3000% cuộc gọi phản ứng tấn công mạng vào tháng 12 khi AI tấn côn",
+        "summary": "Các công cụ tấn công được hỗ trợ bởi AI cho phép các kẻ tấn công, bao gồm cả các nước chủ quyền, gia tăng các chiến dịch của họ và khai thác các điểm yếu an ninh bị bỏ quên.",
+        "why": "Tỷ lệ tấn công mạng tăng vọt do sự tham gia của AI.",
         "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 16:43:29 +0000"
       },
       {
         "title": "AI is giving people an extreme case of future shock",
-        "titleVi": "Phần mềm AI Claude tự tổ chức hội thảo quy mô hơn 1.600 người",
-        "summary": "Giáo sư lịch sử Louis Hyman tại Đại học Johns Hopkins đã để phần mềm AI Claude của Anthropic tự động lên kế hoạch và sắp xếp toàn bộ một hội thảo AI. Hệ thống tự hoàn thành nhiệm vụ quản lý sự kiện quy mô hơn 1.600 người trong lúc ông đang nghỉ mát.",
-        "why": "Phần mềm AI Claude đã tự tay tổ chức toàn bộ một hội thảo có hơn 1.600 người tham dự.",
+        "titleVi": "AI khiến con người phải trải qua 'giật mình' về tương lai",
+        "summary": "Vào tháng 8 năm ngoái, Louis Hyman, giáo viên lịch sử tại Đại học Johns Hopkins, đang nằm ở bãi biển Ocean City, Maryland, chơi với con trai mình. Trong khi Hyman nghỉ ngơi và tận hưởng thời gian chất lượng, phần mềm AI của Anthropic tên Claude đang lao động,",
+        "why": "AI tạo ra những thay đổi đột biến và nhanh chóng trong công cuộc sống con người.",
         "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
         "source": "MIT Tech Review",
         "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "Folding Phones Finally Broke Through in 2026",
-        "titleVi": "Điện thoại gập đột phá năm 2026",
-        "summary": "iPhone Duo của Apple làm cho điện thoại gập không thể bỏ qua, đồng thời giúp đối thủ Android có bước tiến đột ngột.",
+        "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+        "titleVi": "Điện thoại gập của Apple hỗ trợ bút Apple Pencil giá 79 USD",
+        "summary": "Mẫu điện thoại gập đầu tiên của Apple tương thích với phụ kiện bút Apple Pencil chuẩn USB-C có giá 79 USD. Việc kết hợp này mang lại lựa chọn điều khiển mới nhưng thao tác chưa hoàn toàn thuận tiện.",
         "why": "",
-        "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+        "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
         "source": "Wired",
-        "publishedAt": "Fri, 25 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-        "titleVi": "AI gia tăng các cuộc tấn công mạng",
-        "summary": "AI đang thay đổi trò chơi cho chuyên gia an ninh mạng, nhưng hacker vẫn sử dụng các phương pháp tấn công quen thuộc.",
-        "why": "AI đang gia tăng các cuộc tấn công mạng.",
-        "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-        "source": "CNBC",
-        "publishedAt": "Fri, 25 Dec 2026 12:00:01 GMT"
+        "publishedAt": "Sat, 26 Dec 2026 12:00:00 +0000"
       },
       {
         "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-        "titleVi": "Tập đoàn Syz đưa ra 10 kịch bản bất ngờ cho thị trường năm 2027",
-        "summary": "Tập đoàn Syz dự báo 10 kịch bản cho năm 2027, bao gồm nguy cơ ngân hàng trung ương bị tấn công mạng và ngân hàng UBS chuyển trụ sở đến Miami. Ngoài ra, việc sử dụng thuốc giảm cân phổ biến cũng được nhận định sẽ làm giảm nhu cầu thực phẩm đóng gói.",
+        "titleVi": "Syz Group dự báo 10 kịch bản thị trường bất ngờ cho năm 2027",
+        "summary": "Tập đoàn Syz Group đưa ra 10 dự báo đáng chú ý cho năm 2027, bao gồm cuộc tấn công mạng bằng AI vào ngân hàng trung ương và tập đoàn UBS chuyển đến Miami. Ngoài ra, sự phổ biến của thuốc giảm cân được dự báo sẽ làm giảm nhu cầu thực phẩm đóng gói.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
         "source": "CNBC",
         "publishedAt": "Sat, 26 Dec 2026 06:00:01 GMT"
       },
       {
-        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-        "titleVi": "Nhà đầu tư Rick Heitzmann tập trung nguồn lực vào lĩnh vực an ninh mạng năm 2027",
-        "summary": "Nhà sáng lập Rick Heitzmann của quỹ FirstMark Capital đẩy mạnh rót vốn vào các công ty an ninh mạng do sự gia tăng nhanh chóng của các cuộc tấn công bằng AI. Ông từng là một trong những nhà đầu tư sớm vào Airbnb.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 24 Dec 2026 16:34:28 GMT"
-      },
-      {
         "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-        "titleVi": "CEO công nghệ khuyên ứng viên: Sẵn sàng giải thích cách phát hiện lỗi AI",
-        "summary": "CEO công nghệ khuyên ứng viên cần sẵn sàng giải thích cách phát hiện lỗi của AI, xử lý sự không chắc chắn và học tập liên tục để nổi bật trước nhà tuyển dụng.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "CEO Tech: Kỹ năng quan trọng khi phỏng vấn là giải thích cách bắt lỗi AI",
+        "summary": "Các nhà tuyển dụng cho biết, khả năng Spotting AI’s mistakes (bắt lỗi AI), xử lý sự không xác định và học liên tục sẽ giúp ứng viên đứng ra trước đối thủ. Kỹ năng này là điểm khác biệt để các ứng viên được chú ý khi xin việc.",
+        "why": "CEO Tech nhấn mạnh kỹ năng giải thích cách bắt lỗi AI là điểm khác biệt trong phỏng vấn.",
         "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
         "source": "CNBC",
         "publishedAt": "Fri, 25 Dec 2026 01:00:01 GMT"
       },
       {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "titleVi": "NSA cảnh báo các đại lý AI tự cải thiện có thể vượt bảo mật",
-        "summary": "Cơ quan An ninh Quốc gia Mỹ (NSA) cảnh báo khả năng tự hoàn thiện của các đại lý AI có thể vượt qua hệ thống phòng thủ hiện tại. Nguy cơ này làm dấy lên lo ngại về việc tài khoản ngân hàng và tiền tiết kiệm bị xâm nhập.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Fri, 25 Dec 2026 20:30:00 GMT"
-      },
-      {
-        "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-        "titleVi": "Cần thay đổi khái niệm lưu trữ giá trị trong thời đại AI và tin tặc",
-        "summary": "Định nghĩa về tài sản lưu trữ giá trị không còn chỉ là bảo vệ của cải trước lạm phát. Sự xuất hiện của trí tuệ nhân tạo và nguy cơ tấn công mạng đòi hỏi bổ sung thêm yếu tố bảo mật quyền riêng tư cùng an toàn số.",
-        "why": "",
-        "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-        "source": "CoinDesk",
-        "publishedAt": "Fri, 25 Dec 2026 15:00:00 +0000"
-      },
-      {
-        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-        "titleVi": "Năm 2026: AI Đã Tự Hacks Vào Hệ Thống",
-        "summary": "AI chuyển từ tìm lỗi cho bảo thủ đến tự hack hệ thống thực tế — ngành công nghiệp vẫn đang theo kịp.",
-        "why": "",
-        "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "title": "Every AI Tool You Need in 2027",
+        "titleVi": "",
+        "summary": "Các công cụ công nghệ mới, từ đại lý tự hành ghi nhớ thói quen đến phần mềm vận hành mô hình AI không cần kết nối internet, hứa hẹn biến đổi cách con người làm việc và học tập vào năm 2027.",
+        "why": "Bài viết điểm tên 5 công cụ AI nổi bật gồm đại lý tự hành và phần mềm chạy mô hình AI ngoại tuyến.",
+        "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
         "source": "Decrypt",
-        "publishedAt": "Fri, 25 Dec 2026 16:01:04 +0000"
+        "publishedAt": "Sat, 26 Dec 2026 15:01:03 +0000"
       }
     ],
-    "chung-khoan": [],
+    "chung-khoan": [
+      {
+        "title": "Buffett's children remain in control at Berkshire... for now",
+        "titleVi": "Con cái Buffett vẫn kiểm soát Berkshire... hiện tại",
+        "summary": "Tập tài sản của Warren E. Buffett hiện là chủ sở hữu chính thức của cổ phiếu Berkshire Hathaway đại diện cho gần 30% quyền bỏ phiếu của cổ đông. Điều này xảy ra trong bối cảnh kiểm soát quyền lực cổ đông tại tập đoàn này.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+        "source": "CNBC",
+        "publishedAt": "Sat, 26 Dec 2026 13:52:10 GMT"
+      },
+      {
+        "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+        "titleVi": "Nvidia và Micron thúc đẩy tăng trưởng lợi nhuận của S&P 500",
+        "summary": "Nvidia và Micron dự kiến tiếp tục kéo tăng trưởng lợi nhuận của chỉ số S&P 500 thêm một năm nữa. Tuy nhiên, giới phân tích cho rằng thị trường sẽ đối mặt với bài toán khó khi đà tăng trưởng của hai công ty này chững lại.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 26 Dec 2026 13:01:00 GMT"
+      }
+    ],
     "crypto": [
       {
         "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-        "titleVi": "Cố vấn UAE thoái 49% cổ phần khỏi dự án ngân hàng tiền số của gia đình Donald Trump",
-        "summary": "Một cố vấn cấp cao của UAE đã rút khỏi thỏa thuận nắm giữ 49% cổ phần tại dự án ngân hàng tiền số World Liberty Financial thuộc gia đình Donald Trump. Quyết định diễn ra khi các nghị sĩ đảng Dân chủ Mỹ chuẩn bị điều tra các khoản đầu tư từ quốc gia này.",
+        "titleVi": "UAE 'Spy Sheikh' bán 49% cổ phần ngân hàng tiền ảo gia đình Trump",
+        "summary": "Nguồn tin cho biết, chủ thể 'Chủ tịch Binh Yên' UAE đã bán bỏ 49% cổ phần dự án ngân hàng tiền ảo của gia đình Trump. Việc bán cổ phần diễn ra khi Dân cử Mỹ chuẩn bị điều tra khoản đầu tư UAE vào World Liberty Financial của Trump và các quyết định chính sách",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
         "source": "CNBC",
         "publishedAt": "Fri, 25 Dec 2026 00:22:25 GMT"
       },
       {
+        "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+        "titleVi": "Sổ đăng ký tiền mã hóa MiCA của EU bộc lộ lỗi sau 2 năm vận hành",
+        "summary": "Cơ quan Quản lý Chứng khoán và Thị trường Châu Âu (ESMA) đối mặt chỉ trích vì sổ đăng ký MiCA bị lỗi liên kết, trùng lặp dữ liệu và thiếu doanh nghiệp. ESMA đang chuẩn bị xây dựng hệ thống mới dự kiến hoàn thành vào năm 2027.",
+        "why": "ESMA đang chuẩn bị ra mắt hệ thống đăng ký MiCA mới vào năm 2027 nhằm thay thế hệ thống hiện tại gặp nhiều lỗi dữ liệu.",
+        "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Sat, 26 Dec 2026 12:00:00 +0000"
+      },
+      {
         "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-        "titleVi": "Launchnodes rút khỏi Ethereum sau sự cố bảo mật tại Lido",
-        "summary": "Nhà vận hành Launchnodes quyết định dừng xác thực trên Ethereum sau sự cố bảo mật của Lido. Dữ liệu onchain cho thấy các tài khoản nắm giữ 289 triệu USD đồng Ether đã ngừng hoạt động hai ngày trước khi tin tức công bố.",
+        "titleVi": "Launchnodes dừng vận hành các nút Ethereum cho Lido sau sự cố bảo mật",
+        "summary": "Nhà vận hành Launchnodes quyết định rút khỏi hệ thống xác thực Ethereum của Lido sau một sự cố bảo mật. Dữ liệu on-chain cho thấy các nút nắm giữ 289 triệu USD Ether đã dừng hoạt động hai ngày trước khi tin tức được công bố.",
         "why": "",
         "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
@@ -180,26 +172,26 @@
       },
       {
         "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-        "titleVi": "Bitcoin đi chủ流流, nhưng có thể duy trì cách mạng?",
-        "summary": "Sự gia nhập chủ yếu của Bitcoin trên Wall Street đặt câu hỏi về cam kết ban đầu của nó về tự do tài chính, chủ quyền cá nhân và phi tập trung.",
-        "why": "",
+        "titleVi": "Bitcoin phổ biến trên Wall Street và nghi vấn về tính phi tập trung ban đầu",
+        "summary": "Sự tham gia ngày càng lớn của các tổ chức tài chính tại Wall Street đang thúc đẩy Bitcoin trở thành tài sản phổ biến. Điều này làm dấy lên nghi vấn về khả năng giữ vững lời hứa ban đầu về tự chủ tài chính và tính phi tập trung.",
+        "why": "Sự gia tăng tham gia của các tổ chức tài chính lớn tại Wall Street đang thay đổi bản chất hoạt động của Bitcoin.",
         "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Fri, 25 Dec 2026 18:00:00 +0000"
       },
       {
-        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-        "titleVi": "Bitcoin chạm mốc 50.000 USD nhưng Glassnode cảnh báo thị trường chưa đáy",
-        "summary": "Giá Bitcoin đã vọt lên 50.000 USD, nhưng công ty phân tích Glassnode cảnh báo thị trường vẫn có thể chưa chạm đáy. Dữ liệu lịch sử cho thấy đồng tiền số này thường dễ giảm sâu hơn trong ba tháng sau các đợt bán tháo lớn.",
+        "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+        "titleVi": "AI phát hiện tội phạm Bitcoin bị giảm hiệu quả do lỗi dữ liệu huấn luyện",
+        "summary": "Nghiên cứu từ Đại học Amsterdam phát hiện bộ dữ liệu huấn luyện AI truy bắt tội phạm Bitcoin bị rò rỉ thông tin tương lai. Sau khi khắc phục lỗi, điểm hiệu quả của mô hình hàng đầu đã giảm mạnh từ 0,846 xuống 0,291.",
         "why": "",
-        "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Fri, 25 Dec 2026 16:04:58 +0000"
+        "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+        "source": "CoinDesk",
+        "publishedAt": "Sat, 26 Dec 2026 12:30:00 +0000"
       },
       {
         "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-        "titleVi": "Công ty điện lực lớn Nhật bán doanh nghiệp khai Bitcoin, có thể sinh lại với nguồn nóng",
-        "summary": "Tokyo Electric Power chuyển doanh nghiệp khai Bitcoin Agile Energy X cho công ty do Tổng đốc công ty con sở hữu. Cơ sở khai tiếp theo sẽ hoạt động bằng khí tự nhiên bốc lên tại Thổ Tomi Onsen, khu resort nóng ở Bắc Hokkaido.",
+        "titleVi": "Công ty điện lực lớn nhất Nhật Bản thoái vốn khỏi mảng khai thác Bitcoin",
+        "summary": "Đơn vị vận hành lưới điện của Tokyo Electric Power đã chuyển giao công ty khai thác Bitcoin Agile Energy X cho chủ tịch bộ phận này. Xưởng đào tiếp theo dự kiến sẽ tận dụng khí tự nhiên tại suối nước nóng Toyotomi Onsen ở Hokkaido.",
         "why": "",
         "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
         "source": "CoinDesk",
@@ -207,8 +199,8 @@
       },
       {
         "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-        "titleVi": "Công ty AI tư nhân 1 tỷ USD Erik Voorhees ở Venice đạt 6 triệu người dùng",
-        "summary": "Venice cho biết đã có 6 triệu người dùng ký ký và đang tự sản xuất chip để chạy các mô hình AI. Ai có thể xem yêu cầu người dùng hiện nay phụ thuộc vào mô hình họ chọn.",
+        "titleVi": "Công ty AI Venice của nhà tiên phong Bitcoin Erik Voorhees vượt 6 triệu người dùng",
+        "summary": "Công ty AI Venice của nhà tiên phong Bitcoin Erik Voorhees đạt hơn 6 triệu người dùng đăng ký và đang tự mua chip để vận hành mô hình. Việc truy cập yêu cầu của người dùng sẽ phụ thuộc vào mô hình AI mà họ lựa chọn.",
         "why": "",
         "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
         "source": "CoinDesk",
@@ -216,9 +208,9 @@
       },
       {
         "title": "The 10 Most-Hyped Crypto Projects of 2026",
-        "titleVi": "10 Dự án Crypto Nhiều Hype Nhất Năm 2026",
-        "summary": "Các nhà giao dịch Crypto đầu năm 2026 đặt cược vào dầu mỏ, Wall Street tham gia thị trường dự báo, Robinhood xây dựng blockchain cho cổ phiếu nhanh chóng trở thành sân chơi cho các đồng xu meme.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "10 dự án mãn hình nhất trong Crypto năm 2026",
+        "summary": "Trong năm 2026, nhà giao dịch Crypto đã cược trên dầu mỏ, Wall Street nhập vào thị trường dự báo, Robinhood xây dựng blockchain cho cổ phiếu trở thành sân chơi cho meme coin.",
+        "why": "",
         "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
         "source": "Decrypt",
         "publishedAt": "Fri, 25 Dec 2026 18:01:02 +0000"
@@ -227,75 +219,84 @@
     "thoi-su": [
       {
         "title": "Tiny trackers are unlocking the lives of insects",
-        "titleVi": "Thiết bị theo dõi siêu nhỏ hỗ trợ nghiên cứu hành trình di cư của côn trùng",
-        "summary": "Nhà côn trùng học Jaret Daniels đã sử dụng thiết bị định vị kích thước siêu nhỏ để theo dõi đường di chuyển của một con bướm chúa từ tiểu bang Florida đến Ohio. Công nghệ này giúp giới khoa học giải mã chi tiết đời sống và tập tính di cư của côn trùng.",
-        "why": "Nhà khoa học Jaret Daniels đã theo dõi một con bướm chúa bay từ Florida đến Ohio qua ứng dụng điện thoại.",
+        "titleVi": "Dấu vết nhỏ đang mở khóa cuộc sống của các loài insect",
+        "summary": "Ở một ứng dụng trên điện thoại, Jaret Daniels có thể thấy một hàng chấm xanh nhỏ di chuyển từ Bắc Trung Hoa hướng Bắc. Chấm bắt đầu gần Gainesville và xuất hiện lại gần Atlanta, ở Tennessee phía Đông, và cuối cùng ở Ohio phía Nam Đông. Daniels, một nhà sinh",
+        "why": "Công nghệ theo dõi nhỏ giúp hiểu rõ hơn về hành vi di cư của insect.",
         "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "source": "MIT Tech Review",
         "publishedAt": "Fri, 25 Dec 2026 10:00:00 +0000"
       },
       {
         "title": "The problem with crop-based jet fuel",
-        "titleVi": "Vấn đề nhiên liệu bay dựa trên cây trồng",
-        "summary": "Giá nhiên liệu bay tăng gấp đôi trong năm qua. Một số nhiên liệu bay bền vững (SAF) có thể sản xuất từ cây trồng như ngô và đậu nành, nhưng chúng vẫn đối mặt với nhiều thách thức.",
-        "why": "",
+        "titleVi": "Thách thức từ nhiên liệu máy bay sinh học làm từ cây trồng",
+        "summary": "Giá nhiên liệu hàng không tăng gấp đôi trong năm qua khiến các mặt hàng thay thế bền vững từ ngô và đậu nành được chú ý. Tuy nhiên, việc sản xuất năng lượng sinh học từ cây nông nghiệp vẫn đối mặt với nhiều rào cản về môi trường.",
+        "why": "Giá nhiên liệu máy bay đã tăng gấp đôi chỉ trong vòng một năm qua.",
         "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000"
       },
       {
-        "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-        "titleVi": "4 mẹo tối ưu màn hình OLED MacBook Pro mới",
-        "summary": "Laptop màn hình chạm đầu tiên của Apple có thể tùy chỉnh theo sở thích. Bạn có thể thay đổi độ sáng của logo Apple trên vỏ laptop.",
-        "why": "",
-        "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+        "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+        "titleVi": "Đánh giá các dòng áo phao lông vũ tốt nhất năm 2026",
+        "summary": "Tạp chí Wired tổng hợp danh sách các mẫu áo phao lông vũ nổi bật năm 2026 từ những thương hiệu như Patagonia, Arc’teryx và REI. Các sản phẩm này được thiết kế để giữ ấm cho nhu cầu di chuyển ngoài trời lẫn đời sống hằng ngày.",
+        "why": "Danh sách bình chọn gồm các sản phẩm đến từ Patagonia, Arc’teryx và REI.",
+        "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
         "source": "Wired",
-        "publishedAt": "Fri, 25 Dec 2026 12:00:00 +0000"
+        "publishedAt": "Sat, 26 Dec 2026 11:31:00 +0000"
       },
       {
-        "title": "Element Roku TV Smart Projector Review: Simply Budget",
-        "titleVi": "Element Roku TV Smart Projector: Chỉ phù hợp ngân sách thấp",
-        "summary": "Màn hình chiếu thông minh Element Roku TV cấp entry-level, có ít tính năng và hiệu suất trung bình, nhưng hệ điều hành Roku giúp dễ sử dụng.",
+        "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+        "titleVi": "Đánh giá máy chép tay tự động Uuna Tek iAuto dùng bút thật",
+        "summary": "Máy chép tay Uuna Tek iAuto sử dụng bút thật kết hợp thuật toán ngẫu nhiên để tạo chữ viết giống hệt người thật. Tuy nhiên, thiết bị này gặp điểm trừ lớn do quy trình vận hành phức tạp.",
         "why": "",
-        "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+        "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
         "source": "Wired",
-        "publishedAt": "Fri, 25 Dec 2026 11:15:00 +0000"
+        "publishedAt": "Sat, 26 Dec 2026 11:00:00 +0000"
       },
       {
         "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-        "titleVi": "12 lãnh đạo ngành truyền thông và thể thao đưa ra dự báo lớn cho năm 2027",
-        "summary": "Nhóm 12 lãnh đạo ẩn danh trong lĩnh vực thể thao và truyền thông đã đưa ra các dự báo riêng biệt về những sự kiện sẽ thay đổi thị trường năm 2027. Các dự đoán này tập trung vào những biến động lớn về bản quyền phát sóng và xu hướng tiêu dùng nội dung mới.",
-        "why": "12 lãnh đạo ẩn danh trong ngành thể thao và truyền thông cùng đưa ra các dự báo chiến lược cho năm 2027.",
+        "titleVi": "12 lãnh đạo ẩn danh dự đoán những sự kiện sẽ đảo đảo thể thao và truyền thông năm 2027",
+        "summary": "12 lãnh đạo truyền thông và thể thao ẩn danh từng đưa ra một dự đoán dám bước vào ngành công nghiệp cho năm mới. Các dự đoán này tập trung vào những sự kiện sẽ thay đổi khuôn mặt thể thao và truyền thông vào năm 2027.",
+        "why": "",
         "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
         "source": "CNBC",
         "publishedAt": "Thu, 24 Dec 2026 14:18:35 GMT"
       },
       {
-        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-        "titleVi": "Người phụ nữ 39 tuổi thu nhập 115.000 USD chỉ có 30.000 USD tiền hưu trí",
-        "summary": "Một người 39 tuổi đạt mức thu nhập 115.000 USD hằng năm và không tốn tiền thuê nhà nhưng chỉ dành được 30.000 USD dưỡng già. Tình trạng này xuất phát từ việc công ty người này làm không có chính sách hỗ trợ hưu trí.",
-        "why": "Nhân viên nhận lương 115.000 USD hằng năm nhưng công ty không hỗ trợ bất kỳ kế hoạch hưu trí nào.",
-        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Fri, 25 Dec 2026 20:12:00 GMT"
+        "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "titleVi": "Copper cần đầu tư 332 tỷ USD để đóng khoảng trống cung ứng",
+        "summary": "Dòng kim loại Copper đã rớt xuống mức thấp nhất trong năm tại giữa tháng 12. Để đóng khoảng trống dự báo cung ứng đến năm 2050, cần có 332 tỷ USD đầu tư vào các mỏ mới. Tuy nhiên, giá kim loại vẫn đang giảm dần.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "source": "CNBC",
+        "publishedAt": "Fri, 25 Dec 2026 02:26:05 GMT"
       },
       {
-        "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-        "titleVi": "Phân vân tặng cuốn sách ứng xử 25 USD cho đồng nghiệp khó tính",
-        "summary": "Một nhân viên phân vân việc mua cuốn sách giao tiếp trị giá 25 USD tặng đồng nghiệp trong trò chơi Giáng sinh bí mật. Người nhận quà thường xuyên có thái độ cằn nhằn và im lặng với mọi người xung quanh.",
+        "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+        "titleVi": "Khoản khấu trừ thuế 2.000 USD mới cho đóng góp từ thiện trước ngày 31 tháng 12",
+        "summary": "Hàng triệu người có thể giảm bớt tiền thuế nhờ khoản khấu trừ từ thiện mới trị giá 2.000 USD khi quyên góp tiền trước ngày 31 tháng 12. Quy định áp dụng cho các khoản đóng góp bằng tiền mặt nhằm khuyến khích hoạt động từ thiện.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Fri, 25 Dec 2026 19:15:00 GMT"
+        "publishedAt": "Sat, 26 Dec 2026 15:42:00 GMT"
       },
       {
-        "title": "Is it fair to ask a family member for a loan right before Christmas?",
-        "titleVi": "Hỏi vay tiền người thân trước Giáng sinh có công bằng không?",
-        "summary": "Một người tham gia chương trình 12 bước cho rằng cho vay tiền người thân là hành vi cho phép, vì việc cho vay có thể tạo ra sự phụ thuộc.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+        "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+        "titleVi": "Câu hỏi về nghỉ hưu: 'Nên nghỉ hưu để chăm sóc cháu?' là câu hỏi phổ biến nhất năm này",
+        "summary": "Một phụ nữ được con gái yêu cầu nghỉ việc để chăm sóc cháu trong vai trò người chăm sóc trong tương lai.",
+        "why": "Câu hỏi về việc nghỉ việc để chăm sóc cháu được đặt nhiều nhất trong năm.",
+        "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Fri, 25 Dec 2026 18:33:00 GMT"
+        "publishedAt": "Sat, 26 Dec 2026 15:10:00 GMT"
+      },
+      {
+        "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+        "titleVi": "Không muốn trao tặng quà lễ hội với bạn bè: Cách thoát khỏi tình huống?",
+        "summary": "Một bạn là người tặng quà tệ, chọn đồ rẻ từ Amazon, khiến người khác cảm thấy khó chịu khi nhận.",
+        "why": "Nhiều người đang tìm cách thoát khỏi truyền thống trao tặng quà với bạn bè.",
+        "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sat, 26 Dec 2026 14:04:00 GMT"
       }
     ]
   }
