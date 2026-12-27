@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:55:39.748Z",
+  "updatedAt": "2026-12-27T06:19:24.954Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,22 @@
   ],
   "items": [
     {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "group": "crypto",
+      "publishedAt": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch",
@@ -95,22 +111,6 @@
       "group": "ai",
       "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000",
       "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Wed, 23 Dec 2026 18:12:10 +0000",
-      "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -161,20 +161,28 @@
       "description": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use."
     },
     {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 26 Dec 2026 21:04:40 GMT",
+      "description": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options."
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Sun, 27 Dec 2026 06:00:01 GMT",
+      "description": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts."
+    },
+    {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "source": "CNBC",
       "group": "ai",
       "publishedAt": "Sat, 26 Dec 2026 06:00:01 GMT",
       "description": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand"
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "source": "CNBC",
-      "group": "crypto",
-      "publishedAt": "Fri, 25 Dec 2026 00:22:25 GMT",
-      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
     },
     {
       "title": "Buffett's children remain in control at Berkshire... for now",
@@ -185,6 +193,14 @@
       "description": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power."
     },
     {
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "source": "CNBC",
+      "group": "crypto",
+      "publishedAt": "Fri, 25 Dec 2026 00:22:25 GMT",
+      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
+    },
+    {
       "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
       "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
       "source": "CNBC",
@@ -193,52 +209,44 @@
       "description": "12 anonymous media and sports executives each make one bold industry prediction for the new year."
     },
     {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "source": "CNBC",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 26 Dec 2026 19:58:00 GMT",
+      "description": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Sat, 26 Dec 2026 19:30:00 GMT",
+      "description": "“Her employer does not offer any retirement plan.”"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "group": "ai",
-      "publishedAt": "Fri, 25 Dec 2026 01:00:01 GMT",
-      "description": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
+      "publishedAt": "Sat, 26 Dec 2026 18:45:00 GMT",
+      "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
     },
     {
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Fri, 25 Dec 2026 02:26:05 GMT",
-      "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050."
-    },
-    {
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sat, 26 Dec 2026 15:42:00 GMT",
-      "description": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it."
+      "publishedAt": "Sat, 26 Dec 2026 18:38:00 GMT",
+      "description": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop."
     },
     {
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 26 Dec 2026 15:10:00 GMT",
-      "description": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
-    },
-    {
-      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Sat, 26 Dec 2026 14:04:00 GMT",
-      "description": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’"
-    },
-    {
-      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Sat, 26 Dec 2026 13:01:00 GMT",
-      "description": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions."
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Sat, 26 Dec 2026 18:00:00 +0000",
+      "description": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
     },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
@@ -257,12 +265,12 @@
       "description": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
     },
     {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Fri, 25 Dec 2026 18:00:00 +0000",
-      "description": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 +0000",
+      "description": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price."
     },
     {
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
@@ -281,12 +289,12 @@
       "description": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido."
     },
     {
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "source": "CoinDesk",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "source": "Decrypt",
       "group": "crypto",
-      "publishedAt": "Fri, 25 Dec 2026 17:00:00 +0000",
-      "description": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose."
+      "publishedAt": "Sat, 26 Dec 2026 17:01:03 +0000",
+      "description": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown."
     },
     {
       "title": "Every AI Tool You Need in 2027",
@@ -295,14 +303,6 @@
       "group": "ai",
       "publishedAt": "Sat, 26 Dec 2026 15:01:03 +0000",
       "description": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
-    },
-    {
-      "title": "The 10 Most-Hyped Crypto Projects of 2026",
-      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-      "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Fri, 25 Dec 2026 18:01:02 +0000",
-      "description": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins."
     }
   ]
 }

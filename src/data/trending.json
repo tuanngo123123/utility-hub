@@ -1,56 +1,56 @@
 {
-  "updatedAt": "2026-12-26T16:55:38.840Z",
+  "updatedAt": "2026-12-27T06:19:23.743Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
   "items": [
     {
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 6045,
-      "language": "Go",
-      "purpose": "Trợ lý AI và ứng dụng GUI cho herdr trên macOS, Windows, Linux, iPhone và Android"
-    },
-    {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 5453,
+      "stars": 6761,
       "language": "Rust",
-      "purpose": "Thanh trượt, panel chính, Start và trình chuyển đổi cửa sổ cho Windows 11, viết bằng Rust"
+      "purpose": "Trò chơi bar, panel bắt đầu và chuyển đổi cửa sổ cho Windows 11, viết bằng Rust"
+    },
+    {
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "stars": 6308,
+      "language": "Go",
+      "purpose": "Hộp cỗ AI và ứng dụng GUI cho herdr trên macOS, Windows, Linux, iPhone và Android"
     },
     {
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "stars": 4895,
+      "stars": 5051,
       "language": "Python",
-      "purpose": "Bộ sưu tập các tương tác UI thực tế, các mẫu chuyển động và hướng dẫn thiết kế cho nhà thiết kế và lập trình viên"
+      "purpose": "Hồ sơ UI thực tế được tuyển tập, bao gồm tương tác, mẫu chuyển động và hướng dẫn thiết kế cho nhà thiết kế và nhà phát"
     },
     {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
-      "stars": 2231,
+      "stars": 3305,
       "language": "C",
-      "purpose": "Một studio quay phim viết theo cách 'code-first' bằng Blood"
+      "purpose": "Kho studio sản xuất phim viết code, viết bằng Blood"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 2359,
+      "language": "JavaScript",
+      "purpose": "Trình duyệt đầu tiên viết từ đầu trong Blood, bao gồm HTML, Markdown, chụp ảnh, Playwright, Puppeteer, Selenium và MCP"
     },
     {
       "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "stars": 1660,
+      "stars": 2296,
       "language": "",
-      "purpose": "So sánh chất lượng, tính nhất quán và chi phí kết quả của các tạo hình AI ảnh và video, khám phá công cụ và đọc đánh"
-    },
-    {
-      "name": "vunokfertoas/codex-jailbreak",
-      "url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-      "stars": 1588,
-      "language": "Python",
-      "purpose": "Prompt/guide Codex jailbreak: kỹ năng phá mã Codex, tương thích với Codex jailbreak GitHub, Codex giới hạn破甲, kết nối"
+      "purpose": ""
     }
   ],
   "purposeSummarized": true,
