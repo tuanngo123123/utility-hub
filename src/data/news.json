@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:51:24.284Z",
+  "updatedAt": "2026-12-27T17:31:55.489Z",
   "summarized": true,
   "model": "gemini-3.5-flash",
   "groups": {
@@ -42,8 +42,8 @@
       },
       {
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "titleVi": "Ứng dụng ghi chú Things tích hợp ChatGPT và Claude",
-        "summary": "Ứng dụng quản lý công việc Things vừa bổ sung tích hợp với ChatGPT và Claude, cho phép người dùng tạo việc cần làm, sắp xếp dự án và quản lý lịch trình thông qua trợ lý AI.",
+        "titleVi": "App công việc Things tích hợp ChatGPT và Claude",
+        "summary": "Người dùng có thể yêu cầu trợ lý AI ưa thích tạo công việc, tổ chức dự án và quản lý lịch trình trong Things.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
         "source": "TechCrunch",
@@ -51,44 +51,35 @@
       },
       {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "titleVi": "Sam Altman đề xuất lập cơ quan liên bang giám sát an toàn AI",
-        "summary": "Giám đốc điều hành OpenAI Sam Altman đề xuất chính phủ Mỹ thành lập một cơ quan liên bang mới nhằm giám sát an toàn AI, cho rằng các mô hình hiện đã thông minh hơn con người ở một số khía cạnh quan trọng.",
-        "why": "Sam Altman đăng bài trên mạng xã hội X nhận định các mô hình AI hiện nay đã thông minh hơn con người ở một số khía cạnh.",
+        "titleVi": "Sam Altman đề xuất cơ quan chính phủ mới, nhấn mạnh an toàn AI",
+        "summary": "Altman viết trên X rằng các mô hình AI hiện nay thông minh hơn con người ở một số khía cạnh quan trọng, khẳng định an toàn AI đòi hỏi sự chú ý của chính phủ liên bang.",
+        "why": "Altman nhấn mạnh cần can thiệp của chính phủ liên bang vì AI ngày càng thông minh hơn con người.",
         "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 22:19:38 +0000"
       },
       {
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "titleVi": "Bên trong Anthropic: Hàng chục nghìn agent AI vận hành công ty",
-        "summary": "Báo cáo từ các nhà nghiên cứu độc lập cho biết Anthropic đang được vận hành bởi hàng chục nghìn agent AI, khiến nhân sự con người phải chật vật bắt kịp nhịp độ hoạt động.",
-        "why": "",
+        "titleVi": "Trong Anthropic, AI agents điều hành, con người theo sau",
+        "summary": "Anthropic, công ty AI đầu tiên được công khai giao lưu, hoạt động bởi hàng chục ngàn agent AI trong khi con người đang nỗ lực theo kịp, theo báo cáo của nhân viên và các nhà nghiên cứu độc lập.",
+        "why": "Anthropic vận hành bằng hàng chục ngàn agent AI trong khi con người đang khó khăn theo kịp.",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000"
       },
       {
         "title": "AI is giving people an extreme case of future shock",
-        "titleVi": "AI tạo cú sốc tương lai khi tự tổ chức hội thảo quy mô lớn",
-        "summary": "Phần mềm AI Claude của Anthropic đã tự động điều phối và tổ chức một hội thảo thu hút hơn 1.600 người tham dự, trong khi người phụ trách là giáo sư Louis Hyman đang đi nghỉ dưỡng cùng gia đình.",
-        "why": "Trợ lý AI Claude tự đảm nhiệm việc chuẩn bị sự kiện cho hơn 1.600 người tham gia mà không cần giáo sư trực tiếp can thiệp.",
+        "titleVi": "AI khiến con người bị sốc tương lai cực đoan",
+        "summary": "Louis Hyman chơi cùng con tại Biển Ocean City, Maryland khi phần mềm AI Claude của Anthropic đang tổ chức một cuộc họp AI hơn 1.600 người.",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
         "source": "MIT Tech Review",
         "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-        "titleVi": "Có cần Apple Pencil cho iPhone Duo không?",
-        "summary": "iPhone Duo, chiếc iPhone đầu tiên gập màn hình, tương thích với Apple Pencil USB-C giá 79 USD, nhưng không nhất thiết phải mua thiết bị này.",
-        "why": "",
-        "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-        "source": "Wired",
-        "publishedAt": "Sat, 26 Dec 2026 12:00:00 +0000"
-      },
-      {
         "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-        "titleVi": "Cuộc tấn công AI lên Ngân hàng Trung ương và UBS tại Miami? 10 dự báo crazy của ngân hàng",
-        "summary": "Sơ đồ 10 kịch bản thị trường của Syz Group cho năm 2027 bao gồm cuộc tấn công mạng lên Ngân hàng Trung ương, UBS chuyển đến Miami và nhu cầu thực phẩm đóng gói giảm do thuốc giảm cân.",
+        "titleVi": "Syz Group dự báo 10 kịch bản thị trường đáng chú ý cho năm 2027",
+        "summary": "Tập đoàn Syz Group vừa đưa ra 10 kịch bản thị trường cho năm 2027, bao gồm nguy cơ ngân hàng trung ương bị tấn công mạng bằng AI. Danh sách này còn có dự báo ngân hàng UBS chuyển sang Miami và thuốc giảm cân làm giảm nhu cầu thực phẩm đóng gói.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
         "source": "CNBC",
@@ -96,29 +87,20 @@
       },
       {
         "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "titleVi": "Người lo ngại AI có thể trống trơn tài khoản ngân hàng",
-        "summary": "NSA cảnh báo AI có thể tự cải thiện khiến bảo mật hiện tại bị quá tải. Nguy cơ AI xấu xí trống trơn tài khoản và tiết kiệm.",
+        "titleVi": "Điều này khiến tôi không ngủ được: Có thể AI độc hại trống trắng tài khoản ngân hàng và ti",
+        "summary": "Bộ An ninh Quốc gia cảnh báo rằng khả năng tự cải thiện của AI có thể làm tràn phá các hệ thống bảo mật hiện tại. Nguy cơ AI độc hại có thể trống trắng tài khoản ngân hàng và tiết kiệm của cá nhân.",
         "why": "",
         "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 26 Dec 2026 18:45:00 GMT"
-      },
-      {
-        "title": "Every AI Tool You Need in 2027",
-        "titleVi": "",
-        "summary": "Năm công cụ Trí tuệ Nhân tạo mới được dự báo sẽ hỗ trợ công việc và học tập vào năm 2027 nhờ khả năng tự ghi nhớ thói quen cá nhân. Những giải pháp này còn cho phép chạy các mô hình AI trực tiếp trên thiết bị mà không cần kết nối internet.",
-        "why": "",
-        "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-        "source": "Decrypt",
-        "publishedAt": "Sat, 26 Dec 2026 15:01:03 +0000"
+        "publishedAt": "Sun, 27 Dec 2026 15:30:00 GMT"
       }
     ],
     "chung-khoan": [
       {
         "title": "Buffett's children remain in control at Berkshire... for now",
-        "titleVi": "Con cái Buffett vẫn kiểm soát Berkshire... với thời gian",
-        "summary": "Tài sản của Warren E. Buffett hiện là chủ sở hữu chính thức của cổ phiếu Berkshire Hathaway đại diện cho gần 30% quyền bỏ phiếu của cổ đông.",
-        "why": "",
+        "titleVi": "Quỹ di sản của Warren E. Buffett nắm gần 30% quyền biểu quyết tại Berkshire Hathaway",
+        "summary": "Quỹ di sản của Warren E. Buffett đã trở thành chủ sở hữu chính thức số cổ phiếu Berkshire Hathaway đại diện cho gần 30% quyền biểu quyết của cổ đông. Sự thay đổi này giúp các con của ông tiếp tục duy trì quyền kiểm soát tại tập đoàn.",
+        "why": "Quỹ di sản của Warren E. Buffett nắm giữ gần 30% quyền biểu quyết tại Berkshire Hathaway.",
         "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
         "source": "CNBC",
         "publishedAt": "Sat, 26 Dec 2026 13:52:10 GMT"
@@ -136,71 +118,71 @@
       },
       {
         "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-        "titleVi": "Ông 장군 'Rào cản' UAE trao 49% cổ phần cho Ngân hàng tài chính gia đình Trump, nguồn tin ch",
-        "summary": "Sự bán cổ phần xảy ra khi Dân chủ chuẩn bị điều tra đầu tư của UAE vào World Liberty Financial của Trump và các quyết định chính sách Mỹ theo sau.",
-        "why": "",
+        "titleVi": "Quan chức UAE thoái 49% cổ phần khỏi dự án ngân hàng số của gia đình Donald Trump",
+        "summary": "Một quan chức cấp cao của UAE đã từ bỏ 49% cổ phần trong dự án ngân hàng tiền mã hóa World Liberty Financial do gia đình Donald Trump đề xuất. Động thái thoái vốn này diễn ra khi các nghị sĩ Đảng Dân chủ chuẩn bị điều tra khoản đầu tư nói trên.",
+        "why": "Nhà đầu tư từ UAE từ bỏ 49% cổ phần tại dự án World Liberty Financial.",
         "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
         "source": "CNBC",
         "publishedAt": "Fri, 25 Dec 2026 00:22:25 GMT"
       },
       {
+        "title": "The West is building walls. Build your plan B first",
+        "titleVi": "Tây dựng bức tường. Hãy chuẩn bị kế hoạch B trước",
+        "summary": "Tác giả bán căn hộ và chuyển tiền tiết kiệm vào Bitcoin. Tuy nhiên, việc mang theo tiền ra khỏi nước chứng minh khó khăn hơn tìm một nơi gọi là nhà. Chủ đề về việc xây dựng bức tường tài chính và cần có kế hoạch dự phòng.",
+        "why": "",
+        "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Sun, 27 Dec 2026 14:00:00 +0000"
+      },
+      {
+        "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+        "titleVi": "BTC của chính phủ: Mức giá 'khắt khe' năm 2026",
+        "summary": "Cầm giữ Bitcoin của chính phủ chuyển từ biểu tượng chấp nhận rộng rãi thành nguồn lo ngại thị trường khi các mối đe dọa bán Bitcoin của chính phủ khiến nhà giao dịch bị 'cầm cầm'.",
+        "why": "Cơ quan chính phủ đang bán Bitcoin, gây áp lực bán lên thị trường.",
+        "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000"
+      },
+      {
         "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-        "titleVi": "Lượtreview quy định crypto Mỹ: Năm 2026 và những gì đang ở rì rào 2027",
-        "summary": "Năm 2026, cơ quan điều tiết Mỹ đã hoàn thẩm quy định về stablecoin, lưu giữ tài sản và giao dịch crypto. Tuy nhiên, thay đổi quyền lực tại Quốc hội khiến các cải tạo toàn diện không chắc chắn.",
+        "titleVi": "Quan hệ pháp lý crypto Mỹ: Năm xem xét và những gì đang đặt ở rủi ro 2027",
+        "summary": "Các nhà điều chỉnh Mỹ đã tiến triển quy định về stablecoin, lưu giữ crypto và giao dịch vào năm 2026, nhưng sự thay đổi quyền kiểm soát tại Quốc hội khiến tương lai các cải cách rộng rãi vẫn chưa chắc chắn.",
         "why": "",
         "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Sat, 26 Dec 2026 18:00:00 +0000"
       },
       {
-        "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-        "titleVi": "Đăng ký MiCA của EU gặp khó khăn 2 năm sau khi triển khai",
-        "summary": "Hệ thống đăng ký MiCA của ESMA đối mặt với sự kiểm tra vì các đường link báo cáo hỏng, bản ghi nhà cung cấp trùng lặp và các công ty thiếu thốn khi nhà chức năng chuẩn bị hệ thống mới cho năm 2027.",
-        "why": "ESMA chuẩn bị hệ thống mới cho năm 2027 để khắc phục các lỗi hệ thống.",
-        "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Sat, 26 Dec 2026 12:00:00 +0000"
-      },
-      {
-        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-        "titleVi": "Lộ trình thoái lui của nhà vận hành Lido Launchnodes sau vụ vi phạm an ninh",
-        "summary": "Một phân tích trên dây chuyền khối cho biết các validator nắm giữ 289 triệu USD trong Ether đã dừng nhiệm vụ hai ngày trước khi Lido công bố vụ vi phạm.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Fri, 25 Dec 2026 21:50:46 +0000"
-      },
-      {
         "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-        "titleVi": "Sự thật về 'sự kiện tăng giá Christmas' của Bitcoin chủ yếu là huyền thoại, khảo sát 11 nă",
-        "summary": "Bitcoin vượt qua ngưỡng 50.000 USD vào ngày Giáng sinh, nhưng mức tăng trung bình ngày lễ kể từ năm 2015 chỉ đạt 0,2%. Dữ liệu Kaiko cho thấy sự phục hồi tuần này đi kèm với khối lượng giao dịch lớn hơn và ít lệnh gần giá thị trường.",
-        "why": "Mức tăng trung bình ngày lễ kể từ năm 2015 chỉ đạt 0,2%.",
+        "titleVi": "Sự thật về 'sự kiện Noel' của Bitcoin: hầu như là huyền thoại",
+        "summary": "Bitcoin vượt ngưỡng 50.000 USD vào ngày Giáng sinh, nhưng lợi nhuận trung bình vào ngày lễ kể từ năm 2015 chỉ đạt 0,2%. Dữ liệu Kaiko cho thấy sự phục hồi tuần này đi kèm với khối lượng giao dịch lớn hơn và ít lệnh đặt gần mức giá thị trường.",
+        "why": "Lợi nhuận trung bình vào ngày Giáng sinh chỉ đạt 0,2% trong 11 năm qua.",
         "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
         "source": "CoinDesk",
         "publishedAt": "Sat, 26 Dec 2026 17:30:00 +0000"
       },
       {
         "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-        "titleVi": "Các mô hình AI được xây dựng để bắt잡 tội Bitcoin thực chất kém hiệu quả hơn trên thực tế",
-        "summary": "Một nghiên cứu của Đại học Amsterdam cho thấy tập dữ liệu huấn luyện phổ biến cho phép các mô hình 'nhìn thấu tương lai'. Điểm số cao nhất của mô hình giảm từ 0,846 xuống còn 0,291 sau khi lỗi được khắc phục, mức thấp đủ để một mô hình đơn giản hơn đánh bại",
-        "why": "Điểm số cao nhất của mô hình giảm từ 0,846 xuống 0,291 sau khi lỗi được khắc phục.",
+        "titleVi": "Các mô hình AI bắt giữ tội phạm Bitcoin: Hiệu quả trên giấy hơn thực tế",
+        "summary": "Một nghiên cứu Đại học Amsterdam cho thấy tập dữ liệu huấn luyện phổ biến cho phép mô hình 'nhìn thấu tương lai'. Điểm số của mô hình hàng đầu giảm từ 0,846 xuống còn 0,291 sau khi lỗ hổng được khắc phục, thấp đến mức một mô hình đơn giản hơn lại đánh bại nó.",
+        "why": "Điểm hiệu quả của mô hình hàng đầu giảm mạnh sau khi lỗ hổng được khắc phục.",
         "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
         "source": "CoinDesk",
         "publishedAt": "Sat, 26 Dec 2026 12:30:00 +0000"
       },
       {
         "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-        "titleVi": "Công ty điện lực lớn nhất Nhật bán doanh nghiệp khai thác Bitcoin",
-        "summary": "Tokyo Electric Power's grid arm (cánh mạng lưới) đã yên tặng Agile Energy X cho công ty do tổng thống công ty con sở hữu. Cơ mỏ kế tiếp dự kiến hoạt động bằng khí tự nhiên bốc lên tại Toyotomi Onsen, khu resort nóng tại vùng Hokkaido phía Bắc.",
-        "why": "Công ty điện lực lớn nhất Nhật bán doanh nghiệp khai thác Bitcoin.",
+        "titleVi": "Công ty điện lực lớn Nhật bán doanh nghiệp khai thác Bitcoin",
+        "summary": "Cơ sở khai thác kế tiếp dự định chạy bằng khí tự nhiên bốc lên tại Toyotomi Onsen, khu resort nóng tại vùng Hokkaido phía Bắc.",
+        "why": "Công ty điện lực lớn Nhật bán doanh nghiệp khai thác Bitcoin.",
         "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
         "source": "CoinDesk",
         "publishedAt": "Sat, 26 Dec 2026 02:00:00 +0000"
       },
       {
         "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-        "titleVi": "Ripple thành ngân hàng liên bang nhưng giá XRP giảm sâu dưới 1 USD",
-        "summary": "Dù Ripple nhận giấy phép ngân hàng liên bang, xếp hạng từ Moody's và hợp tác với Robinhood, giá XRP vẫn giảm 79% và rơi xuống dưới mốc 1 USD.",
+        "titleVi": "Ripple được cấp phép ngân hàng nhưng giá XRP vẫn giảm sâu dưới 1 USD",
+        "summary": "Ripple đã nhận giấy phép ngân hàng liên bang, đạt xếp hạng từ Moody's và mở rộng hợp tác với Robinhood. Tuy nhiên, giá đồng XRP lại giảm tới 79% và xuống dưới mức 1 USD.",
         "why": "",
         "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
         "source": "Decrypt",
@@ -210,8 +192,8 @@
     "thoi-su": [
       {
         "title": "Tiny trackers are unlocking the lives of insects",
-        "titleVi": "Thiết bị định vị siêu nhỏ mở ra hướng theo dõi loài côn trùng",
-        "summary": "Các nhà khoa học tại Đại học Florida ứng dụng thiết bị định vị siêu nhỏ gắn trên bướm vua, qua đó theo dõi hành trình di cư của côn trùng từ Florida qua Atlanta đến tận bang Ohio trên ứng dụng điện thoại.",
+        "titleVi": "Trạm theo dõi nhỏ mở khoá cuộc sống của sâu",
+        "summary": "Jaret Daniels theo dõi một con hoàng hôn di chuyển từ trung tâm Florida lên Atlanta, Tennessee và Ohio bằng các trạm theo dõi nhỏ.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "source": "MIT Tech Review",
@@ -219,84 +201,102 @@
       },
       {
         "title": "The problem with crop-based jet fuel",
-        "titleVi": "Hạn chế của nhiên liệu hàng không sinh học từ cây trồng",
-        "summary": "Giá nhiên liệu máy bay tăng gần gấp đôi trong năm qua khiến các loại nhiên liệu hàng không bền vững làm từ ngô và đậu nành được quan tâm. Tuy nhiên, giải pháp thay thế này vẫn gặp nhiều thách thức về tác động môi trường và nguồn cung.",
-        "why": "Giá nhiên liệu máy bay đã tăng gần gấp đôi chỉ trong vòng một năm qua.",
+        "titleVi": "Vấn đề nhiên liệu máy bay từ nông sản",
+        "summary": "Giá nhiên liệu máy bay tăng gần gấp đôi trong năm qua. Một số nhiên liệu máy bay bền vững (SAF) có thể sản xuất từ nông sản như ngô và đậu nành, nhưng quy trình này gặp nhiều khó khăn.",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000"
       },
       {
-        "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-        "titleVi": "Các mẫu áo phao lông vũ tốt nhất năm 2026 từ Patagonia, Arc'teryx và REI",
-        "summary": "Tạp chí Wired tổng hợp các mẫu áo phao lông vũ nổi bật năm 2026 đến từ Patagonia, Arc'teryx và REI. Các dòng áo này giúp giữ ấm hiệu quả khi đi dã ngoại cũng như di chuyển hằng ngày trong thành phố.",
-        "why": "Tạp chí Wired đã đưa ra danh sách chọn lọc các mẫu áo phao lông vũ hàng đầu cho năm 2026.",
-        "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+        "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+        "titleVi": "Máy chiếu giá rẻ XGody Gimbal N8 bị đánh giá kém hơn đối thủ",
+        "summary": "Máy chiếu giá rẻ XGody Gimbal N8 gây thất vọng cho người dùng khi sử dụng. Thiết bị này có mức giá tương đương các lựa chọn chất lượng tốt hơn từ Element và Soundcore.",
+        "why": "",
+        "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
         "source": "Wired",
-        "publishedAt": "Sat, 26 Dec 2026 11:31:00 +0000"
+        "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000"
       },
       {
-        "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-        "titleVi": "Đánh giá máy viết tay Uuna Tek iAuto Real-Pen",
-        "summary": "Máy Uuna Tek iAuto viết tay sử dụng bút thật và ngẫu nhiên có thể để tạo ra viết tay rất thuyết phục, tuy nhiên rất khó sử dụng.",
+        "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+        "titleVi": "Giấc mơ nhiệt độ thấp đang thử thách lại với sự sống",
+        "summary": "Năng lượng nhiệt độ thấp (cold fusion) từng bị bỏ vì vụ bác bỏ khoa học, nhưng một số nhà vật lý đang tái nghiên cứu để tìm luật bản chất mới của tự nhiên.",
         "why": "",
-        "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+        "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
         "source": "Wired",
-        "publishedAt": "Sat, 26 Dec 2026 11:00:00 +0000"
+        "publishedAt": "Sun, 27 Dec 2026 11:30:00 +0000"
       },
       {
-        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "titleVi": "Chiếc tàu chiến Mỹ spotted ở Cuba",
-        "summary": "Du khách spotted tàu chiến Mỹ ở Cuba vào đêm Giáng sinh khi chính quyền Mỹ cân nhắc các tùy chọn quân sự.",
+        "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+        "titleVi": "Các thiết bị đo chất lượng không khí tốt nhất năm 2026",
+        "summary": "Tạp chí Wired thử nghiệm các thiết bị đo chất lượng không khí trong nhà và ngoài trời cho năm 2026. Những sản phẩm này giúp theo dõi môi trường và cảnh báo các mức độ ô nhiễm độc hại.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-        "source": "CNBC",
-        "publishedAt": "Sat, 26 Dec 2026 21:04:40 GMT"
+        "link": "https://www.wired.com/story/best-air-quality-monitors/",
+        "source": "Wired",
+        "publishedAt": "Sun, 27 Dec 2026 11:05:00 +0000"
       },
       {
         "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-        "titleVi": "Xe giống mẫu của Trung Quốc ép các hãng xe Tây Âu vào cuộc chiến trên hai mặt trận",
-        "summary": "BYD đang thách thức quyền thiết kế của Anh cho xe Land Rover Defender, trong khi xe Jaecoo 7 của Chery, giống mẫu Evoque, đã dẫn đầu bảng xếp hạng xe mới tại Vương quốc Anh.",
+        "titleVi": "Ô tô Trung Quốc nhái thiết kế gây khó cho các hãng xe phương Tây",
+        "summary": "Hãng xe BYD đang tranh chấp quyền thiết kế Land Rover Defender tại Anh. Trong khi đó, mẫu Jaecoo 7 của Chery có kiểu dáng giống Range Rover Evoque lại dẫn đầu bảng xếp hạng xe mới tại Anh.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
         "source": "CNBC",
         "publishedAt": "Sun, 27 Dec 2026 06:00:01 GMT"
       },
       {
-        "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-        "titleVi": "12 giám đốc ẩn danh dự đoán những sự kiện sẽ đảo đảo thể thao và truyền thông vào năm 2027",
-        "summary": "12 giám đốc truyền thông và thể thao ẩn danh mỗi người đưa ra một dự đoán dám đoán cho ngành công nghiệp mới.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+        "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "titleVi": "Iran khẳng định hoạt động hạt nhân mạnh hơn trước và từ chối thanh tra",
+        "summary": "Người đứng đầu Tổ chức Năng lượng Nguyên tử Iran tuyên bố các hoạt động hạt nhân của quốc gia này đang diễn ra mạnh mẽ hơn trước. Đồng thời, chính quyền Teheran không có kế hoạch cho phép các thanh tra viên quốc tế vào kiểm tra.",
+        "why": "Iran quyết định không cho phép thanh tra viên quốc tế vào kiểm tra các cơ sở hạt nhân.",
+        "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 24 Dec 2026 14:18:35 GMT"
+        "publishedAt": "Sun, 27 Dec 2026 13:42:06 GMT"
       },
       {
-        "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-        "titleVi": "Nhà ở 30 năm trở nên 'không thân thiện' với lão hóa",
-        "summary": "Sau 30 năm ở nhà, gia chủ chi 35.000 USD để làm nhà an toàn cho tuổi già nhưng vẫn không thể rời bỏ. Nhà không phù hợp cho việc lão hóa ở chỗ, nhưng chi phí di chuyển quá cao.",
+        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "titleVi": "Tàu chiến Hải quân Mỹ xuất hiện ngoài khơi Cuba vào Đêm Giáng sinh",
+        "summary": "Hành khách trên tàu du lịch đã nhìn thấy một tàu chiến thuộc Hải quân Mỹ xuất hiện ngoài khơi Cuba vào Đêm Giáng sinh. Sự việc diễn ra trong bối cảnh các quan chức chính phủ Mỹ đang cân nhắc những phương án quân sự.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Sat, 26 Dec 2026 19:58:00 GMT"
+        "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "source": "CNBC",
+        "publishedAt": "Sat, 26 Dec 2026 21:04:40 GMT"
       },
       {
-        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-        "titleVi": "Con gái 39 tuổi có thu nhập 115.000 USD, ở miễn phí nhưng chưa kịp chuẩn bị",
-        "summary": "Con gái 39 tuổi kiếm 115.000 USD, ở miễn phí nhưng chỉ có 30.000 USD cho hưu trí. Do công ty không có kế hoạch hưu trí, có thể đã muộn để bù đắp.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+        "titleVi": "",
+        "summary": "Cột báo Moneyist công bố các bài viết nhận được nhiều sự quan tâm nhất, đứng đầu là câu chuyện của nam nhân viên Walmart ngoài 70 tuổi. Các lá thư nổi bật khác xoay quanh tương lai An sinh Xã hội và mâu thuẫn vợ chồng về chuyến du lịch Ý trị giá 8.000 USD.",
+        "why": "Bài viết được đọc nhiều nhất trên Moneyist xoay quanh một nam nhân viên Walmart ngoài 70 tuổi.",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 26 Dec 2026 19:30:00 GMT"
+        "publishedAt": "Sun, 27 Dec 2026 17:00:00 GMT"
       },
       {
-        "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-        "titleVi": "Nên đặt lịch bay hè sớm nếu dùng 'trick' này",
-        "summary": "Đặt lịch bay hè 2027 sớm có thể tiết kiệm được, tuy nhiên lộ trình đắt đỏ có gia tăng nhanh. Nên khóa giá ngay nếu không muốn rủi ro khi giá bay giảm.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+        "titleVi": "Tôi làm việc trọn vẹn: Có thu nhập 4.000 USD/tháng và nợ 146.000 USD. Tuổi 69, tôi như thế",
+        "summary": "Người viết có thu nhập 4.000 USD/tháng nhưng đang bị nợ 146.000 USD. Tuổi 69, anh ấy đang tìm cách thoát khỏi tình trạng tài chính khó khăn. Anh có 164.000 USD quyền sở hữu trong ngôi nhà và một mảnh đất giá trị 60.000 USD.",
+        "why": "Người viết có thu nhập 4.000 USD/tháng nhưng đang bị nợ 146.000 USD.",
+        "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Sat, 26 Dec 2026 18:38:00 GMT"
+        "publishedAt": "Sun, 27 Dec 2026 16:45:00 GMT"
+      },
+      {
+        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+        "titleVi": "Vợ chồng nghỉ hưu sở hữu 3 triệu USD vẫn áy náy vì có quá nhiều tiền",
+        "summary": "Một cựu nhân sự ngành tài chính chia sẻ sự dằn xé dù hai vợ chồng đã nghỉ hưu với khối tài sản 3 triệu USD. Dù biết nguồn lực này đủ sống trọn đời, bà vẫn cảm thấy tội lỗi về sự may mắn của gia đình.",
+        "why": "Hai vợ chồng tích lũy được khối tài sản 3 triệu USD khi bước vào độ tuổi nghỉ hưu.",
+        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Sun, 27 Dec 2026 16:25:00 GMT"
+      },
+      {
+        "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+        "titleVi": "Thị trường dự đoán đạt kỷ lục giao dịch năm 2026 dù vướng áp lực pháp lý",
+        "summary": "Khối lượng giao dịch trên các thị trường dự đoán đạt mức kỷ lục trong năm 2026. Mặc dù vậy, các bê bối giao dịch nội bộ đã khiến giới lập pháp và cơ quan quản lý thắt chặt kiểm soát.",
+        "why": "",
+        "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+        "source": "Decrypt",
+        "publishedAt": "Sun, 27 Dec 2026 15:01:03 +0000"
       }
     ]
   }
