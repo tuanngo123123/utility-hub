@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:14:42.139Z",
+  "updatedAt": "2026-12-28T21:37:06.084Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,22 @@
   ],
   "items": [
     {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
+    {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "TechCrunch",
@@ -78,7 +94,7 @@
       "source": "TechCrunch",
       "group": "crypto",
       "publishedAt": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+      "description": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -97,20 +113,20 @@
       "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      "title": "This invisible light could make indoor air safer",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Tech Review",
+      "group": "thoi-su",
+      "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "description": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…"
     },
     {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+      "title": "What’s next in space for 2027",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": "MIT Tech Review",
+      "group": "thoi-su",
+      "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "description": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -121,188 +137,172 @@
       "description": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…"
     },
     {
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Tech Review",
-      "group": "ai",
-      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
-    },
-    {
-      "title": "The problem with crop-based jet fuel",
-      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "source": "MIT Tech Review",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "description": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…"
-    },
-    {
-      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "description": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore."
+      "publishedAt": "Mon, 28 Dec 2026 20:11:43 +0000",
+      "description": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China."
     },
     {
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "title": "Everything We Know About the US Attack on Cuba",
+      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 11:30:00 +0000",
-      "description": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature."
+      "publishedAt": "Mon, 28 Dec 2026 16:53:15 +0000",
+      "description": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations."
     },
     {
-      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "link": "https://www.wired.com/story/best-air-quality-monitors/",
+      "title": "The 6 Best Laptops for Battery Life",
+      "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 11:05:00 +0000",
-      "description": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment."
+      "publishedAt": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "description": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options"
+    },
+    {
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Mon, 28 Dec 2026 18:11:48 GMT",
+      "description": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table."
+    },
+    {
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Mon, 28 Dec 2026 19:56:55 GMT",
+      "description": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices."
+    },
+    {
+      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Mon, 28 Dec 2026 16:52:31 GMT",
+      "description": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline."
     },
     {
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 28 Dec 2026 02:29:02 GMT",
+      "publishedAt": "Mon, 28 Dec 2026 14:33:25 GMT",
       "description": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump"
     },
     {
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Mon, 28 Dec 2026 04:04:59 GMT",
-      "description": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime."
+      "publishedAt": "Mon, 28 Dec 2026 21:20:46 GMT",
+      "description": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead."
     },
     {
-      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-      "source": "CNBC",
-      "group": "ai",
-      "publishedAt": "Mon, 28 Dec 2026 06:00:01 GMT",
-      "description": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion."
-    },
-    {
-      "title": "Trump says he will let export-control bill become law without his signature",
-      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 22:58:31 GMT",
-      "description": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law."
+      "publishedAt": "Mon, 28 Dec 2026 19:49:20 GMT",
+      "description": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers."
     },
     {
-      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-      "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 22:45:36 GMT",
-      "description": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts."
-    },
-    {
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 13:42:06 GMT",
-      "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors."
-    },
-    {
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Mon, 28 Dec 2026 01:02:00 GMT",
-      "description": "“I have no other income beyond Social Security, which I started receiving at 62.”"
+      "publishedAt": "Mon, 28 Dec 2026 20:59:00 GMT",
+      "description": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence."
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "ai",
-      "publishedAt": "Mon, 28 Dec 2026 00:30:00 GMT",
-      "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-    },
-    {
-      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Mon, 28 Dec 2026 00:15:00 GMT",
-      "description": "“We have been under a rate lock with a major car-insurance company for a couple of years.”"
+      "publishedAt": "Mon, 28 Dec 2026 20:55:00 GMT",
+      "description": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut"
     },
     {
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "chung-khoan",
+      "publishedAt": "Mon, 28 Dec 2026 19:31:00 GMT",
+      "description": "When picking dividend stocks, look beyond simply the yield"
+    },
+    {
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 22:56:00 GMT",
-      "description": "For decades, the paycheck got you out of bed. Now, you need a new reason."
+      "publishedAt": "Mon, 28 Dec 2026 19:15:00 GMT",
+      "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Mon, 28 Dec 2026 06:00:00 +0000",
-      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "publishedAt": "Mon, 28 Dec 2026 21:14:45 +0000",
+      "description": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers."
     },
     {
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Mon, 28 Dec 2026 04:50:19 +0000",
-      "description": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services."
+      "publishedAt": "Mon, 28 Dec 2026 20:56:12 +0000",
+      "description": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
     },
     {
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Mon, 28 Dec 2026 03:28:24 +0000",
-      "description": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
+      "publishedAt": "Mon, 28 Dec 2026 19:40:06 +0000",
+      "description": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
     },
     {
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "source": "CoinDesk",
-      "group": "thoi-su",
-      "publishedAt": "Mon, 28 Dec 2026 07:07:51 +0000",
-      "description": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight."
-    },
-    {
-      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Mon, 28 Dec 2026 05:31:28 +0000",
-      "description": "Years of big XRP rallies have all run into the same old wall on the annual price chart."
+      "publishedAt": "Mon, 28 Dec 2026 20:34:24 +0000",
+      "description": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said."
     },
     {
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Mon, 28 Dec 2026 05:08:50 +0000",
-      "description": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban."
+      "publishedAt": "Mon, 28 Dec 2026 10:20:49 +0000",
+      "description": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards."
     },
     {
-      "title": "The Year in Gaming 2026: AI Changes the Game",
-      "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Mon, 28 Dec 2026 08:35:30 +0000",
+      "description": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack."
+    },
+    {
+      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+      "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
       "source": "Decrypt",
       "group": "ai",
-      "publishedAt": "Sun, 27 Dec 2026 18:01:03 +0000",
-      "description": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't."
+      "publishedAt": "Mon, 28 Dec 2026 20:29:52 +0000",
+      "description": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro."
     },
     {
-      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+      "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
       "source": "Decrypt",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 15:01:03 +0000",
-      "description": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
+      "group": "ai",
+      "publishedAt": "Mon, 28 Dec 2026 18:56:30 +0000",
+      "description": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks."
     }
   ]
 }

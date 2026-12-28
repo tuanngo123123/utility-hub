@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:14:40.745Z",
+  "updatedAt": "2026-12-28T21:37:04.961Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 9423,
+      "stars": 10538,
       "language": "Rust",
-      "purpose": "Thanh công cụ, menu Start và trình chuyển đổi cửa sổ cho Windows 11 viết bằng Rust."
+      "purpose": "Thanh tác vụ, bảng điều khiển và trình chuyển đổi cửa sổ cho Windows 11 viết bằng Rust."
     },
     {
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 7297,
+      "stars": 7655,
       "language": "Go",
-      "purpose": "Khung quản lý AI agent và ứng dụng giao diện cho herdr trên nhiều nền tảng."
+      "purpose": "Giao diện GUI và khung điều khiển AI agent đa nền tảng cho herdr."
     },
     {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
-      "stars": 4878,
+      "stars": 5774,
       "language": "C",
-      "purpose": "Xưởng làm phim theo hướng mã nguồn (code-first) được viết bằng ngôn ngữ Blood."
+      "purpose": "Studio làm phim bằng mã nguồn được viết bằng ngôn ngữ Blood."
     },
     {
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 3572,
+      "stars": 4196,
       "language": "JavaScript",
-      "purpose": "Trình duyệt không giao diện viết bằng Blood, tích hợp Playwright, Puppeteer và MCP trong 1 file."
+      "purpose": "Trình duyệt không giao diện (headless) viết bằng Blood tích hợp các công cụ tự động hóa."
     },
     {
-      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "stars": 3108,
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "stars": 2613,
       "language": "",
-      "purpose": "So sánh các công cụ tạo hình ảnh và video bằng AI theo chất lượng, độ nhất quán và chi phí."
+      "purpose": "Tổng hợp đánh giá và so sánh các nền tảng tạo ảnh, video và trò chuyện AI."
     },
     {
-      "name": "jualatikah/rob",
-      "url": "https://github.com/jualatikah/rob",
-      "description": "",
-      "stars": 2651,
-      "language": "CSS",
-      "purpose": ""
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "stars": 2415,
+      "language": "JavaScript",
+      "purpose": "Khung plugin nhẹ cho ứng dụng Claude Code trên máy tính, tích hợp chống phát hiện."
     }
   ],
   "purposeSummarized": true,
