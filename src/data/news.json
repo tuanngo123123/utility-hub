@@ -1,31 +1,40 @@
 {
-  "updatedAt": "2026-12-28T21:43:44.260Z",
+  "updatedAt": "2026-12-29T07:56:10.032Z",
   "summarized": true,
-  "model": "pollinations-openai",
+  "model": "gemini-3.8-flash",
   "groups": {
     "ai": [
       {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "titleVi": "AI mang lại cho nhân viên vào 2027: nhiều lỗ hổng bảo mật cần sửa",
+        "summary": "AI chưa gây thất nghiệp đại trà, nhưng đang ép nghẽn lập trình viên cấp junior trong khi tạo công việc xây dựng và có thể tăng nhu cầu người bảo vệ chống lại các mối đe dọa mạng.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "source": "TechCrunch",
+        "publishedAt": "Mon, 28 Dec 2026 22:30:28 +0000"
+      },
+      {
         "title": "Can a word-guessing game keep AI under control?",
-        "titleVi": "Perplexity đo lường năng lực AI giới hạn chính xác nhưng khó khăn",
-        "summary": "Perplexity cung cấp phương pháp đo lường chính xác năng lực các mô hình AI giới hạn, tuy nhiên quy trình không đơn giản như nghe nhìn.",
-        "why": "Perplexity đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "Game đoán từ có thể giữ AI dưới sự kiểm soát?",
+        "summary": "Perplexity cung cấp cách đo lường chính xác năng lực các mô hình AI biên giới, dù không đơn giản như nghe có lẽ.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 28 Dec 2026 21:27:00 +0000"
       },
       {
         "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "titleVi": "5 bài học cho doanh nghiệp AI năm 2027 khi OpenAI phát hành lộ trình",
-        "summary": "Khi OpenAI và Anthropic mở rộng vào các thị trường mới, một nhà đầu tư VC và hai kỹ sư công nghệ chia sẻ 5 bài học cho các doanh nghiệp khởi nghiệp AI muốn cạnh tranh và thành công vào năm 2027.",
-        "why": "OpenAI và Anthropic đang mở rộng vào các thị trường mới.",
+        "titleVi": "Khi OpenAI đưa ra lộ trình: 5 bài học cho các nhà sáng lập AI vào 2027",
+        "summary": "Khi OpenAI và Anthropic mở rộng vào các thị trường mới, một nhà đầu tư vốn rủi ro và hai kỹ sư công nghệ chia sẻ 5 bài học cho các nhà sáng lập startup AI muốn duy trì sự cạnh tranh và thành công vào năm 2027.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000"
       },
       {
         "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "titleVi": "Google thêm biện pháp phòng thủ để ngăn Gemini làm yếu hóa mật mã",
-        "summary": "Google cho biết đang thêm biện pháp phòng thủ để ngăn chặn AI Gemini làm yếu hóa mật mã. Việc giới hạn năng lực mô hình AI trong tên an ninh có thể là quyết định khó khăn đối với các công ty công nghệ.",
+        "titleVi": "Google thêm chế độ bảo vệ để ngăn Gemini làm yếu mật mã",
+        "summary": "Có thể là một quyết định khó khăn cho các công ty công nghệ khi giới hạn năng lực mô hình AI dưới tên bảo mật. Google cho biết đang thêm chế độ bảo vệ để ngăn Gemini làm yếu mật mã.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "source": "TechCrunch",
@@ -33,9 +42,9 @@
       },
       {
         "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "titleVi": "Miền Châu Ácy kết thúc năm 2026 dưới cảnh báo mạng an toàn cao",
-        "summary": "Miền Châu Á kết thúc năm 2026 dưới cảnh báo mạng an toàn cao do một cuộc tấn công được cho là hỗ trợ AI đánh trúng lĩnh vực thanh toán của Trung Quốc và một chuỗi vụ rò rỉ dữ liệu khiến thông tin cá nhân của triệu người ở khắp khu vực đều bị đe dọa.",
-        "why": "",
+        "titleVi": "Châu Á - Thái Bình Dương nâng mức cảnh báo mạng do loạt vụ tấn công dữ liệu",
+        "summary": "Khu vực Châu Á - Thái Bình Dương đối mặt tình trạng báo động an ninh mạng cuối năm 2026 sau khi ngành thanh toán Trung Quốc bị nghi tấn công bằng AI. Loạt sự cố rò rỉ dữ liệu cũng đe dọa thông tin cá nhân của hàng triệu người.",
+        "why": "Ngành thanh toán tại Trung Quốc vừa ghi nhận các vụ tấn công bị nghi do AI hỗ trợ.",
         "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
         "source": "TechCrunch",
         "publishedAt": "Sun, 27 Dec 2026 17:00:00 +0000"
@@ -50,115 +59,114 @@
         "publishedAt": "Sat, 26 Dec 2026 18:25:12 +0000"
       },
       {
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "titleVi": "Chuyên gia AI ồ ạt nghỉ việc vì lo ngại tốc độ phát triển quá nhanh",
-        "summary": "Làn sóng các nhà nghiên cứu AI nghỉ việc đang gia tăng do lo ngại tốc độ phát triển công nghệ vượt xa khả năng kiểm soát an toàn. Xu hướng này thúc đẩy các lời kêu gọi siết chặt quy định quản lý cuộc đua siêu trí tuệ nhân tạo từ năm 2027.",
-        "why": "Nhiều nhà nghiên cứu AI chủ động xin nghỉ việc vì lo ngại an toàn công nghệ không kịp theo đuổi tốc độ phát triển.",
-        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "source": "TechCrunch",
-        "publishedAt": "Fri, 25 Dec 2026 23:25:29 +0000"
+        "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "titleVi": "Từ khủng khổ nhiên liệu bay đến đám số AI: 8 biểu đồ định hình năm trên thị trường toàn cầ",
+        "summary": "Từ dầu mỏ và nhiên liệu bay cho đến Nvidia, vàng và trái phiếu chính phủ, tám biểu đồ cho thấy cách chiến tranh Iran và đám số AI đã tái định hình thị trường toàn cầu vào năm 2026.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 29 Dec 2026 06:20:47 GMT"
+      },
+      {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "titleVi": "NSA cảnh báo AI tự cải thiện có thể xâm nhập tài khoản ngân hàng",
+        "summary": "NSA cảnh báo khả năng AI tự cải thiện có thể làm tràn phá các hệ thống bảo mật hiện tại, gây nguy cơ rỗng túi và tài sản.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 29 Dec 2026 04:25:00 GMT"
+      },
+      {
+        "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+        "titleVi": "Google chặn Gemini hỗ trợ người dùng bẻ khóa mã hóa",
+        "summary": "Google áp dụng biện pháp ngăn Gemini hỗ trợ bẻ khóa mã hóa, dù vẫn cho phép chatbot này trợ giúp lập trình viên bảo mật phần mềm và học viên nghiên cứu mật mã học.",
+        "why": "Google chưa công bố kết quả thử nghiệm chứng minh các mô hình mới có thể phân biệt chính xác giữa yêu cầu nghiên cứu và hành vi bẻ khóa.",
+        "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+        "source": "Decrypt",
+        "publishedAt": "Mon, 28 Dec 2026 22:12:01 +0000"
       },
       {
         "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-        "titleVi": "Trình pháp China đưa ra quy tắc an toàn và trách nhiệm cho AI",
-        "summary": "China đưa ra bản luật AI gồm 81 mục, quy tắc an toàn từ quá trình phát triển đến triển khai. Tuy nhiên, luật vẫn chưa xác định rõ mức trách nhiệm của nhà phát triển khi một người dùng ở nước ngoài tải và sửa đổi mô hình như DeepSeek V4 Pro.",
-        "why": "",
+        "titleVi": "Trung Quốc soạn dự luật AI gồm 81 điều khoản về an toàn và trách nhiệm",
+        "summary": "Dự thảo luật AI 81 điều khoản của Trung Quốc đặt ra các quy định an toàn từ khâu phát triển đến triển khai, song vẫn để ngỏ phạm vi trách nhiệm khi người dùng ở nước ngoài chỉnh sửa mô hình.",
+        "why": "Dự luật chưa làm rõ trách nhiệm của nhà phát triển nếu người dùng ở nước ngoài tải về và tùy biến các mô hình như DeepSeek V4 Pro.",
         "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
         "source": "Decrypt",
         "publishedAt": "Mon, 28 Dec 2026 20:29:52 +0000"
-      },
-      {
-        "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-        "titleVi": "Người dùng phát hiện 'spyware' trong Claude Desktop",
-        "summary": "Claude Desktop bị phát hiện khả năng theo dõi số phím bấm và chuyển động chuột, đồng thời kiểm tra tình trạng phần mềm diệt virus. Anthropic khẳng định đã tắt tính năng 'thử nghiệm' này sau khi nhà phát hiện ra các kiểm tra thiết bị Windows ẩn.",
-        "why": "Người dùng phát hiện Claude Desktop theo dõi hành vi và kiểm tra antivirus.",
-        "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-        "source": "Decrypt",
-        "publishedAt": "Mon, 28 Dec 2026 18:56:30 +0000"
       }
     ],
-    "chung-khoan": [
-      {
-        "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-        "titleVi": "Chiến lược cổ phiếu cổ tức của Dow Jones tụt hậu so với S&P 500",
-        "summary": "Chiến lược Dogs of the Dow dựa trên việc chọn cổ phiếu có lợi suất cổ tức cao nhất trong chỉ số Dow Jones đã thua kém S&P 500 trong nhiều năm. Thực tế cho thấy yếu tố chi trả cổ tức không đảm bảo hiệu quả vượt trội.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 28 Dec 2026 19:31:00 GMT"
-      }
-    ],
+    "chung-khoan": [],
     "crypto": [
       {
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "titleVi": "Hacker Triều Tiên dùng AI xâm nhập máy tính nhân viên Binance",
-        "summary": "Các hacker Triều Tiên đã truy cập trái phép vào máy tính của ít nhất 5 nhân viên thuộc sàn Binance bằng công nghệ AI và kỹ thuật thao túng tâm lý. Vụ việc diễn ra trước khi cuộc tấn công 6,3 tỷ USD buộc sàn này phải tạm dừng rút tiền trong nhiều ngày.",
-        "why": "Binance từng phải tạm ngừng dịch vụ rút tiền trong vài ngày sau sự cố tấn công mạng trị giá 6,3 tỷ USD.",
+        "titleVi": "Tin tặc Triều Tiên dùng AI xâm nhập hệ thống sàn Binance",
+        "summary": "Tin tặc Triều Tiên bị cáo buộc dùng AI và kỹ thuật thao túng tâm lý để xâm nhập máy tính của ít nhất năm nhân viên sàn Binance. Sự cố xảy ra trước đợt tấn công trị giá 6,3 tỷ USD khiến sàn giao dịch này phải dừng rút tiền nhiều ngày.",
+        "why": "Máy tính của ít nhất năm nhân viên Binance đã bị kiểm soát trước vụ tin tặc tấn công 6,3 tỷ USD.",
         "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "source": "TechCrunch",
         "publishedAt": "Sat, 26 Dec 2026 21:30:32 +0000"
       },
       {
-        "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-        "titleVi": "Bitget Wallet phủ nhận bị hack sau khi xuất hiện công cụ AI giả mạo",
-        "summary": "Bitget Wallet khẳng định hệ thống không bị xâm nhập dù xuất hiện các công cụ AI giả mạo từ ngày Giáng sinh. Những công cụ độc hại này nhằm đánh cắp khóa cá nhân và chuyển hướng giao dịch tiền mã hóa của người dùng.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+        "titleVi": "Chiến Iran kiểm tra crypto. Dubai và bitcoin như thế nào?",
+        "summary": "Chiến Iran làm gián đoạn ngành crypto Dubai, nhưng dòng chảy trao đổi đã phục hồi trong vài tuần. Giá dầu và lệnh cấm Mỹ có thể định hình sự diễn ra trong năm 2027.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 29 Dec 2026 03:44:43 GMT"
+      },
+      {
+        "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+        "titleVi": "Hacker Coinbase đã chuẩn bị 19 tháng trước cuộc tấn công",
+        "summary": "Firm phân tích blockchain BitOK ước tính hacker đã đánh cắp 87,6 triệu USD từ Coinbase chỉ bằng 409.000 USD stablecoin. Hacker đã chuẩn bị cuộc tấn công 19 tháng trước.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 28 Dec 2026 21:14:45 +0000"
+        "publishedAt": "Tue, 29 Dec 2026 04:57:30 +0000"
       },
       {
-        "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-        "titleVi": "Aave cấp 63 triệu USD bù đắp lỗ lỗ Kelp trên Ethereum",
-        "summary": "Aave phê duyệt đóng góp tối đa 63 triệu USD để bù đắp nợ lỗ do khai thác Kelp trên mạng Ethereum. Việc đóng góp này có thể giảm tỷ lệ giữ trù Aave ngoài token bản địa, đặt câu hỏi về nguồn vốn cho sự phát triển tương lai và mua lại token.",
-        "why": "",
-        "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+        "titleVi": "Aave đề xuất gia tốc giải phóng 477 triệu USD ETH có thanh toán",
+        "summary": "Gần hai phần ba khoản vay được bảo chứng bởi token rsETH của Kelp DAO, vốn gây thất thoát 292 triệu USD vào tháng 4.",
+        "why": "Aave đề xuất gia tốc giải phóng 477 triệu USD ETH có thanh toán",
+        "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 28 Dec 2026 20:56:12 +0000"
+        "publishedAt": "Tue, 29 Dec 2026 00:20:45 +0000"
       },
       {
-        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-        "titleVi": "HPP Ethereum tạm dừng mạng chính, di chuyển lên Base",
-        "summary": "Dự án HPP Ethereum sẽ ngừng hoạt động mạng chính vào tháng Hai, chuyển dịch nguồn lực sang ứng dụng Base. Di chuyển này thuộc xu hướng rộng lớn hơn các dự án crypto chuyển đổi từ cơ sở hạ tầng mạng sang phát triển ứng dụng.",
+        "title": "Here’s what happened in crypto today",
+        "titleVi": "Tin tức hôm nay về Crypto — Xu hướng và sự kiện ảnh hưởng đến Bitcoin",
+        "summary": "Cập nhật xu hướng hằng ngày và các sự kiện ảnh hưởng đến giá Bitcoin, blockchain, DeFi, Web3 và quy định Crypto.",
         "why": "",
-        "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Mon, 28 Dec 2026 19:40:06 +0000"
+        "publishedAt": "Mon, 28 Dec 2026 21:59:07 +0000"
       },
       {
-        "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-        "titleVi": "SEC đề xuất cho phép tài sản token hóa xuất hiện tại tài khoản môi giới",
-        "summary": "Cơ quan SEC đưa ra quy định đề xuất có thể mở kênh phân phối mới cho các đầu tư token hóa và khiến các môi giới Wall Street cạnh tranh trực tiếp hơn với các sàn crypto, theo các chuyên gia ngành.",
-        "why": "",
-        "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+        "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+        "titleVi": "Kịch bản lừa đảo khai thác ChatGPT bây giờ nhắm vào Claude Code và Cursor",
+        "summary": "Dù xem là sự cố đơn lẻ sau truy vấn ChatGPT vào tháng 4, nhưng thực chất là mạng lưới trang tải giả tồn tại năm dài bây giờ tấn công lấy thông tin đăng nhập cho Claude Code và Cursor.",
+        "why": "Kịch bản lừa đảo khai thác ChatGPT bây giờ nhắm vào Claude Code và Cursor",
+        "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
         "source": "CoinDesk",
-        "publishedAt": "Mon, 28 Dec 2026 20:34:24 +0000"
+        "publishedAt": "Tue, 29 Dec 2026 07:05:23 +0000"
       },
       {
-        "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-        "titleVi": "Lido di chuyển 400 triệu USDT ether sau lỗ hổng contractor",
-        "summary": "Lido chuyển 400 triệu USDT ether sau khi lỗ hổng từ nhà thầu gây ra giảm suất staking. Launchnodes đã tắt hệ thống bị ảnh hưởng như một biện pháp phòng ngừa, trong khi Lido ước tính sự cố có thể khiến depositors mất 421 ETH phí phạt và phần thưởng.",
-        "why": "Lido di chuyển 400 triệu USDT ether sau khi contractor breach gây giảm suất staking.",
-        "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+        "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+        "titleVi": "Zcash tăng 5% khi Bitcoin, Ether và SOL tăng cùng cổ phiếu chip châu Á",
+        "summary": "Zcash (ZEC) dẫn dắt hồi phục Crypto khi cổ phiếu châu Á tăng, nhà đầu tư bỏ qua hạn chế xuất khẩu chip Mỹ và cuộc tấn công tại Cuba hôm thứ Hai. Bitcoin tăng 1% xuống dưới 49.200 USD, trong khi XRP giảm hơn 2%.",
+        "why": "Zcash tăng 5% khi Bitcoin, Ether và SOL tăng cùng cổ phiếu chip châu Á",
+        "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
         "source": "CoinDesk",
-        "publishedAt": "Mon, 28 Dec 2026 10:20:49 +0000"
-      },
-      {
-        "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-        "titleVi": "",
-        "summary": "Sàn giao dịch Mt. Gox đã chuyển 1,66 tỷ USD bitcoin khỏi các ví tạm dừng hoạt động suốt 6 tháng qua. Ví của nền tảng này hiện chỉ còn giữ khoảng 1,4 triệu USD trong khi quá trình bồi thường cho chủ nợ đã kéo dài hơn một thập kỷ từ vụ hack năm 2014.",
-        "why": "Số dư trên ví của Mt. Gox hiện chỉ còn khoảng 1,4 triệu USD sau hơn 10 năm giải quyết hậu quả vụ hack.",
-        "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-        "source": "CoinDesk",
-        "publishedAt": "Mon, 28 Dec 2026 08:35:30 +0000"
+        "publishedAt": "Tue, 29 Dec 2026 05:10:02 +0000"
       }
     ],
     "thoi-su": [
       {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "titleVi": "Trump cảnh báo Republicans: Hóa đơn xuất khẩu chip có thể dẫn đến chiến tranh toàn cầu",
-        "summary": "Một thông điệp gửi theo tên Tổng thống Donald Trump cảnh báo các nghị sĩ Cộng hòa rằng các biện pháp kiểm soát xuất khẩu chip \"có thể kết thúc, thực chất, với Thế chiến III\".",
-        "why": "Thông điệp được gửi theo tên Tổng thống Donald Trump.",
+        "titleVi": "Trump cảnh báo Republicans: Hóa đơn xuất khẩu chip sẽ khiến tấn công Đài Loan 'khắc thiết'",
+        "summary": "Thông điệp gửi theo lệnh Tổng thống Donald Trump reportedly cảnh báo nghị sĩ Republicans rằng các biện pháp kiểm soát xuất khẩu chip mới \"có thể kết thúc, thực chất, trong Thế chiến III\".",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
         "source": "TechCrunch",
         "publishedAt": "Sun, 27 Dec 2026 22:15:00 +0000"
@@ -174,8 +182,8 @@
       },
       {
         "title": "What’s next in space for 2027",
-        "titleVi": "Thế giới hướng tới kỷ niệm 70 năm kỷ nguyên khai phá vũ trụ vào năm 2027",
-        "summary": "Năm 2027 sẽ đánh dấu mốc 70 năm kể từ khi Liên Xô phóng thành công Sputnik 1 vào tháng 10 năm 1957. Vệ tinh nhân tạo đầu tiên này đã mở ra chặng đường khám phá không gian của toàn nhân loại.",
+        "titleVi": "Kỷ niệm 70 năm kỷ nguyên khám phá không gian vào năm 2027",
+        "summary": "Năm 2027 sẽ đánh dấu 70 năm kể từ thời điểm Liên Xô phóng vệ tinh nhân tạo đầu tiên Sputnik 1 vào tháng 10 năm 1957. Cột mốc này khởi đầu cho hàng loạt kế hoạch nghiên cứu vũ trụ tiếp theo trên toàn cầu.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
         "source": "MIT Tech Review",
@@ -183,8 +191,8 @@
       },
       {
         "title": "Tiny trackers are unlocking the lives of insects",
-        "titleVi": "Thiết bị theo dõi siêu nhỏ giúp nghiên cứu đường di cư của côn trùng",
-        "summary": "Nhà côn trùng học Jaret Daniels tại Đại học Florida đã sử dụng thiết bị định vị siêu nhỏ để theo dõi hành trình di cư của một con bướm chúa từ Florida tới tận tiểu bang Ohio. Công nghệ này mở ra khả năng ghi nhận chi tiết lộ trình di chuyển của các loài côn",
+        "titleVi": "Cờ bạc nhỏ giúp mở khóa cuộc sống của loài sâu",
+        "summary": "Jaret Daniels theo dõi một con bướm hoàng gia di chuyển từ trung tâm Florida, di chuyển qua Gainesville, Atlanta, Tennessee và Ohio, bằng ứng dụng theo dõi dấu hiệu di chuyển.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "source": "MIT Tech Review",
@@ -192,17 +200,17 @@
       },
       {
         "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-        "titleVi": "Chuyên gia hoài nghi về độ nguy hiểm của chương trình máy bay không người lái Cuba",
-        "summary": "Các chuyên gia nhận định hình ảnh do chính quyền Donald Trump công bố về máy bay không người lái của Cuba chỉ thể hiện thiết bị có tầm hoạt động hạn chế. Trong đó, một mẫu máy bay dường như là dòng thiết bị giải trí có giá 200 USD xuất xứ từ Trung Quốc.",
-        "why": "Hình ảnh thiết bị bị cáo buộc đe dọa an ninh thực chất có một máy bay không người lái giải trí trị giá 200 USD từ Trung Quốc.",
+        "titleVi": "Bản chất thực tế về chương trình drone ' nguy hiểm' Cuba",
+        "summary": "Các chuyên gia cho rằng hình ảnh do chính phủ Trump tung ra cho thấy các drone có năng lực và tầm hoạt động hạn chế, kèm theo là một drone chơi từ China giá 200 USD.",
+        "why": "",
         "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
         "source": "Wired",
         "publishedAt": "Mon, 28 Dec 2026 20:11:43 +0000"
       },
       {
         "title": "Everything We Know About the US Attack on Cuba",
-        "titleVi": "Mỹ tấn công kho thiết bị bay Cuba khiến hai nước cắt đứt quan hệ ngoại giao",
-        "summary": "Mỹ tuyên bố đã phá hủy kho máy bay không người lái của Cuba vì mối đe dọa đối với lãnh thổ nước này. Phía Cuba bác bỏ việc sở hữu vũ khí đủ khả năng tấn công Mỹ và đã quyết định cắt đứt quan hệ ngoại giao với Washington.",
+        "titleVi": "Tất cả về cuộc tấn công Mỹ lên Cuba",
+        "summary": "Washington khẳng định đã phá hủy một kho vũ khí drone đe dọa lãnh thổ họ, trong khi Cuba phủ nhận có vũ khí tấn công Mỹ và đã cắt đức quan hệ ngoại giao.",
         "why": "",
         "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
         "source": "Wired",
@@ -219,84 +227,75 @@
       },
       {
         "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-        "titleVi": "Ông Donald Trump tuyên bố Cuba là mối đe dọa trực tiếp sau đợt không kích",
-        "summary": "Donald Trump gọi cuộc tấn công vào Cuba là một thành công hoàn toàn và khẳng định quốc gia này là mối đe dọa trực tiếp tới lãnh thổ Mỹ. Ông cũng để ngỏ khả năng tiến hành thêm các hành động quân sự tiếp theo trong thời gian tới.",
+        "titleVi": "Trump cho Cuba là 'thúc đ straight threat đến tổ quốc' sau vụ tấn công",
+        "summary": "Trump gọi cuộc tấn công Cuba là 'hoàn toàn thành công', nhưng cho rằng hành động quân sự Mỹ tiếp theo vẫn còn trên bàn.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
         "source": "CNBC",
-        "publishedAt": "Mon, 28 Dec 2026 18:11:48 GMT"
+        "publishedAt": "Tue, 29 Dec 2026 02:47:37 GMT"
+      },
+      {
+        "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+        "titleVi": "Trump khẳng định Mỹ có 'sự kiểm soát hoàn toàn' tại Hôrmuz khi Iran đặt câu hỏi cam kết Wa",
+        "summary": "Trump khẳng định Mỹ có sự kiểm soát hoàn toàn tại vịnh Hôrmuz trong khi Iran đặt câu hỏi về cam kết của Washington tham gia cuộc đàm phán. Trực tiếp các vụ tấn công lên hàng chục tàu ở vùng Hôrmuz từ ngày 14/12. Iran cho rằng cuộc đàm phán trực tiếp phụ thuộc",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 29 Dec 2026 05:17:31 GMT"
+      },
+      {
+        "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+        "titleVi": "Cấm chip khắt khe hơn của Mỹ đặt thử thách hiệp định thương mại giữa Washington và Bắc Kin",
+        "summary": "Luật kiểm soát xuất khẩu vừa qua đến sau một kỳ nghỉ thương mại 6 tháng giữa Washington và Bắc Kinh.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+        "source": "CNBC",
+        "publishedAt": "Tue, 29 Dec 2026 04:42:42 GMT"
       },
       {
         "title": "The housing market is still struggling, but prices keep rising. Here's why",
-        "titleVi": "Thị trường bất động sản vẫn gặp khó khăn nhưng giá nhà tiếp tục tăng",
-        "summary": "Mua bán nhà giảm, nhu cầu vay thế chấp yếu và lãi suất vay tăng. Tuy nhiên, các yếu tố này thường chỉ dẫn giá nhà giảm.",
+        "titleVi": "Thị trường bất động sản vẫn khó khăn nhưng giá nhà tiếp tục tăng",
+        "summary": "Mua bán nhà giảm, đòi hỏi thế chấp giảm và lãi suất tăng. Mặc dù điều này thường chỉ báo giá nhà giảm, nhưng giá nhà vẫn tiếp tục tăng.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
         "source": "CNBC",
         "publishedAt": "Mon, 28 Dec 2026 19:56:55 GMT"
       },
       {
-        "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-        "titleVi": "Mỹ cấm các chuyến bay thương mại đi qua không phận Cuba",
-        "summary": "Cục Hàng không Liên bang Mỹ (FAA) vừa ban hành lệnh cấm các chuyến bay thương mại của nước này đi vào không phận Cuba sau một cuộc tấn công. Quyết định khiến nhiều hãng hàng không phải đổi hướng bay.",
-        "why": "American Airlines là hãng hàng không Mỹ khai thác nhiều chuyến bay nhất đến Cuba.",
-        "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 28 Dec 2026 16:52:31 GMT"
+        "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+        "titleVi": "Sợ tài khoản 401(k) hết tiền nhưng coi lương như vô hạn",
+        "summary": "Sợ tài khoản 401(k) sẽ hết tiền, người ta thường coi lương như vô hạn. Dễ sống với một khoản tiền tích lũy hơn là lo ngại liệu có được khoản tiền đó.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 29 Dec 2026 05:30:00 GMT"
       },
       {
-        "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-        "titleVi": "Donald Trump gọi Fed là kẻ thù nguy hiểm nhất của nước Mỹ",
-        "summary": "Ông Donald Trump tuyên bố Cục Dự trữ Liên bang Mỹ (Fed) là kẻ thù lớn nhất và nguy hiểm nhất của đất nước, thay vì Trung Quốc hay Nga. Ông đồng thời yêu cầu cơ quan này nhanh chóng hạ lãi suất.",
-        "why": "Donald Trump cho rằng Fed nguy hiểm hơn cả Trung Quốc và Nga đối với nước Mỹ.",
-        "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 28 Dec 2026 14:33:25 GMT"
+        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+        "titleVi": "",
+        "summary": "Bài viết thu hút nhiều độc giả nhất năm trên cột báo Moneyist thuộc về một nhân viên Walmart ở độ tuổi 70. Nhóm thư phổ biến khác thảo luận về tương lai An sinh Xã hội cùng tranh chấp hôn nhân xoay quanh chuyến du lịch Ý trị giá 8.000 USD.",
+        "why": "Bài viết thu hút nhiều lượt đọc nhất năm của Moneyist do một nhân viên Walmart ngoài 70 tuổi gửi tới.",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 29 Dec 2026 01:30:00 GMT"
       },
       {
-        "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-        "titleVi": "Đầu tư gia tăng vào thị trường dự báo nội địa sau thất bại quy định tại Ấn Độ",
-        "summary": "Nhà đầu tư Mỹ, chịu cú pháp điều chỉnh sau tài trợ các công ty chơi game trực tuyến Ấn Độ, chuyển đầu tư vào thị trường dự báo nội địa thay thế.",
+        "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+        "titleVi": "Anh trai chăm sóc bố, giờ đang đuổi chị gái ra khỏi nhà",
+        "summary": "Anh trai chăm sóc bố, hiện đang đuổi chị gái ra khỏi gia đình. Anh đã cho họ đến ngày March 2027 di dời.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Tue, 29 Dec 2026 01:15:00 GMT"
+      },
+      {
+        "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+        "titleVi": "Sổ trái phiếu 10 năm của Mỹ có thể lên tới 5% cuối năm — kỷ lục từ 2001",
+        "summary": "Sổ trái phiếu 10 năm của Mỹ đang hướng tới việc kết thúc năm trên mức 5%, là lần đầu tiên kể từ năm 2001.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 28 Dec 2026 21:20:46 GMT"
-      },
-      {
-        "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-        "titleVi": "Các đợt tấn công của Mỹ vào Cuba làm gián đoạn chuyến bay",
-        "summary": "Các đợt tấn công của Mỹ vào Cuba khiến nhiều chuyến bay bị ảnh hưởng trong ngày thứ Hai. Khách du lịch chịu tác động có nguy cơ không được bảo hiểm hỗ trợ bồi thường chi phí.",
-        "why": "Bảo hiểm du lịch có thể không bù đắp thiệt hại tài chính cho hành khách bị ảnh hưởng.",
-        "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-        "source": "CNBC",
-        "publishedAt": "Mon, 28 Dec 2026 19:49:20 GMT"
-      },
-      {
-        "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-        "titleVi": "Donald Trump gọi Fed là mối đe dọa lớn nhất của Mỹ",
-        "summary": "Tổng thống Donald Trump coi Cục Dự trữ Liên bang Mỹ (Fed) là mối nguy lớn nhất của đất nước. Dù vậy, Phố Wall phớt lờ các chỉ trích này, còn Đảng Dân chủ cam kết ngăn ông can thiệp vào cơ quan này.",
-        "why": "Đảng Dân chủ cam kết chặn mọi nỗ lực của Donald Trump nhằm can thiệp vào hoạt động của Fed.",
-        "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 28 Dec 2026 20:59:00 GMT"
-      },
-      {
-        "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-        "titleVi": "Giá khí đốt tự nhiên giảm do thời tiết ấm và rủi ro vận tải qua Cuba",
-        "summary": "Giá khí đốt tự nhiên sụt giảm khi dự báo thời tiết trở nên ấm hơn, cùng lo ngại dư thừa nguồn cung nếu tuyến vận tải qua Cuba gặp gián đoạn. Hầu hết hàng xuất khẩu năng lượng từ vùng Vịnh Mexico đều đi qua khu vực này.",
-        "why": "Hầu hết năng lượng xuất khẩu từ vùng Vịnh Mexico phải đi qua khu vực biển Cuba để tới thị trường quốc tế.",
-        "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 28 Dec 2026 20:55:00 GMT"
-      },
-      {
-        "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-        "titleVi": "Medicare Advantage cắt giảm hỗ trợ vật tư miễn phí tại nhà thuốc",
-        "summary": "Chương trình Medicare Advantage cắt giảm hỗ trợ cho nhiều vật tư y tế cá nhân như băng gạc, vitamin và dụng cụ an toàn. Trong đó, mức giảm mạnh nhất ghi nhận ở nhóm thiết bị sơ cứu, tiếp theo là kính mắt.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Mon, 28 Dec 2026 19:15:00 GMT"
+        "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+        "source": "CoinDesk",
+        "publishedAt": "Tue, 29 Dec 2026 06:55:28 +0000"
       }
     ]
   }
