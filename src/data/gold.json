@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T17:50:53.716Z",
+  "updatedAt": "2026-12-30T23:16:41.946Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-30T17:30:03.000Z",
+  "sourceTime": "2026-12-30T22:00:04.000Z",
   "world": {
-    "priceUsdPerOz": 3517.65,
-    "changeUsd": -7.819999999999709
+    "priceUsdPerOz": 3526.13,
+    "changeUsd": 0.6600000000003092
   },
   "items": [
     {
