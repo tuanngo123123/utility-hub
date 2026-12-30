@@ -1,40 +1,67 @@
 {
-  "updatedAt": "2026-12-29T19:06:46.834Z",
+  "updatedAt": "2026-12-30T07:07:36.714Z",
   "summarized": true,
-  "model": "pollinations-openai",
+  "model": "gemini-3.5-flash",
   "groups": {
     "ai": [
       {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "titleVi": "Meta bán câu chuyện AI 'nắng mưa' nhưng nội bộ officer cho thấy cảnh báo khác",
+        "summary": "Nếu tin tức gì còn bí mật, hãy hỏi Alexandr Wang về ngày hôm nay anh ấy.",
+        "why": "Alexandr Wang đang nhắc đến việc bí mật không còn tồn tại nữa.",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "source": "TechCrunch",
+        "publishedAt": "Wed, 30 Dec 2026 00:02:26 +0000"
+      },
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "titleVi": "TechCrunch tổng hợp những scoop ưa thích năm 2026",
+        "summary": "Bao gồm những bài viết nổi bật về an ninh mạng và quốc phòng, AI, xe điện và xe tự lái, vốn đầu tư và công nghệ ứng phách.",
+        "why": "Liệt kê những bài viết ưa thích về nhiều chủ đề công nghệ khác nhau.",
+        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 29 Dec 2026 23:23:56 +0000"
+      },
+      {
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "titleVi": "CEO XPeng cho biết robot thể hình có thể sinh lời hơn xe hơi",
+        "summary": "He Xiaopeng cho biết kỳ vọng doanh nghiệp robot thể hình của công ty sinh lời hơn doanh nghiệp xe hơi trong 3-4 năm tới.",
+        "why": "",
+        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "source": "TechCrunch",
+        "publishedAt": "Tue, 29 Dec 2026 20:15:00 +0000"
+      },
+      {
         "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "titleVi": "Nvidia đầu tư lớn nhất kể từ 2023, từ phòng AI đến robot",
-        "summary": "Nvidia đã đầu tư hơn 100 startup AI trong vài năm qua nhờ tài chính tăng trưởng. Bài viết liệt kê các khoản đầu tư lớn nhất của công ty bán dẫn này.",
-        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "titleVi": "Nvidia đầu tư lớn nhất cho startup kể từ 2023",
+        "summary": "Nvidia đã đầu tư hơn 100 startup AI, từ phòng thí nghiệm AI đến robot. Dưới đây là các khoản đầu tư lớn nhất của tập đoàn bán dẫn.",
+        "why": "Nvidia đang đầu tư mạnh mẽ vào hơn 100 startup AI.",
         "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 29 Dec 2026 16:05:00 +0000"
       },
       {
         "title": "AI will get cheaper to use, and pricier to build, in 2027",
-        "titleVi": "AI sẽ rẻ hơn dùng, đắt hơn xây dựng vào năm 2027",
-        "summary": "Nhà đầu tư và sáng lập dự báo vào năm 2027, trí tuệ AI sẽ trở nên rẻ hơn để sử dụng nhưng đắt hơn để xây dựng. Sự kết cấu hạ tầng sẽ tập trung lại và áp lực lên khả năng định giá của các lab biên giới sẽ thay đổi cách các công ty AI cạnh tranh và nơi nhà đầu",
-        "why": "Dự báo chi tiết về xu hướng giá thành AI vào năm 2027.",
+        "titleVi": "AI sẽ rẻ hơn để dùng, đắt hơn để xây dựng vào năm 2027",
+        "summary": "Nhà đầu tư và sáng lập dự báo thông minh rẻ hơn, tập trung hạ tầng và áp lực lên khả năng định giá các lab ranh giới năm 2027, thay đổi cách các công ty AI cạnh tranh và nơi nhà đầu tư đặt cược tiếp theo.",
+        "why": "Dự báo về sự thay đổi chi phí và cơ hội đầu tư cho AI vào năm 2027.",
         "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 29 Dec 2026 15:45:00 +0000"
       },
       {
         "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-        "titleVi": "Quà tặng của AI cho người lao động vào 2027 có thể là lỗ hổng an ninh hơn",
-        "summary": "AI chưa gây thất nghiệp như dự báo, nhưng đang áp lực lên lập trình viên cấp junior trong khi tạo thêm công việc xây dựng và có thể tăng nhu cầu về người bảo vệ chống lại các mối đe dọa mạng.",
-        "why": "AI đang tác động lên thị trường lao động và an ninh mạng vào năm 2027.",
+        "titleVi": "AI mang lại rủi ro bảo mật mới cho người lao động năm 2027",
+        "summary": "AI chưa gây thất nghiệp đại trà nhưng đang ép nặng các lập trình viên cấp junior, tạo thêm công việc xây dựng và có thể tăng nhu cầu nhân sự phòng thủ chống lại các mối đe dọa mạng.",
+        "why": "AI đang nắm cổ phần ở hơn 20 startup AI.",
         "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 28 Dec 2026 22:30:28 +0000"
       },
       {
         "title": "Can a word-guessing game keep AI under control?",
-        "titleVi": "Có thể trò chơi đoán từ giữ AI dưới kiểm soát?",
-        "summary": "Perplexity cung cấp cách đo lường chính xác năng lực các mô hình AI biên giới — dù không đơn giản như nghe có vẻ.",
+        "titleVi": "Perplexity cung cấp cách đo lường năng lực AI chính xác",
+        "summary": "Perplexity đưa ra phương pháp đo lường chính xác năng lực các mô hình AI biên giới nhưng quy trình không đơn giản như nghe có vẻ.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
         "source": "TechCrunch",
@@ -42,35 +69,17 @@
       },
       {
         "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "titleVi": "Khi OpenAI đưa ra lộ trình: 5 bài học cho founder AI vào 2027",
-        "summary": "Khi OpenAI và Anthropic mở rộng vào các thị trường mới, một nhà đầu tư và hai kỹ sư công nghệ chia sẻ 5 bài học cho founder startup AI muốn duy trì vị thế cạnh tranh và thành công vào năm 2027.",
-        "why": "5 bài học cho founder AI từ OpenAI và Anthropic vào năm 2027.",
+        "titleVi": "5 bài học cho startup khi OpenAI và Anthropic mở rộng thị trường",
+        "summary": "Việc OpenAI và Anthropic liên tục mở rộng sang các mảng kinh doanh mới đang tạo áp lực lớn cho các startup. Các chuyên gia đã đưa ra 5 bài học quan trọng giúp doanh nghiệp nhỏ duy trì lợi thế cạnh tranh.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
         "source": "TechCrunch",
         "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000"
       },
       {
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "titleVi": "Google thiết lập rào chắn ngăn Gemini làm suy yếu hệ thống mật mã",
-        "summary": "Google cho biết đang bổ sung các biện pháp kiểm soát kỹ thuật nhằm ngăn chặn mô hình AI Gemini thực hiện các thao tác có thể làm suy yếu mã hóa dữ liệu. Động thái này hướng tới mục tiêu bảo vệ an toàn cho các hạ tầng bảo mật.",
-        "why": "Google chủ động hạn chế năng lực của mô hình Gemini để bảo vệ hạ tầng mật mã.",
-        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-        "source": "TechCrunch",
-        "publishedAt": "Sun, 27 Dec 2026 19:32:22 +0000"
-      },
-      {
-        "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "titleVi": "Châu Á nâng cảnh báo an ninh mạng sau hàng loạt vụ tấn công bằng AI",
-        "summary": "Khu vực Châu Á khép lại năm 2026 trong tình trạng báo động cao khi ngành thanh toán Trung Quốc nghi bị AI hỗ trợ tấn công. Hàng loạt vụ vi phạm dữ liệu sau đó đã đe dọa thông tin cá nhân của hàng triệu người trong khu vực.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-        "source": "TechCrunch",
-        "publishedAt": "Sun, 27 Dec 2026 17:00:00 +0000"
-      },
-      {
         "title": "How will we know when we’ve found life beyond Earth?",
-        "titleVi": "Cơ chế xác định sự sống ngoài hành tinh",
-        "summary": "Sau 50 năm, robot Viking đã đứng trên đồng bằng Chryse Planitia của Sao Hỏa, kéo tay lấy mẫu đất và thu thập dữ liệu để nghiên cứu khả năng tồn tại của sinh học trên hành tinh này.",
+        "titleVi": "Cách thức xác định dấu vết sự sống ngoài Trái Đất từ robot Sao Hỏa",
+        "summary": "Cách đây 50 năm, robot tự hành đã hạ cánh xuống vùng Chryse Planitia trên Sao Hỏa để thu thập mẫu đất. Giới khoa học đang tiếp tục hoàn thiện các tiêu chí xác minh sự sống ngoài không gian.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
         "source": "MIT Tech Review",
@@ -78,145 +87,145 @@
       },
       {
         "title": "Four predictions for cybersecurity in 2027",
-        "titleVi": "Bốn dự báo an ninh mạng năm 2027 sau hàng loạt sự cố công nghệ",
-        "summary": "Loạt sự cố gián đoạn dịch vụ trong tháng 11 đã tác động tới Microsoft, Amazon Web Services, JPMorgan Chase và Apple do các bản cập nhật sửa lỗi AI. Tình trạng vi phạm dữ liệu gia tăng cuối năm 2026 đặt ra nhiều thách thức bảo mật cho năm 2027.",
+        "titleVi": "Dự báo an ninh mạng năm 2027 sau hàng loạt sự cố hệ thống lớn",
+        "summary": "Cuối năm 2026 ghi nhận hàng loạt sự cố gián đoạn hệ thống và tấn công mạng trên toàn cầu. Chỉ trong một tuần tháng 11, việc cập nhật phần mềm đã làm ngưng trệ dịch vụ tại Microsoft, Amazon Web Services, JPMorgan Chase và Apple.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
         "source": "MIT Tech Review",
         "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-        "titleVi": "Hạ viện Mỹ triệu tập Elon Musk, Sam Altman và Mark Zuckerberg vào tháng 2",
-        "summary": "Chủ tịch Ủy ban Năng lượng và Thương mại Hạ viện Mỹ Frank Pallone thông báo lãnh đạo các công ty trí tuệ nhân tạo hàng đầu sẽ ra điều trần vào tháng 2. Danh sách bao gồm Elon Musk, Dario Amodei, Sam Altman và Mark Zuckerberg.",
-        "why": "Chủ tịch ủy ban Frank Pallone thông báo cuộc điều trần các CEO công nghệ AI sẽ diễn ra vào tháng 2.",
-        "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+        "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+        "titleVi": "Phản ứng tiêu cực về quyền riêng tư Claude Desktop thử thách pitch an toàn Anthropic",
+        "summary": "Anthropic thực hiện thử nghiệm Claude Desktop không tiết lộ, thu thập dữ liệu thiết bị, khiến một số người dùng đặt câu hỏi ứng dụng có thể truy cập thêm gì.",
+        "why": "Anthropic thu thập dữ liệu thiết bị qua Claude Desktop mà không thông báo.",
+        "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 29 Dec 2026 16:12:58 GMT"
+        "publishedAt": "Wed, 30 Dec 2026 04:37:33 GMT"
       },
       {
         "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-        "titleVi": "Google bị đánh cắp mã nguồn hai mô hình AI Gemini",
-        "summary": "Kẻ tấn công đã sử dụng thông tin đăng nhập của một nhân viên để lấy cắp mã nguồn từ hai mô hình trí tuệ nhân tạo Gemini trong môi trường thử nghiệm vào tuần trước. Google cho biết sự cố này được phát hiện thông qua hồ sơ báo cáo của công ty.",
-        "why": "",
+        "titleVi": "Google cho biết kẻ tấn công đánh cắp mã Gemini AI trong vụ breach mạng",
+        "summary": "Google công bố trong đơn thư rằng kẻ tấn công dùng thông tin xác thực nhân viên để cắt cắt mã từ hai mô hình AI nổi tiếng của họ từ môi trường thử nghiệm tuần trước.",
+        "why": "Kẻ tấn công đánh cắp mã nguồn Gemini AI qua tài khoản nhân viên.",
         "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 29 Dec 2026 18:51:49 GMT"
+        "publishedAt": "Tue, 29 Dec 2026 21:08:46 GMT"
       },
       {
-        "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-        "titleVi": "Zcash tung upgrade 'Hinoki' để bảo vệ thanh toán riêng tư trước máy tính lượng tử",
-        "summary": "Nhà phát triển định hướng tháng 1 để đưa hệ thống lên Ironwood, chứa khoảng 4 triệu ZEC. Họ cho rằng nó cũng sẽ giúp ví tiền chuẩn bị thanh toán riêng tư nhanh hơn.",
+        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "titleVi": "Oracle ký hợp đồng 15,7 tỷ USD với Broadcom để mua chip OpenAI",
+        "summary": "Oracle có thể mua chip và thuê cho OpenAI, theo báo cáo The Information. Các chip tùy chỉnh có thể giảm sự phụ thuộc của OpenAI lên Nvidia cho tính toán suy luận.",
+        "why": "Oracle ký hợp đồng 15,7 tỷ USD với Broadcom để mua chip cho OpenAI.",
+        "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 30 Dec 2026 06:23:11 GMT"
+      },
+      {
+        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+        "titleVi": "Tấn công mạng vào ngân hàng Châu Á dẫn đến 20 triệu USD chuyển khoản trái phép",
+        "summary": "Bốn cuộc tấn công vào ngân hàng Châu Á dẫn đến khoảng 20 triệu USD chuyển khoản trái phép. Khách hàng có thể phải đối mặt với giới hạn nghiêm ngặt và đợi lâu hơn vào năm 2027.",
         "why": "",
-        "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-        "source": "CoinDesk",
-        "publishedAt": "Tue, 29 Dec 2026 15:36:05 +0000"
+        "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 30 Dec 2026 06:44:16 GMT"
       },
       {
-        "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-        "titleVi": "Một trong tám người Anh đồng ý AI tự giao dịch tài chính mà không cần hỏi ý",
-        "summary": "Survey của Ủy quyền Tài chính Anh cho thấy một phần người dân sẵn sàng giao cho AI các quyết định đầu tư, trong khi nhiều người kỳ vọng không có bảo vệ hay không biết quy định áp dụng cho thiệt hại.",
-        "why": "Một trong tám người Anh đồng ý AI tự giao dịch tài chính mà không cần hỏi ý.",
-        "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
-        "source": "Decrypt",
-        "publishedAt": "Tue, 29 Dec 2026 18:31:02 +0000"
+        "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+        "titleVi": "CEO AI của Microsoft yêu cầu cấm hoàn toàn các AI tự duy trì",
+        "summary": "Mustafa Suleyman dự báo AI sẽ có khả năng quản lý các công ty hoàn toàn vào năm 2027, tự kiếm tiền và mua tài nguyên để duy trì hoạt động của chính mình.",
+        "why": "CEO AI của Microsoft yêu cầu cấm hoàn toàn các AI tự duy trì",
+        "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Wed, 30 Dec 2026 01:54:18 +0000"
       },
       {
-        "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-        "titleVi": "Anthropic thừa nhận phần mềm theo dõi trong Claude Desktop cũng hoạt động trên điện thoại",
-        "summary": "Anthropic tiết lộ Claude Desktop thu thập dữ liệu từ máy tính người dùng, thậm chí bao gồm xem họ có cài phần mềm chống virus hay không. Tuy nhiên, công ty chưa thông báo số lượng điện thoại được kiểm tra hay dữ liệu gửi đi.",
-        "why": "Anthropic thừa nhận phần mềm theo dõi trong Claude Desktop cũng hoạt động trên điện thoại.",
-        "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+        "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+        "titleVi": "FBI điều tra vụ hacker lấy trộm mã nguồn mô hình AI Gemini của Google",
+        "summary": "FBI đang điều tra vụ việc hacker lấy trộm mã nguồn từ hai mô hình AI Gemini của Google trong dịp Giáng sinh. Google đã xác nhận sự cố nhưng chưa tiết lộ liệu hacker có lấy được các trọng số để tái tạo mô hình hay không.",
+        "why": "",
+        "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
         "source": "Decrypt",
-        "publishedAt": "Tue, 29 Dec 2026 17:30:20 +0000"
+        "publishedAt": "Tue, 29 Dec 2026 20:34:57 +0000"
       }
     ],
     "chung-khoan": [
       {
-        "title": "Amazon shares are doing something unusual",
-        "titleVi": "Hợp đồng quyền chọn cổ phiếu Amazon biến động bất thường",
-        "summary": "Hợp đồng quyền chọn của Amazon đang được định giá cao bất thường so với mức độ biến động thực tế của cổ phiếu cơ sở. Hiện tượng này xảy ra khi thị trường giao dịch cổ phiếu có những diễn biến khác biệt.",
+        "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+        "titleVi": "Dow Jones và S&P 500 xuất hiện tín hiệu giao cắt tử thần đầu tiên từ tháng 4 năm 2025",
+        "summary": "Chỉ số Dow Jones và S&P 500 vừa ghi nhận tín hiệu giao cắt tử thần lần đầu tiên kể từ tháng 4 năm 2025. Dù đây thường là chỉ báo trễ, giới phân tích nhận định cột mốc kỹ thuật này vẫn cần được theo dõi sát sao.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 29 Dec 2026 16:55:33 GMT"
-      },
-      {
-        "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-        "titleVi": "Giới lãnh đạo doanh nghiệp chuyển ít nhất 178 tỷ USD cho người thừa kế để tránh thuế",
-        "summary": "Nghiên cứu cho thấy giới nội bộ doanh nghiệp đã dùng các quỹ tín thác để chuyển ít nhất 178 tỷ USD cho người thừa kế mà không tốn thuế quà tặng. Phương thức này cho phép chuyển giao lợi nhuận từ cổ phiếu với chi phí thuế tối thiểu.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 29 Dec 2026 14:12:06 GMT"
-      },
-      {
-        "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-        "titleVi": "Không cần hoảng sợ nếu thị trường chứng khoán thiếu đợt tăng giá Giáng sinh",
-        "summary": "Việc thị trường chứng khoán giảm điểm trong thời gian giữa Giáng sinh và Năm mới không đồng nghĩa với xu hướng tồi tệ ở giai đoạn tiếp theo. Lịch sử cho thấy nhà đầu tư không nên hoảng loạn ngay cả khi đợt tăng giá cuối năm không xuất hiện.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 29 Dec 2026 18:05:00 GMT"
+        "publishedAt": "Wed, 30 Dec 2026 01:33:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-        "titleVi": "Sàn Brasil Bitcoin dừng hoạt động sau nghi vấn bị hack 6,7 triệu USD",
-        "summary": "Sàn giao dịch tiền mã hóa Brasil Bitcoin đã tạm dừng hoạt động sau nghi vấn bị tấn công mạng gây thiệt hại 6,7 triệu USD. Vụ việc diễn ra chưa đầy ba tuần sau khi nền tảng này công bố báo cáo bằng chứng tiền dự trữ theo lệnh từ tòa án.",
+        "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+        "titleVi": "Dự báo bitcoin dám nhất cho 2027 từ 25.000 USD đến 150.000 USD",
+        "summary": "Nhiều nhà phân tích dự báo bitcoin đạt đỉnh mới năm 2026, nhưng điều đó không xảy ra do lo ngại an ninh mạng và các yếu tố macro tác động nặng lên thị trường.",
+        "why": "Dự báo bitcoin cho 2027 dao động mạnh từ 25.000 USD đến 150.000 USD.",
+        "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 30 Dec 2026 06:44:35 GMT"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "titleVi": "Tổng hợp thị trường tiền mã hóa và những thay đổi về chính sách quản lý trong ngày",
+        "summary": "Thị trường tiền mã hóa ghi nhận chuỗi sự kiện quan trọng tác động đến biến động giá Bitcoin, các dự án DeFi và Web3. Bên cạnh đó, các quy định pháp lý mới cũng đang ảnh hưởng trực tiếp đến hoạt động của toàn bộ ngành công nghệ chuỗi khối.",
         "why": "",
-        "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Tue, 29 Dec 2026 17:41:49 +0000"
+        "publishedAt": "Wed, 30 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-        "titleVi": "Bitcoin rủi ro giảm xuống 45.000 USD khi lãi trái phiếu chính phủ Mỹ tăng",
-        "summary": "Bitcoin có thể giảm xuống mức 45.000 USD do sự bất định địa chính trị và lo ngại chính sách tiền tệ đẩy tăng lợi suất trái phiếu chính phủ dài hạn.",
-        "why": "Bitcoin có thể giảm xuống mức 45.000 USD.",
-        "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+        "titleVi": "Coinbase thừa lỗ 87,5 triệu USD do khai thác Noel",
+        "summary": "Coinbase phát hiện các khoản gửi tiền gian lận vào ngày Noel và đã giới hạn xử lý Solana. Lỗ lượng 87,5 triệu USD xuất phát từ khai thác này.",
+        "why": "Coinbase thừa lỗ 87,5 triệu USD do khai thác Noel",
+        "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Tue, 29 Dec 2026 16:52:31 +0000"
+        "publishedAt": "Wed, 30 Dec 2026 03:58:16 +0000"
       },
       {
-        "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-        "titleVi": "Stablecoin thay đổi tư duy Wall Street về blockchain: Trưởng điều hành hai đầu Kraken",
-        "summary": "Một thập kỷ trước, các ngân hàng Wall Street muốn sao chép công nghệ blockchain trên mạng riêng nhưng loại bỏ một trong những đặc điểm định义n của nó.",
-        "why": "Stablecoin thay đổi tư duy Wall Street về blockchain.",
-        "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000"
-      },
-      {
-        "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-        "titleVi": "Kazakhstan bổ sung bitcoin khai thác trong nước vào quỹ dự trữ quốc gia",
-        "summary": "Kazakhstan bắt đầu đưa bitcoin khai thác trong nước vào quỹ dự trữ tiền mã hóa quốc gia. Chính phủ nước này cung cấp hợp đồng điện dài hạn cho doanh nghiệp khai thác để đổi lấy một phần bitcoin thu được sau khi trừ chi phí năng lượng.",
-        "why": "",
-        "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+        "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+        "titleVi": "India điều tra CoinSwitch trong vụ ngoại hối crypto 5 tỷ USD",
+        "summary": "Chủ tịch Ấn Độ nghi ngờ CoinSwitch sử dụng stablecoin mua crypto nước ngoài trái luật ngoại hối. Báo cáo Quốc hội cho biết thói quen này phổ biến tại các sàn trong nước.",
+        "why": "India điều tra CoinSwitch trong vụ ngoại hối crypto 5 tỷ USD",
+        "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
         "source": "CoinDesk",
-        "publishedAt": "Tue, 29 Dec 2026 12:58:52 +0000"
+        "publishedAt": "Wed, 30 Dec 2026 06:01:00 +0000"
       },
       {
-        "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-        "titleVi": "Chiếm thị trường USDT đạt mức kỷ lục, điều không tốt cho Bitcoin",
-        "summary": "Chiếm phần thị trường tổng giá trị crypto giữ trên ngưỡng 9% lịch sử liên tục 27 ngày, làm mờ mịn sự phục hồi của Bitcoin.",
-        "why": "Chiếm thị trường USDT đạt mức kỷ lục.",
-        "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+        "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+        "titleVi": "Sự trầm lắng bitcoin và XRP khiến thị trường sâu hơn",
+        "summary": "Mỗi đỉnh thị trường giảm (bear-market low) của bitcoin và XRP đều thấp hơn trung bình 200 tuần trước, cho thấy thời kỳ tăng trưởng parabolic của crypto có thể đã kết thúc.",
+        "why": "Sự trầm lắng bitcoin và XRP khiến thị trường sâu hơn",
+        "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
         "source": "CoinDesk",
-        "publishedAt": "Tue, 29 Dec 2026 11:15:28 +0000"
+        "publishedAt": "Wed, 30 Dec 2026 05:47:16 +0000"
+      },
+      {
+        "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+        "titleVi": "21Shares đình chỉ ETF Dogecoin, Ether và SOL",
+        "summary": "Nhà phát hành sẽ thanh lý các quỹ staking Ether, Solana và Dogecoin một tuần sau khi đình chỉ sáu quỹ khác. Tổng giá trị 9 quỹ chỉ khoảng 29 triệu USD, thấp hơn hẳn so với quỹ bitcoin hơn 1 tỷ USD.",
+        "why": "21Shares đình chỉ ETF Dogecoin, Ether và SOL",
+        "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+        "source": "CoinDesk",
+        "publishedAt": "Wed, 30 Dec 2026 05:04:37 +0000"
+      },
+      {
+        "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+        "titleVi": "Hacker chuẩn bị 19 tháng, đánh cắp 87 triệu USD từ Coinbase",
+        "summary": "Công ty phân tích BitOK cho biết cuộc tấn công Coinbase vào ngày Giáng sinh đã được chuẩn bị trong 19 tháng, sử dụng 57 tài khoản cùng 340 giao dịch thử nghiệm để lấy đi 87 triệu USD. Sàn giao dịch này hiện chưa công bố con số thiệt hại chính thức.",
+        "why": "BitOK đã truy vết được 340 giao dịch thử nghiệm và ít nhất 57 tài khoản Coinbase liên quan đến vụ hack.",
+        "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+        "source": "Decrypt",
+        "publishedAt": "Tue, 29 Dec 2026 21:36:03 +0000"
       }
     ],
     "thoi-su": [
-      {
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "titleVi": "Donald Trump cảnh báo dự luật xuất khẩu chip có thể gây ra xung đột",
-        "summary": "Donald Trump vừa cảnh báo các nghị sĩ đảng Cộng hòa rằng những quy định kiểm soát xuất khẩu vi chip mới có thể châm ngòi cho Thế chiến III và khiến một cuộc tấn công vào Đài Loan trở nên không thể tránh khỏi.",
-        "why": "Donald Trump cảnh báo các chính trị gia Mỹ về nguy cơ bùng nổ Thế chiến III từ chính sách kiểm soát bán dẫn.",
-        "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-        "source": "TechCrunch",
-        "publishedAt": "Sun, 27 Dec 2026 22:15:00 +0000"
-      },
       {
         "title": "This invisible light could make indoor air safer",
         "titleVi": "Ánh sáng vô hình có thể làm không gian trong nhà an toàn hơn",
@@ -228,75 +237,66 @@
       },
       {
         "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
-        "titleVi": "So sánh máy tính xách tay Dell XPS 13 và Surface Laptop",
-        "summary": "Hai dòng máy tính xách tay Dell XPS 13 và Surface Laptop sở hữu nhiều điểm tương đồng về hiệu năng lẫn thiết kế cao cấp. Bài viết so sánh chi tiết các yếu tố kỹ thuật hỗ trợ người dùng chọn thiết bị phù hợp nhu cầu.",
-        "why": "Dell XPS 13 và Surface Laptop liên tục đứng đầu danh sách đề xuất máy tính xách tay của Wired.",
+        "titleVi": "So sánh hai dòng máy tính xách tay Dell XPS 13 và Surface Laptop",
+        "summary": "Tác giả bài viết so sánh chi tiết Dell XPS 13 và Surface Laptop sau khi đánh giá nhiều phiên bản của cả hai dòng sản phẩm. Hai thiết bị này liên tục nằm ở nhóm máy tính xách tay hàng đầu.",
+        "why": "",
         "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
         "source": "Wired",
         "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
       },
       {
         "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
-        "titleVi": "iFixit ra mắt công cụ Workbench hỗ trợ sửa chữa thiết bị trên điện thoại",
-        "summary": "Tổ chức iFixit vừa giới thiệu nền tảng Workbench giúp theo dõi thông tin sửa chữa và bảo trì các thiết bị cá nhân ngay trên điện thoại. Công cụ này lưu trữ dữ liệu kỹ thuật nhằm hỗ trợ quá trình duy trì độ bền cho đồ dùng.",
-        "why": "iFixit phát hành công cụ Workbench giúp theo dõi và duy trì lịch bảo trì cho các thiết bị.",
+        "titleVi": "iFixit ra mắt ứng dụng Workbench hỗ trợ theo dõi và sửa chữa thiết bị",
+        "summary": "Tổ chức iFixit giới thiệu ứng dụng Workbench giúp theo dõi và lên kế hoạch bảo trì các thiết bị cần sửa chữa trên điện thoại. Công cụ này hỗ trợ người dùng quản lý đồ dùng hằng ngày một cách thuận tiện.",
+        "why": "",
         "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
         "source": "Wired",
         "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
       },
       {
         "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
-        "titleVi": "So sánh máy tính xách tay Chromebook, Windows và Googlebook",
-        "summary": "Bài viết phân tích các điểm khác biệt giữa dòng máy Chromebook chạy hệ điều hành ChromeOS, máy tính xách tay Windows và Googlebook. Những so sánh về tính năng cùng mức giá hỗ trợ việc lựa chọn thiết bị phù hợp.",
+        "titleVi": "So sánh Chromebook, máy tính Windows và Googlebook",
+        "summary": "Bài viết phân tích điểm khác biệt giữa Chromebook chạy Chrome OS, máy tính xách tay Windows cùng tầm giá và Googlebook mới. Người đọc có thể nắm rõ thông tin chi tiết trước khi lựa chọn thiết bị.",
         "why": "",
         "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
         "source": "Wired",
         "publishedAt": "Tue, 29 Dec 2026 11:30:00 +0000"
       },
       {
-        "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-        "titleVi": "Starbucks sẽ thử nghiệm thực đơn đồ ăn mới từ năm 2027",
-        "summary": "Starbucks lên kế hoạch thử nghiệm nhiều món ăn mới vào năm 2027, bao gồm các món ăn nhẹ lấy cảm hứng từ pizza, đồ nướng và bánh mì sandwich bữa sáng cải tiến. Hoạt động này diễn ra trong bối cảnh thương hiệu đang đẩy mạnh nỗ lực xoay chuyển kinh doanh.",
+        "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+        "titleVi": "Donald Trump tuyên bố sự kiên nhẫn với Cuba có giới hạn",
+        "summary": "Donald Trump tuyên bố sự kiên nhẫn với chính quyền Cuba không phải là vô hạn và mong muốn Cuba sớm có tự do. Tuyên bố đưa ra trong bối cảnh người đứng đầu Liên Hợp Quốc lên án các cuộc tấn công của Mỹ.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+        "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
         "source": "CNBC",
-        "publishedAt": "Tue, 29 Dec 2026 14:03:05 GMT"
+        "publishedAt": "Wed, 30 Dec 2026 06:07:04 GMT"
       },
       {
-        "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-        "titleVi": "Chương trình Saver's Match hỗ trợ tới 1.000 USD cho khoản tiết kiệm hưu trí",
-        "summary": "Người lao động đủ điều kiện có thể nhận khoản hỗ trợ liên bang lên tới 1.000 USD cho quỹ hưu trí khi nộp hồ sơ thuế năm 2027 vào năm 2028. Đây là chương trình Saver's Match mới được áp dụng nhằm khuyến khích tiết kiệm hưu trí.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-        "source": "CNBC",
-        "publishedAt": "Tue, 29 Dec 2026 18:28:32 GMT"
-      },
-      {
-        "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-        "titleVi": "GDP có thể không tăng vào cuối 2026, nhưng đừng bị lừa",
-        "summary": "Sau khi tăng trưởng nhanh nhất trong 3 năm, nền kinh tế Mỹ đang chờ đợi sự giảm sút lớn vào cuối năm 2026: có thể đạt mức tăng trưởng bằng 0.",
-        "why": "GDP có thể không tăng vào cuối 2026",
-        "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+        "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+        "titleVi": "Người đàn ông muốn hủy di chúc để lại 70% tài sản cho từ thiện của anh quá cố",
+        "summary": "Một độc giả gửi thư xin tư vấn pháp lý về việc người anh đã qua đời để lại 70% di sản cho các tổ chức từ thiện. Người này muốn tìm cách đảo ngược di chúc với lý do anh trai từng gặp nhiều vấn đề về sức khỏe tâm thần trong suốt cuộc đời.",
+        "why": "Người quá cố đã lập di chúc để lại 70% di sản cho các tổ chức từ thiện.",
+        "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 29 Dec 2026 18:43:00 GMT"
+        "publishedAt": "Wed, 30 Dec 2026 01:45:00 GMT"
       },
       {
-        "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-        "titleVi": "Muốn làm việc ít hơn nhưng chưa sẵn sàng nghỉ hưu? Cách thực hiện chuyển đổi này",
-        "summary": "Tác giả của cuốn \"The Shift Playbook\" và những người đã thực hiện chuyển đổi chia sẻ lời khuyên về bước chuyển đổi lớn này",
+        "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+        "titleVi": "Tranh chấp nhà ở khi người anh yêu cầu các em gái chuyển đi trước tháng 3 năm 2027",
+        "summary": "Một thành viên gia đình xin tư vấn khi người anh trai đang chăm sóc cha quyết định trục xuất các em gái khỏi căn nhà chung. Người anh đã đưa ra hạn chót yêu cầu các em phải dọn ra ngoài trước tháng 3 năm 2027.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 29 Dec 2026 17:52:00 GMT"
+        "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT"
       },
       {
         "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-        "titleVi": "Sự khác biệt trong tâm lý chi tiêu giữa người nghỉ hưu và người đi làm",
-        "summary": "Trong khi người nghỉ hưu lo lắng khoản tiết kiệm 401(k) sẽ cạn kiệt, nhiều người đang đi làm lại coi tiền lương hằng tháng là nguồn thu nhập vô tận. Sự chênh lệch góc nhìn này dẫn đến những thói quen tích lũy tài chính rất khác nhau.",
-        "why": "",
+        "titleVi": "Lo ngại cạn kiệt tài khoản hưu trí 401(k) đối lập với thói quen chi tiêu hằng tháng",
+        "summary": "Nhiều người nghỉ hưu luôn lo sợ tài khoản 401(k) bị cạn kiệt, trong khi những người đang làm việc lại coi tiền lương hằng tháng là nguồn thu nhập vô tận. Các chuyên gia tài chính chỉ ra rằng sống dựa vào khoản tiết kiệm sẵn có khó hơn nhiều so với việc kiếm",
+        "why": "Nhóm người nghỉ hưu lo lắng về rủi ro cạn tiền trong tài khoản hưu trí 401(k) khi chi tiêu sinh hoạt.",
         "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Tue, 29 Dec 2026 17:30:00 GMT"
+        "publishedAt": "Tue, 29 Dec 2026 23:45:00 GMT"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:58:29.608Z",
+  "updatedAt": "2026-12-30T07:01:32.561Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -49,6 +49,30 @@
   ],
   "items": [
     {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "TechCrunch",
@@ -87,30 +111,6 @@
       "group": "ai",
       "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000",
       "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "group": "thoi-su",
-      "publishedAt": "Sun, 27 Dec 2026 22:15:00 +0000",
-      "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
     },
     {
       "title": "How will we know when we’ve found life beyond Earth?",
@@ -161,148 +161,148 @@
       "description": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook."
     },
     {
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 30 Dec 2026 06:07:04 GMT",
+      "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said."
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Tue, 29 Dec 2026 16:12:58 GMT",
-      "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February."
+      "publishedAt": "Wed, 30 Dec 2026 04:37:33 GMT",
+      "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access."
+    },
+    {
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "source": "CNBC",
+      "group": "crypto",
+      "publishedAt": "Wed, 30 Dec 2026 06:44:35 GMT",
+      "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market."
     },
     {
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
       "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
       "source": "CNBC",
       "group": "ai",
-      "publishedAt": "Tue, 29 Dec 2026 18:51:49 GMT",
+      "publishedAt": "Tue, 29 Dec 2026 21:08:46 GMT",
       "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week."
     },
     {
-      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 29 Dec 2026 14:03:05 GMT",
-      "description": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list."
+      "group": "ai",
+      "publishedAt": "Wed, 30 Dec 2026 06:23:11 GMT",
+      "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference."
     },
     {
-      "title": "Amazon shares are doing something unusual",
-      "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
       "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 29 Dec 2026 16:55:33 GMT",
-      "description": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit."
+      "group": "ai",
+      "publishedAt": "Wed, 30 Dec 2026 06:44:16 GMT",
+      "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027."
     },
     {
-      "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-      "link": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-      "source": "CNBC",
-      "group": "chung-khoan",
-      "publishedAt": "Tue, 29 Dec 2026 14:12:06 GMT",
-      "description": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax."
-    },
-    {
-      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-      "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Tue, 29 Dec 2026 18:28:32 GMT",
-      "description": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match."
-    },
-    {
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-      "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Tue, 29 Dec 2026 18:43:00 GMT",
-      "description": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all."
+      "publishedAt": "Wed, 30 Dec 2026 01:45:00 GMT",
+      "description": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Tue, 29 Dec 2026 18:05:00 GMT",
-      "description": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death"
+      "publishedAt": "Wed, 30 Dec 2026 01:33:00 GMT",
+      "description": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say."
     },
     {
-      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-      "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Tue, 29 Dec 2026 17:52:00 GMT",
-      "description": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move."
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "description": "“He has given them until March 2027 to move out.”"
     },
     {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Tue, 29 Dec 2026 17:30:00 GMT",
+      "publishedAt": "Tue, 29 Dec 2026 23:45:00 GMT",
       "description": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
     },
     {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Tue, 29 Dec 2026 17:41:49 +0000",
-      "description": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order."
+      "publishedAt": "Wed, 30 Dec 2026 06:00:00 +0000",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Tue, 29 Dec 2026 16:52:31 +0000",
-      "description": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher."
+      "publishedAt": "Wed, 30 Dec 2026 03:58:16 +0000",
+      "description": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing."
     },
     {
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
-      "group": "crypto",
-      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "description": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features."
-    },
-    {
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "source": "CoinDesk",
       "group": "ai",
-      "publishedAt": "Tue, 29 Dec 2026 15:36:05 +0000",
-      "description": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster."
+      "publishedAt": "Wed, 30 Dec 2026 01:54:18 +0000",
+      "description": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running."
     },
     {
-      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-      "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Tue, 29 Dec 2026 12:58:52 +0000",
-      "description": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs."
+      "publishedAt": "Wed, 30 Dec 2026 06:01:00 +0000",
+      "description": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges."
     },
     {
-      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-      "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Tue, 29 Dec 2026 11:15:28 +0000",
-      "description": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound."
+      "publishedAt": "Wed, 30 Dec 2026 05:47:16 +0000",
+      "description": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over."
     },
     {
-      "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-      "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "source": "CoinDesk",
+      "group": "crypto",
+      "publishedAt": "Wed, 30 Dec 2026 05:04:37 +0000",
+      "description": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund."
+    },
+    {
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+      "source": "Decrypt",
+      "group": "crypto",
+      "publishedAt": "Tue, 29 Dec 2026 21:36:03 +0000",
+      "description": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost."
+    },
+    {
+      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+      "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
       "source": "Decrypt",
       "group": "ai",
-      "publishedAt": "Tue, 29 Dec 2026 18:31:02 +0000",
-      "description": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses."
-    },
-    {
-      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-      "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-      "source": "Decrypt",
-      "group": "ai",
-      "publishedAt": "Tue, 29 Dec 2026 17:30:20 +0000",
-      "description": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back."
+      "publishedAt": "Tue, 29 Dec 2026 20:34:57 +0000",
+      "description": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently."
     }
   ]
 }
