@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:36:57.439Z",
+  "updatedAt": "2026-12-31T07:05:27.750Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -137,20 +137,20 @@
       "description": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…"
     },
     {
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "source": "Wired",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 11:30:00 +0000",
-      "description": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun."
-    },
-    {
       "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
       "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
       "source": "Wired",
       "group": "ai",
       "publishedAt": "Wed, 30 Dec 2026 11:30:00 +0000",
       "description": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur."
+    },
+    {
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "source": "Wired",
+      "group": "thoi-su",
+      "publishedAt": "Wed, 30 Dec 2026 11:30:00 +0000",
+      "description": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun."
     },
     {
       "title": "Focal Diva Mezza Utopia Review: A Class of One",
@@ -161,12 +161,28 @@
       "description": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot."
     },
     {
-      "title": "Restaurant bankruptcies hit record high in 2026",
-      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 17:39:28 GMT",
-      "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData."
+      "publishedAt": "Thu, 31 Dec 2026 05:39:43 GMT",
+      "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
+    },
+    {
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "source": "CNBC",
+      "group": "crypto",
+      "publishedAt": "Thu, 31 Dec 2026 03:26:20 GMT",
+      "description": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks."
+    },
+    {
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "source": "CNBC",
+      "group": "chung-khoan",
+      "publishedAt": "Thu, 31 Dec 2026 06:00:01 GMT",
+      "description": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test."
     },
     {
       "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -177,132 +193,116 @@
       "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route."
     },
     {
-      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 16:35:48 GMT",
-      "description": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data."
+      "publishedAt": "Wed, 30 Dec 2026 23:13:14 GMT",
+      "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China."
     },
     {
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "source": "CNBC",
-      "group": "crypto",
-      "publishedAt": "Wed, 30 Dec 2026 13:25:09 GMT",
-      "description": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds."
-    },
-    {
-      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 13:48:53 GMT",
-      "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement."
+      "publishedAt": "Wed, 30 Dec 2026 17:39:28 GMT",
+      "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData."
     },
     {
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 18:32:33 GMT",
-      "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs."
-    },
-    {
-      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "chung-khoan",
-      "publishedAt": "Wed, 30 Dec 2026 18:34:00 GMT",
-      "description": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month."
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 18:15:00 GMT",
-      "description": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
+      "publishedAt": "Thu, 31 Dec 2026 05:01:00 GMT",
+      "description": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday."
     },
     {
       "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
       "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 17:15:00 GMT",
+      "publishedAt": "Thu, 31 Dec 2026 02:15:00 GMT",
       "description": "“Both of my brothers have struggled with mental illness throughout their lives.”"
     },
     {
-      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Thu, 31 Dec 2026 02:00:00 GMT",
+      "description": "“He has given them until March 2027 to move out.”"
+    },
+    {
+      "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
       "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 17:02:00 GMT",
+      "publishedAt": "Thu, 31 Dec 2026 01:45:00 GMT",
       "description": "“I don’t like the idea of him being retired while I’m still working.”"
     },
     {
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "group": "ai",
-      "publishedAt": "Wed, 30 Dec 2026 18:25:50 +0000",
-      "description": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
-    },
-    {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Wed, 30 Dec 2026 16:21:32 +0000",
-      "description": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
+      "publishedAt": "Thu, 31 Dec 2026 06:00:00 +0000",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
       "group": "crypto",
-      "publishedAt": "Wed, 30 Dec 2026 15:59:01 +0000",
-      "description": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
+      "publishedAt": "Thu, 31 Dec 2026 05:09:07 +0000",
+      "description": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
     },
     {
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "group": "crypto",
+      "publishedAt": "Thu, 31 Dec 2026 02:14:05 +0000",
+      "description": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Wed, 30 Dec 2026 16:47:55 +0000",
-      "description": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days."
+      "publishedAt": "Thu, 31 Dec 2026 04:39:51 +0000",
+      "description": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
     },
     {
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
       "source": "CoinDesk",
       "group": "crypto",
-      "publishedAt": "Wed, 30 Dec 2026 15:11:40 +0000",
-      "description": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
+      "publishedAt": "Wed, 30 Dec 2026 21:43:03 +0000",
+      "description": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal."
     },
     {
-      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
       "source": "CoinDesk",
-      "group": "crypto",
-      "publishedAt": "Wed, 30 Dec 2026 15:00:53 +0000",
-      "description": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Capital explains what that convergence means for 2027, makes 10 predictions and scores last year’s nine calls, from a 9 on prediction market buyouts to a 2 on crypto IPOs."
-    },
-    {
-      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-      "source": "Decrypt",
       "group": "chung-khoan",
-      "publishedAt": "Wed, 30 Dec 2026 17:46:32 +0000",
-      "description": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
+      "publishedAt": "Wed, 30 Dec 2026 19:32:04 +0000",
+      "description": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting."
     },
     {
-      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
       "source": "Decrypt",
-      "group": "crypto",
-      "publishedAt": "Wed, 30 Dec 2026 17:01:02 +0000",
-      "description": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
+      "group": "ai",
+      "publishedAt": "Wed, 30 Dec 2026 20:56:52 +0000",
+      "description": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative"
+    },
+    {
+      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+      "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "source": "Decrypt",
+      "group": "ai",
+      "publishedAt": "Wed, 30 Dec 2026 18:46:04 +0000",
+      "description": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof."
     }
   ]
 }

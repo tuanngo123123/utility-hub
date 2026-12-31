@@ -1,57 +1,58 @@
 {
-  "updatedAt": "2026-12-30T18:36:56.605Z",
+  "updatedAt": "2026-12-31T07:05:26.895Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
   "items": [
     {
-      "name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 13043,
-      "language": "Rust",
-      "purpose": ""
-    },
-    {
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 8256,
-      "language": "Go",
-      "purpose": ""
-    },
-    {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
-      "stars": 7531,
+      "stars": 7915,
       "language": "C",
-      "purpose": ""
+      "purpose": "Studio làm phim bằng mã nguồn viết bằng ngôn ngữ Blood."
     },
     {
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5418,
+      "stars": 5649,
       "language": "JavaScript",
-      "purpose": ""
+      "purpose": "Trình duyệt không giao diện viết từ đầu hỗ trợ HTML, chụp màn hình và tự động hóa trong một file."
     },
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 3480,
+      "stars": 3923,
       "language": "Rust",
-      "purpose": ""
+      "purpose": "Trình giả lập Android 11 siêu nhẹ chỉ dùng 50MB RAM, chạy ứng dụng không cần máy ảo."
     },
     {
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 3213,
+      "stars": 3614,
       "language": "C++",
-      "purpose": ""
+      "purpose": "Công cụ chạy ứng dụng Windows trên thiết bị Android mà không cần máy ảo."
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "stars": 2892,
+      "language": "Kotlin",
+      "purpose": "Chạy hệ điều hành HarmonyOS như ứng dụng thông thường trên điện thoại Android ARM64 không cần root."
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "stars": 2738,
+      "language": "Python",
+      "purpose": "Bộ công cụ Python và AI tạo pixel art kèm hiệu ứng ánh sáng động và thời tiết cho game engine."
     }
   ],
-  "purposeSummarized": false
+  "purposeSummarized": true,
+  "purposeModel": "gemini-3.5-flash"
 }

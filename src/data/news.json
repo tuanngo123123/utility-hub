@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T18:42:50.703Z",
+  "updatedAt": "2026-12-31T07:15:19.396Z",
   "summarized": true,
-  "model": "gemini-3.5-flash",
+  "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
@@ -42,9 +42,9 @@
       },
       {
         "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "titleVi": "Các thương vụ đầu tư startup lớn nhất của Nvidia từ năm 2023",
-        "summary": "Kể từ năm 2023, Nvidia đã dùng nguồn lợi nhuận gia tăng để rót vốn vào hơn 100 startup trong các lĩnh vực như phòng thí nghiệm AI hay robot. Danh mục này gồm những thương vụ quy mô lớn nhất của tập đoàn bán dẫn.",
-        "why": "Nvidia đã tài trợ vốn cho hơn 100 startup trong mảng AI và robot kể từ năm 2023.",
+        "titleVi": "Nvidia đầu tư hơn 100 startup AI kể từ 2023",
+        "summary": "Nvidia đã đầu tư hơn 100 startup AI kể từ 2023, bao gồm các công ty trong lĩnh vực AI lab và robot.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
         "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 29 Dec 2026 16:05:00 +0000"
@@ -87,8 +87,8 @@
       },
       {
         "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-        "titleVi": "Những dòng máy hút bụi lông thú cưng tốt nhất năm 2026",
-        "summary": "Tạp chí Wired đã thử nghiệm thực tế nhiều chủng loại máy hút bụi từ cầm tay, không dây, robot đến dạng truyền thống. Qua đó, đơn vị này chọn ra các thiết bị làm sạch lông thú cưng hiệu quả nhất năm 2026.",
+        "titleVi": "Top máy hút bụi lông thú cưng tốt nhất năm 2026 theo thử nghiệm của Wired",
+        "summary": "Tạp chí Wired đã thử nghiệm thực tế các dòng máy hút bụi không dây, cầm tay, robot và truyền thống nhằm chọn ra những sản phẩm dọn lông thú cưng tốt nhất.",
         "why": "",
         "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
         "source": "Wired",
@@ -96,106 +96,115 @@
       },
       {
         "title": "Google says the Gemini hack was material. It hasn’t said why",
-        "titleVi": "Google khẳng định vụ hack Gemini là quan trọng",
-        "summary": "Alphabet tiết lộ vụ hack liên quan đến các mô hình Gemini đã chọn lộ trình SEC. Tuy nhiên, công ty vẫn chưa cung cấp lý do cụ thể cho vụ tấn công.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
         "source": "CNBC",
         "publishedAt": "Wed, 30 Dec 2026 18:24:15 GMT"
       },
       {
-        "title": "Bittensor co-founder pledges to repay users after $39M hack",
-        "titleVi": "Bittensor cam kết hoàn tiền cho người dùng sau vụ hack 39 triệu USD",
-        "summary": "Đồng sáng lập Bittensor cam kết hoàn lại tiền cho người dùng sau vụ tấn công mạng gây thiệt hại 39 triệu USD. Mạng lưới AI phi tập trung này đã khôi phục khoảng 14 triệu USD token TAO bị đánh cắp nhưng hoãn mở lại hoạt động.",
-        "why": "Bittensor đã thu hồi 14 triệu USD token TAO trong tổng số 39 triệu USD bị đánh cắp.",
-        "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "Wed, 30 Dec 2026 18:25:50 +0000"
+        "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+        "titleVi": "Giám đốc AI Meta xin lỗi sau clip âm thanh lộ",
+        "summary": "Alexandr Wang gọi nhân viên là \"vô tri\" và mô tả tương lai AI thay thế doanh nhân, các tập đoàn công nghệ cướp nền kinh tế. Ông thừa nhận được yêu cầu gây tranh cãi.",
+        "why": "Alexandr Wang gọi nhân viên là \"vô tri\".",
+        "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+        "source": "Decrypt",
+        "publishedAt": "Wed, 30 Dec 2026 20:56:52 +0000"
+      },
+      {
+        "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+        "titleVi": "Người dùng GitHub ẩn danh có thể đã giải quyết một bài toán toán học lớn",
+        "summary": "Một nhà toán học MIT đã thực hiện 8 kiểm tra trên bài gửi bí mật, 6 qua và 0 thất bại. Các dấu hiệu chỉ Claude của Anthropic có phần trong chứng minh.",
+        "why": "",
+        "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+        "source": "Decrypt",
+        "publishedAt": "Wed, 30 Dec 2026 18:46:04 +0000"
       }
     ],
     "chung-khoan": [
       {
-        "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-        "titleVi": "Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm hướng tới mốc 5%",
-        "summary": "Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm đang trên đà kết thúc năm ở mức trên 5% lần đầu tiên kể từ năm 2001. Cả kỳ hạn 10 năm và 30 năm đều ghi nhận đợt tăng lợi suất kéo dài bất thường trong tháng này.",
-        "why": "Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm có nguy cơ chốt năm trên 5% lần đầu tiên sau 23 năm.",
-        "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Wed, 30 Dec 2026 18:34:00 GMT"
+        "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 31 Dec 2026 06:00:01 GMT"
       },
       {
-        "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-        "titleVi": "Cổ phiếu SpaceX giảm vì kỹ sư bị phát hiện dùng lén Claude để huấn luyện Grok",
-        "summary": "SpaceX đã chặn nhân viên truy cập mô hình Claude vào tháng 11 sau khi Anthropic khiếu nại việc các kỹ sư dùng AI này để huấn luyện Grok. Nhân viên Tesla cũng bị gián đoạn truy cập trong vài ngày sau vụ việc.",
+        "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+        "titleVi": "Lịch hoạt động của thị trường chứng khoán Mỹ dịp Tết Dương lịch",
+        "summary": "Thị trường chứng khoán Mỹ sẽ đóng cửa vào Ngày Tết Dương lịch do dịp lễ này rơi vào thứ Sáu. Điều này giúp các nhà đầu tư trên Phố Wall có thêm một kỳ nghỉ cuối tuần kéo dài ba ngày.",
         "why": "",
-        "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-        "source": "Decrypt",
-        "publishedAt": "Wed, 30 Dec 2026 17:46:32 +0000"
+        "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Thu, 31 Dec 2026 05:01:00 GMT"
+      },
+      {
+        "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+        "titleVi": "Biên bản họp FOMC ủng hộ tăng lãi suất, Nasdaq giảm xuống mức thấp nhất phiên",
+        "summary": "Biên bản cuộc họp chính sách đầu tháng 12 của Fed cho thấy hầu hết thành viên dự họp ủng hộ tiếp tục thắt thắt tiền tệ. Điều này khiến chỉ số Nasdaq nhanh chóng lùi về mức đáy trong phiên giao dịch.",
+        "why": "Hầu hết các thành viên tham gia cuộc họp của Fed đều đồng ý rằng việc tiếp tục tăng lãi suất là điều phù hợp.",
+        "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+        "source": "CoinDesk",
+        "publishedAt": "Wed, 30 Dec 2026 19:32:04 +0000"
       }
     ],
     "crypto": [
       {
-        "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-        "titleVi": "Quyết định án án phá vỡ một trong những giao dịch hot nhất Crypto",
-        "summary": "Một tòa án liên bang New York đã đình chỉ phê duyệt các tương lai liên tục theo cổ phiếu tại Kalshi, Coinbase Derivatives và Bitnomial trong khi một th 도전 pháp lý tiến triển.",
+        "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+        "titleVi": "",
+        "summary": "",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+        "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
         "source": "CNBC",
-        "publishedAt": "Wed, 30 Dec 2026 13:25:09 GMT"
+        "publishedAt": "Thu, 31 Dec 2026 03:26:20 GMT"
       },
       {
-        "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-        "titleVi": "",
-        "summary": "",
-        "why": "",
-        "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Here’s what happened in crypto today",
+        "titleVi": "Tổng hợp diễn biến nổi bật trên thị trường tiền mã hóa hằng ngày",
+        "summary": "Thị trường tiền mã hóa ghi nhận những thông tin mới liên quan đến giá Bitcoin, công nghệ blockchain cùng chính sách quản lý. Các sự kiện này trực tiếp tác động tới hoạt động của Web3 và mảng tài chính phi tập trung.",
+        "why": "Tin tức mới cập nhật các sự kiện ảnh hưởng tới giá Bitcoin, Web3 và tài chính phi tập trung.",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Wed, 30 Dec 2026 16:21:32 +0000"
+        "publishedAt": "Thu, 31 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-        "titleVi": "",
-        "summary": "",
+        "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+        "titleVi": "Matt Corallo bác bỏ cách dùng secp256k1 độc lập mặc dù cảnh báo NSA",
+        "summary": "Matt Corallo khẳng định các ví Bitcoin mới nên tránh phụ thuộc hoàn toàn vào secp256k1, dù đề xuất Waystone đã sửa đổi cho phép dùng làm tùy chọn độc lập.",
         "why": "",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "Wed, 30 Dec 2026 15:59:01 +0000"
+        "publishedAt": "Thu, 31 Dec 2026 05:09:07 +0000"
       },
       {
-        "title": "New York says new stablecoin regime meets GENIUS Act standards",
-        "titleVi": "",
-        "summary": "",
+        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "titleVi": "Bitcoin ngắn hạn lên trên 51.000 USD khi 350 triệu USD lệnh bán ngắn thanh lý",
+        "summary": "Rally Bitcoin sớm thứ Năm xảy ra cùng các phát triển an ninh lượng tử và bản án Fed gắt gao.",
         "why": "",
-        "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-        "source": "CoinDesk",
-        "publishedAt": "Wed, 30 Dec 2026 16:47:55 +0000"
+        "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "Thu, 31 Dec 2026 02:14:05 +0000"
       },
       {
-        "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-        "titleVi": "",
-        "summary": "",
+        "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+        "titleVi": "Bitcoin vượt 51.000 USD, ZEC và DASH dẫn tăng",
+        "summary": "Zcash và DASH dẫn tăng, dù bản án Fed gắt gao làm tăng giá Dollar.",
         "why": "",
-        "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+        "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
         "source": "CoinDesk",
-        "publishedAt": "Wed, 30 Dec 2026 15:11:40 +0000"
+        "publishedAt": "Thu, 31 Dec 2026 04:39:51 +0000"
       },
       {
-        "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-        "titleVi": "",
-        "summary": "",
+        "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+        "titleVi": "Những nhà phát triển Bitcoin cập nhật đề xuất Waystone chống lượng tử",
+        "summary": "Nhà phát triển Bitcoin cốt lõi thêm secp256k1 độc lập vào đề xuất Waystone, khiến nó gần như tương đương đề xuất Hashtone.",
         "why": "",
-        "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+        "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
         "source": "CoinDesk",
-        "publishedAt": "Wed, 30 Dec 2026 15:00:53 +0000"
-      },
-      {
-        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-        "titleVi": "21Shares đóng cửa các quỹ ETF Dogecoin, Ethereum và Solana",
-        "summary": "Công ty 21Shares đến từ Thụy Sĩ sẽ giải thể các quỹ ETF Dogecoin, Ethereum Staking và Solana Staking vào đầu tháng 2. Động thái này diễn ra chưa đầy một năm sau khi ra mắt do nhu cầu từ nhà đầu tư quá thấp.",
-        "why": "21Shares đóng cửa ba quỹ ETF crypto khi chưa hoạt động đủ một năm.",
-        "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-        "source": "Decrypt",
-        "publishedAt": "Wed, 30 Dec 2026 17:01:02 +0000"
+        "publishedAt": "Wed, 30 Dec 2026 21:43:03 +0000"
       }
     ],
     "thoi-su": [
@@ -210,93 +219,84 @@
       },
       {
         "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-        "titleVi": "MIT công bố 10 đột phá công nghệ sẽ thay đổi tương lai năm 2027",
-        "summary": "MIT Technology Review tung ra danh sách 10 công nghệ đột phá hằng năm sẽ tác động lớn đến cuộc sống và công việc tương lai. Ban tổ chức gồm Mat Honan, Amy Nordrum và Corinne Iozzio sẽ tung ra danh sách đầu tiên.",
-        "why": "MIT công bố danh sách 10 công nghệ đột phá sẽ định hình tương lai.",
+        "titleVi": "10 đột phá công nghệ sẽ thay đổi cuộc sống vào năm 2027",
+        "summary": "MIT Technology Review tung ra danh sách 10 công nghệ đột phá hằng năm sẽ tác động lớn đến cuộc sống và công việc trong tương lai. Ban tổ chức gồm Mat Honan, Amy Nordrum và Corinne Iozzio sẽ công bố danh sách 10 công nghệ này.",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000"
       },
       {
         "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-        "titleVi": "Donald Trump giải mã hồ sơ UFO nhưng chưa tìm thấy bằng chứng xác thực",
-        "summary": "Chính phủ Mỹ đã công bố 9 đợt báo cáo và video về các hiện tượng dị thường chưa xác định theo lời hứa của Donald Trump. Tuy nhiên, các tài liệu này chỉ cung cấp một số dữ liệu đáng chú ý chứ chưa đưa ra được bằng chứng đanh thép nào về người ngoài hành tinh.",
-        "why": "Chính quyền đã giải mật 9 đợt báo cáo cùng video về các hiện tượng dị thường chưa xác định.",
+        "titleVi": "",
+        "summary": "Chính phủ Mỹ đã công bố 9 đợt báo cáo và video về các hiện tượng dị thường không xác định đúng như lời hứa của Donald Trump. Dù mang lại một số dữ liệu đáng chú ý, các hồ sơ này vẫn chưa chứa đựng bằng chứng rõ ràng nào.",
+        "why": "Chính phủ Mỹ đã giải mật tổng cộng 9 đợt báo cáo và video liên quan tới các hiện tượng dị thường không xác định.",
         "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
         "source": "Wired",
         "publishedAt": "Wed, 30 Dec 2026 11:30:00 +0000"
       },
       {
         "title": "Focal Diva Mezza Utopia Review: A Class of One",
-        "titleVi": "Focal Diva Mezza Utopia Review: Một lớp riêng biệt — Phiên bản xem lắng nghe",
-        "summary": "Loa Focal Diva Mezza Utopia có thể là loa tất cả trong một tốt nhất từng được kiểm tra, và đây là câu nói lớn.",
-        "why": "Loa Focal Diva Mezza Utopia xuất sắc về chất lượng âm thanh, đứng đầu trong phân loại loa tất cả trong một.",
+        "titleVi": "Focal Diva Mezza Utopia: Một lớp riêng biệt",
+        "summary": "Loa Focal Diva Mezza Utopia có thể là loa tất cả trong một tốt nhất từng được kiểm tra, và điều đó nói lên nhiều.",
+        "why": "",
         "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
         "source": "Wired",
         "publishedAt": "Wed, 30 Dec 2026 11:00:00 +0000"
       },
       {
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "titleVi": "Trung Quốc tập huấn giữ quân Mỹ ra khỏi xung đột Đài Loan, Pentagon khẳng định",
+        "summary": "Trung Quốc đã tập huấn cách giữ quân Mỹ ra khỏi xung đột Đài Loan khi mở rộng lựa chọn tấn công, bao vây hoặc chiếm đảo, theo Pentagon.",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 31 Dec 2026 05:39:43 GMT"
+      },
+      {
+        "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+        "titleVi": "",
+        "summary": "",
+        "why": "",
+        "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+        "source": "CNBC",
+        "publishedAt": "Wed, 30 Dec 2026 23:13:14 GMT"
+      },
+      {
         "title": "Restaurant bankruptcies hit record high in 2026",
-        "titleVi": "Số bankruptcy nhà hàng đạt mức cao kỷ lục năm 2026",
-        "summary": "Số bankruptcy nhà hàng đạt mức cao kỷ lục năm 2026, ít nhất 790 đơn kiện được ghi nhận theo BankruptcyData.",
+        "titleVi": "",
+        "summary": "",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
         "source": "CNBC",
         "publishedAt": "Wed, 30 Dec 2026 17:39:28 GMT"
       },
       {
-        "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-        "titleVi": "Trump khai thác dầu Venezuela đẩy thay đổi chế độ Cuba",
-        "summary": "Nhập khẩu thô của Havana năm nay đã sụp đổ ngoại trừ một số nguồn cung từ Nga vào đảo vào tháng 3, theo dữ liệu Kpler.",
-        "why": "Việc Trump sử dụng nguồn dầu Venezuela để施压 Cuba.",
-        "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 30 Dec 2026 16:35:48 GMT"
-      },
-      {
-        "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-        "titleVi": "Cuộc tấn công Cuba của Trump gia tăng áp lực cho Rubio 2028",
-        "summary": "Thống kê phiếu bầu cho JD Vance ứng cử viên tổng thống 2028 đã hẹp chênh lệch do chiến tranh Iran, thua thảm tại đại hội giữa kỳ và các phân chia bên trong dòng MAGA của Donald Trump.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 30 Dec 2026 13:48:53 GMT"
-      },
-      {
-        "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-        "titleVi": "Snap đồng ý trả tối đa 500 triệu USD để giải quyết vụ kiện với tổng thư ký bang",
-        "summary": "Sau 4 tháng sau hiệp định landmark của Meta với tổng thư ký bang, Snap đã giải quyết vụ kiện với liên minh 38 tổng thư ký bang về vấn đề sử dụng mạng xã hội của trẻ em.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 30 Dec 2026 18:32:33 GMT"
-      },
-      {
-        "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-        "titleVi": "Tâm lý trái ngược giữa người về hưu và người đang làm việc về tiền bạc",
-        "summary": "Nhiều người nghỉ hưu luôn lo sợ tài khoản 401(k) của mình sẽ cạn kiệt nguồn tích lũy. Trong khi đó, lực lượng lao động còn trẻ lại có xu hướng xem tiền lương hằng tháng là nguồn thu nhập vô tận.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Wed, 30 Dec 2026 18:15:00 GMT"
-      },
-      {
         "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-        "titleVi": "Tranh chấp di chúc do để lại 70% tài sản cho từ thiện",
-        "summary": "Một người đàn ông tìm cách hủy bỏ di chúc của người anh quá cố khi ông để lại 70% tài sản cho các tổ chức từ thiện. Người em cho biết anh trai mình đã phải chống chọi với bệnh tâm thần trong suốt cuộc đời.",
-        "why": "",
+        "titleVi": "Thắc mắc về việc hủy di chúc để lại 70% tài sản cho từ thiện",
+        "summary": "Một phụ nữ muốn tìm cách hủy di chúc của anh trai đã mất sau khi ông để lại 70% di sản cho các tổ chức từ thiện. Người này cho biết anh trai mình từng trải qua nhiều năm chiến đấu với bệnh tâm thần.",
+        "why": "Người anh quá cố đã lập di chúc để lại 70% di sản cho các tổ chức từ thiện.",
         "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Wed, 30 Dec 2026 17:15:00 GMT"
+        "publishedAt": "Thu, 31 Dec 2026 02:15:00 GMT"
       },
       {
-        "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-        "titleVi": "Mâu thuẫn khi người chồng 62 tuổi muốn nghỉ hưu sớm",
-        "summary": "Một người phụ nữ băn khoăn khi người chồng 62 tuổi chuẩn bị nghỉ hưu và tìm hiểu chuyến du lịch Nhật Bản. Cô cảm thấy không thoải mái với kịch bản chồng nghỉ ngơi trong khi bản thân vẫn phải tiếp tục đi làm.",
+        "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+        "titleVi": "Mâu thuẫn gia đình khi người anh yêu cầu hai em gái rời khỏi nhà",
+        "summary": "Một người nam giới đang làm thủ tục buộc hai em gái phải chuyển ra khỏi căn nhà chung của gia đình. Ông đã ra thời hạn yêu cầu họ rời đi muộn nhất vào tháng 3 năm 2027.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Thu, 31 Dec 2026 02:00:00 GMT"
+      },
+      {
+        "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+        "titleVi": "Tranh cãi việc người chồng 62 tuổi muốn nghỉ hưu sớm để đi du lịch Nhật Bản",
+        "summary": "Một ông chồng 62 tuổi có ý định nghỉ việc để sang Nhật Bản du lịch, nhưng người vợ muốn ông hoãn kế hoạch này. Cô cảm thấy không thoải mái khi thấy chồng nghỉ hưu trong lúc bản thân vẫn phải tiếp tục đi làm.",
         "why": "",
         "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Wed, 30 Dec 2026 17:02:00 GMT"
+        "publishedAt": "Thu, 31 Dec 2026 01:45:00 GMT"
       }
     ]
   }
