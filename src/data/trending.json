@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:05:26.895Z",
+  "updatedAt": "2026-12-31T18:55:14.675Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,49 +8,49 @@
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
-      "stars": 7915,
+      "stars": 8347,
       "language": "C",
-      "purpose": "Studio làm phim bằng mã nguồn viết bằng ngôn ngữ Blood."
+      "purpose": "Studio làm phim theo hướng code-first được viết bằng ngôn ngữ Blood."
     },
     {
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5649,
+      "stars": 5833,
       "language": "JavaScript",
-      "purpose": "Trình duyệt không giao diện viết từ đầu hỗ trợ HTML, chụp màn hình và tự động hóa trong một file."
+      "purpose": "Trình duyệt ẩn (headless) viết bằng Blood, tích hợp HTML, Markdown và chụp màn hình trong một file."
     },
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 3923,
+      "stars": 4294,
       "language": "Rust",
-      "purpose": "Trình giả lập Android 11 siêu nhẹ chỉ dùng 50MB RAM, chạy ứng dụng không cần máy ảo."
+      "purpose": "Trình giả lập Android siêu nhẹ chỉ 50 MB RAM, chạy ứng dụng Android 11 không cần máy ảo."
     },
     {
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 3614,
+      "stars": 4177,
       "language": "C++",
-      "purpose": "Công cụ chạy ứng dụng Windows trên thiết bị Android mà không cần máy ảo."
-    },
-    {
-      "name": "NarYuki/Droidmony",
-      "url": "https://github.com/NarYuki/Droidmony",
-      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 2892,
-      "language": "Kotlin",
-      "purpose": "Chạy hệ điều hành HarmonyOS như ứng dụng thông thường trên điện thoại Android ARM64 không cần root."
+      "purpose": "Chạy phần mềm Windows trên thiết bị Android không cần sử dụng máy ảo."
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "stars": 2738,
+      "stars": 3598,
       "language": "Python",
-      "purpose": "Bộ công cụ Python và AI tạo pixel art kèm hiệu ứng ánh sáng động và thời tiết cho game engine."
+      "purpose": "Bộ công cụ Python làm pixel art tích hợp hiệu ứng ánh sáng 3D và thời tiết thời gian thực."
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "stars": 3210,
+      "language": "Kotlin",
+      "purpose": "Chạy HarmonyOS như một ứng dụng thông thường trên Android ARM64 không cần root hay máy ảo."
     }
   ],
   "purposeSummarized": true,
