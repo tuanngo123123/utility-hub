@@ -1,56 +1,56 @@
 {
-  "updatedAt": "2026-12-31T18:55:14.675Z",
+  "updatedAt": "2027-01-01T07:28:59.855Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
   "items": [
     {
-      "name": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "description": "A code-first film studio written in Blood",
-      "stars": 8347,
-      "language": "C",
-      "purpose": "Studio làm phim theo hướng code-first được viết bằng ngôn ngữ Blood."
-    },
-    {
-      "name": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5833,
-      "language": "JavaScript",
-      "purpose": "Trình duyệt ẩn (headless) viết bằng Blood, tích hợp HTML, Markdown và chụp màn hình trong một file."
-    },
-    {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 4294,
+      "stars": 4643,
       "language": "Rust",
-      "purpose": "Trình giả lập Android siêu nhẹ chỉ 50 MB RAM, chạy ứng dụng Android 11 không cần máy ảo."
+      "purpose": "Trình giả lập Android gọn nhẹ chạy app Android 11 không cần máy ảo trên Windows, Linux và trình duyệt."
     },
     {
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 4177,
+      "stars": 4612,
       "language": "C++",
-      "purpose": "Chạy phần mềm Windows trên thiết bị Android không cần sử dụng máy ảo."
+      "purpose": "Công cụ chạy ứng dụng Windows trực tiếp trên Android không cần máy ảo."
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "stars": 3598,
+      "stars": 4300,
       "language": "Python",
-      "purpose": "Bộ công cụ Python làm pixel art tích hợp hiệu ứng ánh sáng 3D và thời tiết thời gian thực."
+      "purpose": "Bộ công cụ Python và AI tạo pixel art kèm ánh sáng động và thời tiết thời gian thực cho game engine."
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 3210,
+      "stars": 3409,
       "language": "Kotlin",
-      "purpose": "Chạy HarmonyOS như một ứng dụng thông thường trên Android ARM64 không cần root hay máy ảo."
+      "purpose": "Chạy HarmonyOS như ứng dụng thông thường trên điện thoại Android arm64 không cần root hay máy ảo."
+    },
+    {
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "description": "",
+      "stars": 3039,
+      "language": "Lean",
+      "purpose": ""
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "stars": 2162,
+      "language": "TypeScript",
+      "purpose": "Phần mềm Windows cho phép AI agent như Claude, ChatGPT tạo ảnh và video bằng tài khoản Google Flow."
     }
   ],
   "purposeSummarized": true,

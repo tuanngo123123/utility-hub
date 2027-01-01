@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:55:15.255Z",
+  "updatedAt": "2027-01-01T07:29:00.514Z",
   "sources": [
     {
       "source": "TechCrunch",
@@ -48,6 +48,14 @@
     }
   ],
   "items": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "group": "ai",
+      "publishedAt": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -105,14 +113,6 @@
       "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
     },
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "group": "ai",
-      "publishedAt": "Mon, 28 Dec 2026 22:30:28 +0000",
-      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
-    },
-    {
       "title": "How Copenhagen charts a path forward for clean shipping",
       "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
       "source": "MIT Tech Review",
@@ -137,28 +137,36 @@
       "description": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…"
     },
     {
-      "title": "6 App Settings I Changed for a Better New Year",
-      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "link": "https://www.wired.com/story/canon-promo-code/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 12:00:00 +0000",
-      "description": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise."
+      "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027."
     },
     {
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "link": "https://www.wired.com/story/columbia-promo-code/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 11:30:00 +0000",
-      "description": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play."
+      "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure."
     },
     {
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "link": "https://www.wired.com/story/best-air-purifiers/",
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "link": "https://www.wired.com/story/peacock-promo-code/",
       "source": "Wired",
       "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 11:30:00 +0000",
-      "description": "Protect your home against allergens and more with the best air purifiers, tested firsthand."
+      "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "description": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED."
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "CNBC",
+      "group": "thoi-su",
+      "publishedAt": "Thu, 31 Dec 2026 23:22:08 GMT",
+      "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
     },
     {
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
@@ -169,12 +177,12 @@
       "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
     },
     {
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 18:04:43 GMT",
-      "description": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028."
+      "group": "ai",
+      "publishedAt": "Thu, 31 Dec 2026 21:18:13 GMT",
+      "description": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure."
     },
     {
       "title": "Energy investing outlook for 2027: Four themes to watch",
@@ -185,60 +193,52 @@
       "description": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets."
     },
     {
-      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 16:20:58 GMT",
-      "description": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk."
+      "publishedAt": "Thu, 31 Dec 2026 17:45:33 GMT",
+      "description": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement."
     },
     {
-      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "source": "CNBC",
       "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 17:37:44 GMT",
-      "description": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late."
-    },
-    {
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "source": "CNBC",
-      "group": "thoi-su",
-      "publishedAt": "Wed, 30 Dec 2026 23:13:14 GMT",
-      "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China."
-    },
-    {
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Thu, 31 Dec 2026 18:43:00 GMT",
-      "description": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally."
-    },
-    {
-      "title": "How the stock market has been transformed heading into 2027",
-      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "group": "chung-khoan",
-      "publishedAt": "Thu, 31 Dec 2026 18:16:00 GMT",
-      "description": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired."
+      "publishedAt": "Thu, 31 Dec 2026 20:07:56 GMT",
+      "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
     },
     {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 18:15:00 GMT",
+      "publishedAt": "Thu, 31 Dec 2026 23:45:00 GMT",
       "description": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
     },
     {
-      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "group": "thoi-su",
-      "publishedAt": "Thu, 31 Dec 2026 18:01:00 GMT",
-      "description": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online."
+      "publishedAt": "Thu, 31 Dec 2026 23:31:00 GMT",
+      "description": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
+    },
+    {
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Thu, 31 Dec 2026 23:15:00 GMT",
+      "description": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”"
+    },
+    {
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "group": "thoi-su",
+      "publishedAt": "Thu, 31 Dec 2026 23:07:00 GMT",
+      "description": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up."
     },
     {
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",

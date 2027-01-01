@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-31T19:05:53.517Z",
+  "updatedAt": "2027-01-01T07:33:23.873Z",
   "summarized": true,
-  "model": "gemini-3.5-flash",
+  "model": "pollinations-openai",
   "groups": {
     "ai": [
       {
+        "title": "AI is coming up with math that even experts find strange",
+        "titleVi": "AI tạo ra toán học kỳ lạ khiến chuyên gia bối rối",
+        "summary": "AI đang tự tạo ra các ý tưởng toán học mới, thậm chí là một loại toán học kỳ lạ mà thầy thuốc chuyên môn cũng khó hiểu.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "source": "TechCrunch",
+        "publishedAt": "Thu, 31 Dec 2026 19:27:58 +0000"
+      },
+      {
         "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "titleVi": "Danh sách các dự án và startup AI phải ngừng hoạt động",
-        "summary": "Nhiều dự án trí tuệ nhân tạo lớn đã phải đóng cửa hoặc trì hoãn do không đạt kỳ vọng ban đầu, bao gồm Siri AI của Apple và sản phẩm từ OpenAI. Bài viết tổng hợp danh sách các công ty khởi nghiệp cùng mô hình AI thất bại trên thị trường.",
+        "titleVi": "Cimetière de l'IA: danh sách các dự án và startup thất bại",
+        "summary": "Danh sách các dự án AI thất bại, từ Siri của Apple trì hoãn liên tục đến ứng dụng siêu lớn rối ren của OpenAI.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
         "source": "TechCrunch",
@@ -15,35 +24,35 @@
       },
       {
         "title": "How to get the AI pop-ups in your Google Docs to go away",
-        "titleVi": "Cách tắt các cửa sổ thông báo Gemini hiển thị trong Google Docs",
-        "summary": "Người dùng có thể chủ động tắt gợi ý tự động từ công cụ Gemini xuất hiện liên tục trong Google Docs. Bài viết hướng dẫn thao tác chi tiết để loại bỏ thông báo này trên giao diện làm việc.",
-        "why": "Google Docs hiển thị cửa sổ bật lên tính năng \"Viết cùng Gemini\" trên giao diện làm việc.",
+        "titleVi": "Cách xóa các pop-up AI trong Google Docs",
+        "summary": "Hướng dẫn cách loại bỏ các pop-up 'write with Gemini' gây khó chịu trong Google Docs.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 30 Dec 2026 15:27:00 +0000"
       },
       {
         "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "titleVi": "Giám đốc AI của Meta chia sẻ góc nhìn trái ngược với thông điệp công khai",
-        "summary": "Dù Meta luôn đưa ra những đánh giá tích cực về tiến trình phát triển trí tuệ nhân tạo, giám đốc AI của tập đoàn lại bày tỏ nhận định trái ngược trong các cuộc trao đổi riêng tư.",
-        "why": "",
+        "titleVi": "Meta bán chuyện hạnh phúc về AI công khai, riêng tư lại khác",
+        "summary": "Mặc dù Meta công khai câu chuyện tích cực về AI, nhưng Chief AI Officer đã vẽ cảnh báo khác về thực tế bên trong.",
+        "why": "Nếu ai nghĩ gì đó là riêng tư, hãy hỏi Alexandr Wang về ngày của anh.",
         "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
         "source": "TechCrunch",
         "publishedAt": "Wed, 30 Dec 2026 00:02:26 +0000"
       },
       {
         "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "titleVi": "TechCrunch công bố danh sách những bài điều tra độc quyền nổi bật năm 2026",
-        "summary": "Tờ TechCrunch vừa tổng hợp các bài báo độc quyền nổi bật trong năm 2026. Nội dung tập trung vào an ninh mạng, trí tuệ nhân tạo, xe điện tự lái và công nghệ khí hậu.",
-        "why": "Các bài điều tra độc quyền bao quát 5 lĩnh vực như an ninh mạng, AI, xe điện và vốn đầu tư mạo hiểm.",
+        "titleVi": "Bài viết nổi bật 2026: những scoop chúng tôi yêu thích nhất",
+        "summary": "Danh sách các bài viết nổi bật nhất năm 2026 bao gồm an ninh mạng, AI, xe cộ điện và tự lái, vốn đầu tư và công nghệ ứng với khí hậu.",
+        "why": "",
         "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 29 Dec 2026 23:23:56 +0000"
       },
       {
         "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "titleVi": "XPeng kỳ vọng mảng robot hình người sẽ sinh lời hơn sản xuất xe hơi",
-        "summary": "Nhà sáng lập kiêm Tổng giám đốc XPeng He Xiaopeng chia sẻ rằng mảng robot hình người dự kiến mang lại lợi nhuận cao hơn sản xuất ô tô trong vòng 3 đến 4 năm tới.",
+        "titleVi": "CEO XPeng dự báo robot hình người sẽ mang lại lợi nhuận vượt xe điện",
+        "summary": "Ông He Xiaopeng, nhà sáng lập kiêm CEO của XPeng, dự kiến mảng robot hình người sẽ tạo ra nhiều lợi nhuận hơn kinh doanh ô tô trong 3 đến 4 năm tới.",
         "why": "",
         "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
         "source": "TechCrunch",
@@ -51,44 +60,44 @@
       },
       {
         "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "titleVi": "Các khoản đầu tư lớn nhất của Nvidia vào startup trí tuệ nhân tạo từ năm 2023",
-        "summary": "Trong vài năm qua, Nvidia đã sử dụng nguồn tài chính tăng vọt của mình để rót vốn vào hơn 100 startup thuộc lĩnh vực trí tuệ nhân tạo. Danh sách đầu tư của tập đoàn bán dẫn này mở rộng từ các phòng thí nghiệm công nghệ đến các công ty phần mềm và robot.",
-        "why": "Nvidia đã đầu tư vào hơn 100 startup trí tuệ nhân tạo trong vài năm qua.",
+        "titleVi": "Nvidia đã rót vốn vào hơn 100 startup trí tuệ nhân tạo từ năm 2023",
+        "summary": "Nvidia đã tận dụng nguồn thu khổng lồ để đầu tư vào hơn 100 công ty khởi nghiệp AI trong vài năm qua. Danh mục này trải rộng từ các phòng thí nghiệm nghiên cứu cho đến lĩnh vực robot.",
+        "why": "Nvidia đã thực hiện đầu tư vào hơn 100 startup AI kể từ năm 2023.",
         "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 29 Dec 2026 16:05:00 +0000"
       },
       {
         "title": "AI will get cheaper to use, and pricier to build, in 2027",
-        "titleVi": "Chi phí sử dụng AI dự báo giảm nhưng chi phí phát triển tăng vào năm 2027",
-        "summary": "Giới đầu tư dự báo đến năm 2027, chi phí sử dụng trí tuệ nhân tạo sẽ giảm nhưng chi phí xây dựng hạ tầng sẽ gia tăng. Sự thay đổi này tạo áp lực định giá lên các phòng thí nghiệm hàng đầu và làm biến đổi cách thức cạnh tranh của các công ty công nghệ.",
-        "why": "",
+        "titleVi": "Sử dụng AI sẽ rẻ hơn nhưng chi phí phát triển lại đắt đỏ hơn vào năm 2027",
+        "summary": "Các nhà đầu tư và sáng lập dự báo chi phí ứng dụng trí tuệ nhân tạo sẽ giảm vào năm 2027. Tuy nhiên, nguồn lực để xây dựng hạ tầng và các mô hình tiên tiến sẽ trở nên đắt đỏ hơn.",
+        "why": "Các nhà đầu tư dự báo chi phí sử dụng AI giảm nhưng chi phí phát triển sẽ tăng vào năm 2027.",
         "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
         "source": "TechCrunch",
         "publishedAt": "Tue, 29 Dec 2026 15:45:00 +0000"
       },
       {
-        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-        "titleVi": "Trí tuệ nhân tạo có thể tạo thêm nhiều lỗ hổng bảo mật vào năm 2027",
-        "summary": "Dù chưa gây ra làn sóng sa thải hàng loạt, trí tuệ nhân tạo đang gia tăng áp lực lên các lập trình viên cấp thấp. Công nghệ này đồng thời thúc đẩy ngành xây dựng hạ tầng và làm tăng nhu cầu nhân sự trong lĩnh vực an ninh mạng.",
-        "why": "",
-        "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-        "source": "TechCrunch",
-        "publishedAt": "Mon, 28 Dec 2026 22:30:28 +0000"
-      },
-      {
         "title": "Job titles of the future: Neural implant trainer",
-        "titleVi": "Nghề mới trong tương lai: Huấn luyện viên thiết bị cấy ghép thần kinh",
-        "summary": "Vào mùa hè năm 2023, chuyên gia Nicholas Card đã thực hiện 84 buổi huấn luyện cho Casey Harrell, một bệnh nhân bị xơ cứng cột bên teo cơ. Bệnh nhân này trước đó đã được phẫu thuật cấy ghép bốn dải vi điện cực vào vỏ não vận động ngôn ngữ để hỗ trợ khôi phục",
+        "titleVi": "Nghề nghiệp tương lai: Huấn luyện viên thiết bị cấy ghép thần kinh",
+        "summary": "Chuyên gia Nicholas Card đã thực hiện 84 buổi huấn luyện cho bệnh nhân Casey Harrell sau khi ông này được cấy 4 vi mảng điện cực vào vỏ não. Quá trình hỗ trợ giao tiếp này đại diện cho một công việc mới trong lĩnh vực y tế tương lai.",
         "why": "",
         "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000"
       },
       {
+        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "titleVi": "FAA ký thỏa thuận có thể nắm cổ phần trong công ty AI Air Space Intelligence",
+        "summary": "Cục Hàng không Liên bang Mỹ (FAA) đã ký thỏa thuận với công ty trí tuệ nhân tạo hàng không Air Space Intelligence nhằm hiện đại hóa hạ tầng. Thỏa thuận này cho phép FAA có khả năng nắm giữ cổ phần tại doanh nghiệp.",
+        "why": "FAA hợp tác với Air Space Intelligence và có thể nắm giữ cổ phần tại công ty này.",
+        "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 31 Dec 2026 21:18:13 GMT"
+      },
+      {
         "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-        "titleVi": "Mỹ yêu cầu nâng cấp khẩn cấp mật mã hậu lượng tử cho blockchain",
-        "summary": "Cơ quan An ninh Quốc gia NSA cùng các cơ quan Mỹ yêu cầu cập nhật ngay các công cụ mã hóa cũ, gồm phương pháp mật mã dựa trên cặp dùng phổ biến trên nhiều blockchain. Hạn chót loại bỏ các hệ thống này bị rút ngắn nhiều năm.",
+        "titleVi": "NSA yêu cầu nâng cấp khẩn mã hóa hậu lượng tử cho blockchain",
+        "summary": "Cơ quan NSA cùng các tổ chức liên bang Mỹ yêu cầu cập nhật khẩn cấp công cụ mã hóa cũ dùng trên blockchain và rút ngắn lộ trình loại bỏ chúng sớm hơn nhiều năm.",
         "why": "",
         "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
         "source": "CoinDesk",
@@ -98,65 +107,47 @@
     "chung-khoan": [
       {
         "title": "Energy investing outlook for 2027: Four themes to watch",
-        "titleVi": "Triển vọng ngành năng lượng năm 2027 với bốn chủ đề chính",
-        "summary": "Ngành năng lượng năm 2027 được dự báo xoay quanh bốn chủ đề chính gồm điện mặt trời, điện gió, hạt nhân và lưu trữ pin. Hiện cổ phiếu thuộc các lĩnh vực này vẫn nằm dưới mức giá mục tiêu trung bình do giới phân tích đưa ra.",
+        "titleVi": "Bốn chủ đề cần theo dõi trong triển vọng đầu tư năng lượng năm 2027",
+        "summary": "Triển vọng ngành năng lượng năm 2027 tập trung vào bốn lĩnh vực gồm điện mặt trời, điện gió, hạt nhân và lưu trữ bằng pin. Các số liệu cho thấy mức độ chênh lệch giữa giá cổ phiếu hiện tại với mục tiêu của giới phân tích.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
         "source": "CNBC",
         "publishedAt": "Thu, 31 Dec 2026 17:02:05 GMT"
-      },
-      {
-        "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-        "titleVi": "Thị trường trái phiếu phát tín hiệu cảnh báo 5% cho chứng khoán năm 2027",
-        "summary": "Lợi suất trái phiếu chạm ngưỡng 5% tạo áp lực lớn lên thị trường chứng khoán và nền kinh tế trước khi bước sang năm 2027. Giới kinh tế nhận định mặt bằng lãi suất cao kéo dài có thể khiến thị trường đảo chiều mạnh nếu xuất hiện rạn nứt.",
-        "why": "Lợi suất trái phiếu chạm mốc 5% cảnh báo nguy cơ biến động cho nền kinh tế trước năm 2027.",
-        "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 31 Dec 2026 18:43:00 GMT"
-      },
-      {
-        "title": "How the stock market has been transformed heading into 2027",
-        "titleVi": "Thị trường chứng khoán chuyển mình mạnh mẽ trước thềm năm 2027",
-        "summary": "Thị trường chứng khoán ghi nhận nhiều thay đổi lớn về cơ cấu và phương thức giao dịch khi bước sang năm 2027. Bên cạnh đó, các khu vực có thị trường việc làm sôi động cùng chi phí nhà ở hợp lý đang thu hút dòng tiền và lực lượng lao động.",
-        "why": "",
-        "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "publishedAt": "Thu, 31 Dec 2026 18:16:00 GMT"
       }
     ],
     "crypto": [
       {
         "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-        "titleVi": "Lãnh đạo ngành tiền mã hóa đặt mục tiêu ưu tiên cho năm 2027",
-        "summary": "Giới lãnh đạo tiền mã hóa đặt mục tiêu đưa stablecoin vào các hoạt động thanh toán hằng ngày trong năm 2027. Đồng thời, các nhà phát triển cũng bắt đầu nâng cấp hệ thống blockchain nhằm ứng phó với thách thức từ máy tính lượng tử.",
-        "why": "",
+        "titleVi": "Các lãnh đạo ngành tiền mã hóa đưa ra mục tiêu ưu tiên cho năm 2027",
+        "summary": "Các giám đốc điều hành trong ngành tiền mã hóa đã chia sẻ những ưu tiên hàng đầu cho năm 2027. Các mục tiêu này bao gồm việc đưa stablecoin vào thanh toán hằng ngày và chuẩn bị hạ tầng blockchain ứng phó với điện toán lượng tử.",
+        "why": "Lãnh đạo các công ty tiền mã hóa đặt mục tiêu tích hợp stablecoin vào đời sống hằng ngày và nâng cấp blockchain trước nguy cơ từ điện toán lượng tử trong năm 2027.",
         "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Thu, 31 Dec 2026 18:00:00 +0000"
       },
       {
         "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-        "titleVi": "Bitcoin nỗ lực giữ mốc 50.000 USD khi chứng khoán Mỹ giảm điểm",
-        "summary": "Giá Bitcoin nỗ lực chốt năm trên ngưỡng 50.000 USD trong phiên giao dịch cuối cùng. Cùng thời điểm, thị trường chứng khoán Mỹ ghi nhận mức sụt giảm trên diện rộng tại Wall Street.",
-        "why": "Bitcoin cố gắng duy trì mức giá trên 50.000 USD ở phiên giao dịch cuối cùng của năm.",
+        "titleVi": "Giá Bitcoin nỗ lực giữ mốc 50.000 USD phiên cuối năm 2026",
+        "summary": "Bitcoin cố gắng duy trì mốc 50.000 USD trong bối cảnh thị trường chứng khoán Mỹ sụt giảm vào phiên giao dịch cuối cùng của năm 2026 trên phố Wall.",
+        "why": "",
         "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Thu, 31 Dec 2026 17:32:01 +0000"
       },
       {
         "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-        "titleVi": "Chuyên gia Ethereum cảnh báo 500 triệu USD đối mặt rủi ro",
-        "summary": "Chuyên gia nghiên cứu Justin Drake của Ethereum cảnh báo các nhóm thanh khoản sử dụng đường cong elliptic BN254 có thể bị rút sạch tiền trong vài ngày hoặc vài tuần. Tuy nhiên, ông chưa đưa ra bằng chứng xác minh công khai.",
-        "why": "Nhà nghiên cứu Justin Drake đưa ra cảnh báo về khoảng 500 triệu USD tiền mã hóa gặp nguy hiểm.",
+        "titleVi": "Nhà nghiên cứu Ethereum cảnh báo 500 triệu USD gặp rủi ro bảo mật",
+        "summary": "Nhà nghiên cứu Justin Drake của Ethereum kêu gọi người dùng rút tiền khỏi các giao thức bảo mật dùng đường cong elliptic BN254 do lo ngại 500 triệu USD có rủi ro bị lấy sạch.",
+        "why": "Justin Drake cảnh báo khoảng 500 triệu USD trong các bể thanh khoản dùng kỹ thuật BN254 có nguy cơ bị rút sạch trong vài ngày hoặc vài tuần.",
         "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "Thu, 31 Dec 2026 16:59:29 +0000"
       },
       {
         "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-        "titleVi": "Thị trường trái phiếu sụt giảm khi Donald Trump áp thuế 15% lên đồng",
-        "summary": "Tổng thống Donald Trump đã phê duyệt mức thuế 15% đối với đồng nhập khẩu và cân nhắc đòn tấn công quân sự nhắm vào Iran. Sự việc diễn ra khi thị trường trái phiếu suy thoái, gây tác động đến giá Bitcoin.",
-        "why": "Donald Trump quyết định áp thuế 15% lên đồng nhập khẩu và xem xét hành động quân sự tại Iran.",
+        "titleVi": "Thị trường trái phiếu lao dốc khi Donald Trump áp thuế đồng 15%",
+        "summary": "Thị trường trái phiếu suy giảm mạnh tác động tiêu cực đến Bitcoin sau khi Tổng thống Donald Trump phê duyệt mức thuế 15% đối với đồng nhập khẩu và cân nhắc hành động quân sự với Iran.",
+        "why": "",
         "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
         "source": "CoinDesk",
         "publishedAt": "Thu, 31 Dec 2026 16:02:46 +0000"
@@ -164,26 +155,26 @@
       {
         "title": "Crypto's center of gravity moves to New York",
         "titleVi": "Các công ty tiền mã hóa dịch chuyển trung tâm hoạt động về New York",
-        "summary": "Nhiều doanh nghiệp tiền mã hóa đang chuyển hoạt động đến New York nhằm tiếp cận nhóm khách hàng định chế tài chính. Xu hướng này diễn ra khi nhu cầu bán lẻ sụt giảm và Wall Street đẩy mạnh mã hóa tài sản.",
-        "why": "",
+        "summary": "Các doanh nghiệp tiền mã hóa đang dịch chuyển về New York nhằm tiếp cận đối tượng khách hàng mới là những định chế tài chính trong bối cảnh phố Wall đẩy mạnh mã hóa tài sản.",
+        "why": "Nhu cầu của nhà đầu tư bán lẻ suy giảm thúc đẩy các công ty tiền mã hóa chuyển hướng sang phục vụ những định chế tài chính.",
         "link": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
         "source": "CoinDesk",
         "publishedAt": "Thu, 31 Dec 2026 15:00:00 +0000"
       },
       {
         "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-        "titleVi": "Doanh nghiệp crypto bán hàng tỷ USD token để chuyển hướng sang AI",
-        "summary": "Trong năm 2026, các công ty dự trữ tiền mã hóa cùng những đơn vị khai thác Bitcoin đã bán lượng token trị giá nhiều tỷ USD để chuyển hướng sang xây dựng trung tâm dữ liệu và phát triển trí tuệ nhân tạo.",
-        "why": "",
+        "titleVi": "Từ Crypto sang AI: Tại sao các công ty kho bạc chuyển đổi token sang trung tâm dữ liệu",
+        "summary": "Vào năm 2026, các công ty kho bạc tiền mã hóa và nhà khai thác Bitcoin đã bán hàng tỷ USD token để theo đuổi AI. Lý do họ chuyển đổi và tiến độ cược hiện tại.",
+        "why": "Nhà đầu tư chuyển tài sản từ crypto sang AI để theo đuổi cơ hội tăng trưởng mới.",
         "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
         "source": "Decrypt",
         "publishedAt": "Thu, 31 Dec 2026 18:01:03 +0000"
       },
       {
         "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-        "titleVi": "Cảnh báo về AI và máy tính lượng tử khiến Bitcoin rơi xuống dưới 50.000 USD",
-        "summary": "Giá Bitcoin đã giảm xuống dưới mức 50.000 USD chỉ trong một tuần của tháng 12 năm 2026, sau khi các cảnh báo từ chính phủ cùng thông tin từ các phòng thí nghiệm AI dấy lên lo ngại về nguy cơ từ máy tính lượng tử.",
-        "why": "Giá Bitcoin rớt xuống dưới mốc 50.000 USD chỉ trong vòng một tuần của tháng 12 năm 2026.",
+        "titleVi": "Sự sụp đổ của Bitcoin do lo ngại AI và Quantum trong năm 2026",
+        "summary": "Trong một tuần tháng 12, cảnh báo từ chính phủ và thông tin mờ mịt từ các lab AI đã khiến Bitcoin giảm xuống dưới 50.000 USD. Nguyên nhân, rủi ro thực tế và tương lai.",
+        "why": "",
         "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
         "source": "Decrypt",
         "publishedAt": "Thu, 31 Dec 2026 16:01:03 +0000"
@@ -192,111 +183,120 @@
     "thoi-su": [
       {
         "title": "How Copenhagen charts a path forward for clean shipping",
-        "titleVi": "Đan Mạch tìm giải pháp giảm ô nhiễm cho ngành vận tải biển",
-        "summary": "Đan Mạch nằm trong tốp 5 quốc gia dẫn đầu về nỗ lực ứng phó biến đổi khí hậu nhưng vận tải quốc tế lại chiếm tới 57% tổng lượng khí thải của nước này. Quốc gia Bắc Âu đang đưa các tàu phà điện vào hoạt động nhằm cắt giảm ô nhiễm từ ngành vận tải biển.",
-        "why": "Ngành vận tải quốc tế đóng góp tới 57% tổng lượng khí thải phát thải của Đan Mạch.",
+        "titleVi": "Copenhagen đẩy mạnh dùng phà điện để giảm phát thải ngành hàng hải",
+        "summary": "Dù Đan Mạch đứng trong nhóm 5 quốc gia dẫn đầu về chỉ số ứng phó biến đổi khí hậu, ngành vận tải quốc tế vẫn chiếm tới 57% lượng phát thải của nước này. Thành phố Copenhagen đang đưa phà chạy điện vào hoạt động nhằm khắc phục tình trạng trên.",
+        "why": "",
         "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
         "source": "MIT Tech Review",
         "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0000"
       },
       {
         "title": "Here are the climate highs and lows of 2026",
-        "titleVi": "Những bước tiến và thách thức về khí hậu trong năm 2026",
-        "summary": "Năm 2026 ghi nhận kỷ lục mới về công suất năng lượng tái tạo trên toàn cầu, đồng thời chứng kiến sự gia tăng hỗ trợ cho các hành động vì môi trường. Dù vậy, thế giới vẫn phải đối mặt với nhiều tác động thời tiết khắc nghiệt cùng những khó khăn về chính sách.",
-        "why": "Năng lượng tái tạo thiết lập kỷ lục công suất mới trên thế giới trong năm 2026.",
+        "titleVi": "Xuất sắc và thất bại về khí hậu năm 2026",
+        "summary": "Năng lượng tái tạo phá vỡ nhiều kỷ lục trên toàn cầu, đồng thời ủng hộ hành động chống nóng gia tăng ngày càng tăng. Năm 2026 chứng kiến sự đối lập mạnh mẽ giữa những tiến bộ công nghệ và tác động môi trường ngày càng nghiêm trọng.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
         "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
         "source": "MIT Tech Review",
         "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "6 App Settings I Changed for a Better New Year",
-        "titleVi": "Sáu cài đặt ứng dụng giúp giảm phân tâm trên điện thoại",
-        "summary": "Wired chia sẻ 6 cài đặt ứng dụng giúp người dùng giảm bớt phiền nhiễu trên điện thoại dịp năm mới. Các thiết lập này bao gồm việc đặt lại bảng tin và tắt bớt thông báo để kiểm soát thói quen sử dụng mà không cần từ bỏ thiết bị.",
-        "why": "Bài viết liệt kê 6 thay đổi cài đặt cụ thể trên các ứng dụng để hạn chế thời gian dùng điện thoại.",
-        "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+        "title": "30% Off Canon Promo Codes | January 2026",
+        "titleVi": "Mã giảm giá Canon 30% | Tháng 1 năm 2026",
+        "summary": "Sử dụng mãCoupon Canon để giảm thêm 10% hoặc 30%, cùng giảm tối đa 1.600 USD cho máy ảnh, máy in và nhiều sản phẩm khác vào tháng 1 năm 2027.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.wired.com/story/canon-promo-code/",
         "source": "Wired",
-        "publishedAt": "Thu, 31 Dec 2026 12:00:00 +0000"
+        "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0000"
       },
       {
-        "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-        "titleVi": "Đánh giá Razer Basilisk V4 Pro: Chuột đa năng cho công việc và giải trí",
-        "summary": "Razer ra mắt mẫu chuột Basilisk V4 Pro với thiết kế toàn diện, đáp ứng nhu cầu sử dụng văn phòng lẫn chơi game. Sản phẩm mang lại sự cân bằng tốt hơn so với các dòng chuột siêu nhẹ vốn chỉ tối ưu cho trò chơi điện tử.",
-        "why": "",
-        "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
+        "title": "Columbia Promo Codes: 15% Off | January 2027",
+        "titleVi": "Mã giảm giá Columbia 15% | Tháng 1 năm 2027",
+        "summary": "Khám phá các deal Columbia hiện tại trên áo khoác, thiết bị ngoài trời và trang phục. Tìm mã promo Columbia hoạt động, giảm giá sinh viên và miễn phí ship để tiết kiệm cho chuyến phiêu lưu tiếp theo.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.wired.com/story/columbia-promo-code/",
         "source": "Wired",
-        "publishedAt": "Thu, 31 Dec 2026 11:30:00 +0000"
+        "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0000"
       },
       {
-        "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-        "titleVi": "Danh sách máy lọc không khí tốt nhất qua thử nghiệm thực tế",
-        "summary": "Wired công bố danh sách những mẫu máy lọc không khí tốt nhất qua thử nghiệm thực tế cho từng căn phòng. Các thiết bị được đánh giá dựa trên khả năng loại bỏ chất gây dị ứng và lọc bụi trong không gian gia đình.",
-        "why": "Bài viết công bố kết quả kiểm nghiệm thực tế về hiệu quả lọc bụi bẩn và tác nhân gây dị ứng của từng dòng máy.",
-        "link": "https://www.wired.com/story/best-air-purifiers/",
+        "title": "Peacock Promo Codes: 40% Off January 2027",
+        "titleVi": "Mã giảm giá Peacock 40% | Tháng 1 năm 2027",
+        "summary": "Trình bày các chương trình yêu thích với giảm tối đa 80 USD vào tháng 12 năm 2026, cùng tiết kiệm cho các gói đăng ký với mã coupon Peacock TV mới nhất từ WIRED.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.wired.com/story/peacock-promo-code/",
         "source": "Wired",
-        "publishedAt": "Thu, 31 Dec 2026 11:30:00 +0000"
+        "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0000"
+      },
+      {
+        "title": "Trump hikes Canada auto tariffs to 35%",
+        "titleVi": "Trump gia tăng thuế quan ô tô Canada lên 35%",
+        "summary": "Bạch Vạc cho biết hành động thuế quan mới nhất của Trump đối với Canada được thực hiện phản ứng với các hành động của Canada làm suy yếu an ninh quốc gia Hoa Kỳ.",
+        "why": "Nvidia đang nắm cổ phần ở hơn 20 startup AI.",
+        "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "source": "CNBC",
+        "publishedAt": "Thu, 31 Dec 2026 23:22:08 GMT"
       },
       {
         "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-        "titleVi": "Lầu Năm Góc: Trung Quốc diễn tập ngăn lực lượng Mỹ tại Đài Loan",
-        "summary": "Lầu Năm Góc cho biết Trung Quốc đã diễn tập các phương án nhằm ngăn chặn quân đội Mỹ can thiệp nếu xảy ra xung đột ở Đài Loan. Quân đội nước này cũng mở rộng các kịch bản tấn công, phong tỏa hoặc kiểm soát hòn đảo.",
+        "titleVi": "Trung Quốc tập huấn cách ngăn cản lực Mỹ tham gia xung đột Đài Loan, Pentagon khẳng định",
+        "summary": "Pentagon cho biết Trung Quốc đã tập huấn cách ngăn cản lực Mỹ tham gia xung đột Đài Loan, mở rộng các phương án tấn công, bao vây hoặc chiếm đảo.",
         "why": "",
         "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
         "source": "CNBC",
         "publishedAt": "Thu, 31 Dec 2026 17:03:21 GMT"
       },
       {
-        "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-        "titleVi": "Giá đồng tăng vọt sau khi Donald Trump áp thuế 15% sản phẩm tinh chế",
-        "summary": "Giá đồng tương lai tăng mạnh sau khi Donald Trump áp mức thuế 15% lên sản phẩm đồng tinh chế nhập khẩu vào Mỹ từ ngày 1/1. Mức thuế này dự kiến sẽ tăng lên thành 30% vào năm 2028.",
+        "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "titleVi": "Ả Rập Xê Út phát hiện 26 quả thủy lôi do Houthi rải tại phía nam Biển Đỏ",
+        "summary": "Liên minh quân sự do Ả Rập Xê Út dẫn đầu đã gỡ bỏ 26 quả thủy lôi tại phía nam Biển Đỏ. Lực lượng Houthi đã cài đặt số vũ khí này tại điểm nghẽn vận tải dầu mỏ quan trọng.",
         "why": "",
-        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 31 Dec 2026 18:04:43 GMT"
+        "publishedAt": "Thu, 31 Dec 2026 17:45:33 GMT"
       },
       {
-        "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-        "titleVi": "Quy định làm việc mới của Medicaid có hiệu lực từ ngày 1/1",
-        "summary": "Các yêu cầu làm việc mới đối với chương trình Medicaid bắt đầu áp dụng từ ngày 1/1. Nhiều tiểu bang tại Mỹ đang gặp khó khăn trong quản lý, gây nguy cơ ảnh hưởng đến quyền lợi bảo hiểm y tế của người dân.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "titleVi": "Giá dầu tăng hằng năm mạnh nhất 5 năm khi ông Donald Trump xem xét tấn công Iran",
+        "summary": "Giá dầu thô Brent và WTI gia tăng sau khi xuất hiện tin Tổng thống Donald Trump xem xét các đợt không kích mới vào Iran. Thị trường dầu mỏ nhờ đó ghi nhận mức tăng hằng năm lớn nhất trong 5 năm qua.",
+        "why": "Giá dầu thô đạt mức tăng hằng năm cao nhất trong 5 năm qua.",
+        "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
         "source": "CNBC",
-        "publishedAt": "Thu, 31 Dec 2026 16:20:58 GMT"
-      },
-      {
-        "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-        "titleVi": "Giám đốc NEC nhận định rủi ro mạng giảm dù NSA cảnh báo nâng cấp an ninh",
-        "summary": "Giám đốc NEC Hassett cho biết các rủi ro an ninh mạng đã giảm trong thời gian gần đây. Tuyên bố này đưa ra sau khi Cơ quan An ninh Quốc gia NSA thúc giục các công ty đẩy nhanh việc nâng cấp hệ thống bảo mật.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-        "source": "CNBC",
-        "publishedAt": "Thu, 31 Dec 2026 17:37:44 GMT"
-      },
-      {
-        "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-        "titleVi": "Sri Lanka cấp chứng nhận vận hành taxi bay cho công ty Ehang",
-        "summary": "Công ty taxi bay Ehang của Trung Quốc vừa nhận chứng nhận khai thác bay từ Sri Lanka vào thứ Tư. Đây là giấy phép đầu tiên mà đơn vị này đạt được bên ngoài lãnh thổ Trung Quốc để chở khách du lịch.",
-        "why": "",
-        "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-        "source": "CNBC",
-        "publishedAt": "Wed, 30 Dec 2026 23:13:14 GMT"
+        "publishedAt": "Thu, 31 Dec 2026 20:07:56 GMT"
       },
       {
         "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-        "titleVi": "Người nghỉ hưu lo cạn quỹ 401(k) trong khi người trẻ chi tiêu thiếu kiểm soát",
-        "summary": "Nhiều người đã nghỉ hưu lo ngại quỹ 401(k) của mình sẽ cạn kiệt trước khi kết thúc tuổi già. Trái lại, lực lượng lao động còn trẻ lại có xu hướng chi tiêu toàn bộ thu nhập hằng tháng mà ít tính đến phương án tích lũy dài hạn.",
-        "why": "Một phần ba người nghỉ hưu lo ngại tài khoản tiết kiệm 401(k) sẽ cạn kiệt trong những năm cuối đời.",
+        "titleVi": "Người nghỉ hưu lo cạn quỹ 401(k) trong khi người đi làm coi thu nhập là vô hạn",
+        "summary": "Nhiều người nghỉ hưu luôn lo sợ tài khoản 401(k) của mình sẽ cạn kiệt, trong khi những người đang làm việc lại có xu hướng tiêu dùng thiếu kiểm soát vì cho rằng tiền lương sẽ tiếp tục chảy vào tài khoản hằng tháng.",
+        "why": "Khảo sát cho thấy tâm lý quản lý một khối tiền tiết kiệm cố định khác hoàn toàn so với việc dựa vào nguồn thu nhập hằng tháng.",
         "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Thu, 31 Dec 2026 18:15:00 GMT"
+        "publishedAt": "Thu, 31 Dec 2026 23:45:00 GMT"
       },
       {
-        "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-        "titleVi": "Chi phí cao khiến một phần ba người cao tuổi không thể truy cập internet",
-        "summary": "Khoảng một trong ba người cao tuổi đang thiếu kết nối internet do chi phí dịch vụ quá đắt đỏ. Rào cản này khiến họ gặp rủi ro khi các dịch vụ thiết yếu như an sinh xã hội, ngân hàng và y tế ngày càng chuyển sang hình thức trực tuyến.",
+        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+        "titleVi": "",
+        "summary": "Lettre Moneyist nhiều đọc nhất năm đến từ nhân viên Walmart trong 70 tuổi. Các bức thư khác phổ biến liên quan đến tương lai Bảo Hiểm Xã hội và tranh chấp hôn nhân về chuyến đi Ý 8.000 USD.",
         "why": "",
-        "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "publishedAt": "Thu, 31 Dec 2026 18:01:00 GMT"
+        "publishedAt": "Thu, 31 Dec 2026 23:31:00 GMT"
+      },
+      {
+        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+        "titleVi": "",
+        "summary": "Người顾问 tài chính định hướng lợi nhuận kép số cho khách trong 60 tuổi. Phí dịch vụ dao động từ 0,75% đến 1% giá trị danh mục khách, tùy thuộc vào quy mô.",
+        "why": "",
+        "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Thu, 31 Dec 2026 23:15:00 GMT"
+      },
+      {
+        "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+        "titleVi": "Bốn trong mười bài báo tài chính cá nhân được đọc nhiều nhất viết về nhà đất",
+        "summary": "Bốn trong số mười bài viết về tài chính cá nhân được đọc nhiều nhất trên MarketWatch năm nay tập trung vào chủ đề mua, bán hoặc sở hữu nhà ở. Bài báo thu hút nhất giúp độc giả so sánh tài sản của mình với những người cùng lứa tuổi.",
+        "why": "Chủ đề nhà đất chiếm 4 trong số 10 bài viết về tài chính cá nhân được đọc nhiều nhất trên MarketWatch năm nay.",
+        "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "publishedAt": "Thu, 31 Dec 2026 23:07:00 GMT"
       }
     ]
   }
