@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T00:50:13.199Z",
+  "updatedAt": "2027-01-01T07:44:28.821Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2026-12-31T21:30:02.000Z",
+  "sourceTime": "2027-01-01T03:00:03.000Z",
   "world": {
     "priceUsdPerOz": 3575.39,
     "changeUsd": 4.129999999999654
@@ -38,19 +38,19 @@
     {
       "code": "PQHNVM",
       "name": "PNJ Hà Nội",
-      "buy": 129100000,
-      "sell": 133100000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129500000,
+      "sell": 133500000,
+      "changeBuy": 400000,
+      "changeSell": 400000,
       "unit": "đồng/lượng"
     },
     {
       "code": "PQHN24NTT",
       "name": "PNJ 24K",
-      "buy": 129100000,
-      "sell": 132600000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129500000,
+      "sell": 133100000,
+      "changeBuy": 400000,
+      "changeSell": 500000,
       "unit": "đồng/lượng"
     },
     {
@@ -83,28 +83,28 @@
     {
       "code": "DOHNL",
       "name": "DOJI Hà Nội",
-      "buy": 129200000,
-      "sell": 133200000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129100000,
+      "sell": 133100000,
+      "changeBuy": -100000,
+      "changeSell": -100000,
       "unit": "đồng/lượng"
     },
     {
       "code": "DOHCML",
       "name": "DOJI TP.HCM",
-      "buy": 129200000,
-      "sell": 133200000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129100000,
+      "sell": 133100000,
+      "changeBuy": -100000,
+      "changeSell": -100000,
       "unit": "đồng/lượng"
     },
     {
       "code": "DOJINHTV",
       "name": "DOJI nhẫn nữ trang",
-      "buy": 128500000,
-      "sell": 133000000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129000000,
+      "sell": 133500000,
+      "changeBuy": 500000,
+      "changeSell": 500000,
       "unit": "đồng/lượng"
     }
   ]
