@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T22:22:20.985Z",
+  "updatedAt": "2027-01-02T02:46:46.242Z",
   "source": "vang.today",
   "sourceUrl": "https://vang.today/api/prices?action=current",
-  "sourceTime": "2027-01-01T17:00:05.000Z",
+  "sourceTime": "2027-01-02T02:30:05.000Z",
   "world": {
     "priceUsdPerOz": 3575.39,
     "changeUsd": 0
@@ -56,19 +56,19 @@
     {
       "code": "SJ9999",
       "name": "Nhẫn SJC 9999",
-      "buy": 128900000,
-      "sell": 132900000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129300000,
+      "sell": 133300000,
+      "changeBuy": 400000,
+      "changeSell": 400000,
       "unit": "đồng/lượng"
     },
     {
       "code": "SJL1L10",
       "name": "SJC 9999 (vàng miếng)",
-      "buy": 129100000,
-      "sell": 133100000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129500000,
+      "sell": 133500000,
+      "changeBuy": 400000,
+      "changeSell": 400000,
       "unit": "đồng/lượng"
     },
     {
@@ -83,10 +83,10 @@
     {
       "code": "BTSJC",
       "name": "Bảo Tín SJC",
-      "buy": 129100000,
-      "sell": 133100000,
-      "changeBuy": 0,
-      "changeSell": 0,
+      "buy": 129500000,
+      "sell": 133500000,
+      "changeBuy": 400000,
+      "changeSell": 400000,
       "unit": "đồng/lượng"
     },
     {
