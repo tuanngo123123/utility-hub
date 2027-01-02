@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:57:22.810Z",
+  "updatedAt": "2027-01-02T06:56:50.369Z",
   "source": "api.github.com",
   "sourceUrl": "https://api.github.com/search/repositories",
   "windowDays": 7,
@@ -8,39 +8,31 @@
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 5200,
+      "stars": 5669,
       "language": "Rust",
-      "purpose": "Trình giả lập Android 11 siêu nhẹ 50MB RAM, chạy app không cần máy ảo trên Windows, Linux và trình duyệt."
-    },
-    {
-      "name": "everettjf/PocketNT",
-      "url": "https://github.com/everettjf/PocketNT",
-      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 5097,
-      "language": "C++",
-      "purpose": "Công cụ chạy phần mềm Windows trực tiếp trên thiết bị Android mà không cần máy ảo."
+      "purpose": "Trình giả lập Android hoàn chỉnh chỉ dùng 50 MB RAM, chạy ứng dụng Android 11 trên Windows, Linux và trình duyệt mà"
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "stars": 5026,
+      "stars": 5522,
       "language": "Python",
-      "purpose": "Bộ công cụ Python và AI tạo hiệu ứng ánh sáng 3D và thời tiết cho đồ họa pixel art trong game."
+      "purpose": "Công cụ Python tạo pixel art với ánh sáng động, cho phép AI agent tương tác trong game engine với ánh sáng và thời tiết"
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 3600,
+      "stars": 3703,
       "language": "Kotlin",
-      "purpose": "Chạy hệ điều hành HarmonyOS như ứng dụng thông thường trên Android ARM64, không cần root hay máy ảo."
+      "purpose": "Chạy HarmonyOS như một ứng dụng bình thường trên Android arm64, không cần VM hay root."
     },
     {
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
       "description": "",
-      "stars": 3118,
+      "stars": 3163,
       "language": "Lean",
       "purpose": ""
     },
@@ -48,11 +40,19 @@
       "name": "mino-minomushi/NatuPy",
       "url": "https://github.com/mino-minomushi/NatuPy",
       "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "stars": 2401,
+      "stars": 2717,
       "language": "Python",
-      "purpose": "Thư viện Python mô phỏng chuyển động vật lý ngực tự nhiên."
+      "purpose": "Mô phỏng chuyển động tự nhiên của bộ sữa trong Python, nghiên cứu vật lý chuyển động thực tế."
+    },
+    {
+      "name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "stars": 2669,
+      "language": "JavaScript",
+      "purpose": "Hậu infinite maze honeypot dành cho AI tấn công, dùng để nghiên cứu bảo mật."
     }
   ],
   "purposeSummarized": true,
-  "purposeModel": "gemini-3.5-flash"
+  "purposeModel": "pollinations-openai"
 }
